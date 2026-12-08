@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "topic": "30岁以后值得练习的4种底层能力",
+    "publishTitle": "30岁以后，值得重点练习的4种底层能力",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "30岁以后，\n重点练这4种能力",
+      "subtitle": "不是样样精通，而是持续更新自己",
+      "elements": [
+        {"type":"circle","cx":540,"cy":930,"r":245,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":350,"y":715,"w":380,"text":"4","fontSize":260,"fontWeight":900,"color":"#B97855","align":"center"},
+        {"type":"text","x":355,"y":1000,"w":370,"text":"项能力，一条成长循环","fontSize":35,"fontWeight":790,"align":"center"},
+        {"type":"rect","x":100,"y":630,"w":270,"h":120,"radius":26,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":125,"y":663,"w":220,"text":"学习力\n进入陌生问题","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":710,"y":630,"w":270,"h":120,"radius":26,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":735,"y":663,"w":220,"text":"AI协作力\n放大处理能力","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":100,"y":1090,"w":270,"h":120,"radius":26,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":125,"y":1123,"w":220,"text":"复盘力\n修正下一次","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":710,"y":1090,"w":270,"h":120,"radius":26,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":735,"y":1123,"w":220,"text":"表达力\n让成果被理解","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"path","d":"M 365 700 C 420 650, 460 650, 490 690","stroke":"#718395","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 590 690 C 630 650, 670 650, 715 700","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 365 1150 C 420 1210, 455 1210, 490 1170","stroke":"#B97855","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 590 1170 C 630 1210, 670 1210, 715 1150","stroke":"#718395","strokeWidth":4,"fill":"none"},
+        {"type":"pill","x":310,"y":1275,"text":"找到当前最限制你的那一项","fill":"#B97855","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "学习力：遇到不会的，知道怎么学",
+      "elements": [
+        {"type":"pill","x":120,"y":360,"text":"作用｜进入陌生问题","fill":"#718395","color":"#F4F0E6"},
+        {"type":"steps","x":145,"y":470,"w":790,"items":["从一个真实任务开始","先尝试，暴露具体卡点","只学习解决卡点的知识","回到任务，立即再用一次"],"direction":"horizontal"},
+        {"type":"rect","x":125,"y":770,"w":830,"h":330,"radius":34,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":170,"y":810,"w":740,"text":"例如：不是笼统学“写作”","fontSize":36,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"text","x":175,"y":885,"w":730,"text":"先写产品介绍 → 读者说不出解决什么\n只学如何提炼核心价值 → 立即改写","fontSize":36,"fontWeight":740,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":175,"y":1150,"w":730,"h":125,"radius":26,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":205,"y":1185,"w":670,"text":"检验：不看教程，能独立解决相似问题吗？","fontSize":34,"fontWeight":780,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "AI协作力：把任务讲清，把结果查实",
+      "elements": [
+        {"type":"pill","x":120,"y":360,"text":"作用｜放大信息处理与初步执行","fill":"#879B82","color":"#F4F0E6"},
+        {"type":"circle","cx":540,"cy":765,"r":130,"fill":"#D9C9A5","opacity":0.40,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":410,"y":700,"w":260,"text":"把任务\n交代清楚","fontSize":42,"fontWeight":820,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":105,"y":465,"w":315,"h":190,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":140,"y":505,"w":245,"text":"01 任务\n要完成什么？","fontSize":35,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":660,"y":465,"w":315,"h":190,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":695,"y":505,"w":245,"text":"02 背景\n它用在哪里？","fontSize":35,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":105,"y":875,"w":315,"h":190,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":140,"y":915,"w":245,"text":"03 标准\n结果满足什么？","fontSize":35,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":660,"y":875,"w":315,"h":190,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":695,"y":915,"w":245,"text":"04 核验\n哪些必须查证？","fontSize":35,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"line","x1":420,"y1":600,"x2":470,"y2":680,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":660,"y1":600,"x2":610,"y2":680,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":420,"y1":940,"x2":470,"y2":850,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":660,"y1":940,"x2":610,"y2":850,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":145,"y":1140,"w":790,"h":140,"radius":28,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":185,"y":1175,"w":710,"text":"检验：输出通过标准了吗，而不只是“看起来不错”？","fontSize":33,"fontWeight":780,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "表达力：让对方准确抓住重点",
+      "elements": [
+        {"type":"pill","x":120,"y":360,"text":"作用｜让判断与成果被理解、被采用","fill":"#718395","color":"#F4F0E6"},
+        {"type":"rect","x":135,"y":500,"w":810,"h":155,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":180,"y":540,"w":720,"text":"先说结论：现在最需要知道什么？","fontSize":39,"fontWeight":800,"align":"center"},
+        {"type":"arrow","x1":540,"y1":675,"x2":540,"y2":745,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":135,"y":765,"w":390,"h":210,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":175,"y":810,"w":310,"text":"再给依据和例子\n只保留支撑结论的内容","fontSize":35,"fontWeight":740,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":555,"y":765,"w":390,"h":210,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":595,"y":810,"w":310,"text":"最后说明下一步\n需要谁做什么决定","fontSize":35,"fontWeight":740,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":145,"y":1060,"w":790,"h":210,"radius":30,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":190,"y":1100,"w":700,"text":"检验表达，不问“我说完了吗？”\n要问：对方能复述重点，\n并知道下一步吗？","fontSize":37,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "复盘力：让下一次和这一次不同",
+      "elements": [
+        {"type":"pill","x":120,"y":360,"text":"作用｜把一次经历变成下次可用的经验","fill":"#B97855","color":"#F4F0E6"},
+        {"type":"rect","x":120,"y":470,"w":365,"h":205,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":155,"y":510,"w":295,"text":"01 原本目标\n把期待说具体","fontSize":34,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":595,"y":470,"w":365,"h":205,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":630,"y":510,"w":295,"text":"02 实际结果\n先记录事实","fontSize":34,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":120,"y":735,"w":365,"h":205,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":155,"y":775,"w":295,"text":"03 可能原因\n先把原因当作假设","fontSize":34,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":595,"y":735,"w":365,"h":205,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":630,"y":775,"w":295,"text":"04 下次改变\n只留一个具体动作","fontSize":34,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":145,"y":1035,"w":790,"h":235,"radius":30,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":190,"y":1072,"w":700,"text":"不是：“以后准备充分一点”\n而是：“下次汇报前，\n先找一位目标听众试讲”","fontSize":37,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "这4种能力，需要同时练吗？",
+      "elements": [
+        {"type":"circle","cx":540,"cy":700,"r":128,"fill":"#D9C9A5","opacity":0.42,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":410,"y":640,"w":260,"text":"最近反复\n卡在哪里？","fontSize":39,"fontWeight":820,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":105,"y":410,"w":345,"h":175,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":140,"y":445,"w":275,"text":"陌生问题无从下手\n→ 先练学习力","fontSize":33,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":630,"y":410,"w":345,"h":175,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":665,"y":445,"w":275,"text":"信息处理耗时很多\n→ 先练AI协作力","fontSize":33,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":105,"y":850,"w":345,"h":175,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":140,"y":885,"w":275,"text":"相似问题反复发生\n→ 先练复盘力","fontSize":33,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":630,"y":850,"w":345,"h":175,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":665,"y":885,"w":275,"text":"想法与成果总被误解\n→ 先练表达力","fontSize":33,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"line","x1":430,"y1":575,"x2":470,"y2":625,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":650,"y1":575,"x2":610,"y2":625,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":430,"y1":875,"x2":470,"y2":780,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":650,"y1":875,"x2":610,"y2":780,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":145,"y":1110,"w":790,"h":170,"radius":30,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":190,"y":1145,"w":700,"text":"不必同时补齐四项\n先练当前最限制真实目标的那一项","fontSize":38,"fontWeight":790,"lineHeight":1.5,"align":"center"}
+      ]
+    }
+  ]
+}
