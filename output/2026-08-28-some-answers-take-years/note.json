@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "topic": "有些答案，要等很多年",
+    "publishTitle": "有些答案，要等很多年",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1.2",
+    "coverPromise": "有些问题并不需要现在回答；部分理解要在经历中逐渐形成"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "有些答案，\n要等很多年",
+      "subtitle": "不是所有问题，都需要现在回答。",
+      "titleSize": 76,
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"circle","cx":790,"cy":670,"r":112,"fill":"#D9C9A5","opacity":0.10},
+        {"type":"circle","cx":790,"cy":670,"r":54,"fill":"none","stroke":"#B97855","strokeWidth":2,"opacity":0.42},
+        {"type":"path","d":"M 150 1080 C 365 1068, 634 1088, 944 1068","stroke":"#718395","strokeWidth":3,"fill":"none","opacity":0.34},
+        {"type":"path","d":"M 790 1070 C 778 952, 780 840, 754 742 M 756 742 C 703 697, 650 674, 580 664 M 760 754 C 810 710, 858 692, 920 686 M 776 838 C 720 810, 671 793, 610 800","stroke":"#718395","strokeWidth":9,"fill":"none","opacity":0.72},
+        {"type":"path","d":"M 824 1070 C 814 950, 810 850, 790 772 M 790 772 C 756 718, 706 681, 650 660 M 805 825 C 850 790, 888 760, 914 718","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.70},
+        {"type":"path","d":"M 602 668 C 579 648, 587 621, 616 619 C 642 638, 634 663, 602 668 Z M 674 680 C 651 657, 662 632, 693 634 C 716 656, 706 680, 674 680 Z M 744 704 C 720 681, 731 656, 762 660 C 785 683, 775 706, 744 704 Z M 836 712 C 814 688, 827 665, 857 670 C 878 693, 865 716, 836 712 Z M 900 692 C 880 668, 894 646, 922 653 C 942 676, 928 697, 900 692 Z M 626 808 C 602 786, 612 762, 642 763 C 666 784, 657 807, 626 808 Z M 716 802 C 694 780, 706 757, 735 761 C 757 782, 745 805, 716 802 Z","stroke":"#879B82","strokeWidth":2,"fill":"#879B82","opacity":0.28},
+        {"type":"line","x1":292,"y1":982,"x2":564,"y2":982,"stroke":"#718395","strokeWidth":7,"opacity":0.72},
+        {"type":"line","x1":316,"y1":982,"x2":300,"y2":1050,"stroke":"#718395","strokeWidth":4,"opacity":0.58},
+        {"type":"line","x1":540,"y1":982,"x2":556,"y2":1050,"stroke":"#718395","strokeWidth":4,"opacity":0.58},
+        {"type":"circle","cx":404,"cy":892,"r":20,"fill":"#B97855","opacity":0.92},
+        {"type":"path","d":"M 399 918 C 391 942, 396 966, 420 981","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 419 980 C 447 984, 476 984, 504 982 M 444 982 C 466 998, 481 1018, 493 1043","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 320 834 C 348 826, 374 825, 398 830 M 860 900 C 879 890, 896 876, 906 858","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.42},
+        {"type":"path","d":"M 908 858 C 895 841, 902 824, 922 823 C 940 839, 933 855, 908 858 Z","stroke":"#B97855","strokeWidth":2,"fill":"#D9C9A5","opacity":0.56}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总想早点知道答案",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":120,"y":276,"w":285,"text":"该做什么工作？","fontSize":35,"fontWeight":680,"lineHeight":1.4,"align":"left"},
+        {"type":"text","x":678,"y":366,"w":280,"text":"该选择谁？","fontSize":35,"fontWeight":680,"lineHeight":1.4,"align":"right"},
+        {"type":"text","x":120,"y":490,"w":330,"text":"怎样才算\n活得好？","fontSize":35,"fontWeight":680,"lineHeight":1.4,"align":"left"},
+        {"type":"circle","cx":580,"cy":756,"r":118,"fill":"#D9C9A5","opacity":0.08},
+        {"type":"path","d":"M 432 644 C 411 619, 423 590, 455 588 C 464 559, 499 548, 526 566 C 545 542, 583 546, 596 575 C 627 565, 656 587, 652 617 C 681 627, 687 662, 663 682 C 639 701, 599 698, 568 694 C 532 705, 490 706, 459 692 C 432 688, 417 666, 432 644 Z","stroke":"#879B82","strokeWidth":3,"fill":"#879B82","opacity":0.10},
+        {"type":"circle","cx":553,"cy":718,"r":9,"fill":"#879B82","opacity":0.46},
+        {"type":"circle","cx":566,"cy":742,"r":6,"fill":"#879B82","opacity":0.34},
+        {"type":"circle","cx":580,"cy":782,"r":27,"fill":"#718395","stroke":"#454944","strokeWidth":3,"opacity":0.24},
+        {"type":"path","d":"M 552 811 C 526 843, 519 883, 529 925 C 557 938, 590 937, 616 920 C 617 878, 604 839, 582 812","stroke":"#454944","strokeWidth":4,"fill":"#718395","opacity":0.20},
+        {"type":"path","d":"M 548 842 C 524 859, 509 883, 500 910 M 602 843 C 622 862, 633 886, 636 912","stroke":"#454944","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 604 843 C 623 833, 625 812, 607 799 M 607 799 C 596 793, 590 787, 586 780","stroke":"#454944","strokeWidth":4,"fill":"none"},
+        {"type":"circle","cx":586,"cy":780,"r":6,"fill":"#B97855","opacity":0.72},
+        {"type":"line","x1":510,"y1":928,"x2":648,"y2":928,"stroke":"#718395","strokeWidth":3,"opacity":0.42},
+        {"type":"path","d":"M 542 925 C 513 949, 490 976, 472 1008 M 601 922 C 626 946, 650 973, 670 1006","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 462 1008 C 478 1013, 493 1013, 507 1008 M 659 1006 C 674 1011, 689 1011, 704 1006","stroke":"#454944","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 436 727 C 419 715, 410 699, 408 682 M 691 736 C 711 722, 723 704, 727 685","stroke":"#B97855","strokeWidth":2,"fill":"none","opacity":0.38},
+        {"type":"textBox","x":132,"y":1088,"w":816,"minHeight":116,"paddingX":40,"paddingY":24,"text":"我们好像很怕，\n自己想明白得太晚。","fontSize":38,"fontWeight":760,"lineHeight":1.4,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "可有些问题，\n靠想是想不明白的",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":140,"y":332,"w":800,"text":"你要走一些路，\n遇见一些人，\n经历一些失去。","fontSize":38,"fontWeight":660,"lineHeight":1.55,"align":"center"},
+        {"type":"circle","cx":808,"cy":718,"r":128,"fill":"#D9C9A5","opacity":0.08},
+        {"type":"path","d":"M 150 900 C 362 890, 602 906, 930 892","stroke":"#718395","strokeWidth":3,"fill":"none","opacity":0.38},
+        {"type":"circle","cx":218,"cy":892,"r":10,"fill":"#B97855","opacity":0.90},
+        {"type":"path","d":"M 218 884 C 216 856, 220 833, 230 812 M 228 836 C 210 824, 194 822, 180 828 M 230 827 C 246 813, 263 809, 280 814","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 182 830 C 168 812, 176 797, 196 800 C 210 817, 202 832, 182 830 Z M 274 816 C 261 799, 270 784, 289 788 C 302 805, 293 819, 274 816 Z","stroke":"#879B82","strokeWidth":2,"fill":"#879B82","opacity":0.28},
+        {"type":"path","d":"M 500 896 C 494 824, 498 760, 508 700 M 505 790 C 466 766, 438 736, 420 698 M 507 754 C 544 728, 570 696, 584 660 M 503 838 C 465 821, 436 799, 412 770","stroke":"#879B82","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 420 698 C 395 681, 400 657, 427 653 C 452 669, 447 693, 420 698 Z M 584 660 C 562 640, 571 617, 598 618 C 622 637, 612 660, 584 660 Z M 412 770 C 389 750, 397 728, 423 730 C 446 749, 438 771, 412 770 Z M 512 720 C 490 699, 500 677, 526 680 C 548 700, 538 722, 512 720 Z","stroke":"#879B82","strokeWidth":2,"fill":"#879B82","opacity":0.30},
+        {"type":"path","d":"M 808 894 C 798 798, 801 706, 818 616 M 808 796 C 756 766, 718 726, 692 680 M 814 748 C 862 717, 899 677, 922 630 M 810 838 C 852 817, 884 790, 907 756","stroke":"#718395","strokeWidth":8,"fill":"none","opacity":0.72},
+        {"type":"path","d":"M 692 681 C 664 656, 675 628, 708 630 C 738 654, 726 680, 692 681 Z M 922 630 C 896 603, 910 576, 943 582 C 970 607, 954 633, 922 630 Z M 907 756 C 881 730, 895 705, 927 710 C 953 735, 939 759, 907 756 Z M 820 664 C 795 638, 809 613, 840 618 C 866 642, 852 667, 820 664 Z M 748 738 C 724 714, 736 690, 766 694 C 791 717, 779 741, 748 738 Z","stroke":"#879B82","strokeWidth":2,"fill":"#879B82","opacity":0.30},
+        {"type":"circle","cx":944,"cy":582,"r":7,"fill":"#B97855","opacity":0.62},
+        {"type":"textBox","x":135,"y":1028,"w":810,"minHeight":108,"paddingX":42,"paddingY":24,"text":"答案，才会慢慢长出来。","fontSize":40,"fontWeight":780,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "很多道理，\n要经历以后才懂",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":140,"y":332,"w":800,"text":"年轻时听过的话，\n后来某一天，\n忽然听懂了。","fontSize":38,"fontWeight":660,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":422,"y":596,"w":236,"h":126,"fill":"#D9C9A5","fillOpacity":0.10,"stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 474 722 C 462 744, 448 756, 430 764 C 458 760, 481 750, 500 728","stroke":"#879B82","strokeWidth":3,"fill":"none"},
+        {"type":"circle","cx":500,"cy":660,"r":7,"fill":"#718395","opacity":0.54},
+        {"type":"circle","cx":540,"cy":660,"r":7,"fill":"#718395","opacity":0.54},
+        {"type":"circle","cx":580,"cy":660,"r":7,"fill":"#718395","opacity":0.54},
+        {"type":"path","d":"M 300 938 C 400 980, 530 1000, 660 966 C 712 952, 742 930, 768 904","stroke":"#718395","strokeWidth":18,"fill":"none","opacity":0.06},
+        {"type":"path","d":"M 300 938 C 400 980, 530 1000, 660 966 C 712 952, 742 930, 768 904","stroke":"#718395","strokeWidth":3,"fill":"none","opacity":0.48},
+        {"type":"circle","cx":282,"cy":790,"r":19,"fill":"#B97855","opacity":0.88},
+        {"type":"path","d":"M 280 814 C 272 850, 276 878, 292 904","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 278 840 C 256 852, 241 868, 230 888 M 290 840 C 311 852, 329 868, 342 888 M 292 904 C 278 920, 267 934, 256 948 M 292 904 C 310 916, 325 928, 340 940","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"circle","cx":776,"cy":794,"r":74,"fill":"#D9C9A5","opacity":0.10},
+        {"type":"circle","cx":776,"cy":794,"r":20,"fill":"#B97855","opacity":0.90},
+        {"type":"path","d":"M 774 818 C 765 850, 770 879, 792 902","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 772 840 C 748 858, 734 882, 728 908 M 790 843 C 808 860, 819 881, 823 906","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 792 902 C 768 920, 746 937, 724 950 M 793 902 C 816 914, 838 930, 858 948","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 704 752 C 692 739, 686 724, 685 710 M 842 756 C 857 744, 866 730, 870 715","stroke":"#B97855","strokeWidth":2,"fill":"none","opacity":0.42},
+        {"type":"textBox","x":132,"y":1112,"w":816,"minHeight":108,"paddingX":40,"paddingY":24,"text":"不是那句话变了，\n是你变了。","fontSize":40,"fontWeight":780,"lineHeight":1.4,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "而且，答案也会改变",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":126,"y":286,"w":350,"text":"20岁相信的，\n30岁可能重新理解。","fontSize":36,"fontWeight":680,"lineHeight":1.55,"align":"left"},
+        {"type":"text","x":598,"y":286,"w":350,"text":"今天笃定的，\n以后也可能松动。","fontSize":36,"fontWeight":680,"lineHeight":1.55,"align":"right"},
+        {"type":"circle","cx":788,"cy":734,"r":106,"fill":"#D9C9A5","opacity":0.08},
+        {"type":"line","x1":248,"y1":674,"x2":480,"y2":674,"stroke":"#718395","strokeWidth":7,"opacity":0.56},
+        {"type":"line","x1":500,"y1":674,"x2":540,"y2":674,"stroke":"#718395","strokeWidth":5,"opacity":0.36},
+        {"type":"line","x1":560,"y1":674,"x2":596,"y2":674,"stroke":"#718395","strokeWidth":4,"opacity":0.24},
+        {"type":"line","x1":616,"y1":674,"x2":684,"y2":674,"stroke":"#718395","strokeWidth":3,"opacity":0.12},
+        {"type":"path","d":"M 486 620 L 574 596 L 590 657 L 502 681 Z","stroke":"#B97855","strokeWidth":3,"fill":"#D9C9A5","opacity":0.76},
+        {"type":"path","d":"M 454 606 L 488 598 M 446 626 L 478 620 M 468 650 L 490 644","stroke":"#B97855","strokeWidth":3,"fill":"none","opacity":0.34},
+        {"type":"circle","cx":518,"cy":700,"r":5,"fill":"#B97855","opacity":0.42},
+        {"type":"circle","cx":542,"cy":710,"r":4,"fill":"#B97855","opacity":0.32},
+        {"type":"circle","cx":566,"cy":698,"r":6,"fill":"#B97855","opacity":0.26},
+        {"type":"path","d":"M 300 882 C 418 866, 506 823, 594 776 C 666 737, 730 719, 806 732","stroke":"#B97855","strokeWidth":24,"fill":"none","opacity":0.10},
+        {"type":"path","d":"M 300 882 C 418 866, 506 823, 594 776 C 666 737, 730 719, 806 732","stroke":"#B97855","strokeWidth":6,"fill":"none","opacity":0.84},
+        {"type":"path","d":"M 816 718 L 840 696 M 824 736 L 856 738 M 810 748 L 832 770","stroke":"#B97855","strokeWidth":3,"fill":"none","opacity":0.56},
+        {"type":"path","d":"M 270 930 C 392 948, 562 948, 832 918","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.28},
+        {"type":"textBox","x":132,"y":1055,"w":816,"minHeight":108,"paddingX":40,"paddingY":24,"text":"成长，有时就是不断修改答案。","fontSize":39,"fontWeight":780,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "也许人生真正重要的，\n不是早点得到答案",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":138,"y":344,"w":804,"text":"而是慢慢成为，\n能够回答那些问题的人。","fontSize":40,"fontWeight":720,"lineHeight":1.55,"align":"center"},
+        {"type":"circle","cx":892,"cy":612,"r":90,"fill":"#D9C9A5","opacity":0.10},
+        {"type":"circle","cx":892,"cy":612,"r":34,"fill":"none","stroke":"#B97855","strokeWidth":2,"opacity":0.46},
+        {"type":"path","d":"M 210 1068 C 360 998, 438 900, 540 806 C 646 709, 752 650, 950 604","stroke":"#718395","strokeWidth":22,"fill":"none","opacity":0.09},
+        {"type":"path","d":"M 210 1068 C 360 998, 438 900, 540 806 C 646 709, 752 650, 950 604","stroke":"#718395","strokeWidth":7,"fill":"none","opacity":0.68},
+        {"type":"path","d":"M 246 1082 C 388 1015, 466 918, 566 832 C 674 739, 776 680, 964 632","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.52},
+        {"type":"path","d":"M 176 1076 C 174 1043, 178 1018, 188 995 M 187 1029 C 168 1015, 151 1012, 136 1018 M 188 1019 C 206 1003, 223 999, 239 1005","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 138 1018 C 124 1002, 131 988, 149 990 C 165 1005, 158 1019, 138 1018 Z M 234 1006 C 220 990, 228 976, 247 979 C 262 995, 253 1009, 234 1006 Z","stroke":"#879B82","strokeWidth":2,"fill":"#879B82","opacity":0.28},
+        {"type":"circle","cx":382,"cy":916,"r":18,"fill":"#B97855","opacity":0.90},
+        {"type":"path","d":"M 380 939 C 372 966, 377 989, 396 1007","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 377 960 C 357 973, 344 990, 336 1009 M 394 960 C 414 973, 428 990, 438 1008 M 396 1007 C 382 1021, 370 1033, 360 1046 M 396 1007 C 414 1017, 430 1028, 446 1040","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 790 764 C 786 714, 790 666, 801 622 M 793 698 C 760 678, 736 652, 721 620 M 798 672 C 829 651, 851 624, 864 594","stroke":"#879B82","strokeWidth":5,"fill":"none","opacity":0.76},
+        {"type":"path","d":"M 721 620 C 699 599, 709 578, 735 580 C 758 600, 747 622, 721 620 Z M 864 594 C 843 571, 855 551, 881 555 C 902 577, 889 597, 864 594 Z M 800 636 C 779 614, 790 594, 816 598 C 837 619, 825 639, 800 636 Z","stroke":"#879B82","strokeWidth":2,"fill":"#879B82","opacity":0.30},
+        {"type":"text","x":136,"y":1130,"w":808,"text":"有些答案，要等很多年。","fontSize":31,"fontWeight":590,"lineHeight":1.4,"color":"#555A54","align":"center"},
+        {"type":"text","x":126,"y":1194,"w":828,"text":"有些答案，也在等多年后的你。","fontSize":38,"fontWeight":780,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
