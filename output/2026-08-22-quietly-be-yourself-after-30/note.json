@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "topic": "30岁以后，学着安静地做自己",
+    "publishTitle": "30岁以后，学着安静地做自己｜把力气收回来",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "安静地做自己", "learningPage": 2}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "30岁以后，学着\n安静地做自己",
+      "titleSize": 78,
+      "subtitle": "不是不合群，是终于不再讨好世界",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"text","x":128,"y":514,"w":824,"text":"从“向外证明”到“向内安顿”","fontSize":31,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"comparison","x":100,"y":570,"w":880,"h":380,"left":{"title":"向外证明","items":["怕被误解，反复解释","想被看见，也想被喜欢"]},"right":{"title":"向内安顿","items":["把时间留给真实感受","把选择还给自己"]}},
+        {"type":"arrow","x1":540,"y1":976,"x2":540,"y2":1028,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":156,"y":1050,"w":768,"minHeight":136,"paddingX":42,"paddingY":24,"text":"不解释，不争辩，不消耗\n把力气收回来，把自己还给自己","fontSize":37,"fontWeight":860,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.43,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么是30岁以后？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":124,"y":280,"w":832,"minHeight":126,"paddingX":42,"paddingY":24,"text":"30岁前，常常把“被看见”\n当成“我做得够不够好”的证据","fontSize":36,"fontWeight":820,"lineHeight":1.43,"align":"center","fill":"#E8EDE6","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":438,"x2":540,"y2":494,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"comparison","x":100,"y":526,"w":880,"h":414,"left":{"title":"向外证明","items":["回应每一次质疑","维持所有人的期待","成本：时间和情绪"]},"right":{"title":"开始筛选生活","items":["在意真正重要的人","留下想长期做的事","得到：更清楚的选择"]}},
+        {"type":"textBox","x":132,"y":1006,"w":816,"minHeight":130,"paddingX":42,"paddingY":25,"text":"安静做自己，不是退出生活\n而是开始筛选生活","fontSize":38,"fontWeight":860,"lineHeight":1.43,"align":"center","fill":"#F3E9DF","fillOpacity":0.95,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "安静地做自己，不等于躺平",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":100,"y":280,"w":880,"h":406,"left":{"title":"不是","items":["不社交","不努力","不表达"]},"right":{"title":"而是","items":["不靠讨好维系关系","不为旁人的目光耗尽自己","把精力放回真实选择"]}},
+        {"type":"textBox","x":132,"y":746,"w":816,"minHeight":160,"paddingX":44,"paddingY":28,"text":"《被讨厌的勇气》中的“课题分离”\n提醒我们分清：自己负责选择，\n别人负责如何看待。","fontSize":35,"fontWeight":820,"lineHeight":1.46,"align":"center","fill":"#EEF0F2","fillOpacity":0.93,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":132,"y":976,"w":816,"minHeight":124,"paddingX":42,"paddingY":24,"text":"边界不是冷漠\n是让关系不必靠消耗来维持","fontSize":38,"fontWeight":860,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把安静放进日常的3个小方法",
+      "titleSize": 47,
+      "elements": [
+        {"type":"labelRow","x":116,"y":284,"w":848,"h":118,"labelW":218,"gap":38,"label":"01 减少解释","labelFill":"#879B82","text":"懂的人不需要；不懂的人，不必反复说服","labelFontSize":28,"fontSize":33,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":464,"w":848,"h":118,"labelW":218,"gap":38,"label":"02 留出独处","labelFill":"#718395","text":"每天20分钟：阅读、写字或散步都可以","labelFontSize":28,"fontSize":33,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":644,"w":848,"h":118,"labelW":218,"gap":38,"label":"03 建立秩序","labelFill":"#B97855","text":"选一件小事重复：温水、三行日记、早睡","labelFontSize":28,"fontSize":33,"fontWeight":780},
+        {"type":"arrow","x1":540,"y1":818,"x2":540,"y2":874,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":132,"y":914,"w":816,"minHeight":152,"paddingX":42,"paddingY":28,"text":"安静不是突然发生的\n它藏在每天可重复的日常秩序里","fontSize":38,"fontWeight":860,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学习，让我看见另一种活法",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":124,"y":282,"w":832,"minHeight":130,"paddingX":42,"paddingY":24,"text":"学习，不只是学会更多方法\n也是慢慢看见：我可以怎样选择","fontSize":37,"fontWeight":840,"lineHeight":1.43,"align":"center","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":448,"x2":540,"y2":508,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"comparison","x":100,"y":546,"w":880,"h":402,"left":{"title":"曾经很用力","items":["活成别人期待的样子","把每次评价当成判定","害怕不被喜欢"]},"right":{"title":"现在可以选择","items":["先问自己是否认同","让评价回到它的位置","把生活过得更贴近自己"]}},
+        {"type":"textBox","x":132,"y":1014,"w":816,"minHeight":120,"paddingX":42,"paddingY":24,"text":"看见之后，才有选择\n选择之后，才慢慢成为自己","fontSize":37,"fontWeight":860,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "安静，不是没有声音，是终于听见自己。",
+      "titleSize": 47,
+      "elements": [
+        {"type":"textBox","x":132,"y":264,"w":816,"minHeight":210,"paddingX":48,"paddingY":34,"text":"不急着向每个人解释\n也不急着否定自己的感受\n把注意力，慢慢收回到内心","fontSize":40,"fontWeight":820,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","fillOpacity":0.9,"stroke":"#718395","strokeWidth":3,"radius":36},
+        {"type":"line","x1":260,"y1":604,"x2":820,"y2":604,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"textBox","x":156,"y":692,"w":768,"minHeight":172,"paddingX":44,"paddingY":30,"text":"30岁以后，你最想\n安静地坚持的一件事是什么？","fontSize":42,"fontWeight":860,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":36},
+        {"type":"pill","x":244,"y":940,"w":592,"h":68,"text":"舒服的关系，也包括和自己相处","fill":"#718395","fontSize":29,"fontWeight":800}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
