@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "topic": "真正困住你的，到底是什么？",
+    "publishTitle": "真正困住你的，到底是什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者辨认，除了现实困难，还有哪些已经被默认、却未必不能重新检查的判断"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "真正困住你的，\n到底是什么？",
+      "titleSize": 78,
+      "elements": [
+        {"type":"text","x":96,"y":449,"w":810,"text":"真正困住一个人的，很多时候不是眼前的困难，而是我们已经默认了一些东西“不能改变”。","fontSize":30,"fontWeight":400,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"image","src":"./assets/cover-open-cage.png","x":90,"y":580,"w":900,"h":580,"fit":"contain"},
+        {"type":"textBox","x":112,"y":1178,"w":856,"minHeight":136,"paddingX":36,"paddingY":20,"text":"阻止你前行的不是眼前的高山，\n而是你脚底的一粒沙","fontSize":36,"fontWeight":700,"lineHeight":1.42,"color":"#4F463F","align":"center","fill":"#F7F3EA","fillOpacity":0.82,"stroke":"#B97855","strokeWidth":2.5,"radius":18}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你以为，是现实困住了你",
+      "elements": [
+        {"type":"text","x":126,"y":286,"w":828,"text":"没时间、没机会、没资源，\n年纪和环境也可能真的有限制。","fontSize":38,"fontWeight":620,"lineHeight":1.42,"align":"center"},
+        {"type":"image","src":"./assets/wall-path.png","x":72,"y":470,"w":936,"h":620,"fit":"contain"},
+        {"type":"textBox","x":128,"y":1120,"w":824,"minHeight":138,"paddingX":42,"paddingY":22,"text":"再问一句：它只是让事情更难，\n还是已经被你当成了“根本不可能”？","fontSize":34,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一个笼子，是“我一直都这样”",
+      "titleSize": 52,
+      "elements": [
+        {"type":"list","x":168,"y":282,"w":744,"items":["“我不擅长表达。”","“我就是学不会。”","“我性格就这样。”"],"fontSize":34,"fontWeight":620,"lineHeight":1.35,"rowGap":18,"bulletColor":"#B97855"},
+        {"type":"image","src":"./assets/self-circle.png","x":72,"y":540,"w":936,"h":540,"fit":"contain"},
+        {"type":"textBox","x":130,"y":1110,"w":820,"minHeight":148,"paddingX":44,"paddingY":22,"text":"当一句描述被反复当成结论，\n我们就不再尝试还能改变的部分。","fontSize":34,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二个笼子，是已经付出的过去",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":126,"y":286,"w":828,"text":"因为已经坚持了几年，所以不敢换方向；\n因为已经付出很多，所以不愿意停下来。","fontSize":36,"fontWeight":620,"lineHeight":1.46,"align":"center"},
+        {"type":"image","src":"./assets/past-baggage.png","x":72,"y":460,"w":936,"h":630,"fit":"contain"},
+        {"type":"textBox","x":138,"y":1120,"w":804,"minHeight":138,"paddingX":42,"paddingY":22,"text":"过去的投入可以被考虑，\n但不该单独替未来作决定。","fontSize":35,"fontWeight":720,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三个笼子，是对未知的恐惧",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":126,"y":286,"w":828,"text":"很多人并不是喜欢现在，\n只是更害怕不知道接下来会发生什么。","fontSize":36,"fontWeight":620,"lineHeight":1.46,"align":"center"},
+        {"type":"image","src":"./assets/unknown-hourglass.png","x":72,"y":460,"w":936,"h":620,"fit":"contain"},
+        {"type":"textBox","x":124,"y":1105,"w":832,"minHeight":164,"paddingX":42,"paddingY":22,"text":"至少现在虽然不满意，却是熟悉的。\n改变意味着重新学习、重新选择，也可能选错。","fontSize":33,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四个笼子，是别人眼里的“应该”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"list","x":168,"y":282,"w":744,"items":["应该稳定。","应该结婚。","应该有一份体面的工作。","应该在某个年纪做到什么。"],"fontSize":31,"fontWeight":620,"lineHeight":1.34,"rowGap":14,"bulletColor":"#718395"},
+        {"type":"image","src":"./assets/should-arrows.png","x":72,"y":555,"w":936,"h":525,"fit":"contain"},
+        {"type":"textBox","x":126,"y":1110,"w":828,"minHeight":148,"paddingX":42,"paddingY":22,"text":"这些选择本身没有错。\n如果暂时拿掉这些“应该”，你还会这样选吗？","fontSize":33,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第五个笼子，是“再等等”",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":126,"y":286,"w":828,"text":"有些困境不会突然消失，\n有些答案也不会自己出现。","fontSize":37,"fontWeight":620,"lineHeight":1.46,"align":"center"},
+        {"type":"image","src":"./assets/waiting-door.png","x":72,"y":440,"w":936,"h":610,"fit":"contain"},
+        {"type":"textBox","x":122,"y":1080,"w":836,"minHeight":190,"paddingX":44,"paddingY":22,"text":"等待有时是观察，有时只是在推迟决定。\n不必一下走很远：问一次、试一次，\n或者先停下继续投入。","fontSize":32,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "有些牢笼，从来没有锁。",
+      "elements": [
+        {"type":"text","x":140,"y":286,"w":800,"text":"只是我们在那里待得太久，\n慢慢忘了门在哪里。","fontSize":42,"fontWeight":650,"lineHeight":1.5,"align":"center","color":"#4D565E"},
+        {"type":"image","src":"./assets/thinking-walk-out.png","x":72,"y":450,"w":936,"h":790,"fit":"contain"}
+      ]
+    }
+  ]
+}
