@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "topic": "第一性原理不是凡事从零开始",
+    "publishTitle": "第一性原理，不是凡事从零开始",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者弄清第一性原理与从零开始的差别"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "第一性原理\n不是凡事从零开始",
+      "titleSize": 66,
+      "elements": [
+        {"type":"textBox","x":350,"y":440,"w":380,"minHeight":112,"paddingX":34,"paddingY":22,"text":"现成答案","fontSize":40,"fontWeight":750,"align":"center","fill":"#B97855","fillOpacity":0.12,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"line","x1":540,"y1":562,"x2":540,"y2":615,"stroke":"#718395","strokeWidth":3,"opacity":0.55},
+        {"type":"textBox","x":280,"y":625,"w":520,"minHeight":112,"paddingX":36,"paddingY":22,"text":"经验与方法","fontSize":39,"fontWeight":720,"align":"center","fill":"#718395","fillOpacity":0.11,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"line","x1":540,"y1":747,"x2":540,"y2":800,"stroke":"#879B82","strokeWidth":3,"opacity":0.62},
+        {"type":"textBox","x":190,"y":810,"w":700,"minHeight":120,"paddingX":38,"paddingY":24,"text":"事实 · 约束 · 目标","fontSize":39,"fontWeight":760,"align":"center","fill":"#879B82","fillOpacity":0.18,"stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 790 870 C 920 835, 930 675, 845 610","stroke":"#B97855","strokeWidth":5,"fill":"none","opacity":0.82},
+        {"type":"node","cx":845,"cy":610,"r":12,"fill":"#B97855","label":"重新推导","labelX":790,"labelY":555},
+        {"type":"textBox","x":165,"y":1035,"w":750,"minHeight":118,"paddingX":42,"paddingY":24,"text":"保留可以确认的基础，再推导方案","fontSize":36,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先拆开一个常见误会",
+      "titleSize": 52,
+      "elements": [
+        {"type":"pill","x":120,"y":275,"w":180,"text":"常见误解","fill":"#718395","fontSize":28},
+        {"type":"textBox","x":120,"y":375,"w":840,"minHeight":160,"paddingX":44,"paddingY":28,"text":"第一性原理 = 不用经验，一切重来？","fontSize":42,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"text","x":130,"y":660,"w":820,"text":"“从零开始”讨论的是\n从哪里开始做","fontSize":42,"fontWeight":720,"lineHeight":1.45,"color":"#3F433E","align":"center"},
+        {"type":"line","x1":300,"y1":835,"x2":780,"y2":835,"stroke":"#B97855","strokeWidth":3,"opacity":0.52},
+        {"type":"text","x":130,"y":900,"w":820,"text":"第一性原理首先检查的是\n从哪里开始想","fontSize":44,"fontWeight":760,"lineHeight":1.45,"color":"#3F433E","align":"center"},
+        {"type":"textBox","x":150,"y":1130,"w":780,"minHeight":118,"paddingX":38,"paddingY":24,"text":"暂时放下现成答案，不等于丢掉已有知识","fontSize":35,"fontWeight":700,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "什么是第一性原理？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":120,"y":285,"w":840,"minHeight":145,"paddingX":42,"paddingY":26,"text":"不直接把现成结论，当作推理的起点","fontSize":39,"fontWeight":740,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":455,"x2":540,"y2":550,"stroke":"#718395","strokeWidth":4},
+        {"type":"pill","x":120,"y":585,"w":245,"text":"基础条件","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":418,"y":585,"w":245,"text":"原因","fill":"#718395","fontSize":30},
+        {"type":"pill","x":715,"y":585,"w":245,"text":"要素","fill":"#879B82","fontSize":30},
+        {"type":"text","x":130,"y":720,"w":820,"text":"继续追问：\n这个判断凭什么成立？","fontSize":42,"fontWeight":730,"lineHeight":1.48,"color":"#3F433E","align":"center"},
+        {"type":"arrow","x1":540,"y1":900,"x2":540,"y2":980,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":120,"y":1015,"w":840,"minHeight":155,"paddingX":44,"paddingY":28,"text":"找到当前问题中能够说明或检验的出发点，\n再从这里重新推导","fontSize":37,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":145,"y":1215,"w":790,"text":"“基础”不是口号，而是可以说明或检验的起点","fontSize":31,"fontWeight":620,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从零开始，和从基础出发",
+      "titleSize": 50,
+      "elements": [
+        {"type":"comparison","x":100,"y":285,"w":880,"h":700,"left":{"title":"从零开始","items":["清空已有知识和工具","重新制造已经存在的东西","把重做当成起点"]},"right":{"title":"从基础出发","items":["保留已确认的事实与约束","检查经验成立的条件","重新组合可能的方案"]}},
+        {"type":"textBox","x":125,"y":1055,"w":830,"minHeight":155,"paddingX":42,"paddingY":26,"text":"第一性原理改变的是推理起点，\n不要求把一切推倒重来","fontSize":39,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把一个学习问题拆开",
+      "titleSize": 52,
+      "elements": [
+        {"type":"pill","x":120,"y":275,"w":180,"text":"假设情境","fill":"#718395","fontSize":28},
+        {"type":"textBox","x":120,"y":370,"w":840,"minHeight":150,"paddingX":42,"paddingY":26,"text":"“学一项新技能，每天必须有完整一小时”","fontSize":39,"fontWeight":740,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"labelRow","x":110,"y":615,"w":860,"h":95,"labelW":220,"gap":34,"label":"目标","labelFill":"#879B82","text":"想学会一项具体任务","labelFontSize":29,"fontSize":34,"fontWeight":690},
+        {"type":"labelRow","x":110,"y":775,"w":860,"h":95,"labelW":220,"gap":34,"label":"已知条件","labelFill":"#718395","text":"目前只能安排零散时间","labelFontSize":29,"fontSize":34,"fontWeight":690},
+        {"type":"labelRow","x":110,"y":935,"w":860,"h":110,"labelW":220,"gap":34,"label":"待检查假设","labelFill":"#B97855","text":"“完整一小时”是必要条件吗？","labelFontSize":28,"fontSize":34,"fontWeight":690},
+        {"type":"textBox","x":130,"y":1115,"w":820,"minHeight":115,"paddingX":40,"paddingY":24,"text":"重新考虑每次学习的长度和形式","fontSize":36,"fontWeight":720,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"text","x":125,"y":1265,"w":830,"text":"例子只演示拆解方式，不说明某种时长适合所有人","fontSize":29,"fontWeight":600,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "遇到问题时，先问这四句",
+      "titleSize": 50,
+      "elements": [
+        {"type":"labelRow","x":105,"y":275,"w":870,"h":105,"labelW":260,"gap":34,"label":"01 我默认了什么？","labelFill":"#718395","text":"已经把哪个结论当成前提？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":465,"w":870,"h":105,"labelW":260,"gap":34,"label":"02 哪些已确认？","labelFill":"#879B82","text":"事实和现实约束分别是什么？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":655,"w":870,"h":125,"labelW":260,"gap":34,"label":"03 哪些待检查？","labelFill":"#B97855","text":"哪些只是沿用的习惯，\n或尚未核实的假设？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":870,"w":870,"h":125,"labelW":260,"gap":34,"label":"04 还能怎样推导？","labelFill":"#718395","text":"只保留必要条件，\n还有哪些选择？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"textBox","x":145,"y":1105,"w":790,"minHeight":125,"paddingX":38,"paddingY":24,"text":"这是一组检查推理起点的问题，\n不是万能公式","fontSize":36,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "经验不是它的对立面",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":120,"y":285,"w":380,"minHeight":175,"paddingX":34,"paddingY":28,"text":"经验\n减少重复探索","fontSize":40,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"arrow","x1":520,"y1":372,"x2":620,"y2":372,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":640,"y":285,"w":320,"minHeight":175,"paddingX":30,"paddingY":28,"text":"检查\n经验成立的条件","fontSize":37,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"pill","x":150,"y":585,"w":300,"text":"通常可以借用经验","fill":"#879B82","fontSize":29},
+        {"type":"list","x":165,"y":700,"w":330,"items":["成熟的问题","低风险的问题","重复性强的问题"],"fontSize":32,"fontWeight":650,"lineHeight":1.4,"rowGap":28,"bulletColor":"#879B82"},
+        {"type":"pill","x":585,"y":585,"w":345,"text":"值得重新检查前提","fill":"#718395","fontSize":29},
+        {"type":"list","x":600,"y":700,"w":350,"items":["旧方法持续失效","条件明显变化","错误代价较高"],"fontSize":32,"fontWeight":650,"lineHeight":1.4,"rowGap":28,"bulletColor":"#B97855"},
+        {"type":"line","x1":300,"y1":1000,"x2":780,"y2":1000,"stroke":"#B97855","strokeWidth":3,"opacity":0.48},
+        {"type":"textBox","x":130,"y":1070,"w":820,"minHeight":145,"paddingX":42,"paddingY":26,"text":"不是每一个问题，\n都值得重新推导","fontSize":41,"fontWeight":760,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
