@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "topic": "为什么工作做得好，还需要向上管理",
+    "publishTitle": "为什么工作做得好，还需要向上管理？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "呈现从你把工作做好，到上级也能看见并判断这件事做得好的过程"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么工作做得好，\n还需要向上管理？",
+      "titleSize": 68,
+      "elements": [
+        {"type":"textBox","x":170,"y":445,"w":740,"minHeight":145,"paddingX":44,"text":"你做得好","fontSize":48,"fontWeight":800,"align":"center","fill":"#879B82","fillOpacity":0.18,"stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":640,"x2":540,"y2":790,"stroke":"#B97855","strokeWidth":8},
+        {"type":"pill","x":410,"y":665,"w":260,"text":"向上管理","fill":"#B97855","fontSize":32,"fontWeight":750},
+        {"type":"textBox","x":170,"y":820,"w":740,"minHeight":145,"paddingX":44,"text":"上级也觉得好","fontSize":46,"fontWeight":800,"align":"center","fill":"#718395","fillOpacity":0.16,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"text","x":160,"y":1065,"w":760,"text":"把结果、进度和风险说清楚","fontSize":36,"fontWeight":700,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么“埋头把事做好”还不够",
+      "elements": [
+        {"type":"textBox","x":108,"y":285,"w":864,"minHeight":110,"text":"把自己负责的部分做好，很重要。","fontSize":38,"fontWeight":750,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":278,"y1":585,"x2":430,"y2":670,"stroke":"#879B82","strokeWidth":3,"opacity":0.55},
+        {"type":"line","x1":802,"y1":585,"x2":650,"y2":670,"stroke":"#879B82","strokeWidth":3,"opacity":0.55},
+        {"type":"line","x1":278,"y1":845,"x2":430,"y2":760,"stroke":"#718395","strokeWidth":3,"opacity":0.55},
+        {"type":"line","x1":802,"y1":845,"x2":650,"y2":760,"stroke":"#718395","strokeWidth":3,"opacity":0.55},
+        {"type":"pill","x":120,"y":535,"w":316,"text":"目标是否一致","fill":"#879B82","fontSize":31},
+        {"type":"pill","x":644,"y":535,"w":316,"text":"合作方是否按时","fill":"#879B82","fontSize":31},
+        {"type":"pill","x":120,"y":815,"w":316,"text":"资源是否够用","fill":"#718395","fontSize":31},
+        {"type":"pill","x":644,"y":815,"w":316,"text":"优先级是否改变","fill":"#718395","fontSize":31},
+        {"type":"textBox","x":405,"y":645,"w":270,"minHeight":150,"text":"你的执行","fontSize":42,"fontWeight":800,"align":"center","fill":"#F7F3EA","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":140,"y":1015,"w":800,"minHeight":130,"text":"有些问题，靠自己多做一点也解决不了。","fontSize":37,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "上下级之间天然存在信息差",
+      "elements": [
+        {"type":"card","x":96,"y":270,"w":416,"h":610,"title":"你更清楚","body":"现在做到哪里\n哪里卡住\n谁还没有交付\n大约还需要多久","accent":"#879B82","titleSize":42,"bodySize":34,"shadow":false},
+        {"type":"card","x":568,"y":270,"w":416,"h":610,"title":"上级更清楚","body":"哪件事更重要\n还有哪些项目\n能调动哪些人\n哪些决定要他来做","accent":"#718395","titleSize":42,"bodySize":34,"shadow":false},
+        {"type":"arrow","x1":430,"y1":950,"x2":650,"y2":950,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":140,"y":1020,"w":800,"minHeight":150,"paddingX":46,"text":"把各自知道的说出来，\n才能一起判断下一步。","fontSize":38,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "向上管理具体解决什么",
+      "elements": [
+        {"type":"labelRow","x":116,"y":270,"w":848,"h":102,"labelW":220,"gap":42,"label":"确认目标","labelFill":"#879B82","text":"先做什么，要做到什么程度","labelFontSize":30,"fontSize":34,"fontWeight":700},
+        {"type":"labelRow","x":116,"y":440,"w":848,"h":102,"labelW":220,"gap":42,"label":"提前说风险","labelFill":"#B97855","text":"哪里可能延期，会影响什么","labelFontSize":30,"fontSize":34,"fontWeight":700},
+        {"type":"labelRow","x":116,"y":610,"w":848,"h":112,"labelW":220,"gap":42,"label":"获得决定","labelFill":"#718395","text":"几个选择拿不准，或需要别人配合，请上级处理","labelFontSize":30,"fontSize":34,"fontWeight":700,"maxLines":2},
+        {"type":"labelRow","x":116,"y":800,"w":848,"h":112,"labelW":220,"gap":42,"label":"同步进度","labelFill":"#879B82","text":"让上级知道现在做到哪，下一步准备做什么","labelFontSize":30,"fontSize":34,"fontWeight":700,"maxLines":2},
+        {"type":"textBox","x":140,"y":1030,"w":800,"minHeight":130,"text":"需要上级决定的事，不要一直停在你这里。","fontSize":37,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一个有效沟通的具体样子",
+      "elements": [
+        {"type":"labelRow","x":108,"y":290,"w":864,"h":110,"labelW":204,"gap":36,"label":"当前情况","labelFill":"#879B82","text":"登录改版已开发完成，但测试还没拿到支付接口。","labelFontSize":28,"fontSize":32,"fontWeight":650,"maxLines":2},
+        {"type":"labelRow","x":108,"y":470,"w":864,"h":110,"labelW":204,"gap":36,"label":"可能影响","labelFill":"#B97855","text":"如果接口今天不到，周五完整上线可能延期","labelFontSize":28,"fontSize":32,"fontWeight":650,"maxLines":2},
+        {"type":"labelRow","x":108,"y":650,"w":864,"h":126,"labelW":204,"gap":36,"label":"两个选择","labelFill":"#718395","text":"等接口完成后整体上线；或先上线不受影响的部分。","labelFontSize":28,"fontSize":32,"fontWeight":650,"maxLines":2},
+        {"type":"labelRow","x":108,"y":846,"w":864,"h":126,"labelW":204,"gap":36,"label":"我的建议","labelFill":"#879B82","text":"先上线不受影响的部分，避免所有内容一起延期。","labelFontSize":28,"fontSize":32,"fontWeight":650,"maxLines":2},
+        {"type":"labelRow","x":108,"y":1042,"w":864,"h":126,"labelW":204,"gap":36,"label":"请你决定","labelFill":"#B97855","text":"是否拆分上线，并帮忙协调接口负责人。","labelFontSize":28,"fontSize":32,"fontWeight":650,"maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "向上管理的边界",
+      "elements": [
+        {"type":"textBox","x":108,"y":285,"w":864,"minHeight":130,"paddingX":46,"text":"需要及时沟通的，是会影响目标、时间和资源的事情。","fontSize":37,"fontWeight":750,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":108,"y":500,"w":190,"text":"不等于","fill":"#718395","fontSize":30},
+        {"type":"list","x":130,"y":600,"w":820,"items":["每个小细节都要汇报","每一步都等上级同意","对上级的判断一味顺从","把普通工作包装成自己的功劳"],"fontSize":34,"lineHeight":1.4,"rowGap":34,"bulletColor":"#718395"},
+        {"type":"pill","x":108,"y":940,"w":230,"text":"也不是万能的","fill":"#B97855","fontSize":30},
+        {"type":"textBox","x":108,"y":1040,"w":864,"minHeight":190,"paddingX":46,"paddingY":28,"text":"如果上级拒绝听风险、惩罚如实反馈，或者迟迟不作决定，靠下属一个人无法修好这种沟通。","fontSize":34,"fontWeight":650,"lineHeight":1.5,"align":"left","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "沟通责任，不该只落在下属身上",
+      "elements": [
+        {"type":"card","x":96,"y":275,"w":416,"h":570,"title":"下属要做的","body":"说清目标理解\n说明进度变化\n提前报告风险\n提出需要的决定","accent":"#879B82","titleSize":40,"bodySize":33,"shadow":false},
+        {"type":"card","x":568,"y":275,"w":416,"h":570,"title":"管理者要做的","body":"说清目标和优先级\n回应团队的问题\n允许提前报告坏消息\n该决定时作出决定","accent":"#718395","titleSize":40,"bodySize":33,"shadow":false},
+        {"type":"arrow","x1":442,"y1":920,"x2":638,"y2":920,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":638,"y1":970,"x2":442,"y2":970,"stroke":"#879B82","strokeWidth":5},
+        {"type":"textBox","x":140,"y":1040,"w":800,"minHeight":160,"paddingX":48,"text":"好的沟通是双向的：\n该说的能说，需要决定的有人决定。","fontSize":37,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2}
+      ]
+    }
+  ]
+}
