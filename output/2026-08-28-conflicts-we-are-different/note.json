@@ -1,0 +1,513 @@
+{
+  "meta": {
+    "topic": "有些矛盾，不是谁错了，只是我们不一样",
+    "publishTitle": "有些矛盾，不是谁错了，只是我们不一样",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释人与人之间的不同如何进入关系矛盾，不判断哪一方正确"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "有些矛盾，不是谁错了，只是我们不一样",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 176,
+          "w": 840,
+          "text": "有些矛盾，\n不是谁错了\n只是我们不一样",
+          "fontSize": 68,
+          "fontWeight": 790,
+          "lineHeight": 1.18,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 444,
+          "w": 780,
+          "text": "你以为对方不理解你，\n也许他只是站在另一个世界里。",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "lineHeight": 1.46,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 220,
+          "y": 552,
+          "w": 640,
+          "h": 570,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 102,
+          "y": 1140,
+          "w": 876,
+          "text": "除了我的答案，\n原来还存在另一种真实",
+          "fontSize": 46,
+          "fontWeight": 780,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们带着不同的过去，走进同一段关系",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "我们带着不同的过去，\n走进同一段关系",
+          "fontSize": 44,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 330,
+          "w": 420,
+          "text": "成长经历不同，\n很多感受就会不同。",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 470,
+          "w": 420,
+          "text": "有人从小习惯被回应，\n沉默只是安静。\n\n有人经历过忽视，\n沉默却像一种拒绝。",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 758,
+          "w": 420,
+          "text": "同一件事，\n落在不同的人身上，\n重量并不一样。",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 18,
+          "y": 558,
+          "w": 500,
+          "h": 700,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我们对“关系好不好”的判断也不同",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 462,
+          "text": "我们对“关系好不好”\n的判断也不同",
+          "fontSize": 44,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 330,
+          "w": 420,
+          "text": "对关系的期待不同，\n爱的标准也会不同。",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 468,
+          "w": 420,
+          "text": "有人觉得：\n“陪伴，就是在乎。”\n\n有人觉得：\n“给彼此空间，才是尊重。”",
+          "fontSize": 31,
+          "fontWeight": 550,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 754,
+          "w": 420,
+          "text": "于是一个觉得被冷落，\n另一个却觉得自己\n已经足够体贴。",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "lineHeight": 1.44,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 530,
+          "y": 574,
+          "w": 524,
+          "h": 674,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我们保护自己的方式不同",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "我们保护自己的\n方式不同",
+          "fontSize": 44,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 330,
+          "w": 420,
+          "text": "安全感来源不同，\n面对问题的反应也不同。",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 466,
+          "w": 420,
+          "text": "有人不安时，\n想立刻说清楚。\n\n有人不安时，\n却更想先躲开。\n\n一个不断追问，\n一个不断沉默。\n\n很多争吵，",
+          "fontSize": 29,
+          "fontWeight": 540,
+          "lineHeight": 1.43,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 11
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 914,
+          "w": 420,
+          "text": "其实只是两个人\n都在保护自己。",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 8,
+          "y": 560,
+          "w": 520,
+          "h": 700,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我们连“在乎”都可能说着不同的语言",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 466,
+          "text": "我们连“在乎”都可能\n说着不同的语言",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 330,
+          "w": 420,
+          "text": "表达习惯不同，\n心意也可能被误解。",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 468,
+          "w": 420,
+          "text": "有人习惯把喜欢说出来。\n\n有人不太会表达，\n却会默默记住很多小事。\n\n你在等一句话，\n对方却递来了一把伞。",
+          "fontSize": 30,
+          "fontWeight": 540,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 818,
+          "w": 420,
+          "text": "不是所有在乎，\n都会长成你熟悉的样子。",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "lineHeight": 1.44,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 528,
+          "y": 570,
+          "w": 528,
+          "h": 680,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "很多争论，其实都藏着一句“你应该”",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "很多争论，其实都藏着\n一句“你应该”",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 330,
+          "w": 420,
+          "text": "我们对“应该”的理解，\n也不同。",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 466,
+          "w": 420,
+          "text": "“在乎我就应该秒回。”\n\n“亲近的人就不该计较。”\n\n“成年人就应该懂事。”",
+          "fontSize": 30,
+          "fontWeight": 570,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 718,
+          "w": 420,
+          "text": "可很多我们以为\n理所当然的事，",
+          "fontSize": 30,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 844,
+          "w": 420,
+          "text": "只是自己的经验，\n不是所有人的标准答案。",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "lineHeight": 1.44,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 6,
+          "y": 566,
+          "w": 524,
+          "h": 690,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "理解不同，不等于一定认同",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 462,
+          "text": "理解不同，\n不等于一定认同",
+          "fontSize": 44,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 326,
+          "w": 420,
+          "text": "很多关系真正困难的地方，\n\n不是找到一个共同答案，\n\n而是承认：",
+          "fontSize": 28,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 574,
+          "w": 420,
+          "text": "两个人可以看见\n完全不同的世界，\n\n却都觉得自己\n看到的是真的。",
+          "fontSize": 33,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 842,
+          "w": 420,
+          "text": "理解一个人，\n\n不是把他的世界变成你的。\n\n而是终于知道：",
+          "fontSize": 28,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1085,
+          "w": 420,
+          "text": "除了我的答案，\n原来还存在另一种真实。",
+          "fontSize": 34,
+          "fontWeight": 790,
+          "lineHeight": 1.44,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 526,
+          "y": 562,
+          "w": 530,
+          "h": 696,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
