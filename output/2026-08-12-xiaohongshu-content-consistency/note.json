@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "topic": "不同主题怎样保持账号一致",
+    "publishTitle": "账号一定要垂直吗？先看内容有没有这条线",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "小红书、创作、AI\n能放在一个账号吗？",
+      "titleSize": 62,
+      "subtitle": "关键看：是不是服务同一批人",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"pill","x":105,"y":610,"w":245,"text":"小红书","fill":"#879B82","fontSize":34},
+        {"type":"pill","x":418,"y":610,"w":245,"text":"内容创作","fill":"#B97855","fontSize":32},
+        {"type":"pill","x":730,"y":610,"w":245,"text":"AI 工具","fill":"#718395","fontSize":34},
+        {"type":"line","x1":228,"y1":690,"x2":430,"y2":810,"stroke":"#879B82","strokeWidth":5},
+        {"type":"line","x1":540,"y1":690,"x2":540,"y2":790,"stroke":"#B97855","strokeWidth":5},
+        {"type":"line","x1":852,"y1":690,"x2":650,"y2":810,"stroke":"#718395","strokeWidth":5},
+        {"type":"circle","cx":540,"cy":900,"r":176,"fill":"#D9C9A5","opacity":0.55,"stroke":"#B97855","strokeWidth":4},
+        {"type":"circle","cx":540,"cy":900,"r":146,"fill":"#F8F5ED","opacity":0.92,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":365,"y":820,"w":350,"text":"同一批人\n同一段创作学习","fontSize":40,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":120,"y":1120,"w":840,"h":112,"radius":28,"fill":"#879B82","opacity":0.14,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":155,"y":1150,"w":770,"text":"看懂平台  →  学会创作  →  借助 AI","fontSize":34,"fontWeight":750,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "“垂直”不等于只能讲一件事",
+      "elements": [
+        {"type":"comparison","x":100,"y":340,"w":880,"h":610,
+          "left":{"title":"只看主题名称","items":["小红书","内容创作","AI工具"]},
+          "right":{"title":"看读者的过程","items":["先看懂平台","再学习创作","需要时借助AI"]},
+          "leftColor":"#B97855","rightColor":"#879B82"
+        },
+        {"type":"text","x":150,"y":1040,"w":780,"text":"真正要问的不是“像不像”\n而是“读者为什么会连续看”","fontSize":40,"fontWeight":750,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "能放在一起，通常有这3层关系",
+      "elements": [
+        {"type":"circle","cx":540,"cy":760,"r":330,"fill":"#D9C9A5","opacity":0.22,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"circle","cx":540,"cy":760,"r":230,"fill":"#718395","opacity":0.16,"stroke":"#718395","strokeWidth":2},
+        {"type":"circle","cx":540,"cy":760,"r":125,"fill":"#879B82","opacity":0.35,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":345,"y":465,"w":390,"text":"相近处境","fontSize":37,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"text","x":365,"y":590,"w":350,"text":"相邻问题","fontSize":37,"fontWeight":750,"align":"center","color":"#718395"},
+        {"type":"text","x":420,"y":718,"w":240,"text":"共同的\n账号承诺","fontSize":36,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":170,"y":1135,"w":740,"text":"三层关系越清楚，不同主题越像一个整体","fontSize":37,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用“勤学慢思”做一次判断",
+      "elements": [
+        {"type":"rect","x":160,"y":335,"w":760,"h":125,"radius":30,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":200,"y":365,"w":680,"text":"帮助从零学习内容创作的人","fontSize":40,"fontWeight":750,"align":"center"},
+        {"type":"line","x1":540,"y1":460,"x2":540,"y2":550,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":220,"y1":550,"x2":860,"y2":550,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":220,"y1":550,"x2":220,"y2":620,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":540,"y1":550,"x2":540,"y2":620,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":860,"y1":550,"x2":860,"y2":620,"stroke":"#879B82","strokeWidth":4},
+        {"type":"card","x":95,"y":620,"w":270,"h":400,"title":"小红书","body":"实践场景\n\n观察平台\n发布与复盘","accent":"#879B82","titleSize":37,"bodySize":30},
+        {"type":"card","x":405,"y":620,"w":270,"h":400,"title":"内容创作","body":"主要任务\n\n找选题\n组织与表达","accent":"#718395","titleSize":37,"bodySize":30},
+        {"type":"card","x":715,"y":620,"w":270,"h":400,"title":"AI","body":"辅助工具\n\n整理资料\n检查表达","accent":"#B97855","titleSize":37,"bodySize":30},
+        {"type":"text","x":150,"y":1100,"w":780,"text":"若只是与创作无关的AI资讯，\n就不一定适合放进当前账号","fontSize":36,"fontWeight":700,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "判断两个主题，先问这4句",
+      "elements": [
+        {"type":"steps","x":145,"y":340,"w":790,"gap":205,"items":[
+          {"title":"同一批人会连续需要吗？","body":"看完A，是否自然会遇到B？"},
+          {"title":"解决的是相邻问题吗？","body":"能否放进同一个真实过程？"},
+          {"title":"能用一句话解释共同点吗？","body":"说清帮助谁、解决什么。"},
+          {"title":"自己都有真实材料吗？","body":"有经历、观察，或愿意研究吗？"}
+        ]}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "共同点不能只写“分享成长”",
+      "elements": [
+        {"type":"rect","x":125,"y":345,"w":830,"h":205,"radius":28,"fill":"#B97855","opacity":0.12,"stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":170,"y":390,"w":190,"text":"太宽","fill":"#B97855"},
+        {"type":"text","x":400,"y":385,"w":500,"text":"分享学习、成长和AI","fontSize":40,"fontWeight":750},
+        {"type":"arrow","x1":540,"y1":590,"x2":540,"y2":700,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":125,"y":745,"w":830,"h":270,"radius":28,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":170,"y":790,"w":190,"text":"能判断","fill":"#879B82"},
+        {"type":"text","x":400,"y":765,"w":500,"text":"记录普通人如何\n从零学习内容创作，\n并判断AI在哪里有用","fontSize":37,"fontWeight":750,"lineHeight":1.45},
+        {"type":"text","x":170,"y":1105,"w":740,"text":"一句定位，要能帮助下一次选题和取舍","fontSize":37,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "定位先当作阶段性假设",
+      "elements": [
+        {"type":"path","d":"M 175 610 C 300 430, 780 430, 905 610 C 1030 790, 780 1050, 540 1050 C 300 1050, 50 790, 175 610","stroke":"#879B82","strokeWidth":5,"fill":"none","opacity":0.48},
+        {"type":"node","cx":175,"cy":610,"r":25,"fill":"#879B82","label":"写一句定位","labelX":90,"labelY":665,"labelW":170,"fontSize":31},
+        {"type":"node","cx":540,"cy":455,"r":25,"fill":"#718395","label":"发布一组内容","labelX":430,"labelY":510,"labelW":220,"fontSize":31},
+        {"type":"node","cx":905,"cy":610,"r":25,"fill":"#D9C9A5","label":"记录重复问题","labelX":810,"labelY":665,"labelW":190,"fontSize":31},
+        {"type":"node","cx":540,"cy":1050,"r":25,"fill":"#B97855","label":"调整内容边界","labelX":430,"labelY":1105,"labelW":220,"fontSize":31},
+        {"type":"text","x":315,"y":660,"w":450,"text":"保留两类内容：\n自己能持续讲\n读者也能理解","fontSize":40,"fontWeight":750,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "内容有关联\n就一定要放在一起吗？",
+      "titleSize": 51,
+      "elements": [
+        {"type":"circle","cx":295,"cy":650,"r":150,"fill":"#879B82","opacity":0.26,"stroke":"#879B82","strokeWidth":2},
+        {"type":"circle","cx":540,"cy":850,"r":150,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"circle","cx":785,"cy":650,"r":150,"fill":"#718395","opacity":0.21,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":195,"y":610,"w":200,"text":"有稳定\n材料吗？","fontSize":36,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":440,"y":810,"w":200,"text":"读者能\n看懂吗？","fontSize":36,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":685,"y":610,"w":200,"text":"当前时间\n够用吗？","fontSize":36,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":180,"y":1080,"w":720,"h":150,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":225,"y":1115,"w":630,"text":"可以共存，不等于现在都要做\n定位也要符合当前能力","fontSize":35,"fontWeight":750,"lineHeight":1.45,"align":"center"}
+      ]
+    }
+  ]
+}
