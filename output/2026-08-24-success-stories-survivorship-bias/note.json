@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "topic": "成功故事与幸存者偏差",
+    "publishTitle": "成功故事可能都是真的，却仍然会误导你",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释真实的成功故事为什么仍可能让人得出过宽的结论"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "成功故事可能都是真的\n却仍然会误导你",
+      "titleSize": 66,
+      "elements": [
+        {"type":"text","x":115,"y":440,"w":410,"text":"所有尝试者","fontSize":30,"fontWeight":650,"color":"#718395"},
+        {"type":"circle","cx":155,"cy":550,"r":16,"fill":"#718395","opacity":0.46},
+        {"type":"circle","cx":245,"cy":550,"r":16,"fill":"#718395","opacity":0.42},
+        {"type":"circle","cx":335,"cy":550,"r":16,"fill":"#718395","opacity":0.38},
+        {"type":"circle","cx":425,"cy":550,"r":16,"fill":"#718395","opacity":0.34},
+        {"type":"circle","cx":200,"cy":645,"r":16,"fill":"#718395","opacity":0.40},
+        {"type":"circle","cx":290,"cy":645,"r":16,"fill":"#718395","opacity":0.36},
+        {"type":"circle","cx":380,"cy":645,"r":16,"fill":"#718395","opacity":0.32},
+        {"type":"circle","cx":155,"cy":740,"r":16,"fill":"#718395","opacity":0.34},
+        {"type":"circle","cx":245,"cy":740,"r":16,"fill":"#718395","opacity":0.30},
+        {"type":"circle","cx":335,"cy":740,"r":16,"fill":"#718395","opacity":0.28},
+        {"type":"circle","cx":425,"cy":740,"r":16,"fill":"#718395","opacity":0.26},
+        {"type":"path","d":"M 445 550 C 550 550, 560 590, 650 590","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.68},
+        {"type":"path","d":"M 400 645 C 535 645, 565 660, 650 660","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.58},
+        {"type":"path","d":"M 445 740 C 550 740, 570 730, 650 730","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.48},
+        {"type":"rect","x":625,"y":460,"w":340,"h":390,"fill":"#879B82","opacity":0.10,"stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"pill","x":685,"y":495,"w":220,"text":"被看见","fill":"#879B82","fontSize":30},
+        {"type":"textBox","x":680,"y":600,"w":230,"minHeight":118,"paddingX":25,"paddingY":22,"text":"成功故事","fontSize":40,"fontWeight":760,"align":"center","fill":"#D9C9A5","fillOpacity":0.44,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":150,"y":960,"w":780,"minHeight":120,"paddingX":36,"paddingY":24,"text":"看见的部分，不等于全部尝试者","fontSize":37,"fontWeight":720,"align":"center","fill":"#718395","fillOpacity":0.11,"stroke":"#718395","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们很容易补上一条因果链",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":120,"y":275,"w":210,"text":"假设情境","fill":"#718395","fontSize":29},
+        {"type":"textBox","x":120,"y":375,"w":840,"minHeight":135,"paddingX":42,"paddingY":26,"text":"“自学半年，成功转行”","fontSize":43,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":95,"y":650,"w":250,"minHeight":132,"paddingX":22,"paddingY":22,"text":"他这样做了","fontSize":34,"fontWeight":700,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":360,"y1":716,"x2":430,"y2":716,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":445,"y":650,"w":250,"minHeight":132,"paddingX":22,"paddingY":22,"text":"他成功了","fontSize":34,"fontWeight":700,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":710,"y1":716,"x2":780,"y2":716,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":795,"y":630,"w":190,"minHeight":172,"paddingX":18,"paddingY":20,"text":"多数人照做\n都有效？","fontSize":31,"fontWeight":730,"lineHeight":1.4,"align":"center","fill":"#B97855","fillOpacity":0.12,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":120,"y":875,"w":840,"text":"前两件事发生在故事里，\n最后一步，是我们补上的推论。","fontSize":40,"fontWeight":700,"lineHeight":1.5,"color":"#3F433E","align":"center"},
+        {"type":"textBox","x":150,"y":1085,"w":780,"minHeight":120,"paddingX":38,"paddingY":24,"text":"一个结果，还不能替所有尝试者下结论","fontSize":36,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#B97855","strokeOpacity":0.55,"strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "这就是“幸存者偏差”",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":120,"y":280,"w":840,"text":"开始尝试的人，不只我们后来看到的那些人。","fontSize":35,"fontWeight":650,"color":"#555A54","align":"center"},
+        {"type":"pill","x":120,"y":390,"w":260,"text":"所有尝试者","fill":"#718395","fontSize":29},
+        {"type":"circle","cx":155,"cy":520,"r":15,"fill":"#718395","opacity":0.48},
+        {"type":"circle","cx":245,"cy":520,"r":15,"fill":"#718395","opacity":0.44},
+        {"type":"circle","cx":335,"cy":520,"r":15,"fill":"#718395","opacity":0.40},
+        {"type":"circle","cx":425,"cy":520,"r":15,"fill":"#718395","opacity":0.36},
+        {"type":"circle","cx":200,"cy":610,"r":15,"fill":"#718395","opacity":0.42},
+        {"type":"circle","cx":290,"cy":610,"r":15,"fill":"#718395","opacity":0.38},
+        {"type":"circle","cx":380,"cy":610,"r":15,"fill":"#718395","opacity":0.34},
+        {"type":"circle","cx":155,"cy":700,"r":15,"fill":"#718395","opacity":0.36},
+        {"type":"circle","cx":245,"cy":700,"r":15,"fill":"#718395","opacity":0.32},
+        {"type":"circle","cx":335,"cy":700,"r":15,"fill":"#718395","opacity":0.29},
+        {"type":"circle","cx":425,"cy":700,"r":15,"fill":"#718395","opacity":0.26},
+        {"type":"text","x":105,"y":770,"w":390,"text":"还有许多经历\n没有出现在眼前","fontSize":31,"fontWeight":640,"lineHeight":1.45,"color":"#718395","align":"center"},
+        {"type":"path","d":"M 445 520 C 545 520, 555 550, 650 550","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.72},
+        {"type":"path","d":"M 410 610 C 540 610, 560 625, 650 625","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.60},
+        {"type":"path","d":"M 445 700 C 545 700, 560 700, 650 700","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.48},
+        {"type":"rect","x":620,"y":385,"w":340,"h":460,"fill":"#879B82","opacity":0.10,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"pill","x":680,"y":420,"w":220,"text":"进入视野","fill":"#879B82","fontSize":29},
+        {"type":"circle","cx":710,"cy":560,"r":20,"fill":"#879B82"},
+        {"type":"circle","cx":790,"cy":625,"r":20,"fill":"#879B82"},
+        {"type":"circle","cx":875,"cy":700,"r":20,"fill":"#B97855"},
+        {"type":"text","x":665,"y":755,"w":250,"text":"取得结果\n并被分享","fontSize":34,"fontWeight":720,"lineHeight":1.4,"color":"#3F433E","align":"center"},
+        {"type":"textBox","x":120,"y":965,"w":840,"minHeight":205,"paddingX":44,"paddingY":28,"text":"当我们只根据留下来的成功者判断一种方法，\n就可能忽略没有进入视野的其他尝试者。","fontSize":37,"fontWeight":690,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#B97855","strokeOpacity":0.58,"strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "故事真实，也不等于有代表性",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":120,"y":285,"w":840,"minHeight":125,"paddingX":42,"paddingY":24,"text":"幸存者偏差提醒我们：\n故事真假与结论范围，需要分别判断。","fontSize":37,"fontWeight":700,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"pill","x":125,"y":520,"w":300,"text":"可以说明","fill":"#879B82","fontSize":30},
+        {"type":"textBox","x":105,"y":625,"w":340,"minHeight":230,"paddingX":30,"paddingY":28,"text":"这条路径\n曾经有人\n走通过","fontSize":42,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"pill","x":560,"y":520,"w":390,"text":"不能单独证明","fill":"#718395","fontSize":30},
+        {"type":"list","x":575,"y":625,"w":365,"items":["多数人照做都有效","结果只由这个方法造成","我照做也会得到相同结果"],"fontSize":32,"fontWeight":650,"lineHeight":1.4,"rowGap":34,"bulletColor":"#B97855"},
+        {"type":"textBox","x":135,"y":1010,"w":810,"minHeight":150,"paddingX":42,"paddingY":26,"text":"它能说明有人成功过，\n不能替全部尝试者下结论。","fontSize":39,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "看成功故事时，先补问四个问题",
+      "titleSize": 49,
+      "elements": [
+        {"type":"labelRow","x":110,"y":275,"w":860,"h":100,"labelW":270,"gap":34,"label":"01 我看见的是谁？","labelFill":"#718395","text":"全部尝试者，还是取得结果的人？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":110,"y":470,"w":860,"h":100,"labelW":270,"gap":34,"label":"02 谁没有出现？","labelFill":"#879B82","text":"还有哪些经历没有被讲出来？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":110,"y":665,"w":860,"h":125,"labelW":270,"gap":34,"label":"03 他还有什么条件？","labelFill":"#B97855","text":"基础、时间、资源和所处时机，\n是否与自己相似？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":110,"y":885,"w":860,"h":125,"labelW":270,"gap":34,"label":"04 故事能证明什么？","labelFill":"#718395","text":"有人走通过，还是足以说明\n多数人都适用？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"textBox","x":145,"y":1115,"w":790,"minHeight":105,"paddingX":38,"paddingY":22,"text":"先确认故事能证明到哪一步，再决定怎样借鉴","fontSize":35,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "成功故事仍然值得看",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":135,"y":280,"w":810,"minHeight":185,"paddingX":44,"paddingY":28,"text":"它可以提供一种可能路径，\n也可以留下方法和经验线索。","fontSize":39,"fontWeight":700,"lineHeight":1.48,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"pill","x":390,"y":575,"w":300,"text":"需要避免的是","fill":"#718395","fontSize":30},
+        {"type":"text","x":140,"y":690,"w":800,"text":"让一个可见的结果，\n替全部尝试者下结论。","fontSize":44,"fontWeight":720,"lineHeight":1.5,"color":"#3F433E","align":"center"},
+        {"type":"line","x1":300,"y1":930,"x2":780,"y2":930,"stroke":"#B97855","strokeWidth":3,"opacity":0.52},
+        {"type":"textBox","x":120,"y":1015,"w":840,"minHeight":175,"paddingX":46,"paddingY":30,"text":"把成功故事当作一种可能，\n不急着把它当成一种规律。","fontSize":41,"fontWeight":750,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
