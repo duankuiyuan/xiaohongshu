@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "topic": "你要相信，人生是可以慢慢变好",
+    "publishTitle": "你要相信，人生是可以慢慢变好",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "帮助读者看见发生在明显结果以前的细小变化"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生可以慢慢变好",
+      "subtitle": "有些变化，发生在结果以前",
+      "titleSize": 82,
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"rect","x":230,"y":520,"w":660,"h":610,"fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#B97855","strokeOpacity":0.35,"strokeWidth":2,"radius":22},
+        {"type":"rect","x":170,"y":470,"w":700,"h":620,"fill":"#F7F3EA","stroke":"#718395","strokeOpacity":0.66,"strokeWidth":3,"radius":22},
+        {"type":"line","x1":215,"y1":550,"x2":825,"y2":550,"stroke":"#718395","strokeWidth":3,"opacity":0.55},
+        {"type":"circle","cx":265,"cy":515,"r":15,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":385,"cy":515,"r":15,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":505,"cy":515,"r":15,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":625,"cy":515,"r":15,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":745,"cy":515,"r":15,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":232,"y":610,"w":132,"text":"今天","fill":"#879B82","fontSize":28},
+        {"type":"line","x1":235,"y1":728,"x2":618,"y2":728,"stroke":"#718395","strokeWidth":3,"opacity":0.25},
+        {"type":"line","x1":235,"y1":792,"x2":700,"y2":792,"stroke":"#718395","strokeWidth":3,"opacity":0.25},
+        {"type":"text","x":232,"y":846,"w":500,"text":"还没有写完","fontSize":54,"fontWeight":740,"color":"#252724"},
+        {"type":"path","d":"M 250 975 C 390 915, 495 1030, 615 970 C 720 918, 810 1018, 945 958","stroke":"#B97855","strokeWidth":7,"fill":"none","opacity":0.88},
+        {"type":"path","d":"M 730 470 L 870 470 L 870 610 Z","fill":"#D9C9A5","stroke":"#B97855","strokeWidth":2,"opacity":0.8}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总想等到生活彻底翻篇",
+      "titleSize": 50,
+      "elements": [
+        {"type":"rect","x":500,"y":340,"w":420,"h":650,"fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#B97855","strokeOpacity":0.45,"strokeWidth":2,"radius":22},
+        {"type":"pill","x":650,"y":410,"w":126,"text":"以后","fill":"#B97855","fontSize":27},
+        {"type":"text","x":670,"y":550,"w":220,"text":"问题解决","fontSize":34,"fontWeight":680,"color":"#718395","align":"center"},
+        {"type":"text","x":670,"y":675,"w":220,"text":"计划完成","fontSize":34,"fontWeight":680,"color":"#718395","align":"center"},
+        {"type":"text","x":670,"y":800,"w":220,"text":"好消息到来","fontSize":34,"fontWeight":680,"color":"#718395","align":"center"},
+        {"type":"path","d":"M 140 430 L 590 338 L 620 980 L 170 1065 Z","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":208,"y":500,"w":126,"text":"今天","fill":"#879B82","fontSize":27},
+        {"type":"line","x1":212,"y1":640,"x2":500,"y2":582,"stroke":"#718395","strokeWidth":3,"opacity":0.24},
+        {"type":"line","x1":220,"y1":720,"x2":518,"y2":660,"stroke":"#718395","strokeWidth":3,"opacity":0.24},
+        {"type":"line","x1":230,"y1":800,"x2":535,"y2":738,"stroke":"#718395","strokeWidth":3,"opacity":0.24},
+        {"type":"path","d":"M 590 338 C 666 500, 675 790, 620 980","stroke":"#B97855","strokeWidth":5,"fill":"none","opacity":0.76},
+        {"type":"text","x":140,"y":1110,"w":800,"text":"结果还没出现时，有时会觉得：\n生活好像还在原地。","fontSize":39,"fontWeight":690,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "那件事，没再占满整个夜晚",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":120,"y":300,"w":250,"text":"22:40","fontSize":30,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":415,"y":300,"w":250,"text":"23:05","fontSize":30,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":710,"y":300,"w":250,"text":"23:40","fontSize":30,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"rect","x":120,"y":360,"w":250,"h":570,"fill":"#718395","fillOpacity":0.08,"stroke":"#718395","strokeOpacity":0.48,"strokeWidth":2,"radius":22},
+        {"type":"rect","x":415,"y":360,"w":250,"h":570,"fill":"#879B82","fillOpacity":0.08,"stroke":"#879B82","strokeOpacity":0.5,"strokeWidth":2,"radius":22},
+        {"type":"rect","x":710,"y":360,"w":250,"h":570,"fill":"#D9C9A5","fillOpacity":0.16,"stroke":"#B97855","strokeOpacity":0.48,"strokeWidth":2,"radius":22},
+        {"type":"rect","x":156,"y":500,"w":178,"h":116,"fill":"none","stroke":"#718395","strokeWidth":5,"radius":8},
+        {"type":"path","d":"M 145 650 L 344 650 L 362 686 L 128 686 Z","fill":"#D9C9A5","stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":176,"y1":750,"x2":316,"y2":750,"stroke":"#B97855","strokeWidth":6},
+        {"type":"text","x":145,"y":805,"w":200,"text":"合上电脑","fontSize":32,"fontWeight":690,"align":"center"},
+        {"type":"path","d":"M 470 548 L 610 548 L 598 650 C 584 700, 496 700, 482 650 Z","fill":"none","stroke":"#879B82","strokeWidth":5},
+        {"type":"path","d":"M 540 470 C 540 430, 590 430, 590 470 L 590 540","fill":"none","stroke":"#879B82","strokeWidth":6},
+        {"type":"circle","cx":525,"cy":740,"r":8,"fill":"#718395"},
+        {"type":"circle","cx":555,"cy":770,"r":8,"fill":"#718395"},
+        {"type":"circle","cx":585,"cy":735,"r":8,"fill":"#718395"},
+        {"type":"text","x":440,"y":805,"w":200,"text":"去洗漱","fontSize":32,"fontWeight":690,"align":"center"},
+        {"type":"rect","x":745,"y":610,"w":180,"h":110,"fill":"#D9C9A5","fillOpacity":0.32,"stroke":"#718395","strokeWidth":4,"radius":10},
+        {"type":"rect","x":770,"y":570,"w":80,"h":40,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3,"radius":8},
+        {"type":"line","x1":875,"y1":530,"x2":875,"y2":620,"stroke":"#B97855","strokeWidth":5},
+        {"type":"path","d":"M 838 530 Q 875 470, 912 530 Z","fill":"#D9C9A5","stroke":"#B97855","strokeWidth":4},
+        {"type":"line","x1":844,"y1":500,"x2":906,"y2":560,"stroke":"#718395","strokeWidth":4,"opacity":0.52},
+        {"type":"text","x":735,"y":805,"w":200,"text":"灯熄灭","fontSize":32,"fontWeight":690,"align":"center"},
+        {"type":"line","x1":245,"y1":985,"x2":835,"y2":985,"stroke":"#718395","strokeWidth":3,"opacity":0.4},
+        {"type":"circle","cx":245,"cy":985,"r":10,"fill":"#718395"},
+        {"type":"circle","cx":540,"cy":985,"r":10,"fill":"#879B82"},
+        {"type":"circle","cx":835,"cy":985,"r":10,"fill":"#B97855"},
+        {"type":"text","x":142,"y":1070,"w":796,"text":"事情还在，难受也在。\n只是这一晚，重新有了别的事情。","fontSize":39,"fontWeight":690,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "停了几天，又从今天接上",
+      "titleSize": 52,
+      "elements": [
+        {"type":"rect","x":110,"y":500,"w":180,"h":410,"fill":"#F7F3EA","stroke":"#718395","strokeOpacity":0.4,"strokeWidth":2,"radius":12},
+        {"type":"rect","x":270,"y":460,"w":180,"h":450,"fill":"#F7F3EA","stroke":"#718395","strokeOpacity":0.4,"strokeWidth":2,"radius":12},
+        {"type":"rect","x":430,"y":520,"w":180,"h":390,"fill":"#F7F3EA","stroke":"#718395","strokeOpacity":0.4,"strokeWidth":2,"radius":12},
+        {"type":"rect","x":590,"y":480,"w":180,"h":430,"fill":"#F7F3EA","stroke":"#718395","strokeOpacity":0.4,"strokeWidth":2,"radius":12},
+        {"type":"rect","x":750,"y":430,"w":220,"h":480,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":12},
+        {"type":"line","x1":138,"y1":590,"x2":260,"y2":590,"stroke":"#718395","strokeWidth":2,"opacity":0.18},
+        {"type":"line","x1":298,"y1":550,"x2":420,"y2":550,"stroke":"#718395","strokeWidth":2,"opacity":0.18},
+        {"type":"line","x1":458,"y1":610,"x2":580,"y2":610,"stroke":"#718395","strokeWidth":2,"opacity":0.18},
+        {"type":"line","x1":618,"y1":570,"x2":740,"y2":570,"stroke":"#718395","strokeWidth":2,"opacity":0.18},
+        {"type":"text","x":175,"y":740,"w":640,"text":"空白没有被抹掉","fontSize":35,"fontWeight":660,"color":"#718395","align":"center"},
+        {"type":"line","x1":785,"y1":560,"x2":930,"y2":560,"stroke":"#B97855","strokeWidth":6},
+        {"type":"line","x1":785,"y1":640,"x2":900,"y2":640,"stroke":"#879B82","strokeWidth":4,"opacity":0.8},
+        {"type":"line","x1":785,"y1":710,"x2":920,"y2":710,"stroke":"#879B82","strokeWidth":4,"opacity":0.56},
+        {"type":"path","d":"M 842 815 L 930 727 L 950 747 L 862 835 Z","fill":"#B97855","stroke":"#252724","strokeWidth":2},
+        {"type":"path","d":"M 930 727 L 962 713 L 950 747 Z","fill":"#D9C9A5","stroke":"#252724","strokeWidth":2},
+        {"type":"text","x":142,"y":1020,"w":796,"text":"没有等到下周一，也没有等状态完全回来。\n书写只是从一个普通的今天继续。","fontSize":39,"fontWeight":690,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "坏的一天，没有替以后发言",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":140,"y":304,"w":800,"text":"一整个月里，它只是其中一格","fontSize":34,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"rect","x":140,"y":390,"w":800,"h":600,"fill":"#F7F3EA","stroke":"#879B82","strokeOpacity":0.58,"strokeWidth":3,"radius":18},
+        {"type":"line","x1":140,"y1":510,"x2":940,"y2":510,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":140,"y1":630,"x2":940,"y2":630,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":140,"y1":750,"x2":940,"y2":750,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":140,"y1":870,"x2":940,"y2":870,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":254,"y1":390,"x2":254,"y2":990,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":368,"y1":390,"x2":368,"y2":990,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":482,"y1":390,"x2":482,"y2":990,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":596,"y1":390,"x2":596,"y2":990,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":710,"y1":390,"x2":710,"y2":990,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"line","x1":824,"y1":390,"x2":824,"y2":990,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"rect","x":368,"y":630,"w":114,"h":120,"fill":"#718395","fillOpacity":0.86,"radius":0},
+        {"type":"text","x":376,"y":650,"w":98,"text":"今天","fontSize":28,"fontWeight":720,"color":"#F4F0E6","align":"center"},
+        {"type":"line","x1":392,"y1":708,"x2":408,"y2":730,"stroke":"#F4F0E6","strokeWidth":3,"opacity":0.8},
+        {"type":"line","x1":420,"y1":700,"x2":436,"y2":726,"stroke":"#F4F0E6","strokeWidth":3,"opacity":0.8},
+        {"type":"line","x1":448,"y1":708,"x2":462,"y2":730,"stroke":"#F4F0E6","strokeWidth":3,"opacity":0.8},
+        {"type":"text","x":142,"y":1080,"w":796,"text":"今天很糟，不等于以后每一天都这样。\n一天不是整段人生已经写好的答案。","fontSize":39,"fontWeight":690,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "慢慢，也包括停顿和反复",
+      "titleSize": 52,
+      "elements": [
+        {"type":"path","d":"M 210 430 L 790 370 L 845 820 L 265 890 Z","fill":"#D9C9A5","stroke":"#B97855","strokeWidth":2,"opacity":0.5},
+        {"type":"path","d":"M 300 390 L 915 520 L 830 990 L 215 860 Z","fill":"#F7F3EA","stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":360,"y1":540,"x2":770,"y2":625,"stroke":"#718395","strokeWidth":4,"opacity":0.25},
+        {"type":"line","x1":344,"y1":620,"x2":680,"y2":688,"stroke":"#718395","strokeWidth":4,"opacity":0.25},
+        {"type":"line","x1":332,"y1":700,"x2":610,"y2":755,"stroke":"#718395","strokeWidth":4,"opacity":0.25},
+        {"type":"line","x1":650,"y1":658,"x2":810,"y2":520,"stroke":"#B97855","strokeWidth":5,"opacity":0.75},
+        {"type":"line","x1":666,"y1":520,"x2":800,"y2":665,"stroke":"#B97855","strokeWidth":5,"opacity":0.75},
+        {"type":"path","d":"M 150 640 C 270 570, 340 710, 440 650","stroke":"#879B82","strokeWidth":7,"fill":"none","opacity":0.8},
+        {"type":"path","d":"M 520 790 C 650 720, 750 860, 930 760","stroke":"#879B82","strokeWidth":7,"fill":"none","opacity":0.8},
+        {"type":"circle","cx":150,"cy":640,"r":12,"fill":"#879B82"},
+        {"type":"circle","cx":440,"cy":650,"r":12,"fill":"#879B82"},
+        {"type":"circle","cx":520,"cy":790,"r":12,"fill":"#879B82"},
+        {"type":"circle","cx":930,"cy":760,"r":12,"fill":"#B97855"},
+        {"type":"text","x":142,"y":1050,"w":796,"text":"有时重新开始，有时只是停一停。\n再次难过，不等于此前的变化全部归零。","fontSize":39,"fontWeight":690,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "相信，不是把现实说轻",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":140,"y":360,"w":800,"text":"有些问题，需要时间、行动、现实条件，\n也需要外部帮助。","fontSize":43,"fontWeight":700,"lineHeight":1.48,"align":"left"},
+        {"type":"line","x1":140,"y1":600,"x2":940,"y2":600,"stroke":"#718395","strokeWidth":3,"opacity":0.48},
+        {"type":"text","x":140,"y":690,"w":800,"text":"一句话不能替困难消失。\n它能保留的，只是今天还没有写完。","fontSize":41,"fontWeight":650,"lineHeight":1.55,"color":"#555A54","align":"left"},
+        {"type":"text","x":140,"y":940,"w":800,"text":"今天还不是答案，\n也不必急着成为结局。","fontSize":48,"fontWeight":760,"lineHeight":1.42,"color":"#B97855","align":"left"},
+        {"type":"path","d":"M 120 1175 L 870 1115 L 920 1310 L 170 1318 Z","fill":"#D9C9A5","stroke":"#B97855","strokeWidth":2,"opacity":0.34},
+        {"type":"path","d":"M 170 1255 C 330 1190, 470 1305, 610 1240 C 730 1185, 830 1280, 980 1218","stroke":"#718395","strokeWidth":6,"fill":"none","opacity":0.72}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
