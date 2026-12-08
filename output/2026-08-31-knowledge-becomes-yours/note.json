@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "topic": "知识是怎么真正变成你的",
+    "publishTitle": "看过不等于学会：知识是怎么真正变成你的？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1.3",
+    "coverPromise": "说明知识从被看到，到能够帮助思考，经历了哪些过程。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "知识是怎么\n真正变成你的？",
+      "titleSize": 72,
+      "subtitle": "看过，不等于学会。\n记住，也不是终点。",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"image","src":"./assets/cover-knowledge-stair-illustration.png","x":0,"y":0,"w":1080,"h":1440,"fit":"contain","opacity":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "01 输入知识",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":112,"y":286,"w":856,"text":"学习，当然从输入开始。","fontSize":38,"fontWeight":700,"align":"center"},
+        {"type":"pill","x":100,"y":388,"w":188,"h":68,"text":"一本书","fill":"#879B82","fontSize":29,"fontWeight":720},
+        {"type":"pill","x":330,"y":388,"w":188,"h":68,"text":"一节课","fill":"#718395","fontSize":29,"fontWeight":720},
+        {"type":"pill","x":560,"y":388,"w":188,"h":68,"text":"一篇文章","fill":"#879B82","fontSize":29,"fontWeight":720},
+        {"type":"pill","x":790,"y":388,"w":188,"h":68,"text":"一次对话","fill":"#718395","fontSize":29,"fontWeight":720},
+        {"type":"line","x1":194,"y1":456,"x2":540,"y2":570,"stroke":"#879B82","strokeWidth":3,"opacity":0.42},
+        {"type":"line","x1":424,"y1":456,"x2":540,"y2":570,"stroke":"#718395","strokeWidth":3,"opacity":0.42},
+        {"type":"line","x1":654,"y1":456,"x2":540,"y2":570,"stroke":"#879B82","strokeWidth":3,"opacity":0.42},
+        {"type":"line","x1":884,"y1":456,"x2":540,"y2":570,"stroke":"#718395","strokeWidth":3,"opacity":0.42},
+        {"type":"circle","cx":540,"cy":570,"r":12,"fill":"#B97855"},
+        {"type":"textBox","x":390,"y":500,"w":300,"minHeight":68,"paddingX":24,"paddingY":14,"text":"但输入只是：","fontSize":30,"fontWeight":560,"color":"#555A54","align":"center","fill":"#F4F0E6","fillOpacity":0.94,"radius":18},
+        {"type":"textBox","x":180,"y":620,"w":720,"minHeight":112,"paddingX":40,"paddingY":22,"text":"知识来到你面前。","fontSize":43,"fontWeight":800,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":112,"y":804,"w":856,"text":"还不代表，","fontSize":34,"fontWeight":560,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":154,"y":880,"w":772,"minHeight":130,"paddingX":42,"paddingY":24,"text":"它已经真正属于你。","fontSize":43,"fontWeight":800,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "02 主动理解",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":112,"y":286,"w":856,"text":"不要只问：","fontSize":32,"fontWeight":600,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":220,"y":350,"w":640,"minHeight":92,"paddingX":34,"paddingY":18,"text":"“它说了什么？”","fontSize":39,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.20,"stroke":"#D9C9A5","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":540,"y1":462,"x2":540,"y2":518,"stroke":"#B97855","strokeWidth":4,"opacity":0.66},
+        {"type":"text","x":112,"y":530,"w":856,"text":"试着再问：","fontSize":32,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"textBox","x":150,"y":610,"w":780,"minHeight":82,"paddingX":38,"paddingY":18,"text":"为什么？","fontSize":35,"fontWeight":740,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":1.5,"radius":24},
+        {"type":"textBox","x":150,"y":724,"w":780,"minHeight":82,"paddingX":38,"paddingY":18,"text":"它解决了什么问题？","fontSize":35,"fontWeight":740,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":1.5,"radius":24},
+        {"type":"textBox","x":150,"y":838,"w":780,"minHeight":104,"paddingX":38,"paddingY":20,"text":"如果用自己的话，我会怎么解释？","fontSize":35,"fontWeight":760,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":138,"y":1034,"w":804,"minHeight":164,"paddingX":44,"paddingY":26,"text":"从“看懂文字”，到“理解意思”，\n学习才真正开始。","fontSize":39,"fontWeight":800,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#879B82","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "03 建立连接",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":112,"y":286,"w":856,"text":"孤立的知识，很容易被忘记。","fontSize":37,"fontWeight":680,"align":"center"},
+        {"type":"textBox","x":110,"y":408,"w":340,"minHeight":96,"paddingX":28,"paddingY":20,"text":"旧经验","fontSize":34,"fontWeight":740,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":630,"y":408,"w":340,"minHeight":96,"paddingX":28,"paddingY":20,"text":"已有知识","fontSize":34,"fontWeight":740,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":110,"y":790,"w":340,"minHeight":96,"paddingX":28,"paddingY":20,"text":"真实生活","fontSize":34,"fontWeight":740,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":630,"y":790,"w":340,"minHeight":112,"paddingX":28,"paddingY":20,"text":"正在解决的问题","fontSize":32,"fontWeight":740,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"line","x1":450,"y1":504,"x2":500,"y2":606,"stroke":"#879B82","strokeWidth":4,"opacity":0.50},
+        {"type":"line","x1":630,"y1":504,"x2":580,"y2":606,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"line","x1":450,"y1":790,"x2":500,"y2":714,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"line","x1":630,"y1":790,"x2":580,"y2":714,"stroke":"#879B82","strokeWidth":4,"opacity":0.50},
+        {"type":"circle","cx":540,"cy":660,"r":92,"fill":"#D9C9A5","opacity":0.28,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":458,"y":631,"w":164,"text":"新知识","fontSize":35,"fontWeight":800,"align":"center"},
+        {"type":"textBox","x":150,"y":1020,"w":780,"minHeight":154,"paddingX":42,"paddingY":26,"text":"连接越多，\n知识越不容易只是一个孤岛。","fontSize":39,"fontWeight":800,"lineHeight":1.48,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "04 提取记忆",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":118,"y":286,"w":844,"text":"真正检验你有没有学会的，\n不是再看一遍，而是：","fontSize":35,"fontWeight":650,"lineHeight":1.5,"align":"center"},
+        {"type":"textBox","x":150,"y":438,"w":780,"minHeight":126,"paddingX":40,"paddingY":24,"text":"合上书以后，\n你还能想起什么？","fontSize":41,"fontWeight":800,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"pill","x":116,"y":684,"w":230,"h":76,"text":"回忆","fill":"#879B82","fontSize":31,"fontWeight":760},
+        {"type":"pill","x":425,"y":684,"w":230,"h":76,"text":"复述","fill":"#718395","fontSize":31,"fontWeight":760},
+        {"type":"pill","x":734,"y":684,"w":230,"h":76,"text":"自己写出来","fill":"#879B82","fontSize":29,"fontWeight":760},
+        {"type":"text","x":120,"y":824,"w":840,"text":"都在逼大脑完成一次：","fontSize":33,"fontWeight":600,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":260,"y":912,"w":560,"minHeight":88,"paddingX":34,"paddingY":18,"text":"从“我看过”","fontSize":38,"fontWeight":740,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":1.5,"radius":26},
+        {"type":"arrow","x1":540,"y1":1018,"x2":540,"y2":1072,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":220,"y":1090,"w":640,"minHeight":100,"paddingX":36,"paddingY":20,"text":"到“我能想起来”","fontSize":41,"fontWeight":800,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "05 输出使用",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":112,"y":286,"w":856,"text":"知识只有进入行动，\n才开始产生价值。","fontSize":37,"fontWeight":720,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":112,"y":482,"w":330,"minHeight":104,"paddingX":28,"paddingY":20,"text":"讲给别人听","fontSize":33,"fontWeight":730,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":638,"y":482,"w":330,"minHeight":104,"paddingX":28,"paddingY":20,"text":"写成自己的笔记","fontSize":31,"fontWeight":730,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":112,"y":808,"w":330,"minHeight":112,"paddingX":28,"paddingY":20,"text":"拿它解决一个问题","fontSize":31,"fontWeight":730,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":638,"y":808,"w":330,"minHeight":112,"paddingX":28,"paddingY":20,"text":"在工作和生活里试一次","fontSize":30,"fontWeight":730,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"line","x1":442,"y1":586,"x2":486,"y2":650,"stroke":"#879B82","strokeWidth":4,"opacity":0.50},
+        {"type":"line","x1":638,"y1":586,"x2":594,"y2":650,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"line","x1":442,"y1":808,"x2":486,"y2":734,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"line","x1":638,"y1":808,"x2":594,"y2":734,"stroke":"#879B82","strokeWidth":4,"opacity":0.50},
+        {"type":"circle","cx":540,"cy":692,"r":78,"fill":"#D9C9A5","opacity":0.30,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":472,"y":665,"w":136,"text":"使用","fontSize":36,"fontWeight":800,"align":"center"},
+        {"type":"text","x":112,"y":994,"w":856,"text":"因为很多“不懂”，","fontSize":33,"fontWeight":600,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":160,"y":1070,"w":760,"minHeight":124,"paddingX":40,"paddingY":22,"text":"只有用的时候，\n才会暴露出来。","fontSize":41,"fontWeight":800,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "06 反思修正",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":112,"y":286,"w":856,"text":"第一次理解，很少就是最终理解。","fontSize":36,"fontWeight":680,"align":"center"},
+        {"type":"text","x":112,"y":362,"w":856,"text":"使用之后再问：","fontSize":31,"fontWeight":620,"color":"#718395","align":"center"},
+        {"type":"textBox","x":160,"y":436,"w":760,"minHeight":80,"paddingX":38,"paddingY":16,"text":"哪里有效？","fontSize":34,"fontWeight":730,"align":"center","fill":"#879B82","fillOpacity":0.11,"stroke":"#879B82","strokeWidth":1.5,"radius":24},
+        {"type":"textBox","x":160,"y":544,"w":760,"minHeight":80,"paddingX":38,"paddingY":16,"text":"哪里不适用？","fontSize":34,"fontWeight":730,"align":"center","fill":"#718395","fillOpacity":0.09,"stroke":"#718395","strokeWidth":1.5,"radius":24},
+        {"type":"textBox","x":160,"y":652,"w":760,"minHeight":80,"paddingX":38,"paddingY":16,"text":"我是不是理解错了？","fontSize":34,"fontWeight":730,"align":"center","fill":"#879B82","fillOpacity":0.11,"stroke":"#879B82","strokeWidth":1.5,"radius":24},
+        {"type":"textBox","x":160,"y":760,"w":760,"minHeight":80,"paddingX":38,"paddingY":16,"text":"还缺少什么条件？","fontSize":34,"fontWeight":730,"align":"center","fill":"#718395","fillOpacity":0.09,"stroke":"#718395","strokeWidth":1.5,"radius":24},
+        {"type":"text","x":126,"y":902,"w":828,"text":"学习不是不断证明自己是对的，\n而是：","fontSize":34,"fontWeight":600,"lineHeight":1.5,"align":"center","color":"#555A54"},
+        {"type":"textBox","x":150,"y":1038,"w":780,"minHeight":126,"paddingX":42,"paddingY":24,"text":"不断修正自己的理解。","fontSize":42,"fontWeight":800,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "07 迁移到新的问题",
+      "titleSize": 51,
+      "elements": [
+        {"type":"text","x":112,"y":286,"w":856,"text":"真正属于你的知识，\n不会只会解决一道题。","fontSize":36,"fontWeight":700,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":112,"y":604,"w":280,"minHeight":134,"paddingX":30,"paddingY":24,"text":"学过的知识","fontSize":35,"fontWeight":800,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"path","d":"M 392 670 C 472 642, 520 520, 612 482","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.58},
+        {"type":"path","d":"M 392 670 C 478 670, 522 670, 612 670","stroke":"#718395","strokeWidth":4,"fill":"none","opacity":0.58},
+        {"type":"path","d":"M 392 670 C 472 698, 520 820, 612 858","stroke":"#B97855","strokeWidth":4,"fill":"none","opacity":0.58},
+        {"type":"textBox","x":612,"y":420,"w":356,"minHeight":122,"paddingX":28,"paddingY":22,"text":"换一个场景，\n也认出它。","fontSize":32,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#879B82","fillOpacity":0.11,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":612,"y":608,"w":356,"minHeight":122,"paddingX":28,"paddingY":22,"text":"遇到新问题，\n也想到它。","fontSize":32,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.09,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":612,"y":796,"w":356,"minHeight":140,"paddingX":28,"paddingY":22,"text":"甚至把几个知识\n重新组合。","fontSize":32,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.09,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":138,"y":1040,"w":804,"minHeight":168,"paddingX":44,"paddingY":26,"text":"知识不再只是一个答案，\n而变成了你思考问题的工具。","fontSize":39,"fontWeight":800,"lineHeight":1.48,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "知识真正变成你的那一刻",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":126,"y":286,"w":828,"text":"也许不是你记住了多少，\n而是某一天，面对一个从没见过的问题，\n你突然发现：","fontSize":33,"fontWeight":560,"lineHeight":1.5,"align":"center"},
+        {"type":"textBox","x":146,"y":490,"w":788,"minHeight":140,"paddingX":44,"paddingY":24,"text":"过去学过的东西，\n已经在帮你思考。","fontSize":42,"fontWeight":800,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":126,"y":690,"w":828,"text":"所以学习真正发生的过程是：","fontSize":31,"fontWeight":620,"color":"#5F7182","align":"center"},
+        {"type":"arrow","x1":130,"y1":818,"x2":940,"y2":818,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"circle","cx":130,"cy":818,"r":14,"fill":"#879B82"},
+        {"type":"circle","cx":265,"cy":818,"r":14,"fill":"#879B82"},
+        {"type":"circle","cx":400,"cy":818,"r":14,"fill":"#879B82"},
+        {"type":"circle","cx":535,"cy":818,"r":14,"fill":"#718395"},
+        {"type":"circle","cx":670,"cy":818,"r":14,"fill":"#718395"},
+        {"type":"circle","cx":805,"cy":818,"r":14,"fill":"#718395"},
+        {"type":"circle","cx":940,"cy":818,"r":18,"fill":"#B97855"},
+        {"type":"text","x":90,"y":852,"w":80,"text":"输入","fontSize":28,"fontWeight":700,"align":"center"},
+        {"type":"text","x":225,"y":852,"w":80,"text":"理解","fontSize":28,"fontWeight":700,"align":"center"},
+        {"type":"text","x":360,"y":852,"w":80,"text":"连接","fontSize":28,"fontWeight":700,"align":"center"},
+        {"type":"text","x":495,"y":852,"w":80,"text":"提取","fontSize":28,"fontWeight":700,"align":"center"},
+        {"type":"text","x":630,"y":852,"w":80,"text":"使用","fontSize":28,"fontWeight":700,"align":"center"},
+        {"type":"text","x":765,"y":852,"w":80,"text":"修正","fontSize":28,"fontWeight":700,"align":"center"},
+        {"type":"text","x":900,"y":852,"w":80,"text":"迁移","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":126,"y":960,"w":828,"text":"知识进入大脑，只是开始。","fontSize":34,"fontWeight":620,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":140,"y":1040,"w":800,"minHeight":152,"paddingX":44,"paddingY":26,"text":"知识改变你看问题的方式，\n才算真正留下来。","fontSize":42,"fontWeight":800,"lineHeight":1.46,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
