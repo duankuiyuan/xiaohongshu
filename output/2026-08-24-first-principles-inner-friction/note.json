@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "topic": "用第一性原理看待日常内耗",
+    "publishTitle": "如何用第一性原理看待“内耗”？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者在反复纠结时分清事实、猜测、未知和当前决定"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "内耗时\n先把事实和猜测分开",
+      "titleSize": 64,
+      "elements": [
+        {"type":"textBox","x":115,"y":445,"w":370,"minHeight":96,"paddingX":30,"paddingY":18,"text":"事实","fontSize":40,"fontWeight":780,"align":"center","fill":"#879B82","fillOpacity":0.18,"stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"textBox","x":595,"y":445,"w":370,"minHeight":96,"paddingX":30,"paddingY":18,"text":"猜测","fontSize":40,"fontWeight":780,"align":"center","fill":"#B97855","fillOpacity":0.15,"stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"line","x1":540,"y1":430,"x2":540,"y2":955,"stroke":"#718395","strokeWidth":3,"opacity":0.46},
+        {"type":"textBox","x":115,"y":600,"w":370,"minHeight":118,"paddingX":30,"paddingY":22,"text":"已经发生的事","fontSize":35,"fontWeight":700,"align":"center","fill":"#879B82","fillOpacity":0.10,"stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":595,"y":600,"w":370,"minHeight":118,"paddingX":30,"paddingY":22,"text":"担心会发生的事","fontSize":35,"fontWeight":700,"align":"center","fill":"#B97855","fillOpacity":0.09,"stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":115,"y":775,"w":370,"minHeight":118,"paddingX":30,"paddingY":22,"text":"能够核实","fontSize":35,"fontWeight":700,"align":"center","fill":"#879B82","fillOpacity":0.10,"stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":595,"y":775,"w":370,"minHeight":118,"paddingX":30,"paddingY":22,"text":"还没有被证实","fontSize":35,"fontWeight":700,"align":"center","fill":"#B97855","fillOpacity":0.09,"stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":165,"y":1035,"w":750,"minHeight":118,"paddingX":42,"paddingY":24,"text":"先分开，再判断","fontSize":40,"fontWeight":780,"align":"center","fill":"#D9C9A5","fillOpacity":0.29,"stroke":"#718395","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "想了很久，为什么还没答案？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":130,"y":285,"w":820,"minHeight":150,"paddingX":42,"paddingY":26,"text":"有时，我们只是把已经发生的事\n和担心会发生的事，一起想了很多遍","fontSize":38,"fontWeight":730,"lineHeight":1.46,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"labelRow","x":115,"y":555,"w":850,"h":100,"labelW":230,"gap":34,"label":"同一件事","labelFill":"#879B82","text":"没有出现新的变化","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":115,"y":725,"w":850,"h":100,"labelW":230,"gap":34,"label":"同一组信息","labelFill":"#718395","text":"没有获得新的事实","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":115,"y":895,"w":850,"h":100,"labelW":230,"gap":34,"label":"同一个担心","labelFill":"#B97855","text":"在脑中重复出现","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"textBox","x":145,"y":1090,"w":790,"minHeight":128,"paddingX":40,"paddingY":24,"text":"想的次数增加了，\n不等于获得了新的信息","fontSize":37,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":135,"y":1265,"w":810,"text":"这只是日常纠结中的一种情况，不代表所有困扰都一样","fontSize":28,"fontWeight":600,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "什么是第一性原理？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":145,"y":285,"w":790,"minHeight":118,"paddingX":40,"paddingY":23,"text":"面对一个问题","fontSize":39,"fontWeight":740,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":430,"x2":540,"y2":495,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":120,"y":525,"w":840,"minHeight":132,"paddingX":42,"paddingY":25,"text":"不急着沿用“我就是想太多”这类结论","fontSize":38,"fontWeight":740,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":682,"x2":540,"y2":747,"stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":105,"y":785,"w":255,"text":"已经发生","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":412,"y":785,"w":255,"text":"能够核实","fill":"#718395","fontSize":29},
+        {"type":"pill","x":719,"y":785,"w":255,"text":"当前要决定","fill":"#879B82","fontSize":29},
+        {"type":"arrow","x1":540,"y1":880,"x2":540,"y2":950,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":145,"y":980,"w":790,"minHeight":125,"paddingX":40,"paddingY":24,"text":"先看清这些内容，再作判断","fontSize":39,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"text","x":130,"y":1165,"w":820,"text":"它不是忽略感受，也不是要求自己马上想通","fontSize":32,"fontWeight":620,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先把四种内容分开",
+      "titleSize": 52,
+      "elements": [
+        {"type":"labelRow","x":105,"y":285,"w":870,"h":110,"labelW":235,"gap":36,"label":"事实","labelFill":"#879B82","text":"已经发生，或者可以核实的事","labelFontSize":31,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":475,"w":870,"h":130,"labelW":235,"gap":36,"label":"猜测","labelFill":"#B97855","text":"推测可能出现的结果，\n但还没有被证实","labelFontSize":31,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":685,"w":870,"h":130,"labelW":235,"gap":36,"label":"未知","labelFill":"#718395","text":"目前没有足够信息，\n暂时无法确认","labelFontSize":31,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":895,"w":870,"h":130,"labelW":235,"gap":36,"label":"当前决定","labelFill":"#879B82","text":"现在真正需要选择的事","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"textBox","x":150,"y":1125,"w":780,"minHeight":118,"paddingX":40,"paddingY":23,"text":"先分类，不急着给自己下结论","fontSize":37,"fontWeight":730,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "假设：我要不要换工作？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"labelRow","x":100,"y":275,"w":880,"h":125,"labelW":230,"gap":34,"label":"事实","labelFill":"#879B82","text":"当前工资、工作时间\n和工作内容","labelFontSize":31,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":100,"y":465,"w":880,"h":145,"labelW":230,"gap":34,"label":"猜测","labelFill":"#B97855","text":"“换工作一定会失败”\n“留下肯定不会改变”","labelFontSize":31,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":100,"y":675,"w":880,"h":145,"labelW":230,"gap":34,"label":"未知","labelFill":"#718395","text":"外部岗位要求、实际薪资\n和面试反馈","labelFontSize":31,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":100,"y":885,"w":880,"h":145,"labelW":230,"gap":34,"label":"当前决定","labelFill":"#879B82","text":"是否先了解岗位、更新简历\n并尝试投递","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"textBox","x":135,"y":1120,"w":810,"minHeight":125,"paddingX":40,"paddingY":23,"text":"这个例子只演示怎样整理信息，\n不替你决定去留","fontSize":35,"fontWeight":710,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "缺少信息时，先看哪些能核实",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":95,"y":285,"w":890,"h":650,"left":{"title":"可以核实","items":["询问岗位薪资范围","查看招聘要求","更新简历并尝试投递"]},"right":{"title":"现在无法确认","items":["是否一定能被录用","新工作是否一定更好","结果什么时候出现"]}},
+        {"type":"textBox","x":145,"y":1000,"w":790,"minHeight":125,"paddingX":40,"paddingY":24,"text":"暂时查不到的，先写：\n“现在不知道”","fontSize":39,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"text","x":130,"y":1190,"w":820,"text":"重复同一组猜测，未必会增加新信息","fontSize":33,"fontWeight":640,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些问题，不能只靠整理想法",
+      "titleSize": 48,
+      "elements": [
+        {"type":"labelRow","x":100,"y":285,"w":880,"h":145,"labelW":245,"gap":34,"label":"工作量长期过大","labelFill":"#718395","text":"还要处理任务、资源\n或沟通问题","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":100,"y":500,"w":880,"h":145,"labelW":245,"gap":34,"label":"威胁或控制","labelFill":"#B97855","text":"出现在关系中时，先考虑现实安全\n和可以获得的帮助","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":100,"y":715,"w":880,"h":165,"labelW":245,"gap":34,"label":"长期睡不好或难受","labelFill":"#879B82","text":"不要只把它归结为\n“想太多”","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"textBox","x":125,"y":995,"w":830,"minHeight":180,"paddingX":42,"paddingY":28,"text":"如果困扰持续，并明显影响睡眠、工作或日常生活，\n可以考虑向医疗或心理专业人员求助","fontSize":35,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":155,"y":1235,"w":770,"text":"本页是范围提醒，不用于判断或诊断心理疾病","fontSize":28,"fontWeight":600,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "想清楚，不等于必须马上得到答案",
+      "titleSize": 47,
+      "elements": [
+        {"type":"textBox","x":125,"y":270,"w":830,"minHeight":150,"paddingX":42,"paddingY":26,"text":"第一性原理能帮你分清内容，\n但不能保证马上有答案","fontSize":39,"fontWeight":740,"lineHeight":1.46,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"labelRow","x":125,"y":540,"w":830,"h":100,"labelW":230,"gap":36,"label":"能确认的","labelFill":"#879B82","text":"写清楚","labelFontSize":29,"fontSize":35,"fontWeight":700},
+        {"type":"labelRow","x":125,"y":710,"w":830,"h":100,"labelW":230,"gap":36,"label":"只是猜测的","labelFill":"#B97855","text":"不当成事实","labelFontSize":28,"fontSize":35,"fontWeight":700},
+        {"type":"labelRow","x":125,"y":880,"w":830,"h":100,"labelW":230,"gap":36,"label":"暂时未知的","labelFill":"#718395","text":"保留“现在不知道”","labelFontSize":28,"fontSize":34,"fontWeight":700},
+        {"type":"line","x1":290,"y1":1060,"x2":790,"y2":1060,"stroke":"#B97855","strokeWidth":3,"opacity":0.50},
+        {"type":"textBox","x":130,"y":1115,"w":820,"minHeight":135,"paddingX":42,"paddingY":25,"text":"我是在核对新事实，\n还是重复原来的猜测？","fontSize":39,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
