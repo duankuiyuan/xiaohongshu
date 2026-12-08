@@ -1,0 +1,1212 @@
+{
+  "meta": {
+    "topic": "允许自己暂时没有成为更好的人",
+    "publishTitle": "允许自己暂时没有成为更好的人",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "讨论如何看待那个暂时没有进步的自己"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "允许自己暂时\n没有成为更好的人",
+      "subtitle": "成长，不应该成为\n另一种自我否定。",
+      "titleSize": 70,
+      "subtitleSize": 31,
+      "elements": [
+        {
+          "type": "circle",
+          "cx": 825,
+          "cy": 680,
+          "r": 92,
+          "fill": "#D9C9A5",
+          "opacity": 0.26
+        },
+        {
+          "type": "circle",
+          "cx": 825,
+          "cy": 680,
+          "r": 62,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "opacity": 0.32
+        },
+        {
+          "type": "path",
+          "d": "M 125 680 C 245 640, 350 705, 465 660",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.32
+        },
+        {
+          "type": "path",
+          "d": "M 160 755 C 285 715, 390 775, 515 730",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.30
+        },
+        {
+          "type": "path",
+          "d": "M 120 1230 C 345 1195, 565 1240, 970 1205",
+          "stroke": "#718395",
+          "strokeWidth": 4,
+          "fill": "none",
+          "opacity": 0.30
+        },
+        {
+          "type": "path",
+          "d": "M 805 1220 C 790 1080, 805 930, 755 805 C 742 770, 725 740, 700 710",
+          "stroke": "#718395",
+          "strokeWidth": 12,
+          "fill": "none",
+          "opacity": 0.70
+        },
+        {
+          "type": "path",
+          "d": "M 840 1220 C 825 1085, 830 940, 785 820",
+          "stroke": "#879B82",
+          "strokeWidth": 5,
+          "fill": "none",
+          "opacity": 0.48
+        },
+        {
+          "type": "path",
+          "d": "M 760 820 C 675 760, 610 735, 520 720",
+          "stroke": "#718395",
+          "strokeWidth": 7,
+          "fill": "none",
+          "opacity": 0.58
+        },
+        {
+          "type": "path",
+          "d": "M 770 850 C 675 835, 610 860, 535 910",
+          "stroke": "#879B82",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "path",
+          "d": "M 775 800 C 820 730, 875 700, 945 690",
+          "stroke": "#718395",
+          "strokeWidth": 7,
+          "fill": "none",
+          "opacity": 0.58
+        },
+        {
+          "type": "path",
+          "d": "M 700 710 C 640 665, 585 640, 520 650",
+          "stroke": "#879B82",
+          "strokeWidth": 5,
+          "fill": "none",
+          "opacity": 0.48
+        },
+        {
+          "type": "path",
+          "d": "M 500 705 C 478 684, 466 660, 487 646 C 510 651, 518 676, 500 705 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 555 690 C 535 668, 530 642, 552 632 C 574 641, 579 666, 555 690 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.20
+        },
+        {
+          "type": "path",
+          "d": "M 610 735 C 585 718, 575 693, 595 678 C 620 683, 628 709, 610 735 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.24
+        },
+        {
+          "type": "path",
+          "d": "M 650 675 C 632 650, 636 625, 660 620 C 681 633, 677 659, 650 675 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 745 700 C 728 675, 735 650, 759 647 C 778 662, 770 687, 745 700 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.24
+        },
+        {
+          "type": "path",
+          "d": "M 820 735 C 802 710, 807 685, 832 680 C 852 694, 846 720, 820 735 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.23
+        },
+        {
+          "type": "path",
+          "d": "M 885 705 C 864 682, 868 655, 893 650 C 914 664, 909 691, 885 705 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "line",
+          "x1": 325,
+          "y1": 1105,
+          "x2": 625,
+          "y2": 1105,
+          "stroke": "#718395",
+          "strokeWidth": 8,
+          "opacity": 0.72
+        },
+        {
+          "type": "line",
+          "x1": 350,
+          "y1": 1055,
+          "x2": 610,
+          "y2": 1055,
+          "stroke": "#718395",
+          "strokeWidth": 6,
+          "opacity": 0.56
+        },
+        {
+          "type": "line",
+          "x1": 360,
+          "y1": 1108,
+          "x2": 340,
+          "y2": 1185,
+          "stroke": "#718395",
+          "strokeWidth": 5,
+          "opacity": 0.60
+        },
+        {
+          "type": "line",
+          "x1": 590,
+          "y1": 1108,
+          "x2": 615,
+          "y2": 1185,
+          "stroke": "#718395",
+          "strokeWidth": 5,
+          "opacity": 0.60
+        },
+        {
+          "type": "circle",
+          "cx": 470,
+          "cy": 1000,
+          "r": 19,
+          "fill": "#B97855",
+          "opacity": 0.86
+        },
+        {
+          "type": "path",
+          "d": "M 470 1024 C 455 1060, 465 1085, 500 1102",
+          "stroke": "#252724",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.78
+        },
+        {
+          "type": "path",
+          "d": "M 478 1055 C 510 1065, 530 1085, 550 1104",
+          "stroke": "#252724",
+          "strokeWidth": 5,
+          "fill": "none",
+          "opacity": 0.72
+        },
+        {
+          "type": "path",
+          "d": "M 500 1102 L 560 1110 L 540 1180",
+          "stroke": "#252724",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.75
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们已经太习惯\n“成为更好的自己”",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 330,
+          "w": 840,
+          "text": "不知道从什么时候开始，\n“变得更好”好像成了一件\n必须完成的事。",
+          "fontSize": 35,
+          "fontWeight": 670,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "pill",
+          "x": 100,
+          "y": 540,
+          "w": 250,
+          "text": "自律",
+          "fill": "#718395",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 415,
+          "y": 540,
+          "w": 250,
+          "text": "学习",
+          "fill": "#879B82",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 730,
+          "y": 540,
+          "w": 250,
+          "text": "运动",
+          "fill": "#B97855",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 100,
+          "y": 640,
+          "w": 250,
+          "text": "赚钱",
+          "fill": "#879B82",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 415,
+          "y": 640,
+          "w": 250,
+          "text": "管理情绪",
+          "fill": "#B97855",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 730,
+          "y": 640,
+          "w": 250,
+          "text": "提升自己",
+          "fill": "#718395",
+          "fontSize": 28
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 770,
+          "w": 840,
+          "minHeight": 128,
+          "paddingX": 42,
+          "paddingY": 24,
+          "text": "我们好像默认：\n现在的自己，只是一个还不够好的版本。",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.10,
+          "stroke": "#718395",
+          "strokeOpacity": 0.45,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 965,
+          "w": 840,
+          "h": 82,
+          "labelW": 235,
+          "gap": 38,
+          "label": "每天想的不是",
+          "labelFill": "#879B82",
+          "text": "今天我要怎么生活？",
+          "labelFontSize": 28,
+          "fontSize": 33,
+          "fontWeight": 650
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 1085,
+          "w": 840,
+          "h": 92,
+          "labelW": 235,
+          "gap": 38,
+          "label": "每天想的却是",
+          "labelFill": "#B97855",
+          "text": "我今天还应该改掉什么？\n成长慢慢变成不会结束的自我改造",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1195,
+          "w": 840,
+          "text": "我们想成为更好的自己，\n却越来越难接受现在的自己。",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "“变得更好”，也可能成为压力",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 125,
+          "y": 285,
+          "w": 830,
+          "text": "想成长当然没有错。\n问题是：如果只有在进步的时候，\n我们才觉得自己值得肯定——",
+          "fontSize": 35,
+          "fontWeight": 660,
+          "lineHeight": 1.44,
+          "align": "center"
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 500,
+          "w": 860,
+          "h": 100,
+          "labelW": 230,
+          "gap": 40,
+          "label": "计划没完成",
+          "labelFill": "#718395",
+          "text": "觉得自己不够自律",
+          "labelFontSize": 28,
+          "fontSize": 34,
+          "fontWeight": 690
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 650,
+          "w": 860,
+          "h": 100,
+          "labelW": 230,
+          "gap": 40,
+          "label": "状态不好",
+          "labelFill": "#879B82",
+          "text": "觉得自己退步了",
+          "labelFontSize": 28,
+          "fontSize": 34,
+          "fontWeight": 690
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 800,
+          "w": 860,
+          "h": 110,
+          "labelW": 230,
+          "gap": 40,
+          "label": "休息一天",
+          "labelFill": "#B97855",
+          "text": "担心别人正在超过自己",
+          "labelFontSize": 28,
+          "fontSize": 33,
+          "fontWeight": 690
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 985,
+          "w": 840,
+          "minHeight": 118,
+          "paddingX": 42,
+          "paddingY": 22,
+          "text": "什么都没做时，心里还有一个声音：\n“你怎么又浪费了一天？”",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.50,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 1175,
+          "w": 820,
+          "text": "我们看起来是在追求成长，\n可潜台词一直都是：\n“现在的你，还不够好。”",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "人本来就不可能一直向上",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 285,
+          "w": 840,
+          "text": "我们很容易把成长想成一条\n不断向上的线。",
+          "fontSize": 35,
+          "fontWeight": 680,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 450,
+          "w": 230,
+          "text": "想象中的成长",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "color": "#718395"
+        },
+        {
+          "type": "path",
+          "d": "M 150 610 L 920 410",
+          "stroke": "#718395",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.55
+        },
+        {
+          "type": "node",
+          "cx": 240,
+          "cy": 587,
+          "r": 13,
+          "fill": "#879B82",
+          "label": "今天",
+          "labelX": 190,
+          "labelY": 625,
+          "labelW": 100,
+          "fontSize": 26
+        },
+        {
+          "type": "node",
+          "cx": 830,
+          "cy": 433,
+          "r": 13,
+          "fill": "#B97855",
+          "label": "明天更好",
+          "labelX": 750,
+          "labelY": 360,
+          "labelW": 170,
+          "fontSize": 26
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 700,
+          "w": 230,
+          "text": "真实的人生",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "color": "#879B82"
+        },
+        {
+          "type": "path",
+          "d": "M 145 900 C 250 770, 350 980, 455 845 C 555 720, 650 990, 760 860 C 830 780, 890 835, 940 745",
+          "stroke": "#879B82",
+          "strokeWidth": 7,
+          "fill": "none",
+          "opacity": 0.76
+        },
+        {
+          "type": "node",
+          "cx": 245,
+          "cy": 838,
+          "r": 15,
+          "fill": "#B97855",
+          "label": "努力",
+          "labelX": 195,
+          "labelY": 770,
+          "labelW": 100
+        },
+        {
+          "type": "node",
+          "cx": 365,
+          "cy": 926,
+          "r": 15,
+          "fill": "#718395",
+          "label": "疲惫",
+          "labelX": 315,
+          "labelY": 970,
+          "labelW": 100
+        },
+        {
+          "type": "node",
+          "cx": 555,
+          "cy": 805,
+          "r": 15,
+          "fill": "#879B82",
+          "label": "清醒",
+          "labelX": 505,
+          "labelY": 735,
+          "labelW": 100
+        },
+        {
+          "type": "node",
+          "cx": 675,
+          "cy": 930,
+          "r": 15,
+          "fill": "#718395",
+          "label": "迷茫",
+          "labelX": 625,
+          "labelY": 975,
+          "labelW": 100
+        },
+        {
+          "type": "node",
+          "cx": 865,
+          "cy": 810,
+          "r": 15,
+          "fill": "#B97855",
+          "label": "把生活过好",
+          "labelX": 765,
+          "labelY": 850,
+          "labelW": 200
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1090,
+          "w": 840,
+          "minHeight": 138,
+          "paddingX": 44,
+          "paddingY": 26,
+          "text": "人不是一台只要输入努力，\n就能持续升级的机器。",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.52,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些阶段，\n不需要急着成长",
+      "titleSize": 53,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 335,
+          "w": 840,
+          "text": "有些时候，工作已经消耗了大部分精力，\n生活还有很多事情需要处理。\n你真的只是很累。",
+          "fontSize": 34,
+          "fontWeight": 660,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "card",
+          "x": 100,
+          "y": 570,
+          "w": 390,
+          "h": 390,
+          "title": "也许不是再加一点",
+          "body": "再制定一个计划\n再学一项技能\n再逼自己自律一点",
+          "accent": "#718395",
+          "titleSize": 34,
+          "bodySize": 31,
+          "shadow": false
+        },
+        {
+          "type": "card",
+          "x": 540,
+          "y": 570,
+          "w": 440,
+          "h": 390,
+          "title": "此刻也许更需要",
+          "body": "好好吃饭\n好好睡觉\n把今天过完\n把情绪慢慢接住\n等自己的力气回来",
+          "accent": "#879B82",
+          "titleSize": 34,
+          "bodySize": 30,
+          "shadow": false
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1055,
+          "w": 840,
+          "minHeight": 160,
+          "paddingX": 44,
+          "paddingY": 28,
+          "text": "有些阶段，\n你不需要进步。\n你需要的是恢复。",
+          "fontSize": 39,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.31,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.55,
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "休息，不是成长的反面",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 125,
+          "y": 280,
+          "w": 830,
+          "text": "睡够了，人才重新有力气。\n情绪被允许了，才有机会慢慢消化。\n不再不停催促自己，才可能真正听见自己。",
+          "fontSize": 31,
+          "fontWeight": 640,
+          "lineHeight": 1.4,
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 805,
+          "cy": 530,
+          "r": 72,
+          "fill": "#D9C9A5",
+          "opacity": 0.28
+        },
+        {
+          "type": "circle",
+          "cx": 805,
+          "cy": 530,
+          "r": 50,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "opacity": 0.30
+        },
+        {
+          "type": "path",
+          "d": "M 170 520 C 275 485, 350 540, 455 500",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.26
+        },
+        {
+          "type": "path",
+          "d": "M 205 590 C 315 552, 405 610, 510 568",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.28
+        },
+        {
+          "type": "path",
+          "d": "M 150 925 C 385 900, 610 940, 930 910",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.24
+        },
+        {
+          "type": "path",
+          "d": "M 585 910 C 575 810, 585 710, 555 620 C 545 590, 530 565, 510 540",
+          "stroke": "#718395",
+          "strokeWidth": 11,
+          "fill": "none",
+          "opacity": 0.62
+        },
+        {
+          "type": "path",
+          "d": "M 615 910 C 600 815, 610 720, 580 635",
+          "stroke": "#879B82",
+          "strokeWidth": 5,
+          "fill": "none",
+          "opacity": 0.46
+        },
+        {
+          "type": "path",
+          "d": "M 560 640 C 490 590, 430 565, 350 555",
+          "stroke": "#718395",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "path",
+          "d": "M 565 675 C 485 660, 420 685, 350 735",
+          "stroke": "#879B82",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.50
+        },
+        {
+          "type": "path",
+          "d": "M 555 620 C 615 560, 675 545, 745 555",
+          "stroke": "#718395",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "path",
+          "d": "M 500 555 C 455 515, 410 500, 350 510",
+          "stroke": "#879B82",
+          "strokeWidth": 5,
+          "fill": "none",
+          "opacity": 0.46
+        },
+        {
+          "type": "path",
+          "d": "M 330 548 C 308 527, 306 501, 329 491 C 352 502, 353 528, 330 548 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.20
+        },
+        {
+          "type": "path",
+          "d": "M 390 530 C 370 508, 374 482, 398 477 C 418 492, 414 518, 390 530 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 445 580 C 422 560, 422 532, 446 523 C 469 536, 468 562, 445 580 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 485 520 C 466 496, 472 470, 496 467 C 516 482, 510 508, 485 520 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 545 585 C 524 563, 526 536, 550 529 C 572 542, 570 568, 545 585 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 610 550 C 592 525, 598 500, 622 497 C 642 512, 636 537, 610 550 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 675 575 C 654 553, 657 526, 682 520 C 703 534, 699 561, 675 575 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 375 720 C 350 702, 345 674, 368 662 C 393 672, 398 699, 375 720 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.20
+        },
+        {
+          "type": "path",
+          "d": "M 455 670 C 433 650, 433 622, 456 612 C 480 623, 480 650, 455 670 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.21
+        },
+        {
+          "type": "path",
+          "d": "M 720 565 C 700 542, 704 516, 729 512 C 749 527, 744 553, 720 565 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "fill": "#879B82",
+          "opacity": 0.21
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 970,
+          "w": 820,
+          "text": "树不会一年四季都开花。\n土地也需要休耕。人当然也一样。",
+          "fontSize": 33,
+          "fontWeight": 640,
+          "lineHeight": 1.44,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1090,
+          "w": 840,
+          "minHeight": 142,
+          "paddingX": 44,
+          "paddingY": 26,
+          "text": "没有开花的时候，\n一棵树也依然是一棵完整的树。",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.14,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.52,
+          "strokeWidth": 2,
+          "radius": 30
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1260,
+          "w": 840,
+          "text": "你也是。",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "接纳现在，不等于放弃未来",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 285,
+          "w": 840,
+          "minHeight": 150,
+          "paddingX": 44,
+          "paddingY": 26,
+          "text": "“如果我觉得现在这样也可以，\n我是不是就不会进步了？”",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.10,
+          "stroke": "#718395",
+          "strokeOpacity": 0.46,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 500,
+          "w": 820,
+          "text": "接纳从来不是：\n“算了，我以后就这样。”",
+          "fontSize": 35,
+          "fontWeight": 680,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 675,
+          "w": 860,
+          "h": 112,
+          "labelW": 250,
+          "gap": 40,
+          "label": "希望以后更勇敢",
+          "labelFill": "#879B82",
+          "text": "同时允许今天的自己害怕",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 680
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 845,
+          "w": 860,
+          "h": 112,
+          "labelW": 250,
+          "gap": 40,
+          "label": "希望以后更自律",
+          "labelFill": "#718395",
+          "text": "同时接受今天真的很累",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 680
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1060,
+          "w": 840,
+          "minHeight": 155,
+          "paddingX": 42,
+          "paddingY": 26,
+          "text": "不需要先讨厌现在的自己，\n才有资格走向更好的自己。",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.30,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.54,
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你不需要每天都比昨天更好",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 110,
+          "y": 275,
+          "w": 405,
+          "minHeight": 125,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "有些天\n你完成了很多事情",
+          "fontSize": 33,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.12,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.48,
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 565,
+          "y": 275,
+          "w": 405,
+          "minHeight": 125,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "有些天\n你只是躺了一下午",
+          "fontSize": 33,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.10,
+          "stroke": "#718395",
+          "strokeOpacity": 0.46,
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 110,
+          "y": 465,
+          "w": 405,
+          "minHeight": 125,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "有些时候\n你想通了很多问题",
+          "fontSize": 33,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#B97855",
+          "fillOpacity": 0.10,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.46,
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 565,
+          "y": 465,
+          "w": 405,
+          "minHeight": 125,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "有些时候\n你什么都没想明白",
+          "fontSize": 33,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.22,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.40,
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 665,
+          "w": 820,
+          "text": "它们都属于人生。\n不是只有完成目标的一天，才算没有被浪费。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 170,
+          "y": 825,
+          "w": 740,
+          "minHeight": 82,
+          "paddingX": 34,
+          "paddingY": 18,
+          "text": "今天的我，有没有比昨天更好？",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.08,
+          "stroke": "#718395",
+          "strokeOpacity": 0.36,
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 130,
+          "y": 955,
+          "w": 820,
+          "minHeight": 105,
+          "paddingX": 38,
+          "paddingY": 22,
+          "text": "今天的我，还好吗？",
+          "fontSize": 43,
+          "fontWeight": 780,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.55,
+          "strokeWidth": 2,
+          "radius": 30
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 1140,
+          "w": 800,
+          "text": "成长也包括：\n慢慢减少那些对自己的苛刻。",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不再天天嫌弃昨天的自己",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 130,
+          "y": 280,
+          "w": 820,
+          "text": "我们总以为，\n成长就是不断超越昨天的自己。",
+          "fontSize": 36,
+          "fontWeight": 680,
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 480,
+          "w": 820,
+          "text": "后来才慢慢明白，成长也包括\n不再天天嫌弃昨天的自己。",
+          "fontSize": 37,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 220 1030 C 390 900, 590 1040, 860 770",
+          "stroke": "#879B82",
+          "strokeWidth": 5,
+          "fill": "none",
+          "opacity": 0.22
+        },
+        {
+          "type": "circle",
+          "cx": 520,
+          "cy": 950,
+          "r": 14,
+          "fill": "#879B82",
+          "opacity": 0.18
+        },
+        {
+          "type": "circle",
+          "cx": 715,
+          "cy": 875,
+          "r": 18,
+          "fill": "#D9C9A5",
+          "opacity": 0.34
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
