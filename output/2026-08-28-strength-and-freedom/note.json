@@ -1,0 +1,487 @@
+{
+  "meta": {
+    "topic": "愿你越来越有力量，也越来越自由",
+    "publishTitle": "愿你越来越有力量，也越来越自由",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "这篇讨论的不是女性必须强大，而是逐渐拥有照顾自己和选择生活的能力"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "愿你越来越有力量，也越来越自由。",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 184,
+          "w": 860,
+          "text": "愿你越来越有力量，\n也越来越自由。",
+          "fontSize": 68,
+          "fontWeight": 790,
+          "lineHeight": 1.2,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 164,
+          "y": 364,
+          "w": 752,
+          "text": "不是活成谁期待的样子，\n而是越来越有能力，选择自己的人生。",
+          "fontSize": 32,
+          "fontWeight": 550,
+          "lineHeight": 1.48,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 300,
+          "y": 500,
+          "w": 480,
+          "h": 760,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "力量，不只是“什么都扛得住”",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "力量，不只是\n“什么都扛得住”",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 336,
+          "w": 420,
+          "text": "真正的力量，\n\n不是永远坚强，\n也不是从不脆弱。\n\n而是你难过的时候，\n依然知道怎样把自己\n慢慢接住。",
+          "fontSize": 30,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 794,
+          "w": 420,
+          "text": "可以柔软，\n也有重新站起来的能力。",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "lineHeight": 1.44,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 20,
+          "y": 656,
+          "w": 500,
+          "h": 620,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你会越来越相信自己的感受",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 470,
+          "text": "你会越来越相信\n自己的感受",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 336,
+          "w": 420,
+          "text": "以前总会问：",
+          "fontSize": 30,
+          "fontWeight": 540,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 406,
+          "w": 420,
+          "text": "别人会不会觉得\n我这样不好？",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 548,
+          "w": 420,
+          "text": "后来慢慢学会问：",
+          "fontSize": 30,
+          "fontWeight": 540,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 618,
+          "w": 420,
+          "text": "这真的是我想要的吗？",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 724,
+          "w": 420,
+          "text": "成长的一部分，\n\n就是不再只听外面的声音，\n也开始认真听见自己。",
+          "fontSize": 30,
+          "fontWeight": 570,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 556,
+          "y": 626,
+          "w": 474,
+          "h": 664,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你开始拥有说“不”的底气",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "你开始拥有说“不”的\n底气",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 354,
+          "w": 420,
+          "text": "不喜欢的关系，\n不用勉强维持。\n\n不合理的期待，\n可以拒绝。\n\n不适合自己的路，\n也可以重新选择。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.52,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 780,
+          "w": 420,
+          "text": "温柔，\n不代表没有边界。",
+          "fontSize": 36,
+          "fontWeight": 790,
+          "lineHeight": 1.44,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 22,
+          "y": 574,
+          "w": 484,
+          "h": 724,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "自由，是人生里有越来越多选择",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 470,
+          "text": "自由，是人生里有\n越来越多选择",
+          "fontSize": 40,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 336,
+          "w": 420,
+          "text": "有能力照顾自己，\n有勇气离开不合适的地方，\n\n也有底气去喜欢、去尝试、\n去重新开始。",
+          "fontSize": 29,
+          "fontWeight": 550,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 620,
+          "w": 420,
+          "text": "所谓自由，\n\n不是想做什么就做什么，\n\n而是面对人生时，",
+          "fontSize": 30,
+          "fontWeight": 570,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 902,
+          "w": 420,
+          "text": "你拥有选择的能力。",
+          "fontSize": 37,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 556,
+          "y": 666,
+          "w": 480,
+          "h": 626,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你不必急着成为一个“很厉害的人”",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "你不必急着成为一个\n“很厉害的人”",
+          "fontSize": 40,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 336,
+          "w": 420,
+          "text": "成长不是某一天，\n\n突然变得强大、优秀、\n无所畏惧。\n\n它可能只是：",
+          "fontSize": 29,
+          "fontWeight": 550,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 642,
+          "w": 420,
+          "text": "比以前更坚定一点，\n更勇敢一点，\n更相信自己一点。",
+          "fontSize": 33,
+          "fontWeight": 740,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 850,
+          "w": 420,
+          "text": "这些看起来很小的改变，\n\n都在把你带向\n更远的地方。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 18,
+          "y": 568,
+          "w": 490,
+          "h": 730,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "愿你的成长，最后都指向自己",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 470,
+          "text": "愿你的成长，\n最后都指向自己",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 336,
+          "w": 420,
+          "text": "我们曾经以为，\n\n成长是成为一个\n更优秀的人。\n\n后来才发现，\n\n更重要的也许是：",
+          "fontSize": 28,
+          "fontWeight": 550,
+          "lineHeight": 1.47,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 724,
+          "w": 420,
+          "text": "有力量面对生活，\n有自由选择生活。",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "lineHeight": 1.45,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 862,
+          "w": 420,
+          "text": "不用成为谁眼里的\n标准答案。",
+          "fontSize": 30,
+          "fontWeight": 580,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1010,
+          "w": 420,
+          "text": "越来越有能力\n保护自己的选择，\n也越来越敢于喜欢\n自己的人生。",
+          "fontSize": 30,
+          "fontWeight": 730,
+          "lineHeight": 1.46,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 552,
+          "y": 650,
+          "w": 486,
+          "h": 636,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
