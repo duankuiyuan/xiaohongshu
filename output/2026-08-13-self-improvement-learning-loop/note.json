@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "topic": "成年人提升自己的底层逻辑",
+    "publishTitle": "学了很多却没变强？你可能少了这条学习闭环",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学了很多，\n为什么没变强？",
+      "titleSize": 70,
+      "subtitle": "别只增加知识，要让能力发生变化",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"pill","x":105,"y":615,"w":275,"h":62,"text":"看课 · 读书 · 笔记","fill":"#718395","fontSize":29},
+        {"type":"circle","cx":540,"cy":890,"r":245,"fill":"#D9C9A5","opacity":0.48,"stroke":"#B97855","strokeWidth":4},
+        {"type":"circle","cx":540,"cy":890,"r":202,"fill":"#F7F3EA","opacity":0.95,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":330,"y":765,"w":420,"text":"真正的提升","fontSize":49,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":350,"y":860,"w":380,"text":"独立完成\n隔几天还能做\n换个场景也会用","fontSize":38,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"path","d":"M 350 675 C 410 715, 445 730, 475 745","stroke":"#718395","strokeWidth":6,"fill":"none"},
+        {"type":"rect","x":145,"y":1190,"w":790,"h":115,"radius":28,"fill":"#879B82","opacity":0.15,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":190,"y":1220,"w":700,"text":"知识增加 ≠ 能力变化","fontSize":40,"fontWeight":820,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "真正变强，要经得住3次检验",
+      "titleSize": 51,
+      "elements": [
+        {"type":"comparison","x":100,"y":350,"w":880,"h":440,"left":{"title":"看起来学了很多","items":["课程学完了","笔记越来越多","刚学完能做对"]},"right":{"title":"能力真的变了","items":["能独立完成","过几天还能做","换个场景也会用"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"line","x1":225,"y1":945,"x2":855,"y2":945,"stroke":"#D9C9A5","strokeWidth":6},
+        {"type":"circle","cx":230,"cy":945,"r":61,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":165,"y":918,"w":130,"text":"撤掉\n提示","fontSize":31,"fontWeight":800,"lineHeight":1.25,"align":"center"},
+        {"type":"circle","cx":540,"cy":945,"r":61,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":475,"y":918,"w":130,"text":"隔几天\n再做","fontSize":31,"fontWeight":800,"lineHeight":1.25,"align":"center"},
+        {"type":"circle","cx":850,"cy":945,"r":61,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":785,"y":918,"w":130,"text":"换一个\n场景","fontSize":31,"fontWeight":800,"lineHeight":1.25,"align":"center"},
+        {"type":"rect","x":145,"y":1095,"w":790,"h":150,"radius":28,"fill":"#879B82","opacity":0.14,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":190,"y":1132,"w":700,"text":"别问“我学过什么”\n要问“我现在能做到什么”","fontSize":37,"fontWeight":800,"lineHeight":1.4,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把“想提升”改成一个具体任务",
+      "titleSize": 50,
+      "elements": [
+        {"type":"rect","x":105,"y":350,"w":390,"h":205,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":140,"y":385,"w":160,"text":"太模糊","fill":"#B97855","fontSize":28},
+        {"type":"text","x":140,"y":470,"w":320,"text":"我要提升\n表达能力","fontSize":37,"fontWeight":780,"lineHeight":1.4,"align":"center"},
+        {"type":"arrow","x1":510,"y1":450,"x2":585,"y2":450,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":600,"y":350,"w":375,"h":205,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":635,"y":385,"w":160,"text":"能观察","fill":"#879B82","fontSize":28},
+        {"type":"text","x":625,"y":465,"w":325,"text":"3分钟讲清\n进展、问题、下一步","fontSize":33,"fontWeight":780,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":130,"y":635,"w":820,"text":"第一次结果：听众只记住背景，没有听懂重点","fontSize":36,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"circle","cx":540,"cy":850,"r":148,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":390,"y":785,"w":300,"text":"主要卡点\n结论出现得太晚","fontSize":38,"fontWeight":820,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":145,"y":1055,"w":790,"h":190,"radius":30,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":190,"y":1090,"w":700,"text":"本轮只练一件事\n开场30秒先说结论，再补必要背景","fontSize":36,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "有效练习，会让下一次不一样",
+      "titleSize": 51,
+      "elements": [
+        {"type":"comparison","x":100,"y":350,"w":880,"h":390,"left":{"title":"机械重复","items":["同样的方法再做一次","只是越来越熟练","原来的问题仍然存在"]},"right":{"title":"针对性练习","items":["先找到主要卡点","每轮只改一个动作","观察结果是否变化"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"rect","x":120,"y":825,"w":840,"h":145,"radius":26,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":155,"y":862,"w":155,"text":"只有评价","fill":"#B97855","fontSize":27},
+        {"type":"text","x":350,"y":858,"w":560,"text":"“你讲得不够好”","fontSize":35,"fontWeight":750,"align":"center"},
+        {"type":"rect","x":120,"y":1010,"w":840,"h":225,"radius":26,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":155,"y":1050,"w":155,"text":"能指导行动","fill":"#879B82","fontSize":27},
+        {"type":"text","x":345,"y":1040,"w":570,"text":"“背景讲了2分钟，结论太晚”\n下次先说结论，再补两条背景","fontSize":34,"fontWeight":750,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":150,"y":1270,"w":780,"text":"能改变下一次尝试的反馈，才真正有用","fontSize":32,"fontWeight":780,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一次提升，只走完这5步",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":540,"cy":790,"r":170,"fill":"#D9C9A5","opacity":0.35,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":365,"y":700,"w":350,"text":"下一次\n和上一次相比\n改变了什么？","fontSize":39,"fontWeight":820,"lineHeight":1.45,"align":"center"},
+        {"type":"node","cx":540,"cy":420,"r":26,"fill":"#B97855","label":"1 选具体任务","labelX":415,"labelY":465,"labelW":250,"fontSize":31},
+        {"type":"node","cx":855,"cy":650,"r":26,"fill":"#718395","label":"2 找主要卡点","labelX":730,"labelY":695,"labelW":250,"fontSize":31},
+        {"type":"node","cx":735,"cy":1060,"r":26,"fill":"#879B82","label":"3 只练一个动作","labelX":610,"labelY":1105,"labelW":250,"fontSize":31},
+        {"type":"node","cx":345,"cy":1060,"r":26,"fill":"#B97855","label":"4 按反馈调整","labelX":220,"labelY":1105,"labelW":250,"fontSize":31},
+        {"type":"node","cx":225,"cy":650,"r":26,"fill":"#718395","label":"5 换场景检验","labelX":100,"labelY":695,"labelW":250,"fontSize":31},
+        {"type":"arrow","x1":570,"y1":440,"x2":825,"y2":625,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":845,"y1":685,"x2":755,"y2":1025,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":700,"y1":1060,"x2":380,"y2":1060,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":325,"y1":1025,"x2":235,"y2":685,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":255,"y1":625,"x2":510,"y2":440,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":175,"y":1240,"w":730,"h":72,"radius":22,"fill":"#879B82","opacity":0.14,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":215,"y":1256,"w":650,"text":"先完成一个小循环，再扩大目标","fontSize":32,"fontWeight":780,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "人需要一直提升自己吗？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":335,"cy":690,"r":218,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":175,"y":575,"w":320,"text":"值得投入\n\n它正在解决\n自己选择的真实问题","fontSize":36,"fontWeight":770,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":745,"cy":690,"r":218,"fill":"#718395","opacity":0.2,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":585,"y":575,"w":320,"text":"可以不追\n\n只是因为\n别人都在学习","fontSize":36,"fontWeight":770,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":145,"y":1015,"w":790,"h":215,"radius":30,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":195,"y":1055,"w":690,"text":"提升不是永远优化自己\n而是当你决定改变时\n知道怎样让改变发生","fontSize":38,"fontWeight":790,"lineHeight":1.45,"align":"center"}
+      ]
+    }
+  ]
+}
