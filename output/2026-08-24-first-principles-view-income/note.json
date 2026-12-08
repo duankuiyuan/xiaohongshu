@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "topic": "用第一性原理看待提高收入",
+    "publishTitle": "普通人如何用第一性原理看待提高收入？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者看懂一笔收入由谁支付、为什么支付，以及按照什么规则支付"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "第一性原理看收入\n你赚的是什么钱？",
+      "titleSize": 61,
+      "elements": [
+        {"type":"textBox","x":185,"y":430,"w":710,"minHeight":105,"paddingX":38,"paddingY":22,"text":"谁付钱？","fontSize":40,"fontWeight":760,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":560,"x2":540,"y2":625,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":185,"y":660,"w":710,"minHeight":105,"paddingX":38,"paddingY":22,"text":"为什么付？","fontSize":40,"fontWeight":760,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":790,"x2":540,"y2":855,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":185,"y":890,"w":710,"minHeight":105,"paddingX":38,"paddingY":22,"text":"金额怎么定？","fontSize":40,"fontWeight":760,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":1020,"x2":540,"y2":1085,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":150,"y":1120,"w":780,"minHeight":115,"paddingX":40,"paddingY":23,"text":"看清一笔收入","fontSize":42,"fontWeight":780,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "忙，并不直接等于收入增加",
+      "titleSize": 51,
+      "elements": [
+        {"type":"textBox","x":145,"y":285,"w":790,"minHeight":120,"paddingX":40,"paddingY":23,"text":"增加工作时间，是一项事实","fontSize":39,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":430,"x2":540,"y2":500,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":145,"y":535,"w":790,"minHeight":115,"paddingX":40,"paddingY":22,"text":"收入是否变化，还要看支付规则","fontSize":38,"fontWeight":740,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"labelRow","x":105,"y":730,"w":870,"h":105,"labelW":250,"gap":34,"label":"固定工资","labelFill":"#879B82","text":"可能按照岗位和薪级支付","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":900,"w":870,"h":105,"labelW":250,"gap":34,"label":"提成","labelFill":"#718395","text":"可能与已经完成的成交或业绩有关","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":1070,"w":870,"h":105,"labelW":250,"gap":34,"label":"项目报酬","labelFill":"#B97855","text":"可能按约定内容和报价支付","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"text","x":140,"y":1235,"w":800,"text":"先看原来的支付规则有没有改变","fontSize":33,"fontWeight":660,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先看一笔钱怎么产生",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":135,"y":285,"w":810,"minHeight":145,"paddingX":42,"paddingY":26,"text":"第一性原理：\n不先照搬别人怎么做","fontSize":39,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"arrow","x1":540,"y1":460,"x2":540,"y2":530,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":145,"y":565,"w":790,"minHeight":105,"paddingX":40,"paddingY":22,"text":"先确认能够核对的事实","fontSize":38,"fontWeight":740,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"labelRow","x":105,"y":755,"w":870,"h":100,"labelW":230,"gap":34,"label":"谁付钱","labelFill":"#879B82","text":"公司、客户，还是购买者？","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":915,"w":870,"h":100,"labelW":230,"gap":34,"label":"为什么付","labelFill":"#718395","text":"为了哪些工作、任务或结果？","labelFontSize":29,"fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":1075,"w":870,"h":100,"labelW":230,"gap":34,"label":"怎么定金额","labelFill":"#B97855","text":"按薪级、提成、报价还是售价？","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"text","x":140,"y":1235,"w":800,"text":"根据这些事实，再进行判断","fontSize":34,"fontWeight":660,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "再看三个具体方面",
+      "titleSize": 53,
+      "elements": [
+        {"type":"labelRow","x":105,"y":285,"w":870,"h":175,"labelW":235,"gap":34,"label":"价值","labelFill":"#B97855","text":"付款者需要完成什么任务，\n或者得到什么结果？","labelFontSize":31,"fontSize":35,"fontWeight":690},
+        {"type":"labelRow","x":105,"y":540,"w":870,"h":175,"labelW":235,"gap":34,"label":"覆盖人数","labelFill":"#879B82","text":"实际愿意付钱的人有多少？\n不是看见或关注的人数","labelFontSize":29,"fontSize":34,"fontWeight":690},
+        {"type":"labelRow","x":105,"y":795,"w":870,"h":195,"labelW":235,"gap":34,"label":"杠杆","labelFill":"#718395","text":"同一份工作能否重复提供，\n而不必每次投入同样多的时间？","labelFontSize":31,"fontSize":33,"fontWeight":690},
+        {"type":"textBox","x":140,"y":1085,"w":800,"minHeight":145,"paddingX":42,"paddingY":25,"text":"这是三个观察角度，\n不是能够算出收入的数学公式","fontSize":38,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "同一种Excel能力，收入为什么不同？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"textBox","x":200,"y":285,"w":680,"minHeight":100,"paddingX":36,"paddingY":21,"text":"假设：一位普通职场人会使用Excel","fontSize":35,"fontWeight":730,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"card","x":80,"y":475,"w":290,"h":500,"title":"在公司使用","body":"付款者：公司\n\n支付规则：\n岗位与薪级","accent":"#879B82"},
+        {"type":"card","x":395,"y":475,"w":290,"h":500,"title":"为客户制作","body":"付款者：客户\n\n支付规则：\n项目内容与报价","accent":"#718395"},
+        {"type":"card","x":710,"y":475,"w":290,"h":500,"title":"制作模板","body":"付款者：购买者\n\n支付规则：\n售价与实际购买情况","accent":"#B97855"},
+        {"type":"textBox","x":140,"y":1060,"w":800,"minHeight":150,"paddingX":42,"paddingY":26,"text":"这个假设没有预设哪一种收入更高，\n只比较付款者和支付规则","fontSize":37,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "提高收入，要看什么真的改变了",
+      "titleSize": 49,
+      "elements": [
+        {"type":"labelRow","x":105,"y":285,"w":870,"h":95,"labelW":235,"gap":34,"label":"付款者","labelFill":"#879B82","text":"付钱的人是否改变？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":430,"w":870,"h":95,"labelW":235,"gap":34,"label":"付款理由","labelFill":"#718395","text":"工作、任务或结果是否不同？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":575,"w":870,"h":95,"labelW":235,"gap":34,"label":"支付规则","labelFill":"#B97855","text":"薪级、提成、报价或售价是否改变？","labelFontSize":29,"fontSize":32,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":720,"w":870,"h":95,"labelW":235,"gap":34,"label":"付款人数","labelFill":"#879B82","text":"实际付钱的人是否增加？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":865,"w":870,"h":105,"labelW":235,"gap":34,"label":"重复提供","labelFill":"#718395","text":"同一份工作能否多次提供？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":1020,"w":870,"h":105,"labelW":235,"gap":34,"label":"新增成本","labelFill":"#B97855","text":"时间和费用是否同时增加？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"text","x":135,"y":1200,"w":810,"text":"只是更忙，不代表这些条件已经改变","fontSize":33,"fontWeight":660,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "收入不是对努力的统一评分",
+      "titleSize": 49,
+      "elements": [
+        {"type":"pill","x":105,"y":290,"w":210,"text":"工作时间","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":330,"y":290,"w":210,"text":"岗位薪级","fill":"#718395","fontSize":29},
+        {"type":"pill","x":555,"y":290,"w":210,"text":"项目报价","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":780,"y":290,"w":210,"text":"成交数量","fill":"#B97855","fontSize":29},
+        {"type":"textBox","x":145,"y":460,"w":790,"minHeight":125,"paddingX":40,"paddingY":24,"text":"不同收入，使用的支付规则可能不同","fontSize":39,"fontWeight":750,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"line","x1":540,"y1":615,"x2":540,"y2":700,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":125,"y":740,"w":830,"minHeight":180,"paddingX":44,"paddingY":28,"text":"一张工资单只记录一段时间内的支付结果，\n不能记录一个人的全部努力和能力","fontSize":38,"fontWeight":740,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"textBox","x":135,"y":1035,"w":810,"minHeight":165,"paddingX":42,"paddingY":26,"text":"你现在的收入，\n是谁在付钱？按照什么规则支付？","fontSize":39,"fontWeight":750,"lineHeight":1.46,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
