@@ -1,0 +1,458 @@
+{
+  "meta": {
+    "topic": "别急着成为别人的答案",
+    "publishTitle": "你可以有答案，但别急着成为别人的答案",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "讨论当我们有经验时，怎样帮助别人而不替别人接管人生"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你可以有答案\n但别急着成为别人的答案",
+      "titleSize": 68,
+      "subtitle": "有些路，只能自己走出来",
+      "subtitleSize": 30,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-cover.png",
+          "x": 64,
+          "y": 500,
+          "w": 952,
+          "h": 684,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们总想给别人答案？",
+      "titleSize": 47,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 286,
+          "w": 864,
+          "text": "看到别人犯错或迷茫，\n我们会忍不住提醒，甚至替他判断。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 138,
+          "y": 430,
+          "w": 804,
+          "minHeight": 112,
+          "text": "因为自己已经走过一段路，\n答案在我们眼里显得很清楚。",
+          "fontSize": 32,
+          "fontWeight": 740,
+          "lineHeight": 1.4,
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.76,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-map-share.png",
+          "x": 86,
+          "y": 590,
+          "w": 908,
+          "h": 550,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 1152,
+          "w": 816,
+          "minHeight": 116,
+          "text": "经验可以分享，\n人生无法代替。",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "lineHeight": 1.35,
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.76,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你的答案，可能只是你的答案",
+      "titleSize": 47,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 286,
+          "w": 864,
+          "text": "每一个答案背后，都有它的条件。",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 124,
+          "y": 360,
+          "w": 832,
+          "text": "你的性格、环境、经历和选择，\n共同形成了今天的判断。\n别人拥有不同的条件，\n同一句建议也可能走向不同结果。",
+          "fontSize": 31,
+          "fontWeight": 610,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-different-roads.png",
+          "x": 72,
+          "y": 610,
+          "w": 936,
+          "h": 454,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 360,
+          "y": 1072,
+          "w": 360,
+          "text": "知识相同，选择不同",
+          "fontSize": 28,
+          "fontWeight": 680,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 1168,
+          "w": 816,
+          "minHeight": 104,
+          "text": "适合你的路，不一定适合别人。",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.78,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "太容易得到的东西，很难被珍惜",
+      "titleSize": 45,
+      "elements": [
+        {
+          "type": "text",
+          "x": 116,
+          "y": 286,
+          "w": 390,
+          "text": "你用几年经历，\n把经验压缩成一句话。",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 574,
+          "y": 286,
+          "w": 390,
+          "text": "对方听到的，\n却可能只是一条信息。",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 304,
+          "x2": 540,
+          "y2": 430,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 136,
+          "y": 456,
+          "w": 808,
+          "minHeight": 88,
+          "text": "这里说的不是不懂感恩，而是理解的分量不同。",
+          "fontSize": 29,
+          "fontWeight": 700,
+          "fill": "#EEF0F2",
+          "fillOpacity": 0.78,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-flower-process.png",
+          "x": 68,
+          "y": 584,
+          "w": 944,
+          "h": 512,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 1062,
+          "w": 360,
+          "text": "听到结论",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 604,
+          "y": 1062,
+          "w": 360,
+          "text": "经历过程",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 128,
+          "y": 1134,
+          "w": 824,
+          "minHeight": 130,
+          "text": "别人缺少的，可能不是答案，\n而是走向答案的过程。",
+          "fontSize": 32,
+          "fontWeight": 780,
+          "lineHeight": 1.38,
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.78,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么帮别人做决定，\n容易变成负担？",
+      "titleSize": 45,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 326,
+          "w": 864,
+          "text": "当建议从“参考”变成替对方拍板，\n结果就容易和给建议的人绑在一起。",
+          "fontSize": 33,
+          "fontWeight": 670,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-outcomes.png",
+          "x": 116,
+          "y": 500,
+          "w": 848,
+          "h": 606,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1118,
+          "w": 844,
+          "text": "这不是每个人都会如此，\n而是替人做决定可能带来的关系风险。",
+          "fontSize": 30,
+          "fontWeight": 690,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 1236,
+          "w": 800,
+          "text": "把选择交给别人，也容易把结果一并归给别人。",
+          "fontSize": 28,
+          "fontWeight": 750,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正的帮助，是陪伴思考",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 112,
+          "y": 274,
+          "w": 392,
+          "minHeight": 162,
+          "text": "替他选择\n“你应该这样做”",
+          "fontSize": 30,
+          "fontWeight": 730,
+          "lineHeight": 1.45,
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.8,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 576,
+          "y": 274,
+          "w": 392,
+          "minHeight": 162,
+          "text": "陪他看清\n“有没有另一种可能？”",
+          "fontSize": 30,
+          "fontWeight": 730,
+          "lineHeight": 1.45,
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.8,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-thinking-together.png",
+          "x": 116,
+          "y": 516,
+          "w": 848,
+          "h": 490,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 126,
+          "y": 1034,
+          "w": 828,
+          "minHeight": 168,
+          "text": "答案只能解决眼前的一道题。\n帮助一个人看清条件、比较选择，\n才能让他面对之后更多的问题。",
+          "fontSize": 30,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "fill": "#EEF0F2",
+          "fillOpacity": 0.78,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 1244,
+          "w": 816,
+          "text": "不是替你选择，而是帮助你看见更多可能。",
+          "fontSize": 29,
+          "fontWeight": 760,
+          "color": "#879B82",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有些答案，必须自己走过\n才会明白。",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 112,
+          "y": 338,
+          "w": 856,
+          "text": "我们可以分享经验，可以给予建议，\n也可以提供方向。",
+          "fontSize": 31,
+          "fontWeight": 590,
+          "lineHeight": 1.46,
+          "color": "#383B37"
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 466,
+          "w": 856,
+          "text": "但不要急着成为别人的答案。",
+          "fontSize": 37,
+          "fontWeight": 800,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 548,
+          "w": 856,
+          "text": "这里说的，是个人处境中的判断与选择。\n别人真正需要的，也许不是你的结论，\n而是找到自己答案的能力。",
+          "fontSize": 29,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 724,
+          "w": 856,
+          "text": "你可以照亮别人，",
+          "fontSize": 44,
+          "fontWeight": 820,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 788,
+          "w": 856,
+          "text": "但不要替别人走路。",
+          "fontSize": 44,
+          "fontWeight": 820,
+          "color": "#252724"
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-lighting-the-way.png",
+          "x": 180,
+          "y": 890,
+          "w": 720,
+          "h": 544,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
