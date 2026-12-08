@@ -1,0 +1,85 @@
+{
+  "meta": {
+    "topic": "好方法为何总用不下去",
+    "publishTitle": "合适练习题03｜好方法为何总用不下去",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "问题", "learningPage": 2},
+      {"coverText": "起点", "learningPage": 3},
+      {"coverText": "日常", "learningPage": 3},
+      {"coverText": "反馈", "learningPage": 4}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "好方法，为什么总用不下去？",
+      "subtitle": "好方法，要先穿过你的现实",
+      "elements": [
+        {"type":"pill","x":716,"y":86,"w":268,"text":"合适练习题 02","fill":"#718395","color":"#F4F0E6"},
+        {"type":"arrow","x1":242,"y1":706,"x2":328,"y2":706,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":472,"y1":706,"x2":558,"y2":706,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":702,"y1":706,"x2":788,"y2":706,"stroke":"#B97855","strokeWidth":4},
+        {"type":"circle","cx":170,"cy":706,"r":66,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":400,"cy":706,"r":66,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":630,"cy":706,"r":66,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":860,"cy":706,"r":66,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":110,"y":690,"w":120,"text":"问题","fontSize":37,"fontWeight":840,"align":"center"},
+        {"type":"text","x":340,"y":690,"w":120,"text":"起点","fontSize":37,"fontWeight":840,"align":"center"},
+        {"type":"text","x":570,"y":690,"w":120,"text":"日常","fontSize":37,"fontWeight":840,"align":"center"},
+        {"type":"text","x":800,"y":690,"w":120,"text":"反馈","fontSize":37,"fontWeight":840,"align":"center"},
+        {"type":"text","x":96,"y":804,"w":148,"text":"正好解决\n当前卡点","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":326,"y":804,"w":148,"text":"今天就能\n迈出第一步","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":556,"y":804,"w":148,"text":"真的放得进\n你的生活","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":786,"y":804,"w":148,"text":"看得见\n有没有变化","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"textBox","x":132,"y":1028,"w":816,"minHeight":172,"paddingX":42,"paddingY":24,"text":"没有经过这四道关，\n方法再好，也容易停在收藏夹里。","fontSize":41,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "方法没用，不一定是方法不好",
+      "elements": [
+        {"type":"comparison","x":96,"y":274,"w":888,"h":530,"left":{"title":"只看方法名气","items":["别人说有效","步骤讲得完整","看起来很自律"]},"right":{"title":"还要看自己","items":["现在到底卡在哪","能投入多少时间精力","怎样知道它起作用"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"textBox","x":126,"y":924,"w":828,"minHeight":190,"paddingX":42,"paddingY":26,"text":"好方法是可用的策略，\n不是替你回答所有问题。","fontSize":42,"fontWeight":820,"lineHeight":1.4,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":230,"y":1210,"w":620,"text":"先看“适不适用”，再问“够不够努力”","fill":"#718395","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "问题：它解决你哪一个卡点？",
+      "elements": [
+        {"type":"labelRow","x":114,"y":294,"w":852,"h":102,"labelW":246,"gap":38,"label":"背了就忘","labelFill":"#718395","text":"需要的不是再看一遍，而是尝试回忆","labelFontSize":31,"fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":114,"y":482,"w":852,"h":102,"labelW":246,"gap":38,"label":"看懂不会用","labelFill":"#879B82","text":"需要在题目或真实任务里提取。","labelFontSize":31,"fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":114,"y":670,"w":852,"h":102,"labelW":246,"gap":38,"label":"坐下就拖延","labelFill":"#B97855","text":"需要先把开始动作缩小。","labelFontSize":31,"fontSize":35,"fontWeight":740},
+        {"type":"textBox","x":126,"y":942,"w":828,"minHeight":196,"paddingX":42,"paddingY":28,"text":"同一种方法，\n解决不了三种不同的问题。\n先说清卡点，方法才有落点。","fontSize":40,"fontWeight":820,"lineHeight":1.38,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "起点和日常：\n能不能从今天开始？",
+      "elements": [
+        {"type":"comparison","x":96,"y":354,"w":888,"h":488,"left":{"title":"只有计划","items":["每天认真背单词","有空就做题","晚上再看一会儿"]},"right":{"title":"能开始的版本","items":["晚饭后，先复习10个词","打开练习册，先做1题","睡前15分钟，只看当天卡点"]},"leftColor":"#718395","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":948,"w":832,"minHeight":202,"paddingX":42,"paddingY":28,"text":"不是把方法做得更复杂，\n而是把“什么时候、做什么”\n放进你真的会经过的生活里。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "反馈：别只问自己坚持了几天",
+      "elements": [
+        {"type":"card","x":106,"y":288,"w":868,"h":176,"title":"回忆","body":"不看资料，能说出核心内容吗？","accent":"#718395","titleSize":40,"bodySize":33},
+        {"type":"card","x":106,"y":526,"w":868,"h":176,"title":"应用","body":"遇到相似任务，能把它用出来吗？","accent":"#879B82","titleSize":40,"bodySize":33},
+        {"type":"card","x":106,"y":764,"w":868,"h":176,"title":"间隔","body":"隔一段时间，还能记住或完成吗？","accent":"#B97855","titleSize":40,"bodySize":33},
+        {"type":"textBox","x":126,"y":1050,"w":828,"minHeight":156,"paddingX":42,"paddingY":24,"text":"方法是否有效，要看任务有没有变化，\n不只看打卡坚持了几天。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "什么时候，不该再找新方法？",
+      "elements": [
+        {"type":"comparison","x":96,"y":288,"w":888,"h":522,"left":{"title":"先调方法","items":["目标仍然重要","只是第一步太大","调整后能看到一些反馈"]},"right":{"title":"先改条件或目标","items":["目标并非自己想要","资源已影响基本生活","换了很多方法，核心困难不变"]},"leftColor":"#879B82","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":924,"w":832,"minHeight":188,"paddingX":42,"paddingY":26,"text":"不能靠方法解决的，\n不必用更强的自律硬扛。","fontSize":42,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":260,"y":1202,"w":560,"text":"下一步：只为一个卡点试一种改法","fill":"#718395","color":"#F4F0E6"}
+      ]
+    }
+  ]
+}
