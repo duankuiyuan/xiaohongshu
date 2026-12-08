@@ -1,0 +1,567 @@
+{
+  "meta": {
+    "topic": "你要相信，人生是可以慢慢变好的",
+    "publishTitle": "你要相信，人生是可以慢慢变好的",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "分享一种面对‘来不及’焦虑的温和理解：人生可以通过持续的小改变慢慢变好"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你要相信，\n人生是可以慢慢变好的",
+      "subtitle": "慢一点，也没关系。",
+      "titleSize": 70,
+      "subtitleSize": 31,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-desk.png",
+          "x": 96,
+          "y": 520,
+          "w": 888,
+          "h": 720,
+          "fit": "cover",
+          "radius": 30
+        },
+        {
+          "type": "rect",
+          "x": 96,
+          "y": 520,
+          "w": 888,
+          "h": 720,
+          "fill": "none",
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2,
+          "radius": 30,
+          "opacity": 0.72
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我曾经特别害怕“来不及”",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 292,
+          "w": 840,
+          "text": "害怕30岁还没活成想要的样子，\n害怕别人都在跑，只有我在走。",
+          "fontSize": 42,
+          "fontWeight": 680,
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 150 650 C 320 545, 505 560, 650 490 C 770 432, 860 455, 935 405",
+          "stroke": "#B97855",
+          "strokeWidth": 6,
+          "fill": "none",
+          "opacity": 0.72
+        },
+        {
+          "type": "path",
+          "d": "M 150 860 C 285 800, 365 900, 485 842 C 605 785, 675 888, 790 830 C 860 795, 905 812, 940 780",
+          "stroke": "#879B82",
+          "strokeWidth": 8,
+          "fill": "none",
+          "opacity": 0.92
+        },
+        {
+          "type": "pill",
+          "x": 690,
+          "y": 500,
+          "w": 220,
+          "text": "别人都在跑",
+          "fill": "#B97855",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 250,
+          "y": 825,
+          "w": 190,
+          "text": "我还在走",
+          "fill": "#879B82",
+          "fontSize": 28
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1040,
+          "w": 840,
+          "minHeight": 180,
+          "paddingX": 48,
+          "paddingY": 30,
+          "text": "后来才慢慢明白：\n人生不是一场冲刺，而是一场散步。",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "lineHeight": 1.48,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.5,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "成长不是直线，而是螺旋式上升",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 272,
+          "w": 840,
+          "text": "有时候，你会觉得自己退步了、停滞了。",
+          "fontSize": 39,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 175 1060 C 395 1080, 285 850, 480 895 C 705 945, 610 660, 815 700 C 935 724, 930 525, 850 425",
+          "stroke": "#879B82",
+          "strokeWidth": 9,
+          "fill": "none",
+          "opacity": 0.9
+        },
+        {
+          "type": "circle",
+          "cx": 215,
+          "cy": 1045,
+          "r": 16,
+          "fill": "#718395"
+        },
+        {
+          "type": "circle",
+          "cx": 485,
+          "cy": 892,
+          "r": 16,
+          "fill": "#D9C9A5",
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 815,
+          "cy": 700,
+          "r": 16,
+          "fill": "#B97855"
+        },
+        {
+          "type": "pill",
+          "x": 125,
+          "y": 930,
+          "w": 200,
+          "text": "像在退步",
+          "fill": "#718395",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 400,
+          "y": 755,
+          "w": 200,
+          "text": "像是停滞",
+          "fill": "#D9C9A5",
+          "color": "#252724",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 745,
+          "y": 565,
+          "w": 190,
+          "text": "再出发",
+          "fill": "#B97855",
+          "fontSize": 28
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1120,
+          "w": 840,
+          "minHeight": 150,
+          "paddingX": 44,
+          "paddingY": 24,
+          "text": "停一停、绕一点路，也可能仍在继续。\n慢，不等于没有变化。",
+          "fontSize": 37,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.26,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "大脑是可以改变的",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 284,
+          "w": 840,
+          "text": "心理学和神经科学里，\n有个词叫“神经可塑性”。",
+          "fontSize": 40,
+          "fontWeight": 680,
+          "lineHeight": 1.48,
+          "align": "center"
+        },
+        {
+          "type": "pill",
+          "x": 120,
+          "y": 560,
+          "w": 180,
+          "text": "学习",
+          "fill": "#879B82",
+          "fontSize": 30
+        },
+        {
+          "type": "pill",
+          "x": 120,
+          "y": 740,
+          "w": 180,
+          "text": "练习",
+          "fill": "#718395",
+          "fontSize": 30
+        },
+        {
+          "type": "pill",
+          "x": 120,
+          "y": 920,
+          "w": 180,
+          "text": "经验",
+          "fill": "#B97855",
+          "fontSize": 30
+        },
+        {
+          "type": "arrow",
+          "x1": 315,
+          "y1": 592,
+          "x2": 420,
+          "y2": 665,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 315,
+          "y1": 772,
+          "x2": 420,
+          "y2": 772,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 315,
+          "y1": 952,
+          "x2": 420,
+          "y2": 875,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 430,
+          "y": 560,
+          "w": 530,
+          "minHeight": 445,
+          "paddingX": 46,
+          "paddingY": 38,
+          "text": "大脑会随着\n学习、练习和经验\n发生改变",
+          "fontSize": 44,
+          "fontWeight": 740,
+          "lineHeight": 1.5,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.25,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 38
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1080,
+          "w": 840,
+          "minHeight": 118,
+          "paddingX": 44,
+          "paddingY": 22,
+          "text": "无论从几岁开始，人仍然保有学习和改变的可能。",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.18,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 1245,
+          "w": 800,
+          "text": "变化的方式和速度，会因年龄、任务和个人情况而不同。",
+          "fontSize": 28,
+          "fontWeight": 500,
+          "color": "#6C706A",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "慢就是快",
+      "titleSize": 58,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 292,
+          "w": 840,
+          "text": "每天做一点小小的改变",
+          "fontSize": 40,
+          "fontWeight": 680,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 160,
+          "y1": 570,
+          "x2": 920,
+          "y2": 570,
+          "stroke": "#718395",
+          "strokeWidth": 4,
+          "opacity": 0.42
+        },
+        {
+          "type": "circle",
+          "cx": 170,
+          "cy": 570,
+          "r": 10,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 275,
+          "cy": 570,
+          "r": 11,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 380,
+          "cy": 570,
+          "r": 12,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 485,
+          "cy": 570,
+          "r": 13,
+          "fill": "#718395"
+        },
+        {
+          "type": "circle",
+          "cx": 590,
+          "cy": 570,
+          "r": 14,
+          "fill": "#718395"
+        },
+        {
+          "type": "circle",
+          "cx": 695,
+          "cy": 570,
+          "r": 15,
+          "fill": "#B97855"
+        },
+        {
+          "type": "circle",
+          "cx": 800,
+          "cy": 570,
+          "r": 16,
+          "fill": "#B97855"
+        },
+        {
+          "type": "circle",
+          "cx": 910,
+          "cy": 570,
+          "r": 18,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 620,
+          "w": 260,
+          "text": "今天的一点点",
+          "fontSize": 28,
+          "fontWeight": 600,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 670,
+          "y": 620,
+          "w": 280,
+          "text": "时间拉长以后",
+          "fontSize": 28,
+          "fontWeight": 600,
+          "color": "#B97855",
+          "align": "right"
+        },
+        {
+          "type": "pill",
+          "x": 105,
+          "y": 760,
+          "w": 260,
+          "text": "读几页书",
+          "fill": "#879B82",
+          "fontSize": 30
+        },
+        {
+          "type": "pill",
+          "x": 410,
+          "y": 760,
+          "w": 260,
+          "text": "写几行字",
+          "fill": "#718395",
+          "fontSize": 30
+        },
+        {
+          "type": "pill",
+          "x": 715,
+          "y": 760,
+          "w": 260,
+          "text": "改变一点点",
+          "fill": "#B97855",
+          "fontSize": 30
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 925,
+          "w": 840,
+          "minHeight": 170,
+          "paddingX": 44,
+          "paddingY": 26,
+          "text": "短期看不出什么，\n时间拉长后，变化才更容易被看见。",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "lineHeight": 1.48,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.5,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 1165,
+          "w": 800,
+          "text": "不用急着证明什么。\n只要还在走，就已经在变好的路上。",
+          "fontSize": 37,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "变好，更像一场散步",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 140,
+          "y": 285,
+          "w": 800,
+          "text": "我们总以为，\n变好是一场冲刺。\n\n其实，它更像一场散步。\n\n你可以停一停，\n可以绕远路，\n可以走得慢一点。\n\n只要还在走，\n就已经在变好的路上。",
+          "fontSize": 42,
+          "fontWeight": 650,
+          "lineHeight": 1.46,
+          "color": "#3F433E",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 150 1220 C 340 1145, 500 1280, 670 1205 C 785 1155, 870 1190, 930 1145",
+          "stroke": "#879B82",
+          "strokeWidth": 5,
+          "fill": "none",
+          "opacity": 0.55
+        },
+        {
+          "type": "path",
+          "d": "M 205 1260 C 200 1205, 225 1175, 250 1145",
+          "stroke": "#879B82",
+          "strokeWidth": 4,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 1135,
+          "r": 12,
+          "fill": "#B97855"
+        },
+        {
+          "type": "circle",
+          "cx": 232,
+          "cy": 1150,
+          "r": 10,
+          "fill": "#D9C9A5"
+        },
+        {
+          "type": "circle",
+          "cx": 267,
+          "cy": 1154,
+          "r": 10,
+          "fill": "#D9C9A5"
+        },
+        {
+          "type": "circle",
+          "cx": 852,
+          "cy": 1160,
+          "r": 54,
+          "fill": "#D9C9A5",
+          "opacity": 0.72
+        },
+        {
+          "type": "circle",
+          "cx": 875,
+          "cy": 1142,
+          "r": 54,
+          "fill": "#F4F0E6"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
