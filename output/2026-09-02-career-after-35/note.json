@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "topic": "35岁以后换一种方式经营职业和生活",
+    "publishTitle": "35岁不是职场终点，是时候换个活法了",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "35岁并非职场结束，而是需要调整继续前进的方式。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "35岁不是职场终点\n是时候换个活法了",
+      "titleSize": 72,
+      "subtitle": "不是离开职场，\n而是不再用25岁的方式往前走。",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"image","src":"./assets/cover-crossroads.png","x":50,"y":500,"w":980,"h":820,"fit":"contain","opacity":0.98}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "以前那套，突然不好用了",
+      "elements": [
+        {"type":"image","src":"./assets/old-method-treadmill.png","x":200,"y":330,"w":860,"h":800,"fit":"contain","opacity":0.92},
+        {"type":"text","x":108,"y":280,"w":420,"text":"年轻的时候，","fontSize":34,"fontWeight":600},
+        {"type":"pill","x":108,"y":340,"w":180,"text":"多干一点","fontSize":27,"fill":"#879B82","color":"#F4F0E6"},
+        {"type":"pill","x":304,"y":340,"w":180,"text":"快一点","fontSize":27,"fill":"#718395","color":"#F4F0E6"},
+        {"type":"pill","x":500,"y":340,"w":180,"text":"熬一点","fontSize":27,"fill":"#B97855","color":"#F4F0E6"},
+        {"type":"text","x":108,"y":434,"w":520,"text":"常常就能往前走。","fontSize":34,"fontWeight":600},
+        {"type":"textBox","x":108,"y":516,"w":500,"minHeight":128,"paddingX":30,"paddingY":20,"text":"可到了35岁，\n很多人会慢慢发现：","fontSize":33,"fontWeight":650,"lineHeight":1.38,"align":"left","fill":"#F4F0E6","fillOpacity":0.84,"stroke":"#D9C9A5","strokeWidth":1.5,"radius":24},
+        {"type":"textBox","x":132,"y":948,"w":816,"minHeight":166,"paddingX":44,"paddingY":22,"text":"光靠努力，\n已经很难换来同样的结果。","fontSize":43,"fontWeight":800,"lineHeight":1.35,"align":"center","fill":"#F7F3EA","fillOpacity":0.90,"stroke":"#B97855","strokeWidth":2.5,"radius":30},
+        {"type":"text","x":108,"y":1172,"w":864,"text":"不是你不努力，是规则变了。","fontSize":32,"fontWeight":700,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把“干了多久”，换成“留下什么”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"image","src":"./assets/experience-to-value.png","x":60,"y":330,"w":960,"h":690,"fit":"contain","opacity":0.90},
+        {"type":"textBox","x":108,"y":280,"w":510,"minHeight":174,"paddingX":34,"paddingY":22,"text":"工作久了才会明白：\n真正值钱的，\n不是做过多少事。","fontSize":34,"fontWeight":720,"lineHeight":1.35,"align":"left","fill":"#F4F0E6","fillOpacity":0.84,"stroke":"#879B82","strokeWidth":1.5,"radius":26},
+        {"type":"textBox","x":126,"y":898,"w":828,"minHeight":120,"paddingX":38,"paddingY":20,"text":"而是你解决过什么问题，\n沉淀下了什么能力。","fontSize":35,"fontWeight":720,"lineHeight":1.36,"align":"center","fill":"#F7F3EA","fillOpacity":0.88,"stroke":"#718395","strokeWidth":1.5,"radius":28},
+        {"type":"textBox","x":110,"y":1090,"w":220,"minHeight":92,"text":"经历","fontSize":36,"fontWeight":800,"fill":"#E7ECE5","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":350,"y1":1136,"x2":410,"y2":1136,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":430,"y":1090,"w":220,"minHeight":92,"text":"能力","fontSize":36,"fontWeight":800,"fill":"#E5E9ED","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":670,"y1":1136,"x2":730,"y2":1136,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":750,"y":1090,"w":220,"minHeight":92,"text":"价值","fontSize":36,"fontWeight":800,"fill":"#F2E6DE","stroke":"#B97855","strokeWidth":2,"radius":26}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "职位会变，能力不会背叛你",
+      "titleSize": 51,
+      "elements": [
+        {"type":"image","src":"./assets/portable-abilities.png","x":300,"y":350,"w":760,"h":800,"fit":"contain","opacity":0.94},
+        {"type":"pill","x":108,"y":280,"w":210,"text":"公司会变","fontSize":28,"fill":"#D9C9A5","color":"#252724"},
+        {"type":"pill","x":336,"y":280,"w":210,"text":"岗位会变","fontSize":28,"fill":"#C8D1D9","color":"#252724"},
+        {"type":"pill","x":564,"y":280,"w":268,"text":"行业也可能会变","fontSize":27,"fill":"#D8DFD4","color":"#252724"},
+        {"type":"text","x":108,"y":392,"w":500,"text":"但真正能跟着你走的，是：","fontSize":34,"fontWeight":700},
+        {"type":"pill","x":108,"y":480,"w":300,"text":"专业能力","fontSize":29,"fill":"#879B82","color":"#F4F0E6"},
+        {"type":"pill","x":108,"y":574,"w":300,"text":"判断力","fontSize":29,"fill":"#718395","color":"#F4F0E6"},
+        {"type":"pill","x":108,"y":668,"w":340,"text":"解决问题的经验","fontSize":28,"fill":"#D9C9A5","color":"#252724"},
+        {"type":"pill","x":108,"y":762,"w":350,"text":"别人对你的信任","fontSize":28,"fill":"#B97855","color":"#F4F0E6"},
+        {"type":"textBox","x":132,"y":1110,"w":816,"minHeight":120,"paddingX":40,"paddingY":20,"text":"能带走的，才真正属于你。","fontSize":39,"fontWeight":800,"align":"center","fill":"#F7F3EA","fillOpacity":0.90,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不要轻易推倒重来",
+      "elements": [
+        {"type":"image","src":"./assets/build-on-past.png","x":150,"y":310,"w":900,"h":820,"fit":"contain","opacity":0.92},
+        {"type":"textBox","x":108,"y":280,"w":530,"minHeight":216,"paddingX":34,"paddingY":22,"text":"35岁最怕的，\n不是慢一点，\n而是焦虑之下，\n一上来就想把过去全部清零。","fontSize":32,"fontWeight":680,"lineHeight":1.38,"align":"left","fill":"#F4F0E6","fillOpacity":0.86,"stroke":"#D9C9A5","strokeWidth":1.5,"radius":26},
+        {"type":"textBox","x":128,"y":868,"w":824,"minHeight":130,"paddingX":40,"paddingY":20,"text":"更好的转变常常是：\n保留已有积累，往新的方向长一点。","fontSize":34,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"#F7F3EA","fillOpacity":0.88,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":100,"y":1074,"w":240,"minHeight":92,"text":"已有能力","fontSize":31,"fontWeight":800,"fill":"#E7ECE5","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"text","x":350,"y":1095,"w":60,"text":"＋","fontSize":46,"fontWeight":700,"align":"center"},
+        {"type":"textBox","x":420,"y":1074,"w":240,"minHeight":92,"text":"新能力","fontSize":31,"fontWeight":800,"fill":"#E5E9ED","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"text","x":670,"y":1095,"w":60,"text":"＝","fontSize":46,"fontWeight":700,"align":"center"},
+        {"type":"textBox","x":740,"y":1074,"w":240,"minHeight":92,"text":"新机会","fontSize":31,"fontWeight":800,"fill":"#F2E6DE","stroke":"#B97855","strokeWidth":2,"radius":26}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "真正的稳定，是你还有得选",
+      "titleSize": 51,
+      "elements": [
+        {"type":"image","src":"./assets/choices.png","x":105,"y":370,"w":870,"h":840,"fit":"contain","opacity":0.90},
+        {"type":"text","x":108,"y":280,"w":720,"text":"年轻时以为稳定，\n是有一份不会丢的工作。","fontSize":32,"fontWeight":620,"lineHeight":1.42},
+        {"type":"pill","x":108,"y":410,"w":112,"text":"能力","fontSize":26,"fill":"#879B82","color":"#F4F0E6"},
+        {"type":"pill","x":232,"y":410,"w":112,"text":"作品","fontSize":26,"fill":"#718395","color":"#F4F0E6"},
+        {"type":"pill","x":356,"y":410,"w":112,"text":"人脉","fontSize":26,"fill":"#D9C9A5","color":"#252724"},
+        {"type":"pill","x":480,"y":410,"w":112,"text":"储蓄","fontSize":26,"fill":"#B97855","color":"#F4F0E6"},
+        {"type":"arrow","x1":620,"y1":444,"x2":730,"y2":444,"stroke":"#879B82","strokeWidth":5},
+        {"type":"pill","x":760,"y":410,"w":210,"text":"选择权","fontSize":29,"fill":"#879B82","color":"#F4F0E6"},
+        {"type":"textBox","x":202,"y":914,"w":676,"minHeight":168,"paddingX":38,"paddingY":22,"text":"即使工作变了，\n你依然知道下一步怎么走。","fontSize":38,"fontWeight":800,"lineHeight":1.36,"align":"center","fill":"#F7F3EA","fillOpacity":0.86,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"text","x":108,"y":1174,"w":864,"text":"能力、作品、人脉、储蓄，最终都会变成选择权。","fontSize":29,"fontWeight":650,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "35岁以后，成功也可以换一种定义",
+      "titleSize": 49,
+      "elements": [
+        {"type":"image","src":"./assets/success-directions.png","x":50,"y":290,"w":980,"h":940,"fit":"contain","opacity":0.88},
+        {"type":"textBox","x":108,"y":294,"w":455,"minHeight":178,"paddingX":32,"paddingY":20,"text":"年轻的时候，\n总想证明自己能走多高。\n后来才慢慢明白：","fontSize":31,"fontWeight":650,"lineHeight":1.40,"align":"left","fill":"#F4F0E6","fillOpacity":0.84,"stroke":"#D9C9A5","strokeWidth":1.5,"radius":26},
+        {"type":"text","x":108,"y":528,"w":220,"text":"职业不只有","fontSize":32,"fontWeight":700},
+        {"type":"pill","x":320,"y":508,"w":150,"text":"向上","fontSize":29,"fill":"#B97855","color":"#F4F0E6"},
+        {"type":"text","x":108,"y":634,"w":150,"text":"也可以","fontSize":32,"fontWeight":700},
+        {"type":"pill","x":250,"y":614,"w":150,"text":"向深","fontSize":29,"fill":"#718395","color":"#F4F0E6"},
+        {"type":"pill","x":416,"y":614,"w":150,"text":"向宽","fontSize":29,"fill":"#879B82","color":"#F4F0E6"},
+        {"type":"text","x":108,"y":742,"w":170,"text":"或者走向","fontSize":30,"fontWeight":650},
+        {"type":"pill","x":270,"y":718,"w":340,"text":"更适合自己的生活","fontSize":28,"fill":"#D9C9A5","color":"#252724"},
+        {"type":"textBox","x":126,"y":1070,"w":828,"minHeight":136,"paddingX":42,"paddingY":22,"text":"35岁不是终点，\n只是你终于可以重新选择怎么走。","fontSize":37,"fontWeight":800,"lineHeight":1.38,"align":"center","fill":"#F7F3EA","fillOpacity":0.90,"stroke":"#718395","strokeWidth":2,"radius":30}
+      ]
+    }
+  ]
+}
