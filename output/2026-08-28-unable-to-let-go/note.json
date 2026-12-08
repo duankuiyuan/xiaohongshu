@@ -1,0 +1,147 @@
+{
+  "meta": {
+    "topic": "无法释怀的事",
+    "publishTitle": "是不是每个人都有无法释怀的事",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "讨论有些往事为什么长久留在心里，以及释怀可能意味着什么；不承诺彻底忘记或快速走出来"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "是不是每个人心中\n都有一件事\n一生无法释怀",
+      "subtitle": "有些往事没有过去，\n只是很久没有被提起。",
+      "titleSize": 64,
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"line","x1":96,"y1":458,"x2":470,"y2":458,"stroke":"#B97855","strokeWidth":4,"opacity":0.72},
+        {"type":"circle","cx":814,"cy":704,"r":104,"fill":"#D9C9A5","opacity":0.10},
+        {"type":"circle","cx":814,"cy":704,"r":50,"fill":"#D9C9A5","opacity":0.18},
+        {"type":"circle","cx":814,"cy":704,"r":34,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":2,"opacity":0.56},
+        {"type":"line","x1":618,"y1":598,"x2":618,"y2":1076,"stroke":"#718395","strokeWidth":4,"opacity":0.42},
+        {"type":"line","x1":618,"y1":598,"x2":956,"y2":598,"stroke":"#718395","strokeWidth":4,"opacity":0.42},
+        {"type":"line","x1":956,"y1":598,"x2":956,"y2":1076,"stroke":"#718395","strokeWidth":4,"opacity":0.42},
+        {"type":"line","x1":618,"y1":1076,"x2":956,"y2":1076,"stroke":"#718395","strokeWidth":4,"opacity":0.42},
+        {"type":"line","x1":787,"y1":600,"x2":787,"y2":1074,"stroke":"#718395","strokeWidth":2,"opacity":0.24},
+        {"type":"path","d":"M 636 590 C 684 686, 656 824, 682 980","stroke":"#879B82","strokeWidth":5,"fill":"none","opacity":0.48},
+        {"type":"path","d":"M 940 590 C 886 694, 918 828, 884 980","stroke":"#879B82","strokeWidth":5,"fill":"none","opacity":0.48},
+        {"type":"path","d":"M 132 1178 C 356 1164, 612 1188, 956 1172","stroke":"#718395","strokeWidth":3,"fill":"none","opacity":0.26},
+        {"type":"line","x1":678,"y1":1038,"x2":876,"y2":1038,"stroke":"#718395","strokeWidth":7,"opacity":0.62},
+        {"type":"line","x1":700,"y1":1038,"x2":688,"y2":1104,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"line","x1":854,"y1":1038,"x2":866,"y2":1104,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"circle","cx":742,"cy":956,"r":20,"fill":"#B97855","opacity":0.88},
+        {"type":"path","d":"M 738 980 C 728 1004, 734 1026, 756 1038","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 756 1038 C 782 1042, 804 1042, 830 1038 M 780 1038 C 800 1058, 812 1080, 818 1108","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"rect","x":532,"y":1084,"w":126,"h":82,"fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":3,"radius":10},
+        {"type":"line","x1":532,"y1":1110,"x2":658,"y2":1110,"stroke":"#B97855","strokeWidth":2,"opacity":0.58},
+        {"type":"path","d":"M 566 1084 C 573 1068, 618 1068, 625 1084","stroke":"#B97855","strokeWidth":3,"fill":"none","opacity":0.70}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么有些事，\n过了很多年还会想起？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":120,"y":338,"w":840,"text":"因为时间带走的，\n只是事情本身。","fontSize":38,"fontWeight":660,"lineHeight":1.55,"align":"center"},
+        {"type":"text","x":120,"y":512,"w":840,"text":"有些感受，\n却停在了那里。","fontSize":38,"fontWeight":720,"lineHeight":1.55,"color":"#4C504B","align":"center"},
+        {"type":"path","d":"M 154 876 C 350 864, 612 884, 926 868","stroke":"#718395","strokeWidth":5,"fill":"none","opacity":0.54},
+        {"type":"path","d":"M 166 914 C 378 932, 636 916, 874 934","stroke":"#B97855","strokeWidth":2,"fill":"none","opacity":0.34},
+        {"type":"circle","cx":176,"cy":874,"r":10,"fill":"#B97855","opacity":0.90},
+        {"type":"circle","cx":402,"cy":873,"r":7,"fill":"#718395","opacity":0.54},
+        {"type":"circle","cx":630,"cy":874,"r":7,"fill":"#718395","opacity":0.54},
+        {"type":"circle","cx":860,"cy":871,"r":8,"fill":"#718395","opacity":0.62},
+        {"type":"text","x":116,"y":926,"w":120,"text":"2018","fontSize":28,"fontWeight":520,"color":"#6C706A","align":"center"},
+        {"type":"text","x":342,"y":926,"w":120,"text":"2021","fontSize":28,"fontWeight":520,"color":"#6C706A","align":"center"},
+        {"type":"text","x":570,"y":926,"w":120,"text":"2024","fontSize":28,"fontWeight":520,"color":"#6C706A","align":"center"},
+        {"type":"text","x":810,"y":926,"w":120,"text":"现在","fontSize":28,"fontWeight":620,"color":"#B97855","align":"center"},
+        {"type":"path","d":"M 176 884 C 330 1000, 616 1012, 820 1000","stroke":"#B97855","strokeWidth":3,"fill":"none","opacity":0.42},
+        {"type":"circle","cx":850,"cy":1016,"r":19,"fill":"#B97855","opacity":0.90},
+        {"type":"path","d":"M 846 1040 C 837 1068, 842 1092, 862 1110","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 844 1062 C 824 1075, 810 1091, 802 1111 M 860 1062 C 879 1076, 892 1092, 900 1110 M 862 1110 C 848 1125, 838 1140, 828 1157 M 862 1110 C 881 1122, 896 1137, 910 1153","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 902 974 C 920 961, 932 946, 938 929","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.42}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我们放不下的，\n真的是那件事吗？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":120,"y":338,"w":430,"text":"有时候不是。","fontSize":38,"fontWeight":720,"lineHeight":1.5,"align":"left","color":"#B97855"},
+        {"type":"text","x":120,"y":430,"w":430,"text":"我们放不下的，\n\n是那句没说出口的话，\n\n是那个没被理解的自己。","fontSize":35,"fontWeight":590,"lineHeight":1.52,"align":"left"},
+        {"type":"rect","x":612,"y":374,"w":310,"h":604,"fill":"#F4F0E6","fillOpacity":0.10,"stroke":"#718395","strokeWidth":4,"radius":34},
+        {"type":"line","x1":640,"y1":410,"x2":894,"y2":410,"stroke":"#879B82","strokeWidth":2,"opacity":0.28},
+        {"type":"circle","cx":770,"cy":654,"r":17,"fill":"#B97855","opacity":0.66},
+        {"type":"path","d":"M 768 676 C 758 706, 762 735, 780 756","stroke":"#454944","strokeWidth":5,"fill":"none","opacity":0.72},
+        {"type":"path","d":"M 766 704 C 744 718, 730 737, 722 758 M 779 704 C 797 719, 810 737, 818 758 M 780 756 C 765 772, 754 787, 744 804 M 780 756 C 798 770, 811 785, 824 802","stroke":"#454944","strokeWidth":4,"fill":"none","opacity":0.72},
+        {"type":"textBox","x":630,"y":846,"w":278,"minHeight":82,"paddingX":14,"paddingY":18,"text":"其实那时候……","fontSize":28,"fontWeight":560,"align":"center","fill":"#D9C9A5","fillOpacity":0.20,"stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"circle","cx":518,"cy":710,"r":21,"fill":"#B97855","opacity":0.90},
+        {"type":"path","d":"M 515 735 C 504 774, 510 812, 536 836","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 510 770 C 488 788, 474 810, 468 836 M 534 772 C 553 789, 564 810, 570 836 M 536 836 C 518 856, 505 875, 494 896 M 536 836 C 558 852, 576 872, 590 895","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 580 694 C 592 687, 600 680, 607 670","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.42},
+        {"type":"path","d":"M 388 1036 C 542 1016, 694 1024, 930 1012","stroke":"#718395","strokeWidth":3,"fill":"none","opacity":0.26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我们总想给过去，\n找到一个答案",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":120,"y":334,"w":840,"text":"为什么是我？\n为什么会这样？\n如果当时……","fontSize":36,"fontWeight":630,"lineHeight":1.62,"align":"center"},
+        {"type":"text","x":120,"y":548,"w":840,"text":"可有些事情，\n本来就没有答案。","fontSize":36,"fontWeight":720,"lineHeight":1.55,"color":"#4C504B","align":"center"},
+        {"type":"path","d":"M 274 1110 C 230 1038, 246 936, 332 898 C 430 854, 564 878, 612 958 C 654 1028, 614 1108, 538 1124 C 464 1140, 398 1100, 398 1036 C 398 984, 448 952, 496 968 C 536 982, 548 1024, 522 1050 C 500 1072, 466 1060, 462 1034","stroke":"#718395","strokeWidth":5,"fill":"none","opacity":0.58},
+        {"type":"text","x":438,"y":986,"w":90,"text":"？","fontSize":66,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"path","d":"M 292 1154 C 470 1160, 674 1094, 914 850","stroke":"#879B82","strokeWidth":18,"fill":"none","opacity":0.06},
+        {"type":"path","d":"M 292 1154 C 470 1160, 674 1094, 914 850","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.34},
+        {"type":"circle","cx":236,"cy":1160,"r":18,"fill":"#B97855","opacity":0.90},
+        {"type":"path","d":"M 234 1182 C 228 1205, 234 1224, 250 1238","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 232 1202 C 214 1213, 202 1228, 196 1245 M 248 1203 C 266 1214, 278 1228, 286 1245","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"circle","cx":918,"cy":846,"r":8,"fill":"#B97855","opacity":0.52}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "释怀，不是终于忘记",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":120,"y":286,"w":840,"text":"而是再想起时，\n它依然属于过去，\n却不再决定\n今天的你。","fontSize":39,"fontWeight":660,"lineHeight":1.55,"align":"center"},
+        {"type":"circle","cx":894,"cy":770,"r":112,"fill":"#D9C9A5","opacity":0.09},
+        {"type":"circle","cx":894,"cy":770,"r":46,"fill":"#D9C9A5","opacity":0.16},
+        {"type":"path","d":"M 142 1124 C 340 1104, 620 1122, 950 1088","stroke":"#718395","strokeWidth":4,"fill":"none","opacity":0.36},
+        {"type":"rect","x":214,"y":966,"w":144,"h":94,"fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":3,"radius":12},
+        {"type":"line","x1":214,"y1":998,"x2":358,"y2":998,"stroke":"#B97855","strokeWidth":2,"opacity":0.62},
+        {"type":"path","d":"M 252 966 C 260 946, 312 946, 320 966","stroke":"#B97855","strokeWidth":3,"fill":"none","opacity":0.72},
+        {"type":"circle","cx":704,"cy":936,"r":20,"fill":"#B97855","opacity":0.90},
+        {"type":"path","d":"M 700 960 C 692 991, 698 1016, 720 1034","stroke":"#454944","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 698 984 C 676 996, 660 1014, 650 1036 M 716 986 C 736 998, 751 1015, 762 1035 M 720 1034 C 702 1050, 687 1066, 674 1084 M 720 1034 C 742 1046, 760 1062, 778 1080","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 778 1080 C 798 1080, 818 1078, 838 1074","stroke":"#454944","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 844 846 C 866 834, 880 818, 888 800","stroke":"#B97855","strokeWidth":3,"fill":"none","opacity":0.42},
+        {"type":"path","d":"M 424 1046 C 486 1024, 534 1020, 584 1026","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.24}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "人生真的需要\n把所有事情都放下吗？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":126,"y":330,"w":828,"text":"也许未必。\n\n有些遗憾不会消失，\n有些答案也永远等不到。\n\n我们能做的，\n或许不是忘记，\n而是让那些没有结局的故事，\n也拥有一个位置。","fontSize":32,"fontWeight":590,"lineHeight":1.46,"align":"center"},
+        {"type":"path","d":"M 146 1194 C 338 1168, 506 1130, 654 1046 C 760 986, 836 934, 936 910","stroke":"#718395","strokeWidth":20,"fill":"none","opacity":0.06},
+        {"type":"path","d":"M 146 1194 C 338 1168, 506 1130, 654 1046 C 760 986, 836 934, 936 910","stroke":"#718395","strokeWidth":4,"fill":"none","opacity":0.46},
+        {"type":"path","d":"M 656 1050 L 656 890 L 794 790 L 932 890 L 932 1050 Z","stroke":"#718395","strokeWidth":5,"fill":"#D9C9A5","fillOpacity":0.08,"opacity":0.70},
+        {"type":"line","x1":794,"y1":790,"x2":794,"y2":1050,"stroke":"#718395","strokeWidth":3,"opacity":0.26},
+        {"type":"rect","x":700,"y":902,"w":68,"h":76,"fill":"#F4F0E6","fillOpacity":0.16,"stroke":"#879B82","strokeWidth":3,"radius":4},
+        {"type":"rect","x":824,"y":902,"w":68,"h":76,"fill":"#D9C9A5","fillOpacity":0.52,"stroke":"#B97855","strokeWidth":3,"radius":4},
+        {"type":"circle","cx":858,"cy":940,"r":54,"fill":"#D9C9A5","opacity":0.10},
+        {"type":"rect","x":772,"y":968,"w":54,"h":82,"fill":"#718395","fillOpacity":0.14,"stroke":"#718395","strokeWidth":3,"radius":4},
+        {"type":"circle","cx":384,"cy":1132,"r":17,"fill":"#B97855","opacity":0.88},
+        {"type":"path","d":"M 382 1152 C 376 1176, 382 1196, 398 1208","stroke":"#454944","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 380 1171 C 363 1181, 351 1194, 344 1210 M 397 1172 C 414 1182, 426 1195, 434 1210 M 398 1208 C 384 1220, 373 1232, 364 1246 M 398 1208 C 415 1218, 429 1230, 442 1244","stroke":"#454944","strokeWidth":4,"fill":"none"},
+        {"type":"text","x":120,"y":1258,"w":840,"text":"然后，继续生活。","fontSize":40,"fontWeight":780,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
