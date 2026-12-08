@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "topic": "用三步复盘给生活调参数",
+    "publishTitle": "复盘不是写日记：用3步给生活调参数",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"复盘", "learningPage":1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "复盘不是写日记\n是给生活调参数",
+      "subtitle": "过去不用重写，下一次可以微调",
+      "elements": [
+        {"type":"textBox","x":110,"y":548,"w":352,"minHeight":194,"paddingX":28,"paddingY":28,"text":"写日记\n保存一段过去","fontSize":36,"fontWeight":700,"lineHeight":1.52,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":2,"radius":34},
+        {"type":"textBox","x":618,"y":548,"w":352,"minHeight":194,"paddingX":28,"paddingY":28,"text":"做复盘\n改变一次行动","fontSize":36,"fontWeight":780,"lineHeight":1.52,"align":"center","fill":"#879B82","fillOpacity":0.24,"stroke":"#879B82","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":476,"y1":646,"x2":604,"y2":646,"stroke":"#718395","strokeWidth":6},
+        {"type":"text","x":284,"y":800,"w":512,"text":"不是重写过去","fontSize":33,"fontWeight":650,"color":"#52616E","align":"center"},
+        {"type":"line","x1":176,"y1":924,"x2":904,"y2":924,"stroke":"#D9C9A5","strokeWidth":18},
+        {"type":"line","x1":176,"y1":924,"x2":716,"y2":924,"stroke":"#B97855","strokeWidth":18},
+        {"type":"circle","cx":716,"cy":924,"r":66,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":8},
+        {"type":"circle","cx":716,"cy":924,"r":22,"fill":"#B97855"},
+        {"type":"text","x":126,"y":974,"w":246,"text":"这一次","fontSize":29,"fontWeight":650,"color":"#52616E","align":"left"},
+        {"type":"text","x":708,"y":974,"w":246,"text":"下一次","fontSize":29,"fontWeight":760,"color":"#4E5C4C","align":"right"},
+        {"type":"text","x":254,"y":1046,"w":572,"text":"只动一个参数","fontSize":52,"fontWeight":820,"align":"center"},
+        {"type":"pill","x":126,"y":1152,"w":250,"text":"事实  看结果","fill":"#D9C9A5","color":"#252724","fontSize":28,"fontWeight":700},
+        {"type":"pill","x":415,"y":1152,"w":250,"text":"感受  找线索","fill":"#718395","color":"#F4F0E6","fontSize":28,"fontWeight":700},
+        {"type":"pill","x":704,"y":1152,"w":250,"text":"调整  改一点","fill":"#879B82","color":"#F4F0E6","fontSize":28,"fontWeight":700},
+        {"type":"textBox","x":164,"y":1250,"w":752,"minHeight":84,"paddingY":18,"text":"观察下一次发生什么","fontSize":35,"fontWeight":760,"align":"center","fill":"#B97855","fillOpacity":0.14,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "复盘和写日记，差别在哪里？",
+      "elements": [
+        {"type":"comparison","x":100,"y":382,"w":880,"h":570,"left":{"title":"写日记","items":["保存一段经历","今天发生了什么","重点在看见过去"]},"right":{"title":"做复盘","items":["寻找有效反馈","下一次可以改什么","重点在改变行动"]},"leftColor":"#B97855","rightColor":"#879B82"},
+        {"type":"arrow","x1":318,"y1":1010,"x2":762,"y2":1010,"stroke":"#718395","strokeWidth":5},
+        {"type":"text","x":134,"y":1054,"w":812,"text":"不是把过去写得更完整\n而是让下一次出现一点变化","fontSize":44,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":184,"y":1206,"w":712,"h":82,"radius":24,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":220,"y":1226,"w":640,"text":"结果：得到一个具体、可执行的调整","fontSize":30,"fontWeight":650,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一次复盘，只回答3个问题",
+      "elements": [
+        {"type":"steps","x":142,"y":382,"w":796,"gap":184,"items":[{"title":"01  事实：发生了什么？","body":"只写看得见的行为和结果，不把“我太懒了”当成事实。"},{"title":"02  感受：我什么感觉？","body":"找出最舒服或最难受的时刻，把感受当作线索。"},{"title":"03  调整：下次改哪一点？","body":"只选一个最小、具体、可以执行的改变。"}]},
+        {"type":"rect","x":116,"y":952,"w":848,"h":298,"radius":34,"fill":"#D9C9A5","opacity":0.35,"stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":150,"y":982,"w":148,"text":"例子","fill":"#B97855","fontSize":28},
+        {"type":"text","x":160,"y":1050,"w":760,"text":"计划学习30分钟，却一直看手机\n烦躁、内疚\n下次学习前，把手机放到另一个房间","fontSize":34,"fontWeight":650,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":162,"y":1272,"w":756,"text":"少写一句“我要更自律”，多改一个真实条件。","fontSize":31,"fontWeight":700,"color":"#4E5C4C","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "复盘越频繁，就越有效吗？",
+      "elements": [
+        {"type":"text","x":128,"y":382,"w":824,"text":"我以前觉得复盘很麻烦，后来发现，\n它更像给生活做体检。","fontSize":39,"fontWeight":680,"lineHeight":1.45,"align":"center"},
+        {"type":"spectrum","x":150,"y":620,"w":780,"leftLabel":"完全不复盘","rightLabel":"事事都复盘","markers":[{"at":0.5,"label":"重复问题 / 重要决定"}]},
+        {"type":"card","x":112,"y":776,"w":404,"h":254,"title":"值得停下来看看","body":"问题反复出现，或结果明显偏离预期。","accent":"#879B82","titleSize":31,"bodySize":29},
+        {"type":"card","x":564,"y":776,"w":404,"h":254,"title":"也要允许它过去","body":"如果只剩反复责备，复盘就在增加负担。","accent":"#718395","titleSize":31,"bodySize":29},
+        {"type":"rect","x":142,"y":1094,"w":796,"h":168,"radius":30,"fill":"#718395","opacity":0.13,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":186,"y":1126,"w":708,"text":"好的复盘让下一步更清楚，\n而不是让自己更沉重。","fontSize":38,"fontWeight":750,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":150,"y":1270,"w":780,"text":"你会定期复盘，还是等问题反复出现？","fontSize":30,"fontWeight":650,"color":"#52616E","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
