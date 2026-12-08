@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "topic": "停止内耗的三个问题",
+    "publishTitle": "总是想太多？用这3个问题，停止不必要的内耗",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "总是想太多？\n试试这3个问题",
+      "subtitle": "把情绪拆成可以回答的问题",
+      "elements": [
+        {"type":"path","d":"M 184 680 C 370 595, 473 781, 585 710 S 791 628, 898 770","stroke":"#718395","strokeWidth":8,"fill":"none","opacity":0.42},
+        {"type":"circle","cx":196,"cy":680,"r":90,"fill":"#D9C9A5","opacity":0.46,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":548,"cy":716,"r":106,"fill":"#879B82","opacity":0.28,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":884,"cy":770,"r":92,"fill":"#718395","opacity":0.24,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":126,"y":648,"w":140,"text":"01\n谁的事？","fontSize":31,"fontWeight":750,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":468,"y":677,"w":160,"text":"02\n能控制吗？","fontSize":31,"fontWeight":750,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":794,"y":738,"w":180,"text":"03\n能承受吗？","fontSize":31,"fontWeight":750,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":170,"y":846,"w":740,"text":"不是强迫自己别想\n而是把注意力放回能做的事","fontSize":43,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"pill","x":365,"y":1006,"w":350,"text":"从反复预演，到逐步看清","fill":"#B97855","fontSize":28},
+        {"type":"text","x":156,"y":1134,"w":768,"text":"内耗常常始于：把所有后果、所有情绪，都当成自己的责任。","fontSize":33,"fontWeight":600,"lineHeight":1.45,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一问：这是谁的事？",
+      "elements": [
+        {"type":"comparison","x":100,"y":370,"w":880,"h":520,"left":{"title":"不必替人负责","items":["对方的一句话怎么理解","对方今天心情好不好","对方愿不愿意认可我"]},"right":{"title":"我可以负责","items":["我说话是否清楚、尊重","我是否需要表达边界","我下一步怎么回应"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"text","x":145,"y":938,"w":790,"text":"把“他怎么想我”\n换成“我想怎么做”","fontSize":46,"fontWeight":750,"lineHeight":1.36,"align":"center"},
+        {"type":"rect","x":150,"y":1100,"w":780,"h":138,"radius":28,"fill":"#879B82","opacity":0.12,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":195,"y":1132,"w":690,"text":"分清责任，不等于冷漠；而是不替别人完成他们的课题。","fontSize":32,"fontWeight":650,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二问：我能控制吗？",
+      "elements": [
+        {"type":"circle","cx":540,"cy":670,"r":278,"fill":"#718395","opacity":0.15,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":670,"r":174,"fill":"#879B82","opacity":0.32,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":390,"y":590,"w":300,"text":"我能影响的\n准备、沟通、选择","fontSize":39,"fontWeight":750,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":202,"y":824,"w":676,"text":"我无法决定的\n别人的反应、结果何时出现、过去能不能重来","fontSize":32,"fontWeight":600,"lineHeight":1.42,"color":"#4F5F6D","align":"center"},
+        {"type":"text","x":146,"y":998,"w":788,"text":"能控制的，给它一个动作；\n不能控制的，停止反复预演。","fontSize":40,"fontWeight":750,"lineHeight":1.35,"align":"center"},
+        {"type":"card","x":116,"y":1150,"w":400,"h":154,"title":"能做什么？","body":"写下一个最小行动。","accent":"#879B82","titleSize":30,"bodySize":28},
+        {"type":"card","x":564,"y":1150,"w":400,"h":154,"title":"何时去做？","body":"给行动一个具体时间。","accent":"#718395","titleSize":30,"bodySize":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三问：最坏结果能承受吗？",
+      "elements": [
+        {"type":"text","x":135,"y":370,"w":810,"text":"担心没有名字时，常常比现实更可怕。","fontSize":38,"fontWeight":650,"color":"#555A54","align":"center"},
+        {"type":"steps","x":152,"y":480,"w":780,"gap":178,"items":[{"title":"把“最坏”说具体","body":"例如：被误解一次、关系变尴尬，还是要重新开始？"},{"title":"估计真正的代价","body":"它会持续多久？会影响哪些实际生活？"},{"title":"准备一个应对方案","body":"可以解释、求助、调整，或允许自己缓一缓。"}]},
+        {"type":"rect","x":132,"y":1062,"w":816,"h":184,"radius":32,"fill":"#D9C9A5","opacity":0.42,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":180,"y":1100,"w":720,"text":"能承受，不代表不害怕。\n只是知道：害怕来了，我也有路可走。","fontSize":38,"fontWeight":750,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "停止内耗，不是停止在意",
+      "elements": [
+        {"type":"circle","cx":344,"cy":655,"r":182,"fill":"#D9C9A5","opacity":0.45,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":736,"cy":655,"r":182,"fill":"#718395","opacity":0.22,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":205,"y":570,"w":280,"text":"一句话\n难受一整天","fontSize":39,"fontWeight":750,"lineHeight":1.43,"align":"center"},
+        {"type":"text","x":597,"y":570,"w":280,"text":"认真看见\n自己的感受","fontSize":39,"fontWeight":750,"lineHeight":1.43,"align":"center"},
+        {"type":"path","d":"M 486 655 C 560 580, 620 580, 594 655","stroke":"#B97855","strokeWidth":5,"fill":"none"},
+        {"type":"text","x":132,"y":920,"w":816,"text":"我以前会因为别人一句话难受一整天。后来才发现，很多内耗，是把别人的事揽到了自己身上。","fontSize":39,"fontWeight":650,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":160,"y":1124,"w":760,"h":132,"radius":28,"fill":"#718395","opacity":0.13,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":205,"y":1160,"w":670,"text":"但如果涉及自己的责任、权益或关系，\n下一步仍然是沟通或行动，而不是回避。","fontSize":31,"fontWeight":650,"lineHeight":1.4,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
