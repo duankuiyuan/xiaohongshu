@@ -1,0 +1,487 @@
+{
+  "meta": {
+    "topic": "你可以一边迷茫，一边往前走",
+    "publishTitle": "你可以一边迷茫，一边往前走",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "迷茫时也可以继续生活并往前走"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你可以一边迷茫，一边往前走",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 178,
+          "w": 860,
+          "text": "你可以一边迷茫，\n一边往前走",
+          "fontSize": 68,
+          "fontWeight": 790,
+          "lineHeight": 1.18,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 180,
+          "y": 356,
+          "w": 720,
+          "text": "不确定，\n也可以是生活的一部分。",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 210,
+          "y": 458,
+          "w": 660,
+          "h": 630,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 106,
+          "y": 1112,
+          "w": 868,
+          "text": "人生不是等想明白以后，\n才正式开始。",
+          "fontSize": 50,
+          "fontWeight": 790,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "迷茫，不代表你走错了",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "迷茫，不代表你走错了",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 292,
+          "w": 420,
+          "text": "我们总以为，\n\n要先知道自己想要什么，\n才能开始生活。\n\n可很多时候，",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 646,
+          "w": 420,
+          "text": "不是有了答案才出发，\n而是出发以后，\n才慢慢有答案。",
+          "fontSize": 35,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 8,
+          "y": 606,
+          "w": 520,
+          "h": 660,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你不需要一次想清楚整个人生",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 470,
+          "text": "你不需要一次想清楚\n整个人生",
+          "fontSize": 40,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 330,
+          "w": 420,
+          "text": "下一份工作做什么，\n以后在哪里生活，\n要成为怎样的人……\n\n有些问题，",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 592,
+          "w": 420,
+          "text": "现在没有答案，\n本来就很正常。",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 742,
+          "w": 420,
+          "text": "你只需要知道：",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 828,
+          "w": 420,
+          "text": "下一步，\n可以往哪里走。",
+          "fontSize": 38,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 528,
+          "y": 610,
+          "w": 528,
+          "h": 650,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "很多方向，是走出来的",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "很多方向，是走出来的",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 292,
+          "w": 420,
+          "text": "你以为自己需要一个\n完美计划。\n\n但真正让人慢慢清晰的，\n\n往往是——",
+          "fontSize": 30,
+          "fontWeight": 540,
+          "lineHeight": 1.47,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 610,
+          "w": 420,
+          "text": "去尝试，\n去经历，\n去发现什么适合自己，\n什么并不适合。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.46,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 858,
+          "w": 420,
+          "text": "行动，本身就在帮你\n筛选答案。",
+          "fontSize": 35,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 4,
+          "y": 604,
+          "w": 524,
+          "h": 660,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "允许自己边走，边改变",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 470,
+          "text": "允许自己边走，边改变",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 292,
+          "w": 420,
+          "text": "今天认定的方向，\n\n以后也可以重新选择。\n\n曾经想要的生活，\n\n后来也可能不再想要。",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 9
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 686,
+          "w": 420,
+          "text": "改变答案，\n不是否定过去的自己。",
+          "fontSize": 36,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 846,
+          "w": 420,
+          "text": "只是你又多认识了\n自己一点。",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 536,
+          "y": 600,
+          "w": 520,
+          "h": 660,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不确定，也可以认真生活",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 166,
+          "w": 462,
+          "text": "不确定，也可以认真生活",
+          "fontSize": 40,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 292,
+          "w": 420,
+          "text": "你可以还不知道未来去哪，\n\n但依然可以：",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 474,
+          "w": 420,
+          "text": "认真吃饭，\n认真工作，\n认真喜欢一些东西，\n认真过好今天。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.48,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 744,
+          "w": 420,
+          "text": "人生不是等想明白以后，\n才正式开始。",
+          "fontSize": 35,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 4,
+          "y": 612,
+          "w": 524,
+          "h": 650,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "或许，成熟不是越来越确定",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 166,
+          "w": 470,
+          "text": "或许，成熟不是\n越来越确定",
+          "fontSize": 42,
+          "fontWeight": 770,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 330,
+          "w": 420,
+          "text": "我们总希望有一天，\n\n自己可以不再迷茫，\n不再犹豫，\n知道所有事情该怎么选。\n\n后来才发现——",
+          "fontSize": 29,
+          "fontWeight": 540,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 9
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 650,
+          "w": 420,
+          "text": "真正的成熟，\n也许不是终于拥有了\n确定的人生，",
+          "fontSize": 32,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 866,
+          "w": 420,
+          "text": "而是在很多事情\n都不确定的时候，\n依然敢往前走。",
+          "fontSize": 35,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 532,
+          "y": 642,
+          "w": 524,
+          "h": 630,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
