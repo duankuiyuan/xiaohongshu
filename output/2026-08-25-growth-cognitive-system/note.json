@@ -1,0 +1,168 @@
+{
+  "meta": {
+    "topic": "五种思维组成的个人成长认知系统",
+    "publishTitle": "成长，不只是更努力：还要建立一套认知系统",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "讲清五种思维怎样组成一套从判断到积累的认知系统。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "成长，不只是\n更努力",
+      "titleSize": 72,
+      "subtitle": "5种思维，连接判断、行动与积累",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"pill","x":96,"y":756,"w":154,"h":76,"text":"努力","fill":"#B97855","fontSize":35,"fontWeight":820},
+        {"type":"circle","cx":116,"cy":666,"r":10,"fill":"#B97855","opacity":0.5},
+        {"type":"circle","cx":116,"cy":922,"r":10,"fill":"#B97855","opacity":0.5},
+        {"type":"path","d":"M 126 666 C 198 666, 220 728, 282 780","stroke":"#B97855","strokeWidth":4,"fill":"none","opacity":0.6},
+        {"type":"path","d":"M 126 922 C 198 922, 220 860, 282 808","stroke":"#B97855","strokeWidth":4,"fill":"none","opacity":0.6},
+        {"type":"arrow","x1":250,"y1":794,"x2":282,"y2":794,"stroke":"#B97855","strokeWidth":6},
+        {"type":"rect","x":282,"y":520,"w":516,"h":566,"fill":"#718395","stroke":"#5F7182","strokeWidth":3,"radius":58},
+        {"type":"text","x":332,"y":574,"w":416,"text":"认知系统","fontSize":49,"fontWeight":850,"color":"#F4F0E6","align":"center"},
+        {"type":"line","x1":350,"y1":662,"x2":730,"y2":662,"stroke":"#D9C9A5","strokeWidth":3,"opacity":0.68},
+        {"type":"circle","cx":338,"cy":724,"r":9,"fill":"#D9C9A5"},
+        {"type":"text","x":364,"y":696,"w":264,"text":"第一性原理","fontSize":38,"fontWeight":790,"color":"#F4F0E6"},
+        {"type":"circle","cx":548,"cy":798,"r":9,"fill":"#BFCBB8"},
+        {"type":"text","x":576,"y":770,"w":188,"text":"系统思维","fontSize":37,"fontWeight":760,"color":"#F4F0E6"},
+        {"type":"circle","cx":356,"cy":868,"r":9,"fill":"#D9C9A5"},
+        {"type":"text","x":382,"y":840,"w":210,"text":"概率思维","fontSize":37,"fontWeight":760,"color":"#F4F0E6"},
+        {"type":"circle","cx":540,"cy":946,"r":9,"fill":"#BFCBB8"},
+        {"type":"text","x":568,"y":918,"w":188,"text":"长期主义","fontSize":37,"fontWeight":760,"color":"#F4F0E6"},
+        {"type":"circle","cx":356,"cy":1022,"r":9,"fill":"#D9C9A5"},
+        {"type":"text","x":382,"y":994,"w":210,"text":"复利思维","fontSize":38,"fontWeight":790,"color":"#F4F0E6"},
+        {"type":"arrow","x1":798,"y1":794,"x2":830,"y2":794,"stroke":"#879B82","strokeWidth":6},
+        {"type":"text","x":810,"y":586,"w":170,"text":"具体留下","fontSize":29,"fontWeight":760,"color":"#4C504B","align":"center"},
+        {"type":"pill","x":820,"y":652,"w":154,"h":68,"text":"知识框架","fill":"#D9C9A5","color":"#252724","fontSize":28,"fontWeight":760},
+        {"type":"pill","x":820,"y":750,"w":154,"h":68,"text":"能力","fill":"#BFCBB8","color":"#252724","fontSize":29,"fontWeight":760},
+        {"type":"pill","x":820,"y":848,"w":154,"h":68,"text":"作品","fill":"#879B82","color":"#F4F0E6","fontSize":29,"fontWeight":760},
+        {"type":"pill","x":820,"y":946,"w":154,"h":68,"text":"判断力","fill":"#718395","color":"#F4F0E6","fontSize":28,"fontWeight":760},
+        {"type":"text","x":142,"y":1162,"w":796,"text":"让每次投入，成为下一次的基础","fontSize":37,"fontWeight":760,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "努力，也需要一个方向系统",
+      "titleSize": 49,
+      "elements": [
+        {"type":"labelRow","x":104,"y":286,"w":872,"h":108,"labelW":246,"gap":30,"label":"第一性原理","labelFill":"#879B82","labelFontSize":29,"text":"我究竟在解决什么？","fontSize":33,"fontWeight":740},
+        {"type":"labelRow","x":104,"y":444,"w":872,"h":108,"labelW":246,"gap":30,"label":"系统思维","labelFill":"#718395","labelFontSize":29,"text":"哪些因素共同影响结果？","fontSize":33,"fontWeight":740},
+        {"type":"labelRow","x":104,"y":602,"w":872,"h":108,"labelW":246,"gap":30,"label":"概率思维","labelFill":"#B97855","labelFontSize":29,"text":"哪个方向更值得尝试？","fontSize":33,"fontWeight":740},
+        {"type":"labelRow","x":104,"y":760,"w":872,"h":108,"labelW":246,"gap":30,"label":"长期主义","labelFill":"#879B82","labelFontSize":29,"text":"如何给方向足够时间？","fontSize":33,"fontWeight":740},
+        {"type":"labelRow","x":104,"y":918,"w":872,"h":108,"labelW":246,"gap":30,"label":"复利思维","labelFill":"#718395","labelFontSize":29,"text":"这次投入留下了什么？","fontSize":33,"fontWeight":740},
+        {"type":"textBox","x":132,"y":1102,"w":816,"minHeight":150,"paddingX":42,"paddingY":25,"text":"努力是输入\n五种思维帮助我们判断、选择与积累","fontSize":37,"fontWeight":760,"lineHeight":1.43,"align":"center","fill":"#D9C9A5","fillOpacity":0.3,"stroke":"#879B82","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一性原理：先把问题找准",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":126,"y":286,"w":828,"minHeight":116,"paddingX":40,"paddingY":22,"text":"暂时放下惯例和现成答案\n回到三个基础条件","fontSize":37,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"card","x":96,"y":482,"w":272,"h":252,"title":"目标","body":"想得到怎样的\n结果？","bodySize":29,"accent":"#879B82"},
+        {"type":"card","x":404,"y":482,"w":272,"h":252,"title":"事实","body":"目前知道什么\n哪些可以核实","bodySize":29,"accent":"#718395"},
+        {"type":"card","x":712,"y":482,"w":272,"h":252,"title":"限制","body":"时间与资源\n允许什么？","bodySize":29,"accent":"#B97855"},
+        {"type":"line","x1":232,"y1":744,"x2":470,"y2":858,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":540,"y1":744,"x2":540,"y2":842,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":848,"y1":744,"x2":610,"y2":858,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":184,"y":868,"w":712,"minHeight":118,"paddingX":38,"paddingY":22,"text":"找到当前更值得解决的问题","fontSize":40,"fontWeight":790,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"text","x":126,"y":1050,"w":828,"text":"“真正问题”不是唯一的终极答案\n而是更接近目标、值得优先处理的问题","fontSize":33,"fontWeight":660,"lineHeight":1.45,"color":"#5E625D","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "系统思维：找到关键变量",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":126,"y":286,"w":828,"minHeight":116,"paddingX":40,"paddingY":22,"text":"先别急着只找一个原因\n试着换四个视角看同一件事","fontSize":36,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.11,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"card","x":100,"y":468,"w":414,"h":286,"title":"01  看整体","titleSize":36,"body":"局部 → 整体\n先确认系统边界\n再找关键要素","bodySize":29,"accent":"#879B82"},
+        {"type":"card","x":566,"y":468,"w":414,"h":286,"title":"02  看关系","titleSize":36,"body":"单因 → 互动\n看要素如何影响彼此\n相互放大或抵消","bodySize":29,"accent":"#718395"},
+        {"type":"card","x":100,"y":798,"w":414,"h":286,"title":"03  看变化","titleSize":36,"body":"瞬间 → 趋势\n关注延迟、积累\n与反复出现的模式","bodySize":29,"accent":"#718395"},
+        {"type":"card","x":566,"y":798,"w":414,"h":286,"title":"04  找杠杆","titleSize":36,"body":"处处用力 → 关键一点\n找小改变能撬动整体的位置","bodySize":28,"accent":"#B97855"},
+        {"type":"textBox","x":132,"y":1136,"w":816,"minHeight":118,"paddingX":40,"paddingY":22,"text":"把问题放回整体中看\n最后再判断哪里最值得调整","fontSize":36,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.3,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "概率思维：在不确定中选择",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":128,"y":286,"w":824,"minHeight":108,"paddingX":40,"paddingY":21,"text":"没有确定答案，不等于只能凭感觉","fontSize":38,"fontWeight":760,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":138,"y":442,"w":804,"text":"比较几个方向时，先看三个判断尺度","fontSize":34,"fontWeight":690,"color":"#4C504B","align":"center"},
+        {"type":"labelRow","x":108,"y":516,"w":864,"h":108,"labelW":230,"gap":34,"label":"01 胜算","labelFill":"#879B82","labelFontSize":30,"text":"成功的可能性与潜在收益","fontSize":33,"fontWeight":730},
+        {"type":"labelRow","x":108,"y":674,"w":864,"h":108,"labelW":230,"gap":34,"label":"02 代价","labelFill":"#B97855","labelFontSize":30,"text":"可能损失与试错成本","fontSize":33,"fontWeight":730},
+        {"type":"labelRow","x":108,"y":832,"w":864,"h":108,"labelW":230,"gap":34,"label":"03 可调整","labelFill":"#718395","labelFontSize":29,"text":"走错以后能否回头或修正","fontSize":33,"fontWeight":730},
+        {"type":"arrow","x1":540,"y1":958,"x2":540,"y2":1022,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":154,"y":1042,"w":772,"minHeight":126,"paddingX":40,"paddingY":23,"text":"选择胜算更高、代价可以承受的方向","fontSize":38,"fontWeight":780,"align":"center","fill":"#D9C9A5","fillOpacity":0.32,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"text","x":132,"y":1220,"w":816,"text":"“更优”不是绝对正确，而是更值得尝试。","fontSize":31,"fontWeight":640,"color":"#6D706C","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "长期主义：给方向足够时间",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":126,"y":286,"w":828,"minHeight":128,"paddingX":40,"paddingY":23,"text":"短期没有结果，不一定代表方向错误\n但长期主义也不是拒绝调整","fontSize":36,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"line","x1":164,"y1":654,"x2":916,"y2":654,"stroke":"#D9C9A5","strokeWidth":8},
+        {"type":"arrow","x1":850,"y1":654,"x2":916,"y2":654,"stroke":"#879B82","strokeWidth":5},
+        {"type":"circle","cx":190,"cy":654,"r":28,"fill":"#B97855"},
+        {"type":"circle","cx":420,"cy":654,"r":28,"fill":"#718395"},
+        {"type":"circle","cx":650,"cy":654,"r":28,"fill":"#B97855"},
+        {"type":"circle","cx":880,"cy":654,"r":28,"fill":"#879B82"},
+        {"type":"text","x":110,"y":706,"w":160,"text":"投入","fontSize":34,"fontWeight":780,"align":"center"},
+        {"type":"text","x":340,"y":706,"w":160,"text":"获得反馈","fontSize":34,"fontWeight":780,"align":"center"},
+        {"type":"text","x":570,"y":706,"w":160,"text":"调整方法","fontSize":34,"fontWeight":780,"align":"center"},
+        {"type":"text","x":800,"y":706,"w":160,"text":"继续投入","fontSize":34,"fontWeight":780,"align":"center"},
+        {"type":"path","d":"M 880 790 C 820 920, 494 934, 420 790","stroke":"#718395","strokeWidth":4,"fill":"none"},
+        {"type":"arrow","x1":446,"y1":824,"x2":420,"y2":790,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":380,"y":858,"w":320,"text":"下一轮验证","fontSize":30,"fontWeight":650,"color":"#5F7182","align":"center"},
+        {"type":"textBox","x":142,"y":986,"w":796,"minHeight":132,"paddingX":40,"paddingY":23,"text":"给方向时间，也给自己反馈\n持续，不等于停止校正","fontSize":37,"fontWeight":770,"lineHeight":1.43,"align":"center","fill":"#D9C9A5","fillOpacity":0.3,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":132,"y":1190,"w":816,"text":"方向可以调整，不因短期波动频繁更换。","fontSize":32,"fontWeight":640,"color":"#6D706C","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "复利思维：让投入留下来",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":126,"y":286,"w":828,"minHeight":124,"paddingX":40,"paddingY":23,"text":"能形成复利的，不只是重复次数\n而是每次行动留下了什么","fontSize":36,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.11,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"pill","x":356,"y":462,"w":368,"h":68,"text":"一次次真实投入","fill":"#B97855","fontSize":31,"fontWeight":760},
+        {"type":"arrow","x1":540,"y1":542,"x2":540,"y2":588,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":224,"y":606,"w":632,"minHeight":82,"paddingX":34,"paddingY":17,"text":"知识：形成可以调用的框架","fontSize":33,"fontWeight":730,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":190,"y":718,"w":700,"minHeight":82,"paddingX":34,"paddingY":17,"text":"能力：下一次做得更熟练","fontSize":33,"fontWeight":730,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":156,"y":830,"w":768,"minHeight":82,"paddingX":34,"paddingY":17,"text":"作品：留下可以复用的成果","fontSize":33,"fontWeight":730,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":122,"y":942,"w":836,"minHeight":82,"paddingX":34,"paddingY":17,"text":"判断：减少重复试错，改善下一次选择","fontSize":33,"fontWeight":730,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":540,"y1":1042,"x2":540,"y2":1090,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":164,"y":1106,"w":752,"minHeight":112,"paddingX":38,"paddingY":21,"text":"成为下一次行动的起点","fontSize":40,"fontWeight":790,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"text","x":130,"y":1260,"w":820,"text":"能被保留、复用并继续增长，才可能形成复利。","fontSize":30,"fontWeight":630,"color":"#6D706C","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "认知系统，不能替你行动",
+      "titleSize": 51,
+      "elements": [
+        {"type":"textBox","x":130,"y":286,"w":820,"minHeight":142,"paddingX":42,"paddingY":24,"text":"它不能保证每次判断都正确\n但能让行动被校正，让经验留下来","fontSize":37,"fontWeight":760,"lineHeight":1.43,"align":"center","fill":"#718395","fillOpacity":0.11,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"pill","x":108,"y":646,"w":220,"h":76,"text":"作出判断","fill":"#718395","fontSize":32,"fontWeight":760},
+        {"type":"arrow","x1":334,"y1":684,"x2":418,"y2":684,"stroke":"#879B82","strokeWidth":5},
+        {"type":"pill","x":430,"y":646,"w":220,"h":76,"text":"开始行动","fill":"#879B82","fontSize":32,"fontWeight":760},
+        {"type":"arrow","x1":656,"y1":684,"x2":740,"y2":684,"stroke":"#B97855","strokeWidth":5},
+        {"type":"pill","x":752,"y":646,"w":220,"h":76,"text":"获得反馈","fill":"#B97855","fontSize":32,"fontWeight":760},
+        {"type":"path","d":"M 862 742 C 862 914, 218 914, 218 742","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":218,"y1":790,"x2":218,"y2":742,"stroke":"#718395","strokeWidth":5},
+        {"type":"text","x":358,"y":842,"w":364,"text":"带着新信息，再判断","fontSize":33,"fontWeight":680,"color":"#5F7182","align":"center"},
+        {"type":"textBox","x":134,"y":998,"w":812,"minHeight":168,"paddingX":42,"paddingY":26,"text":"五种思维不是固定流程\n面对不同问题，可以从不同环节进入，反复校正","fontSize":36,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.3,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":126,"y":1224,"w":828,"text":"结果也会受到环境、资源和偶然因素影响。","fontSize":30,"fontWeight":620,"color":"#6D706C","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
