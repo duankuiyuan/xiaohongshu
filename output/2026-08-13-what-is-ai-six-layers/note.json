@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "topic": "从六个层面认识AI",
+    "publishTitle": "什么是AI？6个层面极速的AI科普",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "什么是AI？\n6个层面极速科普",
+      "subtitle": "从一个研究问题，到今天的生成式AI",
+      "titleSize": 72,
+      "elements": [
+        {"type":"text","x":100,"y":590,"w":880,"text":"一张认知地图，先分清这6件事","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"rect","x":100,"y":660,"w":420,"h":150,"radius":26,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"pill","x":130,"y":690,"text":"01 起点","fill":"#B97855","color":"#F4F0E6","fontSize":26},
+        {"type":"text","x":130,"y":754,"w":360,"text":"机器能否模拟智能？","fontSize":31,"fontWeight":720,"align":"center"},
+        {"type":"rect","x":560,"y":660,"w":420,"h":150,"radius":26,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":590,"y":690,"text":"02 能力","fill":"#879B82","color":"#F4F0E6","fontSize":26},
+        {"type":"text","x":590,"y":754,"w":360,"text":"AI究竟能做什么？","fontSize":31,"fontWeight":720,"align":"center"},
+        {"type":"rect","x":100,"y":840,"w":420,"h":150,"radius":26,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":130,"y":870,"text":"03 路线","fill":"#718395","color":"#F4F0E6","fontSize":26},
+        {"type":"text","x":130,"y":934,"w":360,"text":"规则、学习还是反馈？","fontSize":31,"fontWeight":720,"align":"center"},
+        {"type":"rect","x":560,"y":840,"w":420,"h":150,"radius":26,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"pill","x":590,"y":870,"text":"04 家族","fill":"#B97855","color":"#F4F0E6","fontSize":26},
+        {"type":"text","x":590,"y":934,"w":360,"text":"大语言模型在哪一层？","fontSize":31,"fontWeight":720,"align":"center"},
+        {"type":"rect","x":100,"y":1020,"w":420,"h":150,"radius":26,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":130,"y":1050,"text":"05 系统","fill":"#879B82","color":"#F4F0E6","fontSize":26},
+        {"type":"text","x":130,"y":1114,"w":360,"text":"一个回答由什么决定？","fontSize":31,"fontWeight":720,"align":"center"},
+        {"type":"rect","x":560,"y":1020,"w":420,"h":150,"radius":26,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":590,"y":1050,"text":"06 边界","fill":"#718395","color":"#F4F0E6","fontSize":26},
+        {"type":"text","x":590,"y":1114,"w":360,"text":"能力、理解与责任","fontSize":31,"fontWeight":720,"align":"center"},
+        {"type":"rect","x":155,"y":1215,"w":770,"h":105,"radius":26,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":190,"y":1245,"w":700,"text":"AI不是一种机器，而是一组不断变化的工程尝试","fontSize":32,"fontWeight":780,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "AI最初不是产品，而是一个问题",
+      "elements": [
+        {"type":"rect","x":110,"y":375,"w":860,"h":240,"radius":32,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"pill","x":150,"y":415,"text":"1955｜研究设想","fill":"#B97855","color":"#F4F0E6"},
+        {"type":"text","x":155,"y":495,"w":770,"text":"学习和其他智能特征，能否被精确描述，\n从而让机器模拟？","fontSize":38,"fontWeight":760,"lineHeight":1.5,"align":"center"},
+        {"type":"arrow","x1":540,"y1":650,"x2":540,"y2":735,"stroke":"#718395","strokeWidth":5},
+        {"type":"rect","x":110,"y":765,"w":860,"h":310,"radius":32,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":150,"y":805,"text":"今天｜系统定义","fill":"#718395","color":"#F4F0E6"},
+        {"type":"text","x":150,"y":895,"w":170,"text":"输入","fontSize":35,"fontWeight":800,"align":"center"},
+        {"type":"arrow","x1":320,"y1":920,"x2":430,"y2":920,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":430,"y":895,"w":220,"text":"推断如何\n产生输出","fontSize":34,"fontWeight":800,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":650,"y1":920,"x2":760,"y2":920,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":760,"y":875,"w":170,"text":"预测\n内容\n建议或决定","fontSize":31,"fontWeight":760,"lineHeight":1.35,"align":"center"},
+        {"type":"rect","x":145,"y":1145,"w":790,"h":150,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":190,"y":1180,"w":700,"text":"AI既是一个研究领域\n也是一类围绕目标工作的机器系统","fontSize":38,"fontWeight":790,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "机器做到哪些事，\n我们会称它有AI？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":540,"cy":810,"r":140,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":410,"y":740,"w":260,"text":"部分\n智能能力","fontSize":42,"fontWeight":820,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":260,"cy":510,"r":100,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":170,"y":452,"w":180,"text":"感知\n识图、听声","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"circle","cx":540,"cy":475,"r":100,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":450,"y":417,"w":180,"text":"表示\n对象与关系","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"circle","cx":820,"cy":510,"r":100,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":730,"y":452,"w":180,"text":"学习\n从数据调整","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"circle","cx":260,"cy":1070,"r":100,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":170,"y":1012,"w":180,"text":"推理\n得到结果","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"circle","cx":540,"cy":1110,"r":100,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":450,"y":1052,"w":180,"text":"生成\n文字与图像","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"circle","cx":820,"cy":1070,"r":100,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":730,"y":1012,"w":180,"text":"决策\n预测与选择","fontSize":32,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"path","d":"M 330 580 C 385 635, 410 665, 445 710 M 540 575 C 540 625, 540 650, 540 670 M 750 580 C 695 635, 670 665, 635 710 M 330 1000 C 385 950, 410 925, 445 900 M 540 1010 C 540 970, 540 955, 540 945 M 750 1000 C 695 950, 670 925, 635 900","stroke":"#D9C9A5","strokeWidth":4,"fill":"none"},
+        {"type":"text","x":140,"y":1245,"w":800,"text":"一项能力很强 ≠ 拥有人的完整智能","fontSize":36,"fontWeight":820,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "同样叫AI，实现智能的路并不相同",
+      "elements": [
+        {"type":"rect","x":105,"y":385,"w":870,"h":250,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":145,"y":425,"w":240,"text":"逻辑主义","fontSize":40,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":400,"y":418,"w":525,"text":"智能来自知识、符号与推理规则\n定理证明 · 专家系统 · 知识图谱","fontSize":33,"fontWeight":720,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":105,"y":685,"w":870,"h":250,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":145,"y":725,"w":240,"text":"连接主义","fontSize":40,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":400,"y":718,"w":525,"text":"智能从大量样本中学习模式\n神经网络 · 深度学习 · 大模型","fontSize":33,"fontWeight":720,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":105,"y":985,"w":870,"h":250,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":145,"y":1025,"w":240,"text":"自然主义","fontSize":40,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":400,"y":1018,"w":525,"text":"智能在适应、试错与反馈中形成\n遗传算法 · 强化学习","fontSize":33,"fontWeight":720,"lineHeight":1.55,"align":"center"},
+        {"type":"text","x":135,"y":1272,"w":810,"text":"现代AI经常混合多种路线，不必把它们看成互斥阵营","fontSize":31,"fontWeight":760,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "让机器认猫，三条路线怎么做？",
+      "elements": [
+        {"type":"circle","cx":540,"cy":480,"r":105,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":445,"y":438,"w":190,"text":"同一任务\n识别猫","fontSize":34,"fontWeight":820,"lineHeight":1.35,"align":"center"},
+        {"type":"path","d":"M 470 565 C 410 650, 285 660, 245 740 M 540 590 C 540 650, 540 680, 540 740 M 610 565 C 670 650, 795 660, 835 740","stroke":"#718395","strokeWidth":4,"fill":"none"},
+        {"type":"rect","x":90,"y":760,"w":280,"h":365,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":120,"y":800,"w":220,"text":"写规则","fontSize":38,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":125,"y":885,"w":210,"text":"预先规定\n耳朵、胡须、轮廓\n再按条件判断","fontSize":31,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":400,"y":760,"w":280,"h":365,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":430,"y":800,"w":220,"text":"看样本","fontSize":38,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":435,"y":885,"w":210,"text":"输入大量\n猫与非猫图片\n从差异中学习","fontSize":31,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":710,"y":760,"w":280,"h":365,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":740,"y":800,"w":220,"text":"用反馈","fontSize":38,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":745,"y":885,"w":210,"text":"反复尝试判断\n根据对错或奖励\n调整策略","fontSize":31,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":145,"y":1190,"w":790,"h":105,"radius":26,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":185,"y":1220,"w":710,"text":"AI不是一个固定算法，而是多种工程方案","fontSize":36,"fontWeight":800,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "ChatGPT、DeepSeek只是AI家族的一支",
+      "elements": [
+        {"type":"rect","x":120,"y":380,"w":840,"h":125,"radius":26,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":160,"y":415,"w":760,"text":"人工智能 AI｜最大的领域与系统集合","fontSize":38,"fontWeight":820,"align":"center"},
+        {"type":"line","x1":270,"y1":505,"x2":270,"y2":610,"stroke":"#B97855","strokeWidth":4},
+        {"type":"line","x1":270,"y1":560,"x2":540,"y2":560,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":90,"y":610,"w":350,"h":150,"radius":26,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":115,"y":645,"w":300,"text":"知识与规则方法\n符号 · 规则 · 知识库","fontSize":30,"fontWeight":740,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":520,"y":610,"w":450,"h":150,"radius":26,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":560,"y":645,"w":370,"text":"机器学习\n从数据中学习模式","fontSize":34,"fontWeight":780,"lineHeight":1.45,"align":"center"},
+        {"type":"arrow","x1":745,"y1":760,"x2":745,"y2":820,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":565,"y":835,"w":405,"h":125,"radius":26,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":600,"y":870,"w":335,"text":"深度学习｜多层神经网络","fontSize":30,"fontWeight":780,"align":"center"},
+        {"type":"arrow","x1":768,"y1":960,"x2":768,"y2":1015,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":610,"y":1030,"w":360,"h":125,"radius":26,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":640,"y":1065,"w":300,"text":"生成式AI｜生成新内容","fontSize":30,"fontWeight":780,"align":"center"},
+        {"type":"arrow","x1":790,"y1":1155,"x2":790,"y2":1200,"stroke":"#718395","strokeWidth":4},
+        {"type":"pill","x":625,"y":1212,"w":330,"text":"大语言模型｜语言任务","fill":"#718395","color":"#F4F0E6","fontSize":30},
+        {"type":"text","x":95,"y":850,"w":390,"text":"聊天产品还会叠加\n界面、检索、工具、权限\n与安全规则","fontSize":34,"fontWeight":740,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":100,"y":1180,"w":400,"text":"AI ≠ 大模型\n大模型 ≠ 聊天应用","fontSize":36,"fontWeight":820,"lineHeight":1.5,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "大语言模型为何既流畅，\n也会说错？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"steps","x":125,"y":385,"w":830,"gap":170,"items":[
+          {"title":"从大量文本中学习模式","body":"训练把语言关系压缩进模型参数。"},
+          {"title":"读取当前提示与上下文","body":"问题、示例和系统设置共同限定任务。"},
+          {"title":"生成更合适的后续内容","body":"持续产生文字，形成回答、摘要或代码。"}
+        ]},
+        {"type":"rect","x":110,"y":900,"w":400,"h":260,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":145,"y":945,"w":330,"text":"为什么很有用？","fontSize":37,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":150,"y":1025,"w":320,"text":"能归纳、翻译、问答\n生成与少样本适应","fontSize":32,"fontWeight":720,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":570,"y":900,"w":400,"h":260,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":605,"y":945,"w":330,"text":"为什么会出错？","fontSize":37,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":610,"y":1025,"w":320,"text":"“合适的后续”\n不天然等于“核验过的事实”","fontSize":32,"fontWeight":720,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":145,"y":1215,"w":790,"h":90,"radius":24,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":180,"y":1240,"w":720,"text":"流畅与真实，是两个不同维度","fontSize":36,"fontWeight":820,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一个AI回答，背后不只有模型",
+      "elements": [
+        {"type":"text","x":125,"y":375,"w":830,"text":"目标、信息与工具共同改变最终表现","fontSize":34,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"node","cx":190,"cy":630,"r":24,"fill":"#B97855","label":"① 人定目标","labelX":110,"labelY":680,"labelW":160,"fontSize":27},
+        {"type":"node","cx":420,"cy":530,"r":24,"fill":"#879B82","label":"② 数据与训练","labelX":330,"labelY":470,"labelW":180,"fontSize":27},
+        {"type":"node","cx":660,"cy":630,"r":24,"fill":"#718395","label":"③ 模型处理输入","labelX":565,"labelY":680,"labelW":190,"fontSize":27},
+        {"type":"node","cx":860,"cy":810,"r":24,"fill":"#879B82","label":"④ 检索与工具","labelX":770,"labelY":860,"labelW":180,"fontSize":27},
+        {"type":"node","cx":660,"cy":1010,"r":24,"fill":"#B97855","label":"⑤ 产生输出","labelX":575,"labelY":1060,"labelW":170,"fontSize":27},
+        {"type":"node","cx":370,"cy":1010,"r":24,"fill":"#718395","label":"⑥ 人核验负责","labelX":275,"labelY":1060,"labelW":190,"fontSize":27},
+        {"type":"arrow","x1":215,"y1":615,"x2":390,"y2":545,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":450,"y1":545,"x2":630,"y2":615,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":685,"y1":650,"x2":835,"y2":785,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":840,"y1":840,"x2":690,"y2":985,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":630,"y1":1010,"x2":405,"y2":1010,"stroke":"#718395","strokeWidth":5},
+        {"type":"path","d":"M 345 985 C 250 930, 170 820, 185 665","stroke":"#B97855","strokeWidth":5,"fill":"none"},
+        {"type":"circle","cx":540,"cy":790,"r":145,"fill":"#D9C9A5","opacity":0.30,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":405,"y":720,"w":270,"text":"AI系统\n不等于\n一个孤立模型","fontSize":38,"fontWeight":820,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":135,"y":1170,"w":810,"h":140,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":175,"y":1205,"w":730,"text":"同一模型换了提示、工具和规则\n结果可能明显不同","fontSize":37,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "判断AI，别把三个问题混在一起",
+      "elements": [
+        {"type":"rect","x":110,"y":385,"w":860,"h":235,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":150,"y":425,"text":"能力问题","fill":"#879B82","color":"#F4F0E6"},
+        {"type":"text","x":380,"y":420,"w":540,"text":"它能完成任务吗？\n用明确任务、不同场景和失败案例测试","fontSize":33,"fontWeight":740,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":110,"y":675,"w":860,"h":235,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":150,"y":715,"text":"理解问题","fill":"#718395","color":"#F4F0E6"},
+        {"type":"text","x":380,"y":710,"w":540,"text":"它是否像人一样理解？\n不能只凭语言流畅下结论，争论仍未终结","fontSize":33,"fontWeight":740,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":110,"y":965,"w":860,"h":235,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"pill","x":150,"y":1005,"text":"责任问题","fill":"#B97855","color":"#F4F0E6"},
+        {"type":"text","x":380,"y":1000,"w":540,"text":"结果出错时谁负责？\n使用了AI，不会让人的责任凭空消失","fontSize":33,"fontWeight":740,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":130,"y":1260,"w":820,"text":"先看任务，再看能否核验，最后看出错代价","fontSize":34,"fontWeight":820,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "当机器越来越像人，\n我们在判断什么？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":380,"cy":720,"r":245,"fill":"#E8EDE6","opacity":0.62,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":195,"y":580,"w":370,"text":"外在表现\n\n会下棋\n会识图\n会写作与对话","fontSize":38,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":700,"cy":720,"r":245,"fill":"#EEF0F2","opacity":0.58,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":515,"y":580,"w":370,"text":"内在问题\n\n是否理解？\n是否有意识？\n是否能承担责任？","fontSize":38,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":140,"y":1035,"w":800,"h":205,"radius":32,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":185,"y":1070,"w":710,"text":"当AI跨过一道能力门槛\n我们是在发现机器拥有智能\n还是在重新修改“智能”的定义？","fontSize":38,"fontWeight":790,"lineHeight":1.43,"align":"center"},
+        {"type":"text","x":140,"y":1265,"w":800,"text":"承认机器的能力，不必急着把它想象成完整的人","fontSize":30,"fontWeight":760,"color":"#718395","align":"center"}
+      ]
+    }
+  ]
+}
