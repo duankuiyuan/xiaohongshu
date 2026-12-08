@@ -1,0 +1,409 @@
+{
+  "meta": {
+    "topic": "你的委屈，我都懂",
+    "publishTitle": "你的委屈，我都懂",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "替读者说出那些多年没有说出口的委屈，并让读者感到自己的感受被理解"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你的委屈，我都懂",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 192,
+          "w": 888,
+          "text": "你的委屈，我都懂",
+          "fontSize": 84,
+          "fontWeight": 780,
+          "lineHeight": 1.25,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 316,
+          "w": 780,
+          "text": "有些话，\n你已经很多年没说了。",
+          "fontSize": 36,
+          "fontWeight": 520,
+          "lineHeight": 1.48,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 250,
+          "y": 454,
+          "w": 580,
+          "h": 580,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 104,
+          "y": 1116,
+          "w": 872,
+          "text": "后来，你变成了\n别人想回去的那个家",
+          "fontSize": 52,
+          "fontWeight": 760,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我懂你小时候受过的委屈。",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 520,
+          "y": 170,
+          "w": 452,
+          "text": "我懂你小时候\n受过的委屈。",
+          "fontSize": 48,
+          "fontWeight": 760,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 540,
+          "y": 344,
+          "w": 410,
+          "text": "那是因为，\n\n明明不是你的错，\n却没有人愿意听你解释。\n\n有些时候，\n只因为你是小孩，",
+          "fontSize": 33,
+          "fontWeight": 540,
+          "lineHeight": 1.52,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 9
+        },
+        {
+          "type": "text",
+          "x": 540,
+          "y": 760,
+          "w": 410,
+          "text": "所以连委屈，\n都显得不重要。",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 28,
+          "y": 514,
+          "w": 474,
+          "h": 760,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我懂你长大后的沉默。",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 170,
+          "w": 454,
+          "text": "我懂你长大后的\n沉默。",
+          "fontSize": 48,
+          "fontWeight": 760,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 344,
+          "w": 408,
+          "text": "那是因为，\n\n你慢慢发现，\n\n不是每一次难过，\n都会有人安慰。\n\n不是每一次委屈，\n都有人替你撑腰。",
+          "fontSize": 32,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 10
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 812,
+          "w": 408,
+          "text": "所以后来，\n你越来越懂事了。",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 532,
+          "y": 598,
+          "w": 520,
+          "h": 650,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我懂你工作后的委屈。",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 520,
+          "y": 170,
+          "w": 452,
+          "text": "我懂你工作后的\n委屈。",
+          "fontSize": 48,
+          "fontWeight": 760,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 540,
+          "y": 354,
+          "w": 410,
+          "text": "那是因为，\n\n明明不是你的错，\n你还是说了“抱歉”。\n\n明明心里很难受，\n嘴上还是回了一句：",
+          "fontSize": 33,
+          "fontWeight": 540,
+          "lineHeight": 1.54,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 540,
+          "y": 734,
+          "w": 410,
+          "text": "“好的，\n我知道了。”",
+          "fontSize": 43,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 24,
+          "y": 532,
+          "w": 492,
+          "h": 746,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我懂你为什么越来越少诉苦。",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 170,
+          "w": 454,
+          "text": "我懂你为什么\n越来越少诉苦。",
+          "fontSize": 48,
+          "fontWeight": 760,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 354,
+          "w": 408,
+          "text": "那是因为，\n\n你知道每个人都很忙，\n每个人都有自己的难处。\n\n所以很多时候，",
+          "fontSize": 33,
+          "fontWeight": 540,
+          "lineHeight": 1.54,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 7
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 690,
+          "w": 408,
+          "text": "不是你不想被安慰，\n只是你不知道\n该和谁说。",
+          "fontSize": 38,
+          "fontWeight": 780,
+          "lineHeight": 1.48,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 520,
+          "y": 560,
+          "w": 536,
+          "h": 690,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我懂你为什么不敢轻易倒下。",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 510,
+          "y": 170,
+          "w": 462,
+          "text": "我懂你为什么\n不敢轻易倒下。",
+          "fontSize": 48,
+          "fontWeight": 760,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 540,
+          "y": 354,
+          "w": 410,
+          "text": "那是因为，\n\n小时候受了委屈，\n你还可以回家。\n\n可后来你才发现，",
+          "fontSize": 33,
+          "fontWeight": 540,
+          "lineHeight": 1.54,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 7
+        },
+        {
+          "type": "text",
+          "x": 540,
+          "y": 690,
+          "w": 410,
+          "text": "你已经慢慢变成了\n别人想回去的那个家。",
+          "fontSize": 38,
+          "fontWeight": 780,
+          "lineHeight": 1.48,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 20,
+          "y": 566,
+          "w": 500,
+          "h": 690,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有些伤心过去了，",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 170,
+          "w": 440,
+          "text": "有些伤心过去了，",
+          "fontSize": 50,
+          "fontWeight": 760,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 300,
+          "w": 410,
+          "text": "不代表它从未发生。\n\n有些事情放下了，\n也不代表当时的你不疼。\n\n所以，",
+          "fontSize": 33,
+          "fontWeight": 540,
+          "lineHeight": 1.58,
+          "color": "#383B37",
+          "align": "left",
+          "maxLines": 7
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 694,
+          "w": 410,
+          "text": "去理解那个\n曾经没有被理解的\n自己吧。",
+          "fontSize": 38,
+          "fontWeight": 780,
+          "lineHeight": 1.48,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 518,
+          "y": 526,
+          "w": 530,
+          "h": 728,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
