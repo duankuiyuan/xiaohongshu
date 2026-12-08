@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "topic": "人生最重要的三个选择",
+    "publishTitle": "人生最重要的3个选择：伴侣、事业和生活方式",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v4-six-pages",
+    "coverPromise": "讲清伴侣、事业和生活方式这三个会影响未来很多年的选择"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生最重要的\n三个选择",
+      "titleSize": 82,
+      "subtitle": "决定你未来十年的，不只是努力。",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"image","src":"./assets/cover-three-choices-trim.png","x":96,"y":500,"w":888,"h":830,"fit":"contain","opacity":1},
+        {"type":"text","x":180,"y":1234,"w":720,"text":"伴侣  ·  事业  ·  生活方式","fontSize":38,"fontWeight":760,"align":"center","color":"#555A54","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "人生最大的误区：\n把时间花在小选择上",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":348,"w":850,"text":"我们每天会纠结：\n早餐吃什么？买哪个东西？今天穿什么？\n可伴侣、事业和生活方式，\n却可能在匆忙中决定。","fontSize":33,"fontWeight":620,"lineHeight":1.42,"color":"#383B37","maxLines":4},
+        {"type":"image","src":"./assets/learning-small-vs-big-trim.png","x":170,"y":560,"w":740,"h":570,"fit":"contain","opacity":1},
+        {"type":"textBox","x":108,"y":1168,"w":864,"minHeight":108,"paddingX":36,"paddingY":22,"text":"小选择影响一天，大选择影响人生。","fontSize":35,"fontWeight":800,"fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一选择：\n选择什么样的伴侣",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":345,"w":850,"text":"伴侣会进入你每天的生活。","fontSize":38,"fontWeight":760,"color":"#B97855","maxLines":1},
+        {"type":"text","x":108,"y":420,"w":850,"text":"不要只看他对你好的时候，也看：","fontSize":30,"fontWeight":620,"color":"#555A54","maxLines":1},
+        {"type":"list","x":126,"y":494,"w":820,"items":["一个人独处时，怎样生活","面对压力时，怎样反应","遇到问题时，是逃避，还是愿意一起解决"],"fontSize":31,"fontWeight":650,"lineHeight":1.38,"rowGap":24,"bulletColor":"#879B82"},
+        {"type":"image","src":"./assets/learning-partner-trim.png","x":150,"y":720,"w":780,"h":410,"fit":"contain","opacity":1},
+        {"type":"textBox","x":108,"y":1164,"w":864,"minHeight":112,"paddingX":34,"paddingY":22,"text":"选择伴侣，也是在选择以后每天怎么相处。","fontSize":33,"fontWeight":790,"fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二选择：\n选择什么样的事业",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":345,"w":850,"text":"不要只看现在能赚多少，\n也看多年以后，努力留下了什么。","fontSize":34,"fontWeight":730,"lineHeight":1.42,"color":"#383B37","maxLines":2},
+        {"type":"list","x":126,"y":476,"w":820,"items":["我愿意长期投入吗？","做得越久，能留下能力、经验或作品吗？","十年后，我会感谢今天的选择吗？"],"fontSize":31,"fontWeight":650,"lineHeight":1.38,"rowGap":22,"bulletColor":"#718395"},
+        {"type":"image","src":"./assets/learning-career-trim.png","x":130,"y":690,"w":820,"h":430,"fit":"contain","opacity":1},
+        {"type":"textBox","x":108,"y":1164,"w":864,"minHeight":112,"paddingX":34,"paddingY":22,"text":"好的事业，不只换来一份工资，也会留下能力和作品。","fontSize":32,"fontWeight":790,"fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#718395","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三选择：\n选择什么样的生活方式",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":108,"y":345,"w":850,"text":"你每天怎么过，\n生活就会慢慢变成什么样。","fontSize":35,"fontWeight":750,"lineHeight":1.4,"color":"#383B37","maxLines":2},
+        {"type":"list","x":126,"y":478,"w":410,"items":["每天被信息填满","心里一直着急","所有时间都按别人的安排走"],"fontSize":29,"fontWeight":640,"lineHeight":1.4,"rowGap":25,"bulletColor":"#B97855"},
+        {"type":"text","x":108,"y":720,"w":390,"text":"你很难听见\n自己的想法。","fontSize":35,"fontWeight":780,"lineHeight":1.42,"color":"#B97855","maxLines":2},
+        {"type":"image","src":"./assets/learning-lifestyle-trim.png","x":470,"y":540,"w":510,"h":570,"fit":"contain","opacity":1},
+        {"type":"textBox","x":108,"y":1160,"w":864,"minHeight":116,"paddingX":34,"paddingY":20,"text":"给自己留一点安静，问问：\n我正在靠近想成为的人吗？","fontSize":31,"fontWeight":780,"lineHeight":1.38,"fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "选择已经做了，\n接下来怎么办？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":338,"w":850,"text":"先别急着责怪当时的自己。","fontSize":39,"fontWeight":800,"color":"#B97855","maxLines":1},
+        {"type":"text","x":108,"y":425,"w":820,"text":"回头看，有些选择可能并不合适。\n现在更重要的是：下一步怎么办。","fontSize":32,"fontWeight":620,"lineHeight":1.5,"color":"#383B37","maxLines":2},
+        {"type":"labelRow","x":108,"y":548,"w":864,"h":72,"labelW":210,"gap":30,"label":"还能调整","labelFill":"#879B82","text":"把问题说清楚，先改一件事","labelFontSize":28,"fontSize":31,"fontWeight":680},
+        {"type":"labelRow","x":108,"y":644,"w":864,"h":72,"labelW":210,"gap":30,"label":"准备离开","labelFill":"#B97855","text":"准备好时间、钱和下一步","labelFontSize":28,"fontSize":31,"fontWeight":680},
+        {"type":"labelRow","x":108,"y":740,"w":864,"h":72,"labelW":210,"gap":30,"label":"暂时不能动","labelFill":"#718395","text":"先把今天过稳，再慢慢准备","labelFontSize":28,"fontSize":31,"fontWeight":680},
+        {"type":"text","x":108,"y":900,"w":390,"text":"过去不能重选，\n但今天仍然可以\n做新的决定。","fontSize":39,"fontWeight":780,"lineHeight":1.45,"color":"#718395","maxLines":3},
+        {"type":"image","src":"./assets/thinking-slow-down-trim.png","x":460,"y":850,"w":520,"h":430,"fit":"contain","opacity":1}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
