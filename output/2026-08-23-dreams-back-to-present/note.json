@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "topic": "30岁以后，我把梦想改了",
+    "publishTitle": "30岁以后，我把梦想从远方改成了当下",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "读者会看到一个人如何从追逐远方，改写为珍惜眼前的梦想。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "30岁以后，\n我把梦想改了",
+      "subtitle": "从“成为谁”到“陪在谁身边”",
+      "elements": [
+        {"type":"text","x":132,"y":544,"w":260,"text":"远方","fontSize":31,"fontWeight":620,"color":"#718395","align":"center"},
+        {"type":"text","x":688,"y":544,"w":260,"text":"眼前","fontSize":31,"fontWeight":620,"color":"#B97855","align":"center"},
+        {"type":"path","d":"M 218 652 C 380 550, 514 760, 682 666 C 762 622, 816 645, 870 708","stroke":"#718395","strokeWidth":8,"fill":"none","opacity":0.78},
+        {"type":"arrow","x1":766,"y1":642,"x2":866,"y2":704,"stroke":"#B97855","strokeWidth":5},
+        {"type":"circle","cx":218,"cy":652,"r":17,"fill":"#718395","stroke":"#F4F0E6","strokeWidth":5},
+        {"type":"circle","cx":682,"cy":666,"r":17,"fill":"#B97855","stroke":"#F4F0E6","strokeWidth":5},
+        {"type":"line","x1":682,"y1":778,"x2":890,"y2":778,"stroke":"#879B82","strokeWidth":7},
+        {"type":"line","x1":720,"y1":778,"x2":700,"y2":868,"stroke":"#879B82","strokeWidth":7},
+        {"type":"line","x1":852,"y1":778,"x2":872,"y2":868,"stroke":"#879B82","strokeWidth":7},
+        {"type":"circle","cx":746,"cy":740,"r":28,"fill":"#D9C9A5","opacity":0.72,"stroke":"#B97855","strokeWidth":2},
+        {"type":"circle","cx":826,"cy":740,"r":28,"fill":"#D9C9A5","opacity":0.72,"stroke":"#B97855","strokeWidth":2},
+        {"type":"textBox","x":142,"y":950,"w":796,"minHeight":128,"paddingX":42,"paddingY":22,"text":"不是梦想变小了\n是终于落在了地上","fontSize":38,"fontWeight":720,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.31,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "二十几岁时，\n我想去很远的地方",
+      "elements": [
+        {"type":"text","x":128,"y":330,"w":824,"text":"我的梦想很大","fontSize":43,"fontWeight":730,"align":"center"},
+        {"type":"path","d":"M 196 842 C 370 748, 464 676, 586 582 C 705 492, 798 438, 892 368","stroke":"#718395","strokeWidth":7,"fill":"none"},
+        {"type":"node","cx":250,"cy":812,"r":17,"fill":"#879B82","label":"赚很多钱","labelX":142,"labelY":882,"labelW":216,"fontSize":31},
+        {"type":"node","cx":542,"cy":616,"r":17,"fill":"#B97855","label":"有影响力","labelX":434,"labelY":686,"labelW":216,"fontSize":31},
+        {"type":"node","cx":826,"cy":418,"r":17,"fill":"#879B82","label":"被很多人看见","labelX":674,"labelY":488,"labelW":304,"fontSize":31},
+        {"type":"textBox","x":142,"y":1020,"w":796,"minHeight":132,"paddingX":44,"paddingY":24,"text":"好像只有站在高处，\n才算不白活一场。","fontSize":39,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "后来，生活把目光\n拉回了眼前",
+      "elements": [
+        {"type":"text","x":132,"y":352,"w":816,"text":"生活给我看见几件事","fontSize":40,"fontWeight":710,"align":"center"},
+        {"type":"labelRow","x":124,"y":496,"w":832,"h":82,"labelW":224,"gap":38,"label":"父母","labelFill":"#879B82","text":"开始频繁跑医院","labelFontSize":31,"fontSize":37,"fontWeight":700},
+        {"type":"labelRow","x":124,"y":650,"w":832,"h":82,"labelW":224,"gap":38,"label":"重要的人","labelFill":"#B97855","text":"真的会永远离开","labelFontSize":31,"fontSize":37,"fontWeight":700},
+        {"type":"labelRow","x":124,"y":804,"w":832,"h":82,"labelW":224,"gap":38,"label":"爱人","labelFill":"#718395","text":"累到不想说话","labelFontSize":31,"fontSize":37,"fontWeight":700},
+        {"type":"textBox","x":142,"y":1020,"w":796,"minHeight":132,"paddingX":44,"paddingY":24,"text":"有些事，不会等我们准备好。\n时间不等人。","fontSize":38,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.31,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "我把梦想改成了这些",
+      "elements": [
+        {"type":"text","x":140,"y":294,"w":800,"text":"一种关于“我”，一种关于“我们”","fontSize":38,"fontWeight":680,"color":"#718395","align":"center"},
+        {"type":"circle","cx":540,"cy":694,"r":176,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":694,"r":92,"fill":"#F4F0E6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":448,"y":657,"w":184,"text":"陪伴","fontSize":48,"fontWeight":760,"align":"center"},
+        {"type":"text","x":150,"y":515,"w":236,"text":"家人健康","fontSize":40,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"text","x":694,"y":515,"w":236,"text":"一日三餐","fontSize":40,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"text","x":150,"y":864,"w":236,"text":"好好活着","fontSize":40,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"line","x1":368,"y1":558,"x2":458,"y2":642,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":712,"y1":558,"x2":622,"y2":642,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":368,"y1":850,"x2":458,"y2":750,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":142,"y":1042,"w":796,"minHeight":108,"paddingX":44,"paddingY":22,"text":"30岁以后，我选择第二种。","fontSize":38,"fontWeight":710,"lineHeight":1.4,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "我开始慢慢相信眼前",
+      "elements": [
+        {"type":"line","x1":302,"y1":360,"x2":778,"y2":360,"stroke":"#879B82","strokeWidth":8},
+        {"type":"line","x1":366,"y1":360,"x2":338,"y2":484,"stroke":"#879B82","strokeWidth":8},
+        {"type":"line","x1":714,"y1":360,"x2":742,"y2":484,"stroke":"#879B82","strokeWidth":8},
+        {"type":"circle","cx":430,"cy":322,"r":44,"fill":"#D9C9A5","opacity":0.65,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":322,"r":44,"fill":"#D9C9A5","opacity":0.65,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":650,"cy":322,"r":44,"fill":"#D9C9A5","opacity":0.65,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":126,"y":592,"w":828,"minHeight":196,"paddingX":50,"paddingY":30,"text":"曾经我急着相信远方，\n现在我只想慢慢相信眼前\n这顿饭、这个人、这一天。","fontSize":42,"fontWeight":720,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
