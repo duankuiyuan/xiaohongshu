@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "topic": "成年人如何管理自己的学习",
+    "publishTitle": "成年人最稀缺的学习能力，不是专注",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "成年人学习不只需要专注，还要自己判断学什么、怎么学，以及有没有真的学会"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "成年人最稀缺的学习能力，\n不是专注",
+      "titleSize": 62,
+      "subtitle": "不是坐得更久，而是学会管理自己的学习",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"line","x1":330,"y1":855,"x2":760,"y2":855,"stroke":"#718395","strokeWidth":3,"opacity":0.28},
+        {"type":"line","x1":548,"y1":510,"x2":548,"y2":834,"stroke":"#555A54","strokeWidth":9},
+        {"type":"path","d":"M 530 535 L 405 535 L 362 580 L 405 625 L 530 625 Z","fill":"#879B82","stroke":"#65775F","strokeWidth":3,"opacity":0.72},
+        {"type":"path","d":"M 566 614 L 705 614 L 748 659 L 705 704 L 566 704 Z","fill":"#718395","stroke":"#586A78","strokeWidth":3,"opacity":0.66},
+        {"type":"path","d":"M 568 525 L 650 475 L 695 493 L 670 540 L 568 594 Z","fill":"#D9C9A5","stroke":"#B79E73","strokeWidth":3,"opacity":0.76},
+        {"type":"circle","cx":442,"cy":690,"r":28,"fill":"#B97855"},
+        {"type":"path","d":"M 442 720 C 422 744, 421 777, 440 803","stroke":"#454A45","strokeWidth":8,"fill":"none"},
+        {"type":"path","d":"M 440 748 C 462 736, 481 723, 493 704","stroke":"#454A45","strokeWidth":7,"fill":"none"},
+        {"type":"path","d":"M 440 802 C 421 822, 410 840, 405 860","stroke":"#454A45","strokeWidth":7,"fill":"none"},
+        {"type":"path","d":"M 440 802 C 457 823, 468 841, 472 860","stroke":"#454A45","strokeWidth":7,"fill":"none"},
+        {"type":"circle","cx":438,"cy":864,"r":42,"fill":"#718395","opacity":0.10},
+        {"type":"text","x":106,"y":1035,"w":868,"text":"发现问题  →  决定学什么  →  学习与使用  →  检查结果","fontSize":28,"fontWeight":650,"color":"#65775F","align":"center"},
+        {"type":"line","x1":168,"y1":1105,"x2":912,"y2":1105,"stroke":"#B97855","strokeWidth":3,"opacity":0.42},
+        {"type":"text","x":150,"y":1170,"w":780,"text":"成年以后，没有人再替你安排课程表。","fontSize":34,"fontWeight":650,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "成年以后，要自己决定怎么学",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":108,"y":280,"w":210,"text":"学生时代","fill":"#718395","fontSize":28},
+        {"type":"list","x":128,"y":385,"w":820,"items":["学什么，有教材","学到哪，有考试","怎么学，有老师"],"fontSize":36,"fontWeight":650,"lineHeight":1.35,"rowGap":24,"bulletColor":"#718395"},
+        {"type":"line","x1":108,"y1":650,"x2":972,"y2":650,"stroke":"#B97855","strokeWidth":3,"opacity":0.38},
+        {"type":"pill","x":108,"y":700,"w":210,"text":"成年以后","fill":"#879B82","fontSize":28},
+        {"type":"text","x":356,"y":712,"w":580,"text":"这些决定，慢慢交还给了自己","fontSize":32,"fontWeight":700,"color":"#555A54"},
+        {"type":"labelRow","x":108,"y":815,"w":864,"h":72,"labelW":170,"gap":34,"label":"01","labelFill":"#879B82","text":"我现在缺什么？","labelFontSize":28,"fontSize":34,"fontWeight":720},
+        {"type":"labelRow","x":108,"y":920,"w":864,"h":72,"labelW":170,"gap":34,"label":"02","labelFill":"#718395","text":"什么值得学？","labelFontSize":28,"fontSize":34,"fontWeight":720},
+        {"type":"labelRow","x":108,"y":1025,"w":864,"h":72,"labelW":170,"gap":34,"label":"03","labelFill":"#879B82","text":"应该怎么学？","labelFontSize":28,"fontSize":34,"fontWeight":720},
+        {"type":"labelRow","x":108,"y":1130,"w":864,"h":72,"labelW":170,"gap":34,"label":"04","labelFill":"#718395","text":"到底学会没有？","labelFontSize":28,"fontSize":34,"fontWeight":720},
+        {"type":"text","x":130,"y":1250,"w":820,"text":"这就是在接管自己的学习。","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "因为可以学的太多了",
+      "elements": [
+        {"type":"text","x":112,"y":285,"w":856,"text":"可以学的","fontSize":31,"fontWeight":650,"color":"#6C706A"},
+        {"type":"text","x":112,"y":350,"w":856,"text":"书 · 课程 · 文章 · 新工具","fontSize":47,"fontWeight":790,"color":"#879B82"},
+        {"type":"text","x":112,"y":445,"w":856,"text":"越来越多","fontSize":58,"fontWeight":820,"color":"#879B82"},
+        {"type":"line","x1":108,"y1":565,"x2":972,"y2":565,"stroke":"#B97855","strokeWidth":3,"opacity":0.38},
+        {"type":"text","x":112,"y":630,"w":856,"text":"真正有限的","fontSize":31,"fontWeight":650,"color":"#6C706A"},
+        {"type":"text","x":112,"y":695,"w":856,"text":"时间 · 精力 · 注意力","fontSize":47,"fontWeight":790,"color":"#718395"},
+        {"type":"text","x":112,"y":790,"w":856,"text":"始终有限","fontSize":58,"fontWeight":820,"color":"#718395"},
+        {"type":"textBox","x":120,"y":930,"w":840,"minHeight":130,"paddingX":42,"text":"它值得我现在学吗？","fontSize":46,"fontWeight":820,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":140,"y":1125,"w":800,"text":"信息无限，时间有限。\n选择本身，就是学习能力的一部分。","fontSize":37,"fontWeight":700,"lineHeight":1.55,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先找问题，再找知识",
+      "elements": [
+        {"type":"text","x":120,"y":285,"w":840,"text":"不要只问“最近应该学什么”，\n先看自己最近被什么问题卡住。","fontSize":36,"fontWeight":620,"lineHeight":1.55,"color":"#555A54","align":"center"},
+        {"type":"labelRow","x":108,"y":470,"w":864,"h":92,"labelW":190,"gap":34,"label":"模糊","labelFill":"#718395","text":"我要学表达。","labelFontSize":28,"fontSize":37,"fontWeight":680},
+        {"type":"labelRow","x":108,"y":620,"w":864,"h":116,"labelW":190,"gap":34,"label":"具体","labelFill":"#879B82","text":"为什么每次开会，\n我都讲不清自己的想法？","labelFontSize":28,"fontSize":35,"fontWeight":720,"maxLines":2},
+        {"type":"steps","x":170,"y":835,"w":740,"items":["现实问题","学习需要","学习目标"],"direction":"horizontal","color":"#879B82","fontSize":29},
+        {"type":"textBox","x":140,"y":1040,"w":800,"minHeight":138,"paddingX":42,"text":"问题越清楚，\n学习越不容易跑偏。","fontSize":40,"fontWeight":780,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "学一点，用一点，再学一点",
+      "titleSize": 51,
+      "elements": [
+        {"type":"text","x":130,"y":285,"w":820,"text":"不用把所有相关知识学完，\n才允许自己开始行动。","fontSize":36,"fontWeight":620,"lineHeight":1.5,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":130,"y":455,"w":300,"minHeight":100,"text":"学一点","fontSize":38,"fontWeight":780,"align":"center","fill":"#879B82","fillOpacity":0.18,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":650,"y":455,"w":300,"minHeight":100,"text":"用一点","fontSize":38,"fontWeight":780,"align":"center","fill":"#718395","fillOpacity":0.16,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":650,"y":790,"w":300,"minHeight":100,"text":"发现问题","fontSize":38,"fontWeight":780,"align":"center","fill":"#879B82","fillOpacity":0.18,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":130,"y":790,"w":300,"minHeight":100,"text":"再学一点","fontSize":38,"fontWeight":780,"align":"center","fill":"#718395","fillOpacity":0.16,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":462,"y1":515,"x2":618,"y2":515,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":800,"y1":590,"x2":800,"y2":755,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":618,"y1":850,"x2":462,"y2":850,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":280,"y1":755,"x2":280,"y2":590,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":360,"y":650,"w":360,"text":"学习\n长在行动里","fontSize":39,"fontWeight":800,"lineHeight":1.4,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":140,"y":1015,"w":800,"minHeight":150,"paddingX":42,"text":"你需要的不是完整的知识仓库，\n而是下一块真正需要的知识。","fontSize":35,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.26,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "“看懂了”，不等于“学会了”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":120,"y":285,"w":840,"minHeight":130,"paddingX":40,"text":"看过了  ·  听懂了  ·  觉得熟悉","fontSize":37,"fontWeight":720,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"text","x":130,"y":475,"w":820,"text":"这些感觉，很容易被当成“我已经会了”。","fontSize":35,"fontWeight":620,"color":"#555A54","align":"center"},
+        {"type":"line","x1":250,"y1":585,"x2":830,"y2":585,"stroke":"#B97855","strokeWidth":3,"opacity":0.45},
+        {"type":"text","x":130,"y":650,"w":820,"text":"真正的检查，是能不能——","fontSize":38,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"list","x":160,"y":755,"w":760,"items":["不看资料，也能讲出来","拿它解决一个真实问题","换一个场景，仍然能使用"],"fontSize":36,"fontWeight":680,"lineHeight":1.4,"rowGap":34,"bulletColor":"#879B82"},
+        {"type":"textBox","x":170,"y":1085,"w":740,"minHeight":105,"text":"知道  ≠  理解  ≠  会用","fontSize":42,"fontWeight":820,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":160,"y":1240,"w":760,"text":"成熟的学习者，也会检查自己的学习。","fontSize":32,"fontWeight":680,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "每次学习前后，问自己4个问题",
+      "titleSize": 48,
+      "elements": [
+        {"type":"pill","x":108,"y":280,"w":210,"text":"学习前","fill":"#879B82","fontSize":29},
+        {"type":"labelRow","x":108,"y":385,"w":864,"h":92,"labelW":140,"gap":34,"label":"01","labelFill":"#879B82","text":"我真正想解决的问题是什么？","labelFontSize":28,"fontSize":34,"fontWeight":720},
+        {"type":"labelRow","x":108,"y":520,"w":864,"h":116,"labelW":140,"gap":34,"label":"02","labelFill":"#718395","text":"为了解决它，\n我现在最需要学哪一块？","labelFontSize":28,"fontSize":33,"fontWeight":720,"maxLines":2},
+        {"type":"line","x1":108,"y1":690,"x2":972,"y2":690,"stroke":"#B97855","strokeWidth":3,"opacity":0.38},
+        {"type":"pill","x":108,"y":735,"w":210,"text":"学习后","fill":"#718395","fontSize":29},
+        {"type":"labelRow","x":108,"y":840,"w":864,"h":92,"labelW":140,"gap":34,"label":"03","labelFill":"#879B82","text":"学到的东西，我准备拿来做什么？","labelFontSize":28,"fontSize":33,"fontWeight":720},
+        {"type":"labelRow","x":108,"y":975,"w":864,"h":116,"labelW":140,"gap":34,"label":"04","labelFill":"#718395","text":"它有没有改变我的理解、判断、\n行动或结果？","labelFontSize":28,"fontSize":32,"fontWeight":720,"maxLines":2},
+        {"type":"textBox","x":125,"y":1140,"w":830,"minHeight":96,"paddingX":28,"text":"问题 → 选择 → 学习 → 使用 → 反馈 → 调整","fontSize":30,"fontWeight":760,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":25}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "成年以后，要自己决定什么值得学",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":140,"y":285,"w":800,"text":"小时候，\n有人告诉我们应该学什么。","fontSize":38,"fontWeight":620,"lineHeight":1.55,"color":"#555A54","align":"center"},
+        {"type":"text","x":140,"y":475,"w":800,"text":"长大以后，\n世界把几乎所有知识都摆在了面前。","fontSize":38,"fontWeight":680,"lineHeight":1.55,"color":"#252724","align":"center"},
+        {"type":"text","x":115,"y":715,"w":300,"text":"几乎所有知识","fontSize":31,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"line","x1":415,"y1":737,"x2":785,"y2":737,"stroke":"#718395","strokeWidth":4,"opacity":0.50},
+        {"type":"circle","cx":790,"cy":737,"r":9,"fill":"#B97855"},
+        {"type":"text","x":700,"y":780,"w":280,"text":"有限的时间与人生","fontSize":30,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"textBox","x":135,"y":885,"w":810,"minHeight":210,"paddingX":48,"paddingY":30,"text":"我们要自己决定，\n什么值得进入自己有限的人生。","fontSize":40,"fontWeight":780,"lineHeight":1.48,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"text","x":150,"y":1160,"w":780,"text":"学习，不只是获得更多。\n也是越来越知道，什么值得自己去学。","fontSize":34,"fontWeight":720,"lineHeight":1.45,"color":"#B97855","align":"center"}
+      ]
+    }
+  ]
+}
