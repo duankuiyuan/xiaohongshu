@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "topic": "优化自己，等待相逢｜习惯篇",
+    "publishTitle": "优化自己，等待相逢｜习惯篇",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"行动阻力","learningPage":1},
+      {"coverText":"环境设计","learningPage":2},
+      {"coverText":"最小行动","learningPage":3},
+      {"coverText":"反馈机制","learningPage":4}
+    ]
+  },
+  "pages": [
+    {
+      "kind":"cover",
+      "title":"优化自己｜习惯篇",
+      "titleSize":72,
+      "subtitle":"等待相逢之前，先让重要的事更容易发生",
+      "subtitleSize":31,
+      "elements":[
+        {"type":"path","d":"M 312 558 C 408 488 672 488 768 558 M 768 558 C 842 640 842 854 768 936 M 768 936 C 672 1006 408 1006 312 936 M 312 936 C 238 854 238 640 312 558","stroke":"#D9C9A5","strokeWidth":8,"fill":"none","opacity":0.74},
+        {"type":"card","x":104,"y":438,"w":390,"h":230,"title":"行动阻力","body":"先定位\n最早中断的一步","accent":"#B97855","titleSize":32,"bodySize":28},
+        {"type":"card","x":586,"y":438,"w":390,"h":230,"title":"环境设计","body":"想做的更近\n不想做的更远","accent":"#879B82","titleSize":32,"bodySize":28},
+        {"type":"pill","x":350,"y":704,"w":380,"h":86,"text":"让行动真实发生","fill":"#718395","fontSize":32},
+        {"type":"card","x":104,"y":826,"w":390,"h":230,"title":"反馈机制","body":"看结果\n再调整下一次","accent":"#B97855","titleSize":32,"bodySize":28},
+        {"type":"card","x":586,"y":826,"w":390,"h":230,"title":"最小行动","body":"先完成\n能直接开始的一步","accent":"#718395","titleSize":32,"bodySize":28},
+        {"type":"textBox","x":176,"y":1110,"w":728,"minHeight":112,"paddingX":38,"paddingY":22,"text":"少一点临场决定，多一点提前设计","fontSize":34,"fontWeight":850,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":28}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"行动阻力：不是不想做，\n而是开始前已经卡住",
+      "titleSize":46,
+      "elements":[
+        {"type":"textBox","x":154,"y":330,"w":772,"minHeight":112,"paddingX":40,"paddingY":22,"text":"计划：下班后学习半小时\n结果：回到家，却迟迟没有开始","fontSize":34,"fontWeight":840,"lineHeight":1.46,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"labelRow","x":116,"y":494,"w":848,"h":104,"labelW":266,"gap":40,"label":"提示模糊","labelFill":"#879B82","text":"“晚上学习”，每天仍要决定几点","labelFontSize":31,"fontSize":31,"fontWeight":750},
+        {"type":"labelRow","x":116,"y":646,"w":848,"h":104,"labelW":266,"gap":40,"label":"准备太多","labelFill":"#718395","text":"还要找资料、清桌面、确认内容","labelFontSize":31,"fontSize":31,"fontWeight":750},
+        {"type":"labelRow","x":116,"y":798,"w":848,"h":104,"labelW":266,"gap":40,"label":"起步太大","labelFill":"#B97855","text":"一想到完整半小时，就先推迟","labelFontSize":31,"fontSize":31,"fontWeight":750},
+        {"type":"textBox","x":142,"y":970,"w":796,"minHeight":170,"paddingX":42,"paddingY":26,"text":"复盘时先别问“我怎么又没坚持”\n只找：最先没有发生的动作是什么？","fontSize":35,"fontWeight":860,"lineHeight":1.48,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":186,"y":1184,"w":708,"minHeight":86,"paddingX":32,"paddingY":16,"text":"阻力是链条上的位置，不是性格结论","fontSize":29,"fontWeight":740,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":24}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"环境设计：让想做的更近，\n不想做的更远",
+      "titleSize":46,
+      "elements":[
+        {"type":"comparison","x":100,"y":330,"w":880,"h":650,"left":{"title":"只靠临时决定","items":["开始时再找学习资料","手机放在手边，通知不断出现","每天重新选择时间与内容"]},"right":{"title":"提前设计入口","items":["书翻到下一页，文件固定在首页","手机放远，关闭非必要提醒","晚饭收好餐具后直接坐到书桌前"]},"leftColor":"#718395","rightColor":"#879B82","itemSize":28},
+        {"type":"textBox","x":142,"y":1026,"w":796,"minHeight":164,"paddingX":42,"paddingY":24,"text":"增加想做之事的可见度与可达性\n给不想做之事多一道距离或步骤","fontSize":35,"fontWeight":850,"lineHeight":1.48,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":188,"y":1220,"w":704,"minHeight":72,"paddingX":30,"paddingY":14,"text":"环境不替你选目标，只减少临场决策","fontSize":28,"fontWeight":720,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":22}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"最小行动：先把门推开，\n再决定走多远",
+      "titleSize":46,
+      "elements":[
+        {"type":"textBox","x":160,"y":330,"w":760,"minHeight":108,"paddingX":38,"paddingY":22,"text":"小到能直接开始，也完整到可以被记录","fontSize":35,"fontWeight":850,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 208 512 L 208 872 L 282 872","stroke":"#D9C9A5","strokeWidth":10,"fill":"none","opacity":0.76},
+        {"type":"labelRow","x":116,"y":490,"w":848,"h":110,"labelW":250,"gap":40,"label":"入口动作","labelFill":"#B97855","text":"打开文档，先写下一句","labelFontSize":31,"fontSize":33,"fontWeight":770},
+        {"type":"labelRow","x":146,"y":652,"w":818,"h":110,"labelW":250,"gap":40,"label":"常规行动","labelFill":"#879B82","text":"状态允许，再继续十分钟","labelFontSize":31,"fontSize":33,"fontWeight":770},
+        {"type":"labelRow","x":176,"y":814,"w":788,"h":110,"labelW":250,"gap":38,"label":"逐步增加","labelFill":"#718395","text":"稳定后再增加时间或难度","labelFontSize":31,"fontSize":32,"fontWeight":770},
+        {"type":"textBox","x":140,"y":994,"w":800,"minHeight":178,"paddingX":42,"paddingY":26,"text":"最小行动不是最终目标\n它只是让疲惫时也有一个清楚入口","fontSize":36,"fontWeight":870,"lineHeight":1.48,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":202,"y":1208,"w":676,"minHeight":76,"paddingX":30,"paddingY":14,"text":"能开始以后，再根据状态决定是否继续","fontSize":28,"fontWeight":720,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":22}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"反馈机制：记录不是打卡，\n而是决定下次改什么",
+      "titleSize":46,
+      "elements":[
+        {"type":"steps","x":132,"y":326,"w":816,"gap":168,"items":[
+          {"title":"记录发生","body":"这周在预定情境中，真实开始了几次？"},
+          {"title":"定位中断","body":"最常卡在提示、准备、起步，还是过程？"},
+          {"title":"只改一项","body":"下周只调整一个变量，例如提前打开材料。"},
+          {"title":"再次观察","body":"行动是否更容易发生，有没有新的阻力？"}
+        ]},
+        {"type":"textBox","x":132,"y":976,"w":816,"minHeight":164,"paddingX":42,"paddingY":24,"text":"本周发生___次｜最常卡在___\n下周只改___","fontSize":35,"fontWeight":860,"lineHeight":1.5,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":188,"y":1182,"w":704,"minHeight":80,"paddingX":30,"paddingY":14,"text":"先反馈行动是否发生，再看长期结果","fontSize":29,"fontWeight":730,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":22}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"thinking",
+      "title":"没能坚持，都应该继续优化吗？",
+      "titleSize":48,
+      "elements":[
+        {"type":"comparison","x":100,"y":286,"w":880,"h":650,"left":{"title":"可以继续调整","items":["目标仍然重要","时间与精力基本允许","阻力可以通过改变入口减少"]},"right":{"title":"也可以允许结束","items":["目标已经失去意义","现实条件明显改变","长期代价高于得到的收益"]},"leftColor":"#879B82","rightColor":"#B97855","itemSize":28},
+        {"type":"textBox","x":148,"y":990,"w":784,"minHeight":158,"paddingX":42,"paddingY":26,"text":"反馈不只问“怎样坚持”\n也要问“这件事现在仍然值得吗”","fontSize":37,"fontWeight":870,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":182,"y":1194,"w":716,"minHeight":88,"paddingX":34,"paddingY":16,"text":"习惯服务于生活，不是让生活服从打卡","fontSize":30,"fontWeight":750,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":24}
+      ],
+      "footer":"勤学慢思"
+    }
+  ]
+}
