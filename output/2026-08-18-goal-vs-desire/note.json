@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "topic": "目标与欲望",
+    "publishTitle": "怎样分清目标和欲望？先看它把你带向哪里",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "目标", "learningPage": 1},
+      {"coverText": "欲望", "learningPage": 1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你追的，是\n目标还是欲望？",
+      "titleSize": 76,
+      "elements": [
+        {"type":"textBox","x":230,"y":450,"w":620,"minHeight":180,"paddingX":40,"paddingY":26,"text":"欲望\n此刻想要","fontSize":43,"fontWeight":880,"lineHeight":1.46,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4,"radius":34},
+        {"type":"arrow","x1":540,"y1":650,"x2":540,"y2":792,"stroke":"#B97855","strokeWidth":7},
+        {"type":"pill","x":336,"y":680,"w":408,"h":72,"text":"会不会妨碍？","fill":"#B97855","fontSize":30},
+        {"type":"textBox","x":140,"y":800,"w":800,"minHeight":208,"paddingX":42,"paddingY":30,"text":"目标\n真正想实现的结果","fontSize":43,"fontWeight":880,"lineHeight":1.46,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4,"radius":34},
+        {"type":"textBox","x":180,"y":1064,"w":720,"minHeight":118,"paddingX":40,"paddingY":22,"text":"妨碍时，才需要在两个“想要”之间排序","fontSize":34,"fontWeight":850,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#718395","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "目标与欲望，差别不在“想不想要”",
+      "titleSize": 47,
+      "elements": [
+        {"type":"comparison","x":100,"y":270,"w":880,"h":470,"left":{"title":"目标","items":["真正想实现的结果","看见更长远的后果"]},"right":{"title":"欲望","items":["眼前很想得到","可能妨碍更重要的结果"]}},
+        {"type":"text","x":136,"y":788,"w":808,"text":"达利欧的例子：两种“想要”都是真的","fontSize":34,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"textBox","x":124,"y":858,"w":360,"minHeight":150,"paddingX":34,"paddingY":24,"text":"真正想要\n保持健康","fontSize":35,"fontWeight":850,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"text","x":476,"y":898,"w":128,"text":"冲突","fontSize":31,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"line","x1":478,"y1":966,"x2":602,"y2":966,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":596,"y":858,"w":360,"minHeight":150,"paddingX":34,"paddingY":24,"text":"此刻想吃\n好吃但不健康的食物","fontSize":32,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":124,"y":1068,"w":832,"minHeight":112,"paddingX":42,"paddingY":24,"text":"欲望不是天然错误；问题是它有没有挤掉更重要的结果","fontSize":33,"fontWeight":840,"lineHeight":1.42,"align":"center","fill":"#F8F5ED","stroke":"#718395","strokeWidth":3,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "考公、赚钱、买房：得到以后呢？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":324,"y":270,"w":432,"minHeight":102,"paddingX":36,"paddingY":20,"text":"同一个选择：考公","fontSize":38,"fontWeight":880,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"path","d":"M 540 388 C 500 430, 360 440, 312 496","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 540 388 C 580 430, 720 440, 768 496","stroke":"#B97855","strokeWidth":5,"fill":"none"},
+        {"type":"textBox","x":116,"y":500,"w":392,"minHeight":410,"paddingX":38,"paddingY":30,"text":"清楚的选择\n\n了解工作内容\n认同对应的生活方式\n愿意承担备考成本","fontSize":32,"fontWeight":760,"lineHeight":1.55,"align":"center","fill":"#E8EDE6","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":3,"radius":34},
+        {"type":"textBox","x":572,"y":500,"w":392,"minHeight":410,"paddingX":38,"paddingY":30,"text":"借来的答案\n\n想迅速结束迷茫\n主要回应家人的期待\n追求一个体面的标签","fontSize":32,"fontWeight":760,"lineHeight":1.55,"align":"center","fill":"#F3E9DF","fillOpacity":0.94,"stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"textBox","x":116,"y":974,"w":848,"minHeight":178,"paddingX":44,"paddingY":28,"text":"具体选项本身不是答案\n继续问：它会把我带向怎样的生活？","fontSize":36,"fontWeight":850,"lineHeight":1.48,"align":"center","fill":"#EEF0F2","fillOpacity":0.9,"stroke":"#718395","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "三步澄清：你真正想追的是什么？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":142,"y":270,"w":796,"minHeight":180,"paddingX":42,"paddingY":26,"text":"① 写下结果\n具体想得到什么？希望生活发生什么变化？","fontSize":34,"fontWeight":800,"lineHeight":1.5,"align":"left","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":468,"x2":540,"y2":516,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":142,"y":532,"w":796,"minHeight":180,"paddingX":42,"paddingY":26,"text":"② 追问动机\n如果没有比较、赞美和外界期待，我还会想要吗？","fontSize":34,"fontWeight":800,"lineHeight":1.5,"align":"left","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":730,"x2":540,"y2":778,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":142,"y":794,"w":796,"minHeight":180,"paddingX":42,"paddingY":26,"text":"③ 检查后果与代价\n它把我带向哪里？我愿意持续付出什么？","fontSize":34,"fontWeight":800,"lineHeight":1.5,"align":"left","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":142,"y":1034,"w":796,"minHeight":130,"paddingX":42,"paddingY":24,"text":"清楚不是没有焦虑\n而是知道为何选择，也看见必要代价","fontSize":34,"fontWeight":860,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "欲望一定要被克服吗？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":314,"cy":472,"r":194,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":168,"y":376,"w":292,"text":"没有妨碍\n更重要的目标","fontSize":39,"fontWeight":850,"lineHeight":1.42,"color":"#4F6750","align":"center"},
+        {"type":"pill","x":202,"y":540,"w":224,"h":72,"text":"可以保留","fill":"#879B82","fontSize":28},
+        {"type":"circle","cx":766,"cy":472,"r":194,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":620,"y":376,"w":292,"text":"开始挤掉\n更重要的结果","fontSize":39,"fontWeight":850,"lineHeight":1.42,"color":"#9A5C3F","align":"center"},
+        {"type":"pill","x":654,"y":540,"w":224,"h":72,"text":"需要排序","fill":"#B97855","fontSize":28},
+        {"type":"textBox","x":128,"y":742,"w":824,"minHeight":142,"paddingX":44,"paddingY":26,"text":"欲望并不天然低级\n冲突出现时，才需要在两个“想要”之间选择","fontSize":35,"fontWeight":830,"lineHeight":1.46,"align":"center","fill":"#EEF0F2","fillOpacity":0.9,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":128,"y":952,"w":824,"minHeight":168,"paddingX":44,"paddingY":28,"text":"你最近特别想得到的东西\n正在服务怎样的生活？","fontSize":40,"fontWeight":880,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":34}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
