@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "topic": "越忙越乱时，用系统思考找到上游问题",
+    "publishTitle": "越忙越乱？你可能缺的不是时间，而是一个系统",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "越忙越乱？",
+      "subtitle": "别只擦地，看看水从哪里来",
+      "elements": [
+        {"type":"text","x":118,"y":590,"w":270,"text":"问题还在产生","fontSize":30,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"rect","x":126,"y":666,"w":252,"h":64,"radius":30,"fill":"#252724"},
+        {"type":"rect","x":304,"y":702,"w":74,"h":112,"radius":18,"fill":"#252724"},
+        {"type":"rect","x":198,"y":620,"w":42,"h":72,"radius":16,"fill":"#252724"},
+        {"type":"rect","x":164,"y":612,"w":110,"h":26,"radius":13,"fill":"#252724"},
+        {"type":"path","d":"M 341 805 C 338 875, 344 940, 340 1045","stroke":"#718395","strokeWidth":22,"fill":"none","opacity":0.82},
+        {"type":"path","d":"M 196 1110 C 320 1038, 452 1060, 540 1120 C 638 1186, 768 1172, 892 1090 C 936 1168, 908 1234, 836 1270 L 224 1270 C 142 1234, 128 1166, 196 1110 Z","fill":"#718395","opacity":0.22,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":616,"y":712,"w":260,"h":88,"radius":22,"fill":"#D9C9A5","opacity":0.72,"stroke":"#B97855","strokeWidth":3},
+        {"type":"path","d":"M 650 784 C 622 866, 600 948, 620 1028 C 640 1106, 710 1132, 790 1110","stroke":"#B97855","strokeWidth":18,"fill":"none","opacity":0.7},
+        {"type":"text","x":614,"y":732,"w":264,"text":"不停补救","fontSize":35,"fontWeight":750,"align":"center"},
+        {"type":"arrow","x1":560,"y1":878,"x2":446,"y2":878,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":594,"y":900,"w":316,"text":"加班 · 催促 · 救火","fontSize":30,"fontWeight":650,"color":"#7B5A47","align":"center"},
+        {"type":"rect","x":184,"y":1122,"w":712,"h":138,"radius":34,"fill":"#F4F0E6","opacity":0.9,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":224,"y":1156,"w":632,"text":"水还在流，擦得再快也追不上","fontSize":40,"fontWeight":760,"lineHeight":1.35,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一直擦地，为什么还是会湿？",
+      "elements": [
+        {"type":"text","x":132,"y":374,"w":816,"text":"因为你在处理结果，问题却还在上游持续产生。","fontSize":38,"fontWeight":650,"color":"#555A54","align":"center"},
+        {"type":"circle","cx":224,"cy":676,"r":116,"fill":"#B97855","opacity":0.18,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":114,"y":614,"w":220,"text":"水龙头\n持续制造问题","fontSize":31,"fontWeight":750,"lineHeight":1.42,"align":"center"},
+        {"type":"arrow","x1":350,"y1":676,"x2":470,"y2":676,"stroke":"#718395","strokeWidth":5},
+        {"type":"circle","cx":570,"cy":676,"r":116,"fill":"#718395","opacity":0.2,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":458,"y":614,"w":224,"text":"地面积水\n反复出现混乱","fontSize":31,"fontWeight":750,"lineHeight":1.42,"align":"center"},
+        {"type":"arrow","x1":696,"y1":676,"x2":816,"y2":676,"stroke":"#718395","strokeWidth":5},
+        {"type":"circle","cx":876,"cy":676,"r":92,"fill":"#D9C9A5","opacity":0.56,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":802,"y":626,"w":148,"text":"擦地\n临时补救","fontSize":31,"fontWeight":750,"lineHeight":1.42,"align":"center"},
+        {"type":"rect","x":126,"y":870,"w":828,"h":226,"radius":32,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":176,"y":910,"w":728,"text":"工作里的“水龙头”可能是：\n任务入口太多 · 优先级反复变化 · 信息总在最后一刻才到","fontSize":34,"fontWeight":680,"lineHeight":1.52,"align":"center"},
+        {"type":"text","x":130,"y":1152,"w":820,"text":"系统，就是一组会反复产生同类结果的安排。","fontSize":39,"fontWeight":760,"lineHeight":1.38,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "怎样找到自己的“水龙头”？",
+      "elements": [
+        {"type":"path","d":"M 210 472 C 158 620, 230 758, 338 830 C 456 912, 492 1030, 452 1152","stroke":"#718395","strokeWidth":7,"fill":"none","opacity":0.52},
+        {"type":"circle","cx":210,"cy":462,"r":72,"fill":"#718395","opacity":0.2,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":142,"y":424,"w":136,"text":"结果\n越忙越乱","fontSize":28,"fontWeight":750,"lineHeight":1.35,"align":"center"},
+        {"type":"card","x":318,"y":390,"w":618,"h":220,"title":"01  什么问题总在重复？","body":"不只看今天出了什么事，而看过去几周反复发生了什么。","accent":"#718395","titleSize":34,"bodySize":29},
+        {"type":"card","x":172,"y":660,"w":694,"h":220,"title":"02  每次之前，都有什么相同条件？","body":"是入口太多、优先级常变，还是信息总在最后一刻才到？","accent":"#879B82","titleSize":34,"bodySize":29},
+        {"type":"card","x":318,"y":930,"w":618,"h":220,"title":"03  改哪个上游，能少发生一次？","body":"先选一个可影响的环节：统一入口、设变更截止时间，或减少并行任务。","accent":"#B97855","titleSize":34,"bodySize":29},
+        {"type":"text","x":520,"y":1188,"w":418,"text":"从结果逆流而上\n找到可改变的环节","fontSize":30,"fontWeight":700,"lineHeight":1.38,"color":"#555A54","align":"right"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "所有问题都有一个“水龙头”吗？",
+      "elements": [
+        {"type":"circle","cx":348,"cy":648,"r":190,"fill":"#B97855","opacity":0.16,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":732,"cy":648,"r":190,"fill":"#718395","opacity":0.18,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":208,"y":566,"w":280,"text":"先止损\n处理眼前积水","fontSize":39,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":592,"y":566,"w":280,"text":"再调整\n减少问题流入","fontSize":39,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"path","d":"M 478 648 C 532 596, 570 596, 602 648","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"rect","x":132,"y":898,"w":816,"h":202,"radius":30,"fill":"#D9C9A5","opacity":0.36,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":182,"y":936,"w":716,"text":"有些混乱来自多个因素；\n有些上游暂时不在你的权限内。","fontSize":38,"fontWeight":680,"lineHeight":1.48,"align":"center"},
+        {"type":"text","x":142,"y":1160,"w":796,"text":"系统思考不是凡事追根究底，\n而是在救火之后，减少下一次起火的概率。","fontSize":39,"fontWeight":760,"lineHeight":1.43,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
