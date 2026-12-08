@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "topic": "从真实卡点找到小红书选题",
+    "publishTitle": "小红书选题怎么找？先抓住一个真实卡点",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "不知道写什么？\n先抓住一个真实卡点",
+      "titleSize": 64,
+      "subtitle": "把大方向，缩成这一篇能回答的问题",
+      "elements": [
+        {"type":"circle","cx":250,"cy":760,"r":185,"fill":"#D9C9A5","opacity":0.35},
+        {"type":"circle","cx":600,"cy":760,"r":115,"fill":"#879B82","opacity":0.27},
+        {"type":"circle","cx":850,"cy":760,"r":62,"fill":"#B97855","opacity":0.26},
+        {"type":"text","x":120,"y":725,"w":260,"text":"AI帮助做自媒体","fontSize":34,"fontWeight":750,"align":"center"},
+        {"type":"text","x":510,"y":725,"w":180,"text":"AI写笔记","fontSize":32,"fontWeight":750,"align":"center"},
+        {"type":"text","x":805,"y":718,"w":90,"text":"为何\n会空？","fontSize":29,"fontWeight":750,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":440,"y1":760,"x2":475,"y2":760,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":730,"y1":760,"x2":775,"y2":760,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":175,"y":1000,"w":730,"text":"方向不变，只把这一篇的任务缩小","fontSize":39,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你可能不是没方向，而是方向太大",
+      "titleSize": 50,
+      "elements": [
+        {"type":"comparison","x":100,"y":340,"w":880,"h":620,
+          "left":{"title":"长期方向","items":["小红书运营","AI帮助自媒体","学习方法"]},
+          "right":{"title":"一篇选题","items":["两个主题能放一起吗？","AI直接写为何会空？","下一篇怎样缩小范围？"]},
+          "leftColor":"#B97855","rightColor":"#879B82"
+        },
+        {"type":"text","x":145,"y":1050,"w":790,"text":"方向规定范围；具体问题决定这一篇讲什么","fontSize":39,"fontWeight":750,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第1步：找最近一次具体卡点",
+      "elements": [
+        {"type":"card","x":105,"y":340,"w":410,"h":245,"title":"开始前","body":"第一篇到底写什么？","accent":"#879B82","titleSize":36,"bodySize":31},
+        {"type":"card","x":565,"y":340,"w":410,"h":245,"title":"定位时","body":"小红书和AI能放一起吗？","accent":"#718395","titleSize":36,"bodySize":31},
+        {"type":"card","x":105,"y":645,"w":410,"h":245,"title":"创作时","body":"选题有了，内页怎么展开？","accent":"#D9C9A5","titleSize":36,"bodySize":31},
+        {"type":"card","x":565,"y":645,"w":410,"h":245,"title":"使用AI时","body":"文字通顺，为什么还是空？","accent":"#B97855","titleSize":36,"bodySize":31},
+        {"type":"rect","x":160,"y":1010,"w":760,"h":150,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":205,"y":1045,"w":670,"text":"卡点越具体，越容易看见\n问题发生的场景和现有材料","fontSize":36,"fontWeight":700,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第2步：把“我的事”改成读者问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":130,"y":340,"w":220,"text":"我的困惑","fill":"#D9C9A5","color":"#252724"},
+        {"type":"rect","x":130,"y":420,"w":820,"h":175,"radius":28,"fill":"#F8F5ED","stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":175,"y":465,"w":730,"text":"我的账号能不能同时写小红书和AI？","fontSize":39,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":540,"y1":635,"x2":540,"y2":735,"stroke":"#B97855","strokeWidth":5},
+        {"type":"pill","x":130,"y":770,"w":220,"text":"读者问题","fill":"#879B82"},
+        {"type":"rect","x":130,"y":850,"w":820,"h":220,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":175,"y":895,"w":730,"text":"两个不同主题，怎样判断\n能不能放在同一个账号？","fontSize":39,"fontWeight":700,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":170,"y":1145,"w":740,"text":"去掉个人背景，保留别人也会遇到的难题","fontSize":35,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第3步：检查手里有没有这3样",
+      "elements": [
+        {"type":"circle","cx":250,"cy":660,"r":150,"fill":"#879B82","opacity":0.25,"stroke":"#879B82","strokeWidth":2},
+        {"type":"circle","cx":540,"cy":820,"r":150,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"circle","cx":830,"cy":660,"r":150,"fill":"#718395","opacity":0.21,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":160,"y":600,"w":180,"text":"具体材料","fontSize":37,"fontWeight":750,"align":"center"},
+        {"type":"text","x":150,"y":680,"w":200,"text":"经历、记录\n资料或例子","fontSize":30,"fontWeight":600,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":450,"y":760,"w":180,"text":"明确收获","fontSize":37,"fontWeight":750,"align":"center"},
+        {"type":"text","x":440,"y":840,"w":200,"text":"理解原因\n判断或行动","fontSize":30,"fontWeight":600,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":730,"y":580,"w":200,"text":"自己的\n判断","fontSize":37,"fontWeight":750,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":730,"y":680,"w":200,"text":"不只是复述\n常见说法","fontSize":30,"fontWeight":600,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":165,"y":1065,"w":750,"h":135,"radius":27,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":210,"y":1098,"w":660,"text":"材料不够，先放进待研究清单\n不必为了更新急着下结论","fontSize":34,"fontWeight":700,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第4步：一篇只回答一个主要问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"rect","x":235,"y":340,"w":610,"h":125,"radius":52,"fill":"#D9C9A5","opacity":0.40,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":275,"y":372,"w":530,"text":"新手怎样做好小红书？","fontSize":40,"fontWeight":750,"align":"center"},
+        {"type":"line","x1":540,"y1":465,"x2":540,"y2":555,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":170,"y1":555,"x2":910,"y2":555,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":170,"y1":555,"x2":170,"y2":625,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":415,"y1":555,"x2":415,"y2":625,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":665,"y1":555,"x2":665,"y2":625,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":910,"y1":555,"x2":910,"y2":625,"stroke":"#879B82","strokeWidth":4},
+        {"type":"card","x":70,"y":625,"w":210,"h":360,"title":"定位","body":"两个主题\n能放一起吗？","accent":"#879B82","titleSize":35,"bodySize":28},
+        {"type":"card","x":315,"y":625,"w":210,"h":360,"title":"选题","body":"大方向怎样\n缩成小问题？","accent":"#718395","titleSize":35,"bodySize":28},
+        {"type":"card","x":560,"y":625,"w":210,"h":360,"title":"AI","body":"为什么直接写\n容易变空？","accent":"#D9C9A5","titleSize":35,"bodySize":28},
+        {"type":"card","x":805,"y":625,"w":210,"h":360,"title":"复盘","body":"数据不好\n先检查什么？","accent":"#B97855","titleSize":35,"bodySize":28},
+        {"type":"text","x":165,"y":1080,"w":750,"text":"原因、例子和方法可以展开\n但都要服务同一个问题","fontSize":37,"fontWeight":750,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把“AI自媒体”缩成一篇",
+      "elements": [
+        {"type":"steps","x":145,"y":335,"w":790,"gap":190,"items":[
+          {"title":"方向","body":"AI如何帮助做自媒体。"},
+          {"title":"真实卡点","body":"直接生成笔记，文字通顺却全是套话。"},
+          {"title":"读者问题","body":"为什么AI直接写小红书笔记容易变空？"},
+          {"title":"读者收获","body":"知道要先准备具体材料和自己的判断。"}
+        ]},
+        {"type":"text","x":170,"y":1150,"w":740,"text":"方向没有变，只把这一篇的任务缩小了","fontSize":37,"fontWeight":750,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用这4行，记下下一篇选题",
+      "elements": [
+        {"type":"rect","x":115,"y":335,"w":850,"h":690,"radius":30,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":115,"y1":507,"x2":965,"y2":507,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":115,"y1":679,"x2":965,"y2":679,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":115,"y1":851,"x2":965,"y2":851,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":155,"y":390,"w":260,"text":"我想讲的方向","fontSize":35,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":455,"y":390,"w":420,"text":"________________","fontSize":38,"color":"#718395"},
+        {"type":"text","x":155,"y":562,"w":260,"text":"读者的具体问题","fontSize":35,"fontWeight":750,"color":"#B97855"},
+        {"type":"text","x":455,"y":562,"w":420,"text":"________________","fontSize":38,"color":"#718395"},
+        {"type":"text","x":155,"y":734,"w":260,"text":"我能提供的材料","fontSize":35,"fontWeight":750,"color":"#718395"},
+        {"type":"text","x":455,"y":734,"w":420,"text":"________________","fontSize":38,"color":"#718395"},
+        {"type":"text","x":155,"y":906,"w":260,"text":"读者看完的收获","fontSize":35,"fontWeight":750,"color":"#B97855"},
+        {"type":"text","x":455,"y":906,"w":420,"text":"________________","fontSize":38,"color":"#718395"},
+        {"type":"rect","x":165,"y":1100,"w":750,"h":130,"radius":26,"fill":"#D9C9A5","opacity":0.30,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":210,"y":1133,"w":660,"text":"后两行写不清，先补材料\n不急着起标题","fontSize":34,"fontWeight":700,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "问题越具体\n就越值得写吗？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":285,"cy":660,"r":145,"fill":"#879B82","opacity":0.26,"stroke":"#879B82","strokeWidth":2},
+        {"type":"circle","cx":540,"cy":850,"r":145,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"circle","cx":795,"cy":660,"r":145,"fill":"#718395","opacity":0.21,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":190,"y":620,"w":190,"text":"有人也会\n遇到吗？","fontSize":35,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":445,"y":810,"w":190,"text":"看完有\n新收获吗？","fontSize":35,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":700,"y":620,"w":190,"text":"自己有\n材料吗？","fontSize":35,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":180,"y":1070,"w":720,"h":160,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":225,"y":1105,"w":630,"text":"还要问：它与当前账号有关吗？\n具体解决可写性，取舍决定持续性","fontSize":34,"fontWeight":750,"lineHeight":1.45,"align":"center"}
+      ]
+    }
+  ]
+}
