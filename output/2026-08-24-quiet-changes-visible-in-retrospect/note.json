@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "topic": "你要相信，人生是可以慢慢变好的",
+    "publishTitle": "你要相信，人生是可以慢慢变好的",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者看见那些发生得很安静、回头才会发现的变化"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生变好的痕迹\n要回头才看得见",
+      "titleSize": 70,
+      "elements": [
+        {"type":"circle","cx":540,"cy":650,"r":200,"fill":"#D9C9A5","opacity":0.30,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":360,"y":535,"w":360,"text":"回头看见的","fontSize":35,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"text","x":330,"y":610,"w":420,"text":"痕迹","fontSize":104,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":105,"y":920,"w":270,"minHeight":92,"paddingX":24,"paddingY":20,"text":"恢复快一点","fontSize":34,"fontWeight":720,"align":"center","fill":"#718395","fillOpacity":0.16,"stroke":"#718395","strokeWidth":2,"radius":46},
+        {"type":"textBox","x":405,"y":1025,"w":270,"minHeight":92,"paddingX":24,"paddingY":20,"text":"停过又开始","fontSize":34,"fontWeight":720,"align":"center","fill":"#879B82","fillOpacity":0.17,"stroke":"#879B82","strokeWidth":2,"radius":46},
+        {"type":"textBox","x":705,"y":920,"w":270,"minHeight":92,"paddingX":24,"paddingY":20,"text":"多表达一点","fontSize":34,"fontWeight":720,"align":"center","fill":"#B97855","fillOpacity":0.14,"stroke":"#B97855","strokeWidth":2,"radius":46}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总以为，变好会很明显",
+      "titleSize": 52,
+      "elements": [
+        {"type":"pill","x":110,"y":285,"w":240,"text":"困扰解决","fill":"#718395","fontSize":30},
+        {"type":"pill","x":420,"y":285,"w":240,"text":"目标实现","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":730,"y":285,"w":240,"text":"终于从容","fill":"#B97855","fontSize":30},
+        {"type":"arrow","x1":230,"y1":380,"x2":430,"y2":500,"stroke":"#718395","strokeWidth":4,"opacity":0.58},
+        {"type":"arrow","x1":540,"y1":380,"x2":540,"y2":500,"stroke":"#879B82","strokeWidth":4,"opacity":0.58},
+        {"type":"arrow","x1":850,"y1":380,"x2":650,"y2":500,"stroke":"#B97855","strokeWidth":4,"opacity":0.58},
+        {"type":"textBox","x":245,"y":520,"w":590,"minHeight":155,"paddingX":46,"paddingY":28,"text":"这些都出现了，\n才算人生变好了","fontSize":39,"fontWeight":740,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeOpacity":0.58,"strokeWidth":2,"radius":30},
+        {"type":"textBox","x":120,"y":820,"w":840,"minHeight":150,"paddingX":44,"paddingY":26,"text":"如果这样的时刻还没到，\n我们就容易觉得：生活好像没有变化。","fontSize":36,"fontWeight":650,"lineHeight":1.46,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "可很多变化，发生时没有声音",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":125,"y":292,"w":830,"text":"没有特别值得纪念的一天，\n也没有突然想通所有问题。","fontSize":40,"fontWeight":680,"lineHeight":1.48,"align":"center"},
+        {"type":"line","x1":150,"y1":680,"x2":930,"y2":680,"stroke":"#718395","strokeWidth":4,"opacity":0.32},
+        {"type":"circle","cx":170,"cy":680,"r":11,"fill":"#718395","opacity":0.52},
+        {"type":"circle","cx":280,"cy":680,"r":11,"fill":"#718395","opacity":0.58},
+        {"type":"circle","cx":390,"cy":680,"r":12,"fill":"#879B82","opacity":0.64},
+        {"type":"circle","cx":500,"cy":680,"r":12,"fill":"#879B82","opacity":0.70},
+        {"type":"circle","cx":610,"cy":680,"r":13,"fill":"#879B82","opacity":0.76},
+        {"type":"circle","cx":720,"cy":680,"r":14,"fill":"#B97855","opacity":0.82},
+        {"type":"circle","cx":830,"cy":680,"r":15,"fill":"#B97855","opacity":0.90},
+        {"type":"circle","cx":920,"cy":680,"r":16,"fill":"#B97855"},
+        {"type":"text","x":130,"y":740,"w":300,"text":"一个普通的日子","fontSize":28,"fontWeight":600,"color":"#718395"},
+        {"type":"text","x":650,"y":740,"w":300,"text":"又一个普通的日子","fontSize":28,"fontWeight":600,"color":"#B97855","align":"right"},
+        {"type":"textBox","x":120,"y":880,"w":840,"minHeight":205,"paddingX":46,"paddingY":30,"text":"生活只是在许多个普通的日子里继续。\n有些反应，也在这些日子里\n悄悄发生了一点变化。","fontSize":37,"fontWeight":680,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":160,"y":1180,"w":760,"text":"当时的你，未必会注意到。","fontSize":36,"fontWeight":650,"color":"#555A54","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "直到相似的事情，再次出现",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":140,"y":270,"w":800,"text":"有时候，你会在这些时刻发现：","fontSize":31,"fontWeight":600,"color":"#555A54","align":"center"},
+        {"type":"comparison","x":100,"y":340,"w":880,"h":600,"itemSize":29,"leftColor":"#718395","rightColor":"#879B82","left":{"title":"以前","items":["听到否定，\n反复责怪自己","计划中断，\n觉得全部作废","明明不愿意，\n还是勉强答应"]},"right":{"title":"这一次","items":["仍然难过，\n却没被困住那么久","停过以后，\n又重新开始了","试着说出\n自己的想法"]}},
+        {"type":"textBox","x":150,"y":1000,"w":780,"minHeight":135,"paddingX":42,"paddingY":24,"text":"事情看起来很像，\n回应却有了一点不同。","fontSize":38,"fontWeight":720,"lineHeight":1.44,"align":"center","fill":"#B97855","fillOpacity":0.12,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "回头才发现，自己没有停在原地",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":125,"y":275,"w":830,"text":"问题可能还没有完全消失，\n生活也没有在某一天突然翻篇。","fontSize":39,"fontWeight":660,"lineHeight":1.48,"align":"center"},
+        {"type":"pill","x":360,"y":485,"w":360,"text":"回头看见的变化","fill":"#718395","fontSize":30},
+        {"type":"labelRow","x":120,"y":610,"w":840,"h":80,"labelW":210,"gap":42,"label":"恢复","labelFill":"#718395","text":"更快回到生活","labelFontSize":29,"fontSize":36,"fontWeight":720},
+        {"type":"labelRow","x":120,"y":750,"w":840,"h":80,"labelW":210,"gap":42,"label":"开始","labelFill":"#879B82","text":"停过以后，再重新开始","labelFontSize":29,"fontSize":36,"fontWeight":720},
+        {"type":"labelRow","x":120,"y":890,"w":840,"h":80,"labelW":210,"gap":42,"label":"表达","labelFill":"#B97855","text":"多说出一点自己的想法","labelFontSize":29,"fontSize":36,"fontWeight":720},
+        {"type":"textBox","x":120,"y":1040,"w":840,"minHeight":140,"paddingX":44,"paddingY":24,"text":"等你偶然回头，\n才发现自己已经走出了一段距离。","fontSize":36,"fontWeight":720,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#B97855","strokeOpacity":0.58,"strokeWidth":2,"radius":28},
+        {"type":"text","x":150,"y":1225,"w":780,"text":"人生，是可以慢慢变好的。","fontSize":35,"fontWeight":740,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "看不见变化时，也不用急着判断",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":130,"y":280,"w":820,"minHeight":190,"paddingX":46,"paddingY":30,"text":"不是每一次停顿都在成长，\n也不必把眼前的困难说得很轻。","fontSize":39,"fontWeight":680,"lineHeight":1.5,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeOpacity":0.58,"strokeWidth":2,"radius":30},
+        {"type":"textBox","x":105,"y":590,"w":360,"minHeight":210,"paddingX":32,"paddingY":28,"text":"今天\n结果还没出现","fontSize":38,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.14,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"text","x":480,"y":642,"w":120,"text":"≠","fontSize":82,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":615,"y":590,"w":360,"minHeight":210,"paddingX":32,"paddingY":28,"text":"全部人生\n还没有写完","fontSize":38,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":155,"y":900,"w":770,"text":"只是当结果还没有出现时，\n先别急着用今天，\n替全部人生下结论。","fontSize":43,"fontWeight":720,"lineHeight":1.52,"color":"#3F433E","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
