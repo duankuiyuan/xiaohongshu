@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "topic": "有些答案，要等很多年",
+    "publishTitle": "有些答案，要等很多年",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "有些问题不必现在得到答案，它们会在生活和前行中逐渐显现"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "有些答案，\n要等很多年",
+      "titleSize": 78,
+      "titleColor": "#252724",
+      "subtitle": "不是所有问题，\n都需要现在想明白。",
+      "subtitleSize": 33,
+      "subtitleY": 420,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 140,
+          "y": 560,
+          "w": 800,
+          "h": 760,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总想太早得到答案",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 272,
+          "w": 390,
+          "text": "小时候问：",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 330,
+          "w": 390,
+          "text": "以后要成为谁？",
+          "fontSize": 39,
+          "fontWeight": 780,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 430,
+          "w": 390,
+          "text": "长大后问：",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 492,
+          "w": 390,
+          "text": "该选什么工作？\n该和谁在一起？\n该过怎样的人生？",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.56,
+          "color": "#718395",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 744,
+          "w": 410,
+          "text": "好像只有想明白了，",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 812,
+          "w": 430,
+          "text": "才敢继续往前走。",
+          "fontSize": 39,
+          "fontWeight": 790,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 430,
+          "y": 455,
+          "w": 630,
+          "h": 760,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "可有些答案，需要经历",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 272,
+          "w": 460,
+          "text": "没失去过的时候，\n很难真正懂得珍惜。\n\n没走过弯路的时候，\n也很难知道自己真正想要什么。",
+          "fontSize": 32,
+          "fontWeight": 540,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 500,
+          "y": 420,
+          "w": 560,
+          "h": 650,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1050,
+          "w": 864,
+          "text": "很多道理，听懂很容易。\n真正明白，却需要生活。",
+          "fontSize": 41,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些答案，要经过选择",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 558,
+          "y": 272,
+          "w": 400,
+          "text": "你以为自己在寻找答案，\n其实很多时候，",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 558,
+          "y": 412,
+          "w": 410,
+          "text": "是一次次选择，\n慢慢把答案变得清楚。",
+          "fontSize": 38,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 558,
+          "y": 608,
+          "w": 390,
+          "text": "选过，\n错过，\n重新选择。",
+          "fontSize": 35,
+          "fontWeight": 680,
+          "lineHeight": 1.58,
+          "color": "#718395",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 558,
+          "y": 884,
+          "w": 410,
+          "text": "你才越来越知道：",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 558,
+          "y": 952,
+          "w": 410,
+          "text": "什么适合自己。",
+          "fontSize": 39,
+          "fontWeight": 790,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 0,
+          "y": 355,
+          "w": 620,
+          "h": 850,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些答案，也会改变",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 272,
+          "w": 430,
+          "text": "二十岁时想要的，\n三十岁未必还想要。\n\n曾经不能接受的，\n后来也可能慢慢释然。",
+          "fontSize": 32,
+          "fontWeight": 540,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 660,
+          "w": 420,
+          "text": "不是以前的你错了。",
+          "fontSize": 33,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 748,
+          "w": 420,
+          "text": "只是：",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 818,
+          "w": 430,
+          "text": "人变了，\n答案也会变。",
+          "fontSize": 43,
+          "fontWeight": 790,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 485,
+          "y": 380,
+          "w": 575,
+          "h": 750,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "所以，不必急着想明白一生",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 560,
+          "y": 272,
+          "w": 410,
+          "text": "暂时不知道做什么，\n不知道该去哪里，\n不知道某个选择对不对，\n都没关系。",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.52,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 560,
+          "y": 540,
+          "w": 410,
+          "text": "你可以一边生活，\n一边慢慢理解自己。",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 560,
+          "y": 744,
+          "w": 410,
+          "text": "答案，\n有时就在路上形成。",
+          "fontSize": 40,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 8,
+          "y": 450,
+          "w": 600,
+          "h": 790,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有些答案，要等很多年",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 272,
+          "w": 430,
+          "text": "后来才明白：",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 354,
+          "w": 430,
+          "text": "人生不是一场\n必须提前答对的考试。",
+          "fontSize": 38,
+          "fontWeight": 720,
+          "lineHeight": 1.45,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 550,
+          "w": 430,
+          "text": "有些答案，\n只有走到那里的人，\n才真正看得见。",
+          "fontSize": 41,
+          "fontWeight": 790,
+          "lineHeight": 1.48,
+          "color": "#B97855",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 940,
+          "w": 430,
+          "text": "在答案出现以前，\n认真生活就好。",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 470,
+          "y": 450,
+          "w": 590,
+          "h": 740,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
