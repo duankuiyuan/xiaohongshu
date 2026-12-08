@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "topic": "机会 vs 陷阱",
+    "publishTitle": "机会 vs 陷阱：你可能只看见了其中一边",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "解释判断为何容易偏向两端，并给出把判断拉回关键条件的检查方法"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "机会还是陷阱？\n我们为什么会看错？",
+      "titleSize": 68,
+      "subtitle": "害怕失去和急着得到，会带偏判断",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"textBox","x":112,"y":506,"w":380,"minHeight":138,"paddingX":34,"paddingY":22,"text":"害怕失去\n把未知当成危险","fontSize":38,"fontWeight":830,"lineHeight":1.36,"align":"center","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":588,"y":506,"w":380,"minHeight":138,"paddingX":34,"paddingY":22,"text":"急着得到\n把回报当成答案","fontSize":38,"fontWeight":830,"lineHeight":1.36,"align":"center","fill":"#F3E9DF","fillOpacity":0.94,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"path","d":"M 310 682 C 362 724, 415 744, 468 766","stroke":"#718395","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 770 682 C 718 724, 665 744, 612 766","stroke":"#B97855","strokeWidth":6,"fill":"none"},
+        {"type":"circle","cx":540,"cy":800,"r":118,"fill":"#D9C9A5","opacity":0.68,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":390,"y":748,"w":300,"text":"关键条件\n被忽略","fontSize":44,"fontWeight":850,"lineHeight":1.30,"align":"center"},
+        {"type":"text","x":170,"y":954,"w":740,"text":"判断失准，常从只看见一边开始","fontSize":38,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"textBox","x":154,"y":1040,"w":772,"minHeight":124,"paddingX":42,"paddingY":24,"text":"用 3 个问题\n把判断拉回关键条件","fontSize":42,"fontWeight":850,"lineHeight":1.40,"align":"center","fill":"#E8EDE6","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":3,"radius":32}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "同一个选择，为什么判断相反？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":124,"y":264,"w":832,"minHeight":130,"paddingX":42,"paddingY":24,"text":"不确定，不代表它一定不好\n只是我们还没弄清：它能不能成、代价有多大","fontSize":37,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":426,"x2":540,"y2":486,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"comparison","x":100,"y":518,"w":880,"h":420,"left":{"title":"先看到失去时","items":["担心投入白费","未知像一个陷阱"]},"right":{"title":"先看到得到时","items":["期待回报兑现","承诺像一个机会"]}},
+        {"type":"textBox","x":132,"y":1000,"w":816,"minHeight":120,"paddingX":42,"paddingY":23,"text":"判断开始偏向哪边，常取决于\n注意力先落在“失去”还是“得到”","fontSize":36,"fontWeight":800,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.40,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把未知当成危险",
+      "titleSize": 54,
+      "elements": [
+        {"type":"comparison","x":100,"y":292,"w":880,"h":410,"left":{"title":"可估计的风险","items":["知道可能发生什么","大致能判断代价"]},"right":{"title":"暂时的未知","items":["关键条件还不清楚","需要更多信息"]}},
+        {"type":"arrow","x1":540,"y1":748,"x2":540,"y2":808,"stroke":"#879B82","strokeWidth":7},
+        {"type":"textBox","x":140,"y":842,"w":800,"minHeight":142,"paddingX":44,"paddingY":26,"text":"“我还不知道”不等于“它很危险”\n未知需要验证，不自动等于坏选择","fontSize":38,"fontWeight":840,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","fillOpacity":0.93,"stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"pill","x":300,"y":1048,"w":480,"text":"先补信息，再决定是否投入","fill":"#718395","fontSize":31,"fontWeight":800}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把回报当成答案",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":154,"y":296,"w":772,"minHeight":124,"paddingX":42,"paddingY":24,"text":"回报承诺足够显眼时\n注意力容易只停在“我可能得到什么”","fontSize":38,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#F3E9DF","fillOpacity":0.94,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":454,"x2":540,"y2":510,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":116,"y":548,"w":848,"h":92,"labelW":230,"gap":38,"label":"成立条件","labelFill":"#879B82","text":"这份回报要靠什么才会发生？","labelFontSize":29,"fontSize":34,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":704,"w":848,"h":92,"labelW":230,"gap":38,"label":"已有证据","labelFill":"#718395","text":"现在看到的是承诺，还是证据？","labelFontSize":29,"fontSize":34,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":860,"w":848,"h":92,"labelW":230,"gap":38,"label":"失败代价","labelFill":"#B97855","text":"如果没发生，谁来承担损失？","labelFontSize":29,"fontSize":34,"fontWeight":780},
+        {"type":"text","x":170,"y":1044,"w":740,"text":"不是不能期待回报，而是别让回报替你回答所有问题。","fontSize":35,"fontWeight":760,"lineHeight":1.42,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "最难看见，是自己的偏向",
+      "titleSize": 48,
+      "elements": [
+        {"type":"circle","cx":300,"cy":430,"r":152,"fill":"#718395","opacity":0.20,"stroke":"#718395","strokeWidth":2},
+        {"type":"circle","cx":780,"cy":430,"r":152,"fill":"#B97855","opacity":0.18,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":165,"y":365,"w":270,"text":"别人太保守\n别人太冲动","fontSize":39,"fontWeight":800,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":645,"y":365,"w":270,"text":"我只是\n客观判断","fontSize":39,"fontWeight":800,"lineHeight":1.45,"align":"center"},
+        {"type":"line","x1":300,"y1":630,"x2":780,"y2":630,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"textBox","x":140,"y":716,"w":800,"minHeight":160,"paddingX":44,"paddingY":28,"text":"认知盲区不一定让人没有判断\n它更容易让人忘记：自己的判断也有盲点","fontSize":38,"fontWeight":830,"lineHeight":1.43,"align":"center","fill":"#EEF0F2","fillOpacity":0.93,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"text","x":150,"y":966,"w":780,"text":"先问自己：我现在只看见了哪一边？","fontSize":38,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"text","x":230,"y":1070,"w":620,"text":"参考：Pronin、Lin、Ross（2002）","fontSize":28,"fontWeight":520,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把判断拉回关键条件",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":132,"y":292,"w":816,"minHeight":112,"paddingX":42,"paddingY":22,"text":"不急着给它贴“机会”或“陷阱”的标签","fontSize":38,"fontWeight":820,"lineHeight":1.4,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"labelRow","x":116,"y":494,"w":848,"h":104,"labelW":154,"gap":38,"label":"01","labelFill":"#879B82","text":"这份回报，靠什么条件成立？","labelFontSize":34,"fontSize":36,"fontWeight":800},
+        {"type":"labelRow","x":116,"y":676,"w":848,"h":104,"labelW":154,"gap":38,"label":"02","labelFill":"#718395","text":"最早在什么时候能验证？","labelFontSize":34,"fontSize":36,"fontWeight":800},
+        {"type":"labelRow","x":116,"y":858,"w":848,"h":104,"labelW":154,"gap":38,"label":"03","labelFill":"#B97855","text":"判断错了，代价承受得住吗？","labelFontSize":34,"fontSize":36,"fontWeight":800},
+        {"type":"textBox","x":148,"y":1048,"w":784,"minHeight":118,"paddingX":42,"paddingY":23,"text":"把注意力从情绪拉回条件\n再决定要不要增加投入","fontSize":37,"fontWeight":820,"lineHeight":1.4,"align":"center","fill":"#D9C9A5","fillOpacity":0.40,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "谨慎，不等于把门关上",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":138,"y":268,"w":804,"minHeight":150,"paddingX":46,"paddingY":28,"text":"成熟的判断，不是更敢赌\n也不是更早否定","fontSize":42,"fontWeight":830,"lineHeight":1.43,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":540,"y1":464,"x2":540,"y2":530,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":138,"y":572,"w":804,"minHeight":150,"paddingX":46,"paddingY":28,"text":"而是让未知尽早变成\n可以观察的信息","fontSize":42,"fontWeight":830,"lineHeight":1.43,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":34},
+        {"type":"line","x1":250,"y1":824,"x2":830,"y2":824,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"text","x":162,"y":896,"w":756,"text":"有些关键条件无法提前验证。\n这时，框架不能替你决定，\n但能让你更清楚自己承担的是什么。","fontSize":38,"fontWeight":720,"lineHeight":1.48,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
