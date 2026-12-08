@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "topic": "系统效率与个人生活",
+    "publishTitle": "为什么生活越来越方便，我们却越来越累？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v3",
+    "coverPromise": "解释生活工具越来越方便而人不一定更轻松的结构性张力，并区分系统效率与个人生活质量"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么生活越来越方便，\n我们却越来越累？",
+      "titleSize": 60,
+      "subtitle": "系统走得更快，不等于人过得更好",
+      "subtitleSize": 29,
+      "elements": [
+        {"type":"text","x":120,"y":515,"w":360,"text":"系统","fontSize":34,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":600,"y":515,"w":360,"text":"一个人","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":540,"y1":505,"x2":540,"y2":985,"stroke":"#6C706A","strokeWidth":2,"opacity":0.35},
+        {"type":"labelRow","x":110,"y":605,"w":390,"h":68,"labelW":140,"gap":24,"label":"更快","labelFill":"#718395","labelFontSize":28,"text":"即时回应","fontSize":30,"fontWeight":700},
+        {"type":"labelRow","x":110,"y":715,"w":390,"h":68,"labelW":140,"gap":24,"label":"更多","labelFill":"#879B82","labelFontSize":28,"text":"任务增加","fontSize":30,"fontWeight":700},
+        {"type":"labelRow","x":110,"y":825,"w":390,"h":68,"labelW":140,"gap":24,"label":"更稳","labelFill":"#718395","labelFontSize":28,"text":"持续运转","fontSize":30,"fontWeight":700},
+        {"type":"textBox","x":610,"y":595,"w":340,"minHeight":115,"paddingX":30,"paddingY":22,"text":"时间省下了吗？","fontSize":32,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":610,"y":755,"w":340,"minHeight":115,"paddingX":30,"paddingY":22,"text":"生活更松了吗？","fontSize":32,"fontWeight":720,"align":"center","fill":"#B97855","fillOpacity":0.09,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":145,"y":1020,"w":790,"minHeight":120,"paddingX":40,"paddingY":23,"text":"两套尺度，不是同一道题","fontSize":39,"fontWeight":760,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":120,"y":1265,"w":840,"text":"参考：《人类简史》及相关研究","fontSize":28,"fontWeight":500,"color":"#6C706A","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "历史的进步，常常先让\n系统运转得更好",
+      "titleSize": 49,
+      "elements": [
+        {"type":"pill","x":110,"y":350,"w":185,"text":"生产更多","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":305,"y":470,"w":185,"text":"运输更远","fill":"#718395","fontSize":29},
+        {"type":"pill","x":590,"y":470,"w":185,"text":"连接更多","fill":"#718395","fontSize":29},
+        {"type":"pill","x":785,"y":350,"w":185,"text":"协作更复杂","fill":"#879B82","fontSize":29},
+        {"type":"line","x1":295,"y1":380,"x2":425,"y2":650,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":490,"y1":500,"x2":485,"y2":650,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":590,"y1":500,"x2":595,"y2":650,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":785,"y1":380,"x2":655,"y2":650,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":275,"y":635,"w":530,"minHeight":145,"paddingX":42,"paddingY":25,"text":"系统能够处理\n更多人、任务与行动","fontSize":39,"fontWeight":760,"lineHeight":1.43,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"textBox","x":120,"y":870,"w":840,"minHeight":150,"paddingX":42,"paddingY":26,"text":"系统变得更强，是一种真实的进步。\n但它还没有回答：每个人是否生活得更好。","fontSize":36,"fontWeight":710,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.09,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":140,"y":1120,"w":800,"text":"能力的扩大，与生活的改善，需要分别观察","fontSize":31,"fontWeight":600,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "方便改变了做事方式，\n却没有自动减少要做的事",
+      "titleSize": 47,
+      "elements": [
+        {"type":"textBox","x":120,"y":330,"w":840,"minHeight":120,"paddingX":40,"paddingY":23,"text":"同一件事，完成得更快了","fontSize":38,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"text","x":120,"y":520,"w":260,"text":"省下的时间","fontSize":33,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"rect","x":150,"y":590,"w":780,"h":105,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"rect","x":150,"y":590,"w":250,"h":105,"fill":"#879B82","fillOpacity":0.38,"radius":24},
+        {"type":"text","x":170,"y":620,"w":210,"text":"原任务","fontSize":31,"fontWeight":720,"color":"#3F433E","align":"center"},
+        {"type":"text","x":425,"y":620,"w":475,"text":"出现一段空白","fontSize":31,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":540,"y1":730,"x2":540,"y2":790,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":150,"y":830,"w":780,"h":105,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"rect","x":150,"y":830,"w":250,"h":105,"fill":"#879B82","fillOpacity":0.38,"radius":24},
+        {"type":"rect","x":400,"y":830,"w":260,"h":105,"fill":"#718395","fillOpacity":0.28},
+        {"type":"rect","x":660,"y":830,"w":270,"h":105,"fill":"#B97855","fillOpacity":0.22,"radius":24},
+        {"type":"text","x":170,"y":860,"w":210,"text":"原任务","fontSize":31,"fontWeight":720,"color":"#3F433E","align":"center"},
+        {"type":"text","x":420,"y":860,"w":220,"text":"更多任务","fontSize":31,"fontWeight":700,"color":"#3F433E","align":"center"},
+        {"type":"text","x":680,"y":860,"w":230,"text":"更快回应","fontSize":31,"fontWeight":700,"color":"#3F433E","align":"center"},
+        {"type":"textBox","x":120,"y":1015,"w":840,"minHeight":145,"paddingX":42,"paddingY":25,"text":"效率本身不决定：\n省下来的时间，最后属于谁。","fontSize":39,"fontWeight":750,"lineHeight":1.44,"align":"center","fill":"#B97855","fillOpacity":0.09,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":110,"y":1215,"w":860,"text":"有限例子｜Kelliher & Anderson（2010）","fontSize":28,"fontWeight":500,"color":"#6C706A","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一个人如何更好地生活，\n需要另一套尺度",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":90,"y":325,"w":900,"h":650,"left":{"title":"系统常问","items":["速度是否更快","产出是否更多","成本是否更低","运行是否更稳定"]},"right":{"title":"谈生活还会问","items":["时间能否自己支配","能否真正休息","是否拥有选择","重要关系是否有空间"]}},
+        {"type":"textBox","x":120,"y":1030,"w":840,"minHeight":165,"paddingX":42,"paddingY":27,"text":"前一组指标变好，\n不会自动回答后一组问题。","fontSize":41,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":140,"y":1240,"w":800,"text":"不是否定效率，而是补上一把看人的尺子","fontSize":30,"fontWeight":580,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "进步之后，谁获得了\n更多生活的余地？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":130,"y":330,"w":820,"minHeight":110,"paddingX":38,"paddingY":22,"text":"便利值得珍惜，也值得多问一层","fontSize":38,"fontWeight":740,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"labelRow","x":120,"y":520,"w":840,"h":82,"labelW":250,"gap":40,"label":"01 什么更高效？","labelFill":"#718395","labelFontSize":28,"text":"生产、协作，还是生活本身？","fontSize":34,"fontWeight":700},
+        {"type":"labelRow","x":120,"y":655,"w":840,"h":82,"labelW":250,"gap":40,"label":"02 流向哪里？","labelFill":"#879B82","labelFontSize":28,"text":"被节省的时间与成本归谁？","fontSize":34,"fontWeight":700},
+        {"type":"labelRow","x":120,"y":790,"w":840,"h":82,"labelW":250,"gap":40,"label":"03 人得到什么？","labelFill":"#718395","labelFontSize":28,"text":"更多余地，还是更多期待？","fontSize":34,"fontWeight":700},
+        {"type":"textBox","x":110,"y":980,"w":860,"minHeight":225,"paddingX":46,"paddingY":31,"text":"历史的进步，常常解决的是\n“系统如何更高效运转”，\n不一定解决的是\n“一个人如何更好地生活”。","fontSize":40,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
