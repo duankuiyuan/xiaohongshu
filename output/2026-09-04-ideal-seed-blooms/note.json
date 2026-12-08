@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "topic": "别害怕，理想的种子一定会开花",
+    "publishTitle": "别害怕，理想的种子一定会开花",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "呈现一颗理想的种子从种下到开花经历的完整过程，而不只是在劝人等待"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "别害怕\n理想的种子一定会开花",
+      "titleSize": 68,
+      "titleColor": "#252724",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 100,
+          "y": 500,
+          "w": 880,
+          "h": 860,
+          "fit": "contain",
+          "opacity": 0.9
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 425,
+          "w": 720,
+          "text": "别因为现在没有开花，\n就怀疑曾经种下的种子。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "path",
+          "d": "M 188 1268 C 220 1276, 248 1292, 278 1310",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1238,
+          "w": 100,
+          "text": "播种",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "path",
+          "d": "M 352 1118 C 365 1142, 374 1160, 386 1178",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.56
+        },
+        {
+          "type": "text",
+          "x": 276,
+          "y": 1086,
+          "w": 100,
+          "text": "扎根",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "path",
+          "d": "M 516 946 C 520 972, 520 990, 518 1010",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "text",
+          "x": 442,
+          "y": 908,
+          "w": 100,
+          "text": "生长",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#718395",
+          "maxLines": 1
+        },
+        {
+          "type": "path",
+          "d": "M 664 754 C 658 778, 654 800, 656 824",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "text",
+          "x": 594,
+          "y": 714,
+          "w": 100,
+          "text": "变化",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "path",
+          "d": "M 874 596 C 850 610, 832 624, 816 642",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "text",
+          "x": 854,
+          "y": 548,
+          "w": 100,
+          "text": "开花",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "maxLines": 1
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "看不到变化的时候，\n人真的会害怕",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 390,
+          "y": 510,
+          "w": 690,
+          "h": 620,
+          "fit": "contain",
+          "opacity": 0.86
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 330,
+          "w": 500,
+          "text": "刚开始时，你很认真。\n认真学习、认真工作，\n认真改变自己，\n认真朝着想要的生活靠近。",
+          "fontSize": 30,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 535,
+          "w": 390,
+          "text": "可过了一段时间，\n好像什么都没有发生。",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.45,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 705,
+          "w": 420,
+          "text": "是不是自己不够好？\n是不是方向错了？\n是不是再努力也没有用？",
+          "fontSize": 32,
+          "fontWeight": 740,
+          "lineHeight": 1.55,
+          "color": "#B97855",
+          "maxLines": 3
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1125,
+          "w": 864,
+          "minHeight": 112,
+          "paddingX": 34,
+          "paddingY": 22,
+          "text": "真正难熬的，往往不是努力，\n而是努力以后迟迟没有回应。",
+          "fontSize": 30,
+          "fontWeight": 720,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.3,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.4,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "可真正的生长，\n往往先从扎根开始",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 400,
+          "y": 370,
+          "w": 680,
+          "h": 720,
+          "fit": "contain",
+          "opacity": 0.82
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 330,
+          "w": 410,
+          "text": "种子刚埋进土里时，\n地面上什么都没有。\n没有花，没有叶子，\n甚至看不到一点变化。",
+          "fontSize": 29,
+          "fontWeight": 540,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 650,
+          "w": 390,
+          "text": "可泥土下面，\n根正在一点一点生长。",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#879B82",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 850,
+          "w": 390,
+          "text": "你的每一次努力，\n都在慢慢改变着你。",
+          "fontSize": 33,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1120,
+          "w": 864,
+          "minHeight": 120,
+          "paddingX": 36,
+          "paddingY": 22,
+          "text": "根扎得越稳，以后才能长得更远。\n看不见的阶段，也可能是最重要的阶段。",
+          "fontSize": 30,
+          "fontWeight": 720,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.55,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从种子到花朵，\n风吹雨打本来就是一段路",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 420,
+          "y": 355,
+          "w": 660,
+          "h": 770,
+          "fit": "contain",
+          "opacity": 0.82
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 330,
+          "w": 390,
+          "text": "没有一颗种子，\n只经历阳光。",
+          "fontSize": 33,
+          "fontWeight": 720,
+          "lineHeight": 1.45,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 520,
+          "w": 430,
+          "text": "有过伤，有过疤，\n那是成长的代价",
+          "fontSize": 36,
+          "fontWeight": 740,
+          "lineHeight": 1.45,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 955,
+          "w": 430,
+          "text": "可风雨出现，\n并不意味着生长停止了。",
+          "fontSize": 36,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1150,
+          "w": 864,
+          "minHeight": 116,
+          "paddingX": 34,
+          "paddingY": 22,
+          "text": "有些根，恰恰是在风雨里扎得更深。\n风雨不是偏离人生，它本来就是人生的一部分。",
+          "fontSize": 29,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.14,
+          "stroke": "#718395",
+          "strokeOpacity": 0.45,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "会生长的种子，\n也会不断调整自己",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 520,
+          "y": 330,
+          "w": 560,
+          "h": 860,
+          "fit": "contain",
+          "opacity": 0.84
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 330,
+          "w": 390,
+          "text": "方向不对，\n就重新找方向。",
+          "fontSize": 29,
+          "fontWeight": 680,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 498,
+          "w": 390,
+          "text": "方法不对，\n就换一种方法。",
+          "fontSize": 29,
+          "fontWeight": 680,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 666,
+          "w": 390,
+          "text": "能力不够，\n就慢慢补上。",
+          "fontSize": 29,
+          "fontWeight": 680,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1080,
+          "w": 864,
+          "minHeight": 156,
+          "paddingX": 34,
+          "paddingY": 20,
+          "text": "坚定，不是固执。\n坚定的是想去的地方，\n调整的是抵达那里的方式。",
+          "fontSize": 31,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.48,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "世界万紫千红，\n花期本来就不相同",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 450,
+          "y": 350,
+          "w": 630,
+          "h": 780,
+          "fit": "contain",
+          "opacity": 0.78
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 330,
+          "w": 390,
+          "text": "有的花开在春天，\n有的花盛放在夏天，\n还有一些，\n要等很久才迎来自己的季节。",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 560,
+          "w": 450,
+          "text": "有人很早找到方向，\n有人走了很多年，\n才慢慢知道自己真正想要什么。",
+          "fontSize": 28,
+          "fontWeight": 620,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1020,
+          "w": 420,
+          "text": "坚定自己的内心，\n继续生长，继续调整。",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1168,
+          "w": 864,
+          "minHeight": 92,
+          "paddingX": 36,
+          "paddingY": 20,
+          "text": "你不需要和别人同时开花。",
+          "fontSize": 31,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.18,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.5,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有些变化，\n本来就在很久以后",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 260,
+          "y": 300,
+          "w": 780,
+          "h": 900,
+          "fit": "contain",
+          "opacity": 0.58
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 330,
+          "w": 470,
+          "text": "小时候种下一棵树，\n不会第二天就有树荫。\n今天读过的书，\n不会明天就改变人生。\n现在认真做的事情，\n也未必马上给你答案。",
+          "fontSize": 28,
+          "fontWeight": 540,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 800,
+          "w": 480,
+          "text": "直到很多年以后回头，\n才突然发现：\n原来那颗种子，\n早已经长成了自己\n曾经期待的模样。",
+          "fontSize": 32,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#B97855",
+          "maxLines": 5
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1160,
+          "w": 864,
+          "minHeight": 118,
+          "paddingX": 36,
+          "paddingY": 22,
+          "text": "有些花开得很慢，\n但慢，不等于不会到来。",
+          "fontSize": 32,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.14,
+          "stroke": "#718395",
+          "strokeOpacity": 0.5,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
