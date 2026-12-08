@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "topic": "新手如何理解爆款笔记",
+    "publishTitle": "新手做小红书，如何理解爆款笔记",
+    "nickname": "勤学慢思",
+    "pageCountReason": "保留用户设定的系统总起、三个观察角度、三个分析层次与行动收束；这些页面分别使用系统关系、平台路径、需求对比、三圈交集、心理节点、需求阶梯、价值层级和行动清单等不同视觉语法，继续合并会造成同页出现两套无关关系或超过5个同级信息块。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "爆款笔记的本质",
+      "subtitle": "平台·观众·自己 × 人性·需求·价值",
+      "titleSize": 80,
+      "elements": [
+        {"type":"rect","x":100,"y":620,"w":385,"h":545,"radius":34,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"pill","x":185,"y":660,"text":"3个角度","fill":"#B97855","color":"#F4F0E6","fontSize":28},
+        {"type":"text","x":145,"y":755,"w":295,"text":"平台\n观众\n自己","fontSize":56,"fontWeight":820,"lineHeight":1.7,"align":"center"},
+        {"type":"text","x":485,"y":800,"w":110,"text":"×","fontSize":86,"fontWeight":800,"align":"center","color":"#B97855"},
+        {"type":"rect","x":595,"y":620,"w":385,"h":545,"radius":34,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":680,"y":660,"text":"3个层次","fill":"#718395","color":"#F4F0E6","fontSize":28},
+        {"type":"text","x":640,"y":755,"w":295,"text":"人性\n需求\n价值","fontSize":56,"fontWeight":820,"lineHeight":1.7,"align":"center"},
+        {"type":"rect","x":165,"y":1215,"w":750,"h":105,"radius":26,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":205,"y":1244,"w":670,"text":"新手做小红书，先看懂这套底层逻辑","fontSize":31,"fontWeight":760,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "爆款不是玄学，是一个系统结果",
+      "elements": [
+        {"type":"rect","x":85,"y":400,"w":275,"h":270,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":115,"y":445,"w":215,"text":"平台","fontSize":40,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"text","x":115,"y":525,"w":215,"text":"愿意继续\n分发","fontSize":34,"fontWeight":720,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":360,"y":485,"w":70,"text":"＋","fontSize":58,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"rect","x":405,"y":400,"w":275,"h":270,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":435,"y":445,"w":215,"text":"观众","fontSize":40,"fontWeight":820,"align":"center","color":"#879B82"},
+        {"type":"text","x":435,"y":525,"w":215,"text":"愿意停留\n回应","fontSize":34,"fontWeight":720,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":680,"y":485,"w":70,"text":"＋","fontSize":58,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"rect","x":725,"y":400,"w":275,"h":270,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":755,"y":445,"w":215,"text":"自己","fontSize":40,"fontWeight":820,"align":"center","color":"#718395"},
+        {"type":"text","x":755,"y":525,"w":215,"text":"能够持续\n提供","fontSize":34,"fontWeight":720,"lineHeight":1.45,"align":"center"},
+        {"type":"arrow","x1":540,"y1":705,"x2":540,"y2":805,"stroke":"#B97855","strokeWidth":5},
+        {"type":"rect","x":150,"y":835,"w":780,"h":205,"radius":32,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":195,"y":885,"w":690,"text":"三方形成匹配\n一篇笔记才更可能被放大","fontSize":43,"fontWeight":820,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":135,"y":1115,"w":810,"h":170,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":175,"y":1150,"w":730,"text":"表层看数据，底层看需求\n新手先理解系统，再学习技巧","fontSize":35,"fontWeight":740,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "从平台看：爆款是流量的生意",
+      "elements": [
+        {"type":"text","x":120,"y":375,"w":840,"text":"内容能否让合适的人产生持续回应？","fontSize":34,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"line","x1":170,"y1":590,"x2":910,"y2":590,"stroke":"#D9C9A5","strokeWidth":8},
+        {"type":"node","cx":190,"cy":590,"r":28,"fill":"#B97855","label":"题封","labelX":125,"labelY":645,"labelW":130,"fontSize":30},
+        {"type":"node","cx":540,"cy":590,"r":28,"fill":"#879B82","label":"内容","labelX":475,"labelY":645,"labelW":130,"fontSize":30},
+        {"type":"node","cx":890,"cy":590,"r":28,"fill":"#718395","label":"结尾","labelX":825,"labelY":645,"labelW":130,"fontSize":30},
+        {"type":"rect","x":95,"y":745,"w":285,"h":250,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":125,"y":790,"w":225,"text":"让人想点","fontSize":37,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"text","x":125,"y":870,"w":225,"text":"对象明确\n承诺清楚","fontSize":32,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":398,"y":745,"w":285,"h":250,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":428,"y":790,"w":225,"text":"让人想读","fontSize":37,"fontWeight":820,"align":"center","color":"#879B82"},
+        {"type":"text","x":428,"y":870,"w":225,"text":"开头兑现\n结构顺畅","fontSize":32,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":700,"y":745,"w":285,"h":250,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":730,"y":790,"w":225,"text":"让人想回应","fontSize":37,"fontWeight":820,"align":"center","color":"#718395"},
+        {"type":"text","x":730,"y":870,"w":225,"text":"值得收藏\n愿意讨论","fontSize":32,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":130,"y":1080,"w":820,"h":205,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":175,"y":1115,"w":730,"text":"点击、继续阅读、互动\n是复盘线索，不是公开算法公式","fontSize":36,"fontWeight":760,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "从观众看：爆款是需求的满足",
+      "elements": [
+        {"type":"text","x":120,"y":375,"w":840,"text":"点赞往往不是起点，需求才是","fontSize":36,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"comparison","x":95,"y":470,"w":890,"h":590,
+          "left":{"title":"实用问题","items":["怎么做？","怎么选？","怎么避坑？","让我少走一步弯路"]},
+          "right":{"title":"情绪问题","items":["孤独与焦虑","迷茫与犹豫","渴望变好","原来不只我这样"]}
+        },
+        {"type":"rect","x":135,"y":1120,"w":810,"h":165,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":175,"y":1155,"w":730,"text":"解决一个具体问题\n或替观众说出一句心里话","fontSize":38,"fontWeight":800,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "从自己看：爆款是交集的艺术",
+      "elements": [
+        {"type":"circle","cx":365,"cy":670,"r":220,"fill":"#879B82","opacity":0.24,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":715,"cy":670,"r":220,"fill":"#718395","opacity":0.20,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":930,"r":220,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":235,"y":555,"w":230,"text":"你能写的\n经验·能力","fontSize":35,"fontWeight":760,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":605,"y":555,"w":230,"text":"用户想看的\n问题·期待","fontSize":35,"fontWeight":760,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":420,"y":900,"w":240,"text":"平台适合的\n内容形态","fontSize":35,"fontWeight":760,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":420,"y":725,"w":240,"text":"你的\n爆款区","fontSize":42,"fontWeight":840,"lineHeight":1.35,"align":"center","color":"#B97855"},
+        {"type":"text","x":120,"y":1120,"w":340,"text":"只写想写的\n容易自嗨","fontSize":31,"fontWeight":720,"lineHeight":1.45,"align":"center","color":"#718395"},
+        {"type":"text","x":620,"y":1120,"w":340,"text":"只追热门的\n容易内耗","fontSize":31,"fontWeight":720,"lineHeight":1.45,"align":"center","color":"#718395"},
+        {"type":"rect","x":145,"y":1220,"w":790,"h":95,"radius":24,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":185,"y":1245,"w":710,"text":"你的经验＋你的风格＋用户痛点","fontSize":35,"fontWeight":800,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "爆款常触发的5个人性开关",
+      "titleSize": 54,
+      "elements": [
+        {"type":"circle","cx":540,"cy":790,"r":150,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":410,"y":710,"w":260,"text":"为什么\n想点开？","fontSize":42,"fontWeight":840,"lineHeight":1.4,"align":"center"},
+        {"type":"circle","cx":250,"cy":500,"r":110,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":155,"y":445,"w":190,"text":"好奇\n想补齐答案","fontSize":31,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":540,"cy":465,"r":110,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":445,"y":410,"w":190,"text":"懒惰\n想少走步骤","fontSize":31,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":830,"cy":500,"r":110,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":735,"y":445,"w":190,"text":"恐惧\n想避免损失","fontSize":31,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":315,"cy":1070,"r":110,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":220,"y":1015,"w":190,"text":"从众\n想参考别人","fontSize":31,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":765,"cy":1070,"r":110,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":670,"y":1015,"w":190,"text":"共鸣\n想被理解","fontSize":31,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"path","d":"M 325 575 C 380 630, 405 660, 430 700 M 540 575 C 540 620, 540 650, 540 675 M 755 575 C 700 630, 675 660, 650 700 M 390 1000 C 435 950, 465 925, 485 900 M 690 1000 C 645 950, 615 925, 595 900","stroke":"#D9C9A5","strokeWidth":4,"fill":"none"},
+        {"type":"text","x":125,"y":1255,"w":830,"text":"开关让人停下，价值决定能否留下","fontSize":34,"fontWeight":800,"align":"center","color":"#B97855"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用马斯洛，看懂爆款选题的需求",
+      "titleSize": 54,
+      "elements": [
+        {"type":"rect","x":300,"y":390,"w":480,"h":170,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":330,"y":425,"w":420,"text":"自我实现","fontSize":37,"fontWeight":820,"align":"center","color":"#718395"},
+        {"type":"text","x":330,"y":490,"w":420,"text":"意义 · 认知升级 · 活法","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"rect","x":240,"y":575,"w":600,"h":170,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":270,"y":610,"w":540,"text":"尊重","fontSize":37,"fontWeight":820,"align":"center","color":"#879B82"},
+        {"type":"text","x":270,"y":675,"w":540,"text":"变美 · 搞钱 · 成长 · 被认可","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"rect","x":180,"y":760,"w":720,"h":170,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":210,"y":795,"w":660,"text":"社交与归属","fontSize":37,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"text","x":210,"y":860,"w":660,"text":"关系 · 情感 · 家庭 · 圈子","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"rect","x":120,"y":945,"w":840,"h":170,"radius":28,"fill":"#D9C9A5","opacity":0.42,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":150,"y":980,"w":780,"text":"生理与安全","fontSize":37,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"text","x":150,"y":1045,"w":780,"text":"省钱 · 健康 · 避坑 · 安全感","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"text","x":125,"y":1155,"w":830,"text":"越接近日常，受众面通常更广；越向上，认同可能更深","fontSize":30,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"rect","x":170,"y":1220,"w":740,"h":90,"radius":24,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":205,"y":1245,"w":670,"text":"它是选题地图，不是流量排行榜","fontSize":32,"fontWeight":800,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "价值层次，决定一篇笔记的上限",
+      "elements": [
+        {"type":"rect","x":125,"y":930,"w":830,"h":230,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":165,"y":965,"w":210,"text":"表层","fontSize":34,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"text","x":385,"y":965,"w":520,"text":"信息价值｜让我知道原本不知道的","fontSize":34,"fontWeight":760,"align":"center"},
+        {"type":"text","x":165,"y":1060,"w":740,"text":"资料、方法、清单、信息差","fontSize":30,"fontWeight":680,"align":"center","color":"#718395"},
+        {"type":"rect","x":190,"y":665,"w":700,"h":230,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":225,"y":700,"w":180,"text":"中层","fontSize":34,"fontWeight":820,"align":"center","color":"#879B82"},
+        {"type":"text","x":415,"y":700,"w":425,"text":"情绪价值｜让我被理解","fontSize":34,"fontWeight":760,"align":"center"},
+        {"type":"text","x":225,"y":795,"w":630,"text":"爽感、陪伴、安慰、力量","fontSize":30,"fontWeight":680,"align":"center","color":"#718395"},
+        {"type":"rect","x":255,"y":400,"w":570,"h":230,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":290,"y":435,"w":150,"text":"深层","fontSize":34,"fontWeight":820,"align":"center","color":"#718395"},
+        {"type":"text","x":450,"y":435,"w":325,"text":"认知价值｜让我换个角度判断","fontSize":33,"fontWeight":760,"align":"center"},
+        {"type":"text","x":290,"y":535,"w":500,"text":"解释、框架、新视角","fontSize":30,"fontWeight":680,"align":"center","color":"#718395"},
+        {"type":"text","x":135,"y":1195,"w":810,"text":"干货＋故事＋判断＝信息＋情绪＋认知","fontSize":33,"fontWeight":800,"align":"center","color":"#B97855"},
+        {"type":"text","x":135,"y":1260,"w":810,"text":"叠加可以更完整，但每一层都要服务同一个问题","fontSize":29,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把6个维度，收束成一套行动",
+      "elements": [
+        {"type":"pill","x":370,"y":370,"text":"理解框架，不是保证公式","fill":"#718395","color":"#F4F0E6","fontSize":27},
+        {"type":"rect","x":110,"y":445,"w":860,"h":185,"radius":30,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":145,"y":490,"w":790,"text":"痛点选题 × 人性开关\n× 价值叠加 × 平台反馈","fontSize":40,"fontWeight":840,"lineHeight":1.45,"align":"center"},
+        {"type":"steps","x":125,"y":700,"w":830,"gap":142,"items":[
+          {"title":"拆3篇同赛道爆款","body":"标出它们对应的角度、需求与人性开关。"},
+          {"title":"重看自己的选题","body":"它在回应哪一层需求？受众为什么在意？"},
+          {"title":"动笔前问3个问题","body":"解决什么需求？触发什么开关？给几层价值？"},
+          {"title":"发布后逐环复盘","body":"点开、阅读、收藏与讨论，弱在哪一环？"}
+        ]},
+        {"type":"text","x":135,"y":1270,"w":810,"text":"一次只改一个主要变量，下一篇才知道哪里变好了","fontSize":29,"fontWeight":720,"align":"center","color":"#B97855"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "一篇笔记爆了，就等于它更好吗？",
+      "elements": [
+        {"type":"comparison","x":95,"y":410,"w":890,"h":650,
+          "left":{"title":"它可能说明","items":["在一个具体时刻","面对一群具体的人","需求与表达形成匹配","获得了更强传播回应"]},
+          "right":{"title":"它不能证明","items":["对所有人都正确","内容价值一定更高","这种方法适合所有选题","下一篇还能稳定复现"]}
+        },
+        {"type":"rect","x":130,"y":1120,"w":820,"h":170,"radius":30,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":170,"y":1150,"w":740,"text":"把爆款当反馈，不把爆款当证书","fontSize":39,"fontWeight":840,"align":"center","color":"#B97855"},
+        {"type":"text","x":170,"y":1225,"w":740,"text":"学会为什么被看见，也要决定什么值得长期写","fontSize":30,"fontWeight":720,"align":"center","color":"#718395"}
+      ]
+    }
+  ]
+}
