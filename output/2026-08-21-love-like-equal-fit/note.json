@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "topic": "爱情里喜欢就等于合适吗",
+    "publishTitle": "合适练习题03｜爱情里喜欢就等于合适吗",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "喜欢", "learningPage": 1},
+      {"coverText": "合适", "learningPage": 1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "爱情里，喜欢就等于合适吗？",
+      "subtitle": "喜欢让人靠近，合适看相处以后",
+      "elements": [
+        {"type":"pill","x":716,"y":86,"w":268,"text":"合适练习题 03","fill":"#718395","color":"#F4F0E6"},
+        {"type":"circle","cx":362,"cy":736,"r":184,"fill":"#F3E9DF","opacity":0.92,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":718,"cy":736,"r":184,"fill":"#E8EDE6","opacity":0.92,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":230,"y":654,"w":264,"text":"喜欢\n想靠近","fontSize":48,"fontWeight":840,"lineHeight":1.32,"align":"center"},
+        {"type":"text","x":586,"y":654,"w":264,"text":"合适\n能相处","fontSize":48,"fontWeight":840,"lineHeight":1.32,"align":"center"},
+        {"type":"textBox","x":330,"y":908,"w":420,"minHeight":96,"paddingX":28,"paddingY":18,"text":"靠近以后，仍能相处","fontSize":34,"fontWeight":800,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":2,"radius":26,"align":"center"},
+        {"type":"textBox","x":132,"y":1088,"w":816,"minHeight":174,"paddingX":42,"paddingY":26,"text":"喜欢是一种感受；\n合适，是一段关系在日常里的表现。","fontSize":42,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "喜欢让人靠近，合适看相处",
+      "elements": [
+        {"type":"comparison","x":96,"y":274,"w":888,"h":520,"left":{"title":"喜欢在问","items":["我想不想靠近他？","我愿不愿意分享？","见面时有没有心动？"]},"right":{"title":"合适在看","items":["不同能否被尊重？","分歧能否被讨论？","困难能否一起处理？"]},"leftColor":"#B97855","rightColor":"#879B82"},
+        {"type":"textBox","x":126,"y":924,"w":828,"minHeight":186,"paddingX":42,"paddingY":26,"text":"一种感受，和一段关系状态，\n不是同一件事。","fontSize":43,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":244,"y":1210,"w":592,"text":"喜欢很真实，但它不能替代相处","fill":"#718395","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "被看见：\n你的需要能被认真对待吗？",
+      "elements": [
+        {"type":"labelRow","x":112,"y":350,"w":856,"h":96,"labelW":238,"gap":38,"label":"说出不舒服","labelFill":"#718395","text":"不是立刻被说成“你想太多”。","labelFontSize":30,"fontSize":34,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":526,"w":856,"h":96,"labelW":238,"gap":38,"label":"表达期望","labelFill":"#879B82","text":"对方愿意听懂，而非急着逃开。","labelFontSize":30,"fontSize":34,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":702,"w":856,"h":96,"labelW":238,"gap":38,"label":"分享好事","labelFill":"#B97855","text":"你的开心，会得到真诚回应。","labelFontSize":30,"fontSize":34,"fontWeight":740},
+        {"type":"textBox","x":126,"y":974,"w":828,"minHeight":186,"paddingX":42,"paddingY":26,"text":"被看见，不是对方每次都同意，\n而是愿意理解、重视并回应。","fontSize":40,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不同：能协商，不靠一方迁就",
+      "elements": [
+        {"type":"comparison","x":96,"y":280,"w":888,"h":536,"left":{"title":"磨合","items":["双方都会调整一点","需求可以被说清","约定能随着现实更新"]},"right":{"title":"单方迁就","items":["只有一个人不断改变","分歧总被说成“你敏感”","谈过以后，主要问题不变"]},"leftColor":"#879B82","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":930,"w":832,"minHeight":196,"paddingX":42,"paddingY":26,"text":"合适不是两个人没有不同，\n而是不同不会让其中一人越来越小。","fontSize":41,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":258,"y":1216,"w":564,"text":"磨合是一起找办法，不是一个人忍","fill":"#B97855","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "现实：遇到难题，能不能一起处理",
+      "elements": [
+        {"type":"steps","x":144,"y":282,"w":792,"items":[{"title":"先面对问题","body":"不把压力和情绪全丢给对方"},{"title":"再一起商量","body":"讨论时间、距离、安排或边界"},{"title":"最后看行动","body":"说过的调整，后来有没有做到"}],"direction":"vertical"},
+        {"type":"textBox","x":126,"y":818,"w":828,"minHeight":202,"paddingX":42,"paddingY":28,"text":"不是每个难题都能立刻解决，\n但要看双方是否愿意\n把它当成“我们要一起处理的事”。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":280,"y":1132,"w":520,"text":"相处的答案，最后要落在行动里","fill":"#718395","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "喜欢很深，就该留下吗？",
+      "elements": [
+        {"type":"comparison","x":96,"y":288,"w":888,"h":492,"left":{"title":"可以继续观察","items":["分歧能被认真讨论","边界仍被尊重","双方都愿意调整"]},"right":{"title":"不能靠喜欢硬扛","items":["反复羞辱或贬低","威胁、控制或强迫","只有一方不断修复"]},"leftColor":"#879B82","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":888,"w":832,"minHeight":160,"paddingX":42,"paddingY":24,"text":"喜欢可以是留下的理由，\n但不能替代安全、尊重与双方行动。","fontSize":40,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"textBox","x":124,"y":1116,"w":832,"minHeight":128,"paddingX":34,"paddingY":20,"text":"若涉及威胁、强迫、暴力或持续羞辱，优先保证安全，并向可信亲友、当地专业或紧急服务求助。","fontSize":30,"fontWeight":720,"lineHeight":1.4,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28,"align":"center"}
+      ]
+    }
+  ]
+}
