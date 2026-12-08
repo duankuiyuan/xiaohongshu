@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "topic": "目标 vs 欲望",
+    "publishTitle": "目标 vs 欲望：它们何时才会冲突？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "帮助读者判断欲望与当前目标何时构成冲突，并提供一个描述冲突的记录框架"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "目标 vs 欲望\n它们何时才会冲突？",
+      "titleSize": 68,
+      "subtitle": "先看关系，别急着判对错",
+      "subtitleSize": 33,
+      "elements": [
+        {"type":"textBox","x":112,"y":500,"w":380,"minHeight":132,"paddingX":34,"paddingY":22,"text":"欲望\n此刻想要什么","fontSize":40,"fontWeight":840,"lineHeight":1.33,"align":"center","fill":"#F3E9DF","fillOpacity":0.94,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":588,"y":500,"w":380,"minHeight":132,"paddingX":34,"paddingY":22,"text":"目标\n当前要推进什么","fontSize":40,"fontWeight":840,"lineHeight":1.33,"align":"center","fill":"#E8EDE6","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"path","d":"M 306 678 C 366 728, 424 752, 472 780","stroke":"#B97855","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 774 678 C 714 728, 656 752, 608 780","stroke":"#879B82","strokeWidth":6,"fill":"none"},
+        {"type":"circle","cx":540,"cy":814,"r":122,"fill":"#D9C9A5","opacity":0.67,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":380,"y":758,"w":320,"text":"它们会\n互相妨碍吗？","fontSize":42,"fontWeight":850,"lineHeight":1.30,"align":"center"},
+        {"type":"textBox","x":152,"y":1038,"w":776,"minHeight":126,"paddingX":42,"paddingY":24,"text":"欲望不必被消灭\n先看它和目标的关系","fontSize":42,"fontWeight":850,"lineHeight":1.39,"align":"center","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":3,"radius":32}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "欲望不是目标的反面",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":132,"y":284,"w":816,"minHeight":118,"paddingX":40,"paddingY":22,"text":"研究会把“欲望”与“和目标冲突的欲望”分开记录","fontSize":36,"fontWeight":800,"lineHeight":1.40,"align":"center","fill":"#EEF0F2","fillOpacity":0.93,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":438,"x2":540,"y2":492,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":116,"y":538,"w":848,"h":94,"labelW":190,"gap":38,"label":"无关","labelFill":"#718395","text":"这份欲望没有影响当前目标","labelFontSize":30,"fontSize":35,"fontWeight":790},
+        {"type":"labelRow","x":116,"y":700,"w":848,"h":94,"labelW":190,"gap":38,"label":"补充","labelFill":"#879B82","text":"它可能为目标留出恢复或支持","labelFontSize":30,"fontSize":35,"fontWeight":790},
+        {"type":"labelRow","x":116,"y":862,"w":848,"h":94,"labelW":190,"gap":38,"label":"冲突","labelFill":"#B97855","text":"满足它会让当前目标更难推进","labelFontSize":30,"fontSize":35,"fontWeight":790},
+        {"type":"text","x":160,"y":1052,"w":760,"text":"先辨认关系，别先把欲望判成问题。","fontSize":38,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":240,"y":1152,"w":600,"text":"参考：Hofmann、Vohs、Baumeister（2012）","fontSize":28,"fontWeight":520,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "冲突，发生在它妨碍目标时",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":140,"y":290,"w":800,"minHeight":118,"paddingX":42,"paddingY":22,"text":"别先问：我该不该忍住这个欲望？","fontSize":40,"fontWeight":820,"lineHeight":1.40,"align":"center","fill":"#F3E9DF","fillOpacity":0.93,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":446,"x2":540,"y2":510,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":128,"y":548,"w":824,"minHeight":138,"paddingX":46,"paddingY":26,"text":"先问：满足它，会不会让\n当前要推进的事更难完成？","fontSize":42,"fontWeight":850,"lineHeight":1.40,"align":"center","fill":"#E8EDE6","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"path","d":"M 472 742 C 400 790, 338 820, 250 850","stroke":"#879B82","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 608 742 C 680 790, 742 820, 830 850","stroke":"#B97855","strokeWidth":6,"fill":"none"},
+        {"type":"textBox","x":116,"y":872,"w":320,"minHeight":124,"paddingX":30,"paddingY":22,"text":"不会\n不必先判为问题","fontSize":35,"fontWeight":800,"lineHeight":1.36,"align":"center","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":644,"y":872,"w":320,"minHeight":124,"paddingX":30,"paddingY":22,"text":"会\n这是需要处理的冲突","fontSize":35,"fontWeight":800,"lineHeight":1.36,"align":"center","fill":"#F3E9DF","fillOpacity":0.94,"stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"text","x":156,"y":1070,"w":768,"text":"冲突的关键，不是欲望强不强，而是它和目标的关系。","fontSize":35,"fontWeight":790,"lineHeight":1.42,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "同一种欲望，关系也会变",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":132,"y":286,"w":816,"minHeight":112,"paddingX":42,"paddingY":22,"text":"“想休息”本身，不说明它在帮你还是妨碍你","fontSize":37,"fontWeight":820,"lineHeight":1.40,"align":"center","fill":"#EEF0F2","fillOpacity":0.93,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"comparison","x":100,"y":470,"w":880,"h":410,"left":{"title":"当前需要恢复","items":["休息可能是在照顾状态","不必自动视为目标对手"]},"right":{"title":"正在完成一件要紧的事","items":["休息时间可能挤占投入","需要看这次怎么安排"]}},
+        {"type":"textBox","x":140,"y":954,"w":800,"minHeight":126,"paddingX":42,"paddingY":24,"text":"关系会随目标、时机和处境变化\n别用一次选择给自己下结论","fontSize":38,"fontWeight":840,"lineHeight":1.40,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"text","x":250,"y":1144,"w":580,"text":"参考：Britton 等（2023）","fontSize":28,"fontWeight":520,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先把冲突写具体",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":132,"y":284,"w":816,"minHeight":120,"paddingX":42,"paddingY":22,"text":"这是帮助描述冲突的记录框架\n不是放之四海皆准的解法","fontSize":37,"fontWeight":800,"lineHeight":1.40,"align":"center","fill":"#F3E9DF","fillOpacity":0.93,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"labelRow","x":116,"y":510,"w":848,"h":104,"labelW":154,"gap":38,"label":"01","labelFill":"#B97855","text":"我现在想要什么？","labelFontSize":34,"fontSize":37,"fontWeight":820},
+        {"type":"labelRow","x":116,"y":688,"w":848,"h":104,"labelW":154,"gap":38,"label":"02","labelFill":"#879B82","text":"我正在推进什么？","labelFontSize":34,"fontSize":37,"fontWeight":820},
+        {"type":"labelRow","x":116,"y":866,"w":848,"h":112,"labelW":154,"gap":38,"label":"03","labelFill":"#718395","text":"它们具体在哪件事上相互妨碍？","labelFontSize":34,"fontSize":35,"fontWeight":820},
+        {"type":"textBox","x":146,"y":1056,"w":788,"minHeight":116,"paddingX":42,"paddingY":22,"text":"描述清楚后，再决定这次怎么取舍","fontSize":39,"fontWeight":840,"lineHeight":1.40,"align":"center","fill":"#E8EDE6","fillOpacity":0.93,"stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "取舍，不是给自己判分",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":138,"y":270,"w":804,"minHeight":146,"paddingX":46,"paddingY":26,"text":"一次满足欲望\n不等于你没有目标","fontSize":43,"fontWeight":840,"lineHeight":1.42,"align":"center","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":540,"y1":462,"x2":540,"y2":526,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":138,"y":568,"w":804,"minHeight":146,"paddingX":46,"paddingY":26,"text":"一次暂缓欲望\n也不自动证明你更自律","fontSize":43,"fontWeight":840,"lineHeight":1.42,"align":"center","fill":"#F3E9DF","fillOpacity":0.94,"stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"line","x1":250,"y1":818,"x2":830,"y2":818,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"text","x":164,"y":892,"w":752,"text":"更值得先看的是：\n这一次选择，和当前目标是什么关系？","fontSize":40,"fontWeight":800,"lineHeight":1.46,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
