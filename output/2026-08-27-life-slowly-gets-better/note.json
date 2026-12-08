@@ -1,0 +1,1141 @@
+{
+  "meta": {
+    "topic": "人生一定是可以慢慢变好的",
+    "publishTitle": "人生一定是可以慢慢变好的",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者重新看见那些不明显、但确实发生过的变化"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生一定是\n可以慢慢变好的",
+      "subtitle": "很多改变，都是后来才看见的。",
+      "titleSize": 72,
+      "subtitleSize": 32,
+      "elements": [
+        {
+          "type": "circle",
+          "cx": 826,
+          "cy": 606,
+          "r": 150,
+          "fill": "#D9C9A5",
+          "opacity": 0.14
+        },
+        {
+          "type": "circle",
+          "cx": 826,
+          "cy": 606,
+          "r": 108,
+          "fill": "#D9C9A5",
+          "opacity": 0.22
+        },
+        {
+          "type": "line",
+          "x1": 938,
+          "y1": 606,
+          "x2": 975,
+          "y2": 606,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.52
+        },
+        {
+          "type": "line",
+          "x1": 920,
+          "y1": 552,
+          "x2": 952,
+          "y2": 534,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.44
+        },
+        {
+          "type": "line",
+          "x1": 880,
+          "y1": 512,
+          "x2": 899,
+          "y2": 480,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.52
+        },
+        {
+          "type": "line",
+          "x1": 826,
+          "y1": 494,
+          "x2": 826,
+          "y2": 457,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.44
+        },
+        {
+          "type": "line",
+          "x1": 772,
+          "y1": 512,
+          "x2": 753,
+          "y2": 480,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.52
+        },
+        {
+          "type": "line",
+          "x1": 732,
+          "y1": 552,
+          "x2": 700,
+          "y2": 534,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.44
+        },
+        {
+          "type": "line",
+          "x1": 714,
+          "y1": 606,
+          "x2": 677,
+          "y2": 606,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.52
+        },
+        {
+          "type": "line",
+          "x1": 732,
+          "y1": 660,
+          "x2": 700,
+          "y2": 678,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.44
+        },
+        {
+          "type": "line",
+          "x1": 772,
+          "y1": 700,
+          "x2": 753,
+          "y2": 732,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.52
+        },
+        {
+          "type": "line",
+          "x1": 826,
+          "y1": 718,
+          "x2": 826,
+          "y2": 755,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.44
+        },
+        {
+          "type": "line",
+          "x1": 880,
+          "y1": 700,
+          "x2": 899,
+          "y2": 732,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.52
+        },
+        {
+          "type": "line",
+          "x1": 920,
+          "y1": 660,
+          "x2": 952,
+          "y2": 678,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.44
+        },
+        {
+          "type": "circle",
+          "cx": 826,
+          "cy": 606,
+          "r": 70,
+          "fill": "#D9C9A5",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "opacity": 0.92
+        },
+        {
+          "type": "circle",
+          "cx": 804,
+          "cy": 582,
+          "r": 24,
+          "fill": "#F4F0E6",
+          "opacity": 0.34
+        },
+        {
+          "type": "path",
+          "d": "M -120 1015 L 215 850 L 315 935 L 455 760 L 575 905 L 700 790 L 820 915 L 970 805 L 1200 835 L 1200 1450 L -120 1450 Z",
+          "fill": "#718395",
+          "stroke": "none",
+          "opacity": 0.10
+        },
+        {
+          "type": "path",
+          "d": "M 95 990 L 215 850 L 315 935 L 455 760 L 575 905 L 700 790 L 820 915 L 970 805",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.28
+        },
+        {
+          "type": "path",
+          "d": "M -120 1115 L 240 930 L 365 1055 L 540 865 L 695 1045 L 840 915 L 1200 1080 L 1200 1450 L -120 1450 Z",
+          "fill": "#879B82",
+          "stroke": "none",
+          "opacity": 0.14
+        },
+        {
+          "type": "path",
+          "d": "M 80 1115 L 240 930 L 365 1055 L 540 865 L 695 1045 L 840 915 L 1000 1080",
+          "stroke": "#879B82",
+          "strokeWidth": 4,
+          "fill": "none",
+          "opacity": 0.32
+        },
+        {
+          "type": "path",
+          "d": "M -120 1190 L 190 1040 L 315 1140 L 470 980 L 610 1135 L 760 995 L 900 1120 L 1200 1025 L 1200 1450 L -120 1450 Z",
+          "fill": "#D9C9A5",
+          "stroke": "none",
+          "opacity": 0.22
+        },
+        {
+          "type": "path",
+          "d": "M 405 815 L 455 760 L 500 815 L 477 802 L 455 824 L 434 801 Z",
+          "fill": "#F4F0E6",
+          "stroke": "none",
+          "opacity": 0.62
+        },
+        {
+          "type": "path",
+          "d": "M 662 832 L 700 790 L 738 835 L 718 823 L 700 842 L 682 822 Z",
+          "fill": "#F4F0E6",
+          "stroke": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "path",
+          "d": "M 105 1135 C 205 1105, 265 1135, 350 1075 C 430 1018, 425 965, 505 930 C 585 895, 555 835, 645 805 C 705 785, 738 748, 782 722",
+          "stroke": "#718395",
+          "strokeWidth": 50,
+          "fill": "none",
+          "opacity": 0.24
+        },
+        {
+          "type": "path",
+          "d": "M 105 1135 C 205 1105, 265 1135, 350 1075 C 430 1018, 425 965, 505 930 C 585 895, 555 835, 645 805 C 705 785, 738 748, 782 722",
+          "stroke": "#D9C9A5",
+          "strokeWidth": 34,
+          "fill": "none",
+          "opacity": 0.96
+        },
+        {
+          "type": "path",
+          "d": "M 105 1135 C 205 1105, 265 1135, 350 1075 C 430 1018, 425 965, 505 930 C 585 895, 555 835, 645 805 C 705 785, 738 748, 782 722",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.42
+        },
+        {
+          "type": "line",
+          "x1": 113,
+          "y1": 1026,
+          "x2": 113,
+          "y2": 1094,
+          "stroke": "#3F433E",
+          "strokeWidth": 5
+        },
+        {
+          "type": "circle",
+          "cx": 113,
+          "cy": 1004,
+          "r": 18,
+          "fill": "#B97855"
+        },
+        {
+          "type": "line",
+          "x1": 113,
+          "y1": 1050,
+          "x2": 95,
+          "y2": 1078,
+          "stroke": "#3F433E",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 113,
+          "y1": 1050,
+          "x2": 135,
+          "y2": 1071,
+          "stroke": "#3F433E",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 113,
+          "y1": 1093,
+          "x2": 105,
+          "y2": 1135,
+          "stroke": "#3F433E",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 113,
+          "y1": 1093,
+          "x2": 128,
+          "y2": 1124,
+          "stroke": "#3F433E",
+          "strokeWidth": 4
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总以为，变好应该很明显",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 275,
+          "w": 840,
+          "minHeight": 174,
+          "paddingX": 46,
+          "paddingY": 28,
+          "text": "我们之所以觉得人生没有变好，\n不是因为真的什么都没有改变，\n而是因为我们把“变好”想得太大了。",
+          "fontSize": 36,
+          "fontWeight": 690,
+          "lineHeight": 1.44,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.11,
+          "stroke": "#718395",
+          "strokeOpacity": 0.46,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 500,
+          "w": 840,
+          "text": "我们以为，变好应该是：",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "pill",
+          "x": 110,
+          "y": 575,
+          "w": 260,
+          "text": "更多的钱",
+          "fill": "#718395",
+          "fontSize": 29
+        },
+        {
+          "type": "pill",
+          "x": 410,
+          "y": 575,
+          "w": 260,
+          "text": "更好的工作",
+          "fill": "#879B82",
+          "fontSize": 29
+        },
+        {
+          "type": "pill",
+          "x": 710,
+          "y": 575,
+          "w": 260,
+          "text": "真正喜欢的人",
+          "fill": "#B97855",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 225,
+          "y": 685,
+          "w": 280,
+          "text": "稳定的生活",
+          "fill": "#879B82",
+          "fontSize": 29
+        },
+        {
+          "type": "pill",
+          "x": 575,
+          "y": 685,
+          "w": 280,
+          "text": "理想中的自己",
+          "fill": "#B97855",
+          "fontSize": 29
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 830,
+          "w": 840,
+          "minHeight": 150,
+          "paddingX": 44,
+          "paddingY": 26,
+          "text": "所以只要这些事情还没有发生，\n我们就很容易觉得：\n“我的人生好像还是老样子。”",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.44,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.25,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.52,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1085,
+          "w": 780,
+          "text": "可也许，\n真正的人生并不是这样改变的。",
+          "fontSize": 40,
+          "fontWeight": 730,
+          "lineHeight": 1.5,
+          "color": "#3F433E",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正的变好，往往很小",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "labelRow",
+          "x": 105,
+          "y": 285,
+          "w": 870,
+          "h": 105,
+          "labelW": 170,
+          "gap": 34,
+          "label": "难过",
+          "labelFill": "#718395",
+          "text": "以前难过三天，现在一个晚上就能慢慢消化。",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 650
+        },
+        {
+          "type": "labelRow",
+          "x": 105,
+          "y": 440,
+          "w": 870,
+          "h": 105,
+          "labelW": 170,
+          "gap": 34,
+          "label": "拒绝",
+          "labelFill": "#879B82",
+          "text": "以前不敢拒绝，现在敢说：\n“这件事我不想做。”",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 650
+        },
+        {
+          "type": "labelRow",
+          "x": 105,
+          "y": 595,
+          "w": 870,
+          "h": 105,
+          "labelW": 170,
+          "gap": 34,
+          "label": "评价",
+          "labelFill": "#B97855",
+          "text": "以前害怕别人不喜欢自己，现在偶尔也会觉得：“算了。”",
+          "labelFontSize": 28,
+          "fontSize": 31,
+          "fontWeight": 650
+        },
+        {
+          "type": "labelRow",
+          "x": 105,
+          "y": 750,
+          "w": 870,
+          "h": 105,
+          "labelW": 170,
+          "gap": 34,
+          "label": "犯错",
+          "labelFill": "#718395",
+          "text": "以前反复责怪自己，现在懂得：人本来就会犯错。",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 650
+        },
+        {
+          "type": "labelRow",
+          "x": 105,
+          "y": 905,
+          "w": 870,
+          "h": 105,
+          "labelW": 170,
+          "gap": 34,
+          "label": "答案",
+          "labelFill": "#879B82",
+          "text": "以前总想马上得到答案，现在接受有些问题可以暂时没有答案。",
+          "labelFontSize": 28,
+          "fontSize": 31,
+          "fontWeight": 650
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1095,
+          "w": 840,
+          "minHeight": 152,
+          "paddingX": 44,
+          "paddingY": 24,
+          "text": "这些变化很小。\n小到发生的时候，我们甚至不会觉得：\n“我的人生正在变好。”",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.24,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.48,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正的成长，很少有声音",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 125,
+          "y": 285,
+          "w": 830,
+          "text": "你不会在某一天突然醒来，\n发现自己已经完全不焦虑了；\n也不会突然成为一个成熟、坚定、勇敢的人。",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 135 720 C 265 640, 330 675, 420 620 C 505 568, 555 765, 665 708 C 760 658, 815 630, 945 555",
+          "stroke": "#718395",
+          "strokeWidth": 7,
+          "fill": "none",
+          "opacity": 0.68
+        },
+        {
+          "type": "node",
+          "cx": 235,
+          "cy": 666,
+          "r": 15,
+          "fill": "#879B82",
+          "label": "想通一点",
+          "labelX": 175,
+          "labelY": 730
+        },
+        {
+          "type": "node",
+          "cx": 420,
+          "cy": 620,
+          "r": 15,
+          "fill": "#B97855",
+          "label": "放下一点",
+          "labelX": 360,
+          "labelY": 550
+        },
+        {
+          "type": "node",
+          "cx": 590,
+          "cy": 735,
+          "r": 15,
+          "fill": "#718395",
+          "label": "又难过一次",
+          "labelX": 500,
+          "labelY": 790
+        },
+        {
+          "type": "node",
+          "cx": 810,
+          "cy": 632,
+          "r": 15,
+          "fill": "#B97855",
+          "label": "再学会一点",
+          "labelX": 720,
+          "labelY": 690
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 870,
+          "w": 840,
+          "minHeight": 180,
+          "paddingX": 46,
+          "paddingY": 28,
+          "text": "人生不是一条笔直向上的线。\n它更像是：走两步，停一下；\n想明白一点，又困惑一点。",
+          "fontSize": 37,
+          "fontWeight": 710,
+          "lineHeight": 1.46,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.13,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.50,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 145,
+          "y": 1145,
+          "w": 790,
+          "text": "可只要时间足够长，\n很多东西真的会一点点改变。",
+          "fontSize": 39,
+          "fontWeight": 730,
+          "lineHeight": 1.48,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些东西没有消失，\n但你变得不一样了",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 340,
+          "w": 840,
+          "text": "也许生活没有突然变轻松。\n工作还是会累，关系还是会有遗憾，\n未来还是会让人不确定。",
+          "fontSize": 33,
+          "fontWeight": 640,
+          "lineHeight": 1.48,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "labelRow",
+          "x": 105,
+          "y": 500,
+          "w": 870,
+          "h": 118,
+          "labelW": 200,
+          "gap": 38,
+          "label": "遇到问题",
+          "labelFill": "#718395",
+          "text": "以前只会想：“为什么偏偏是我？”\n后来开始想：“那我现在能做什么？”",
+          "labelFontSize": 28,
+          "fontSize": 33,
+          "fontWeight": 680
+        },
+        {
+          "type": "pill",
+          "x": 105,
+          "y": 680,
+          "w": 200,
+          "h": 86,
+          "text": "面对失去",
+          "fill": "#879B82",
+          "fontSize": 28
+        },
+        {
+          "type": "text",
+          "x": 343,
+          "y": 650,
+          "w": 632,
+          "text": "以前害怕失去，所以拼命抓住。\n后来慢慢知道：有些东西离开，\n并不代表自己的人生就结束了。",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 840,
+          "w": 870,
+          "h": 118,
+          "labelW": 200,
+          "gap": 38,
+          "label": "想要安心",
+          "labelFill": "#B97855",
+          "text": "以前觉得：一定要所有事情都顺利，\n自己才可以安心。",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 680
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1015,
+          "w": 840,
+          "minHeight": 188,
+          "paddingX": 44,
+          "paddingY": 27,
+          "text": "真正的安全感，不是生活永远不会出问题，\n而是你越来越相信：就算出了问题，\n自己也可以一点点处理。",
+          "fontSize": 34,
+          "fontWeight": 730,
+          "lineHeight": 1.44,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.56,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "变好，不一定是得到更多",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 282,
+          "w": 840,
+          "text": "我们很容易把“更好的人生”理解成拥有更多：",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "pill",
+          "x": 105,
+          "y": 380,
+          "w": 260,
+          "text": "更多的钱",
+          "fill": "#718395",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 410,
+          "y": 380,
+          "w": 260,
+          "text": "更多的机会",
+          "fill": "#879B82",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 710,
+          "y": 380,
+          "w": 260,
+          "text": "更多的认可",
+          "fill": "#B97855",
+          "fontSize": 28
+        },
+        {
+          "type": "pill",
+          "x": 330,
+          "y": 480,
+          "w": 420,
+          "text": "更多值得炫耀的东西",
+          "fill": "#718395",
+          "fontSize": 28
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 590,
+          "w": 780,
+          "text": "但人生还有另一种变好。",
+          "fontSize": 38,
+          "fontWeight": 730,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "pill",
+          "x": 150,
+          "y": 680,
+          "w": 300,
+          "text": "它可能是",
+          "fill": "#718395",
+          "fontSize": 30
+        },
+        {
+          "type": "pill",
+          "x": 630,
+          "y": 680,
+          "w": 300,
+          "text": "也可能是",
+          "fill": "#879B82",
+          "fontSize": 30
+        },
+        {
+          "type": "list",
+          "x": 145,
+          "y": 785,
+          "w": 330,
+          "items": [
+            "少一点自我怀疑",
+            "少一点讨好",
+            "少一点比较",
+            "少一点必须证明自己的执念"
+          ],
+          "fontSize": 28,
+          "lineHeight": 1.38,
+          "rowGap": 18,
+          "bulletColor": "#718395"
+        },
+        {
+          "type": "list",
+          "x": 610,
+          "y": 785,
+          "w": 350,
+          "items": [
+            "越来越知道自己喜欢什么",
+            "越来越敢拒绝不喜欢的生活",
+            "越来越接受自己的普通",
+            "越来越能在并不完美的日子里，找到一点安稳"
+          ],
+          "fontSize": 28,
+          "lineHeight": 1.38,
+          "rowGap": 16,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1125,
+          "w": 840,
+          "minHeight": 122,
+          "paddingX": 44,
+          "paddingY": 24,
+          "text": "有时候，变好不是不断增加什么。\n而是终于可以慢慢放下一些东西。",
+          "fontSize": 36,
+          "fontWeight": 730,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.27,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.52,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你可能已经比自己想象中走得更远",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 278,
+          "w": 840,
+          "text": "如果你最近觉得：“我的人生好像一点都没有变好。”\n可以试着不要只看：我还没有得到什么。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 450,
+          "w": 840,
+          "minHeight": 104,
+          "paddingX": 42,
+          "paddingY": 22,
+          "text": "我已经不再为什么事情那么难过了？",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "fill": "#718395",
+          "fillOpacity": 0.10,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 590,
+          "w": 840,
+          "minHeight": 104,
+          "paddingX": 42,
+          "paddingY": 22,
+          "text": "我现在敢做哪些以前不敢做的事？",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "fill": "#879B82",
+          "fillOpacity": 0.11,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 730,
+          "w": 840,
+          "minHeight": 104,
+          "paddingX": 42,
+          "paddingY": 22,
+          "text": "哪些曾经特别在意的评价，现在已经没那么重要了？",
+          "fontSize": 33,
+          "fontWeight": 680,
+          "fill": "#B97855",
+          "fillOpacity": 0.10,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 870,
+          "w": 840,
+          "minHeight": 104,
+          "paddingX": 42,
+          "paddingY": 22,
+          "text": "哪些以前过不去的事，现在已经可以平静地讲出来了？",
+          "fontSize": 33,
+          "fontWeight": 680,
+          "fill": "#879B82",
+          "fillOpacity": 0.10,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1050,
+          "w": 840,
+          "minHeight": 184,
+          "paddingX": 44,
+          "paddingY": 27,
+          "text": "也许你会发现：有些变化，\n你一直没有算进自己的人生里。\n它们没有奖杯、证书、掌声，甚至没有人知道。\n但它们依然是真的。",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.44,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.52,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "人生很少突然变好",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 280,
+          "w": 840,
+          "text": "我们喜欢“逆袭”的故事，\n因为它们有一个非常清晰的瞬间：",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.46,
+          "align": "center"
+        },
+        {
+          "type": "labelRow",
+          "x": 145,
+          "y": 445,
+          "w": 790,
+          "h": 72,
+          "labelW": 250,
+          "gap": 46,
+          "label": "从失败",
+          "labelFill": "#718395",
+          "text": "到成功",
+          "labelFontSize": 28,
+          "fontSize": 34,
+          "fontWeight": 720
+        },
+        {
+          "type": "labelRow",
+          "x": 145,
+          "y": 555,
+          "w": 790,
+          "h": 72,
+          "labelW": 250,
+          "gap": 46,
+          "label": "从低谷",
+          "labelFill": "#879B82",
+          "text": "到高光",
+          "labelFontSize": 28,
+          "fontSize": 34,
+          "fontWeight": 720
+        },
+        {
+          "type": "labelRow",
+          "x": 145,
+          "y": 665,
+          "w": 790,
+          "h": 72,
+          "labelW": 250,
+          "gap": 46,
+          "label": "从一无所有",
+          "labelFill": "#B97855",
+          "text": "到拥有很多",
+          "labelFontSize": 28,
+          "fontSize": 34,
+          "fontWeight": 720
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 805,
+          "w": 840,
+          "minHeight": 112,
+          "paddingX": 44,
+          "paddingY": 22,
+          "text": "可真实的人生，大多数时候没有这样的分界线。",
+          "fontSize": 36,
+          "fontWeight": 730,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.12,
+          "stroke": "#718395",
+          "strokeOpacity": 0.50,
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 970,
+          "w": 800,
+          "text": "你甚至不知道，究竟是哪一天开始，自己没有那么害怕了；\n也不知道是哪一次以后，突然就放下了。\n很多改变，都是一点一点发生的。",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.46,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1160,
+          "w": 840,
+          "minHeight": 126,
+          "paddingX": 38,
+          "paddingY": 22,
+          "text": "原来那个曾经觉得自己永远走不出来的人，\n真的已经走出来很远了。",
+          "fontSize": 34,
+          "fontWeight": 730,
+          "lineHeight": 1.43,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.30,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.55,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "它可以慢一点，你也可以",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 140,
+          "y": 290,
+          "w": 800,
+          "text": "人生当然不会一直顺利。\n\n但你会慢慢学会，\n怎么和不顺利的人生相处。",
+          "fontSize": 39,
+          "fontWeight": 680,
+          "lineHeight": 1.48,
+          "color": "#3F433E",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 575,
+          "w": 780,
+          "text": "有些问题会被解决，\n有些遗憾会被放下，\n有些答案要很多年以后才知道。",
+          "fontSize": 36,
+          "fontWeight": 620,
+          "lineHeight": 1.5,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 145,
+          "y": 795,
+          "w": 790,
+          "text": "而你也会在这些日子里，\n一点一点，\n长成一个更能接住自己的人。",
+          "fontSize": 38,
+          "fontWeight": 680,
+          "lineHeight": 1.48,
+          "color": "#3F433E",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1015,
+          "w": 780,
+          "text": "所以，不必要求人生突然变好。\n它可以慢一点。\n你也可以。",
+          "fontSize": 39,
+          "fontWeight": 730,
+          "lineHeight": 1.5,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1230,
+          "w": 840,
+          "minHeight": 82,
+          "paddingX": 38,
+          "paddingY": 19,
+          "text": "人生一定是可以慢慢变好的。",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.32,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.55,
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
