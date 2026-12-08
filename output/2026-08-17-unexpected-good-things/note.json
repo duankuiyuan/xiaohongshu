@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "topic": "生命中可遇不可求的东西",
+    "publishTitle": "有些好东西，努力也不能直接换来",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"有些好东西","learningPage":1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "可遇不可求，\n也可以提前准备",
+      "subtitle": "有些好东西，为什么努力换不来？",
+      "titleSize": 76,
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"pill","x":116,"y":538,"w":244,"h":76,"text":"01 增加相遇","fill":"#718395","fontSize":28},
+        {"type":"text","x":398,"y":562,"w":558,"text":"进入相关交流，让彼此看见","fontSize":34,"fontWeight":820,"color":"#252724","align":"left"},
+        {"type":"line","x1":238,"y1":630,"x2":238,"y2":698,"stroke":"#D9C9A5","strokeWidth":6},
+        {"type":"pill","x":116,"y":714,"w":244,"h":76,"text":"02 及时认出","fill":"#879B82","fontSize":28},
+        {"type":"text","x":398,"y":738,"w":558,"text":"分辨回应、灵感和真正机会","fontSize":34,"fontWeight":820,"color":"#252724","align":"left"},
+        {"type":"line","x1":238,"y1":806,"x2":238,"y2":874,"stroke":"#D9C9A5","strokeWidth":6},
+        {"type":"pill","x":116,"y":890,"w":244,"h":76,"text":"03 有力接住","fill":"#B97855","fontSize":28},
+        {"type":"text","x":398,"y":914,"w":558,"text":"准备行动、能力和小成果","fontSize":34,"fontWeight":820,"color":"#252724","align":"left"},
+        {"type":"textBox","x":128,"y":1032,"w":824,"minHeight":132,"paddingX":42,"paddingY":24,"text":"准备不是控制结果，而是让自己拥有选择","fontSize":34,"fontWeight":840,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "有些好东西，为什么努力换不来？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":106,"y":382,"w":868,"h":484,"left":{"title":"相对线性的回报","items":["练习越多，动作越熟","积累越久，基础越稳","投入与结果较容易连接"]},"right":{"title":"低确定性的好事","items":["还取决于时间与环境","也取决于他人的选择","努力不保证它按时出现"]}},
+        {"type":"text","x":132,"y":924,"w":816,"text":"面对贵人、关系、灵感、状态与机会\n努力换一种方式发挥作用","fontSize":37,"fontWeight":720,"lineHeight":1.45,"align":"center"},
+        {"type":"pill","x":120,"y":1090,"w":216,"text":"增加相遇","fill":"#718395","color":"#F4F0E6","fontSize":29},
+        {"type":"arrow","x1":344,"y1":1120,"x2":420,"y2":1120,"stroke":"#879B82","strokeWidth":4},
+        {"type":"pill","x":430,"y":1090,"w":216,"text":"及时认出","fill":"#879B82","color":"#F4F0E6","fontSize":29},
+        {"type":"arrow","x1":654,"y1":1120,"x2":730,"y2":1120,"stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":740,"y":1090,"w":216,"text":"有力接住","fill":"#B97855","color":"#F4F0E6","fontSize":29},
+        {"type":"text","x":150,"y":1212,"w":780,"text":"不能控制它何时来，可以改变自己如何回应。","fontSize":34,"fontWeight":700,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "贵人和同频的人，都从一次真实回应开始",
+      "titleSize": 49,
+      "elements": [
+        {"type":"steps","x":128,"y":374,"w":824,"gap":190,"items":[{"title":"让彼此看见","body":"进入真正相关的交流，分享正在做的事。"},{"title":"给出具体信息","body":"说清近况、问题或需要，不用模糊试探。"},{"title":"用行动建立可信度","body":"收到提醒后行动，再反馈结果并表达感谢。"},{"title":"观察是否持续回应","body":"主动能创造开始，关系要靠双方投入。"}]},
+        {"type":"rect","x":122,"y":1120,"w":836,"h":158,"radius":32,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":168,"y":1146,"w":744,"text":"一个小行动\n联系一位想靠近的人，问一句具体的近况。","fontSize":34,"fontWeight":720,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "灵感要留白，状态要先开始",
+      "elements": [
+        {"type":"pill","x":120,"y":382,"w":164,"text":"灵感","fill":"#718395","color":"#F4F0E6","fontSize":30},
+        {"type":"circle","cx":222,"cy":590,"r":96,"fill":"#718395","opacity":0.18,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":130,"y":522,"w":184,"text":"信息输入","fontSize":34,"fontWeight":740,"align":"center"},
+        {"type":"arrow","x1":318,"y1":590,"x2":456,"y2":590,"stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":540,"cy":590,"r":104,"fill":"#D9C9A5","opacity":0.42,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":440,"y":502,"w":200,"text":"留一段\n不被新信息\n占满的空白","fontSize":32,"fontWeight":740,"lineHeight":1.4,"align":"center"},
+        {"type":"arrow","x1":644,"y1":590,"x2":782,"y2":590,"stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":858,"cy":590,"r":96,"fill":"#879B82","opacity":0.20,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":766,"y":522,"w":184,"text":"捕捉连接","fontSize":34,"fontWeight":740,"align":"center"},
+        {"type":"pill","x":120,"y":786,"w":164,"text":"状态","fill":"#879B82","color":"#F4F0E6","fontSize":30},
+        {"type":"text","x":130,"y":886,"w":820,"text":"不要等“完全想做”才开始",
+          "fontSize":40,"fontWeight":780,"align":"center"},
+        {"type":"rect","x":144,"y":980,"w":792,"h":188,"radius":34,"fill":"#879B82","opacity":0.14,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":184,"y":1012,"w":712,"text":"固定一个开始动作  →  只做5分钟\n注意力会在行动中慢慢集中","fontSize":36,"fontWeight":720,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":148,"y":1230,"w":784,"text":"今晚：记下一个让你停顿的瞬间。","fontSize":32,"fontWeight":650,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "机会来时，先拿出一个完整的小成果",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":134,"y":382,"w":812,"text":"不是囤积更多证明，\n而是让真实能力能被迅速看见。","fontSize":41,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"node","cx":220,"cy":696,"r":22,"fill":"#718395","label":"一段清楚的介绍","labelX":110,"labelY":744,"labelW":220,"fontSize":30},
+        {"type":"node","cx":540,"cy":696,"r":22,"fill":"#879B82","label":"一个完整的小作品","labelX":420,"labelY":744,"labelW":240,"fontSize":30},
+        {"type":"node","cx":860,"cy":696,"r":22,"fill":"#B97855","label":"一个有过程的案例","labelX":740,"labelY":744,"labelW":240,"fontSize":30},
+        {"type":"path","d":"M 220 720 C 250 900, 400 910, 540 970 C 680 910, 830 900, 860 720","stroke":"#879B82","strokeWidth":5,"fill":"none","opacity":0.62},
+        {"type":"circle","cx":540,"cy":1010,"r":160,"fill":"#D9C9A5","opacity":0.40,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":390,"y":914,"w":300,"text":"机会经过时\n不必从零\n解释自己","fontSize":40,"fontWeight":800,"lineHeight":1.42,"align":"center"},
+        {"type":"rect","x":154,"y":1200,"w":772,"h":94,"radius":28,"fill":"#718395","opacity":0.12,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":188,"y":1220,"w":704,"text":"现在就整理一页“随时能拿出手”的成果。","fontSize":32,"fontWeight":700,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不是所有错过，都说明你没准备好？",
+      "titleSize": 51,
+      "elements": [
+        {"type":"circle","cx":540,"cy":488,"r":86,"fill":"#D9C9A5","opacity":0.44,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":454,"y":452,"w":172,"text":"一次相遇","fontSize":34,"fontWeight":760,"align":"center"},
+        {"type":"path","d":"M 500 570 C 420 660, 330 670, 280 760","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 580 570 C 660 660, 750 670, 800 760","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"circle","cx":280,"cy":850,"r":150,"fill":"#879B82","opacity":0.20,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":155,"y":774,"w":250,"text":"接住\n符合方向\n愿意承担代价","fontSize":36,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":800,"cy":850,"r":150,"fill":"#718395","opacity":0.18,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":675,"y":774,"w":250,"text":"放过\n当下并不需要\n代价暂时过高","fontSize":36,"fontWeight":760,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":130,"y":1062,"w":820,"text":"准备，是为了拥有选择；\n不是让每一次相遇，都必须产生结果。","fontSize":41,"fontWeight":780,"lineHeight":1.48,"align":"center"},
+        {"type":"rect","x":138,"y":1224,"w":804,"h":82,"radius":26,"fill":"#D9C9A5","opacity":0.38},
+        {"type":"text","x":172,"y":1240,"w":736,"text":"你放过过哪一次相遇，后来发现并不遗憾？","fontSize":30,"fontWeight":650,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
