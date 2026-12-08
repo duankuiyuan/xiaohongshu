@@ -1,0 +1,98 @@
+{
+  "meta": {
+    "topic": "优化自己，等待相逢｜认知篇",
+    "publishTitle": "优化自己，等待相逢｜认知篇",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"事实与解释", "learningPage":1},
+      {"coverText":"问题质量", "learningPage":2},
+      {"coverText":"判断偏差", "learningPage":3},
+      {"coverText":"面对不确定性", "learningPage":4}
+    ]
+  },
+  "pages": [
+    {
+      "kind":"cover",
+      "title":"优化自己｜认知篇",
+      "titleSize":72,
+      "subtitle":"等待相逢之前，先把判断变得更可靠",
+      "subtitleSize":32,
+      "elements":[
+        {"type":"path","d":"M 174 488 C 230 590 278 698 334 798 C 390 898 438 1002 500 1102","stroke":"#D9C9A5","strokeWidth":12,"fill":"none","opacity":0.66},
+        {"type":"labelRow","x":112,"y":440,"w":856,"h":90,"labelW":294,"gap":38,"label":"事实与解释","labelFill":"#B97855","text":"先拆开：我知道什么","labelFontSize":31,"fontSize":32,"fontWeight":780},
+        {"type":"labelRow","x":152,"y":590,"w":816,"h":90,"labelW":274,"gap":38,"label":"问题质量","labelFill":"#879B82","text":"再问准：究竟卡在哪里","labelFontSize":31,"fontSize":32,"fontWeight":780},
+        {"type":"labelRow","x":192,"y":740,"w":776,"h":90,"labelW":254,"gap":38,"label":"判断偏差","labelFill":"#718395","text":"找反证：什么不支持我","labelFontSize":31,"fontSize":32,"fontWeight":780},
+        {"type":"labelRow","x":232,"y":890,"w":736,"h":90,"labelW":300,"gap":34,"label":"面对不确定性","labelFill":"#B97855","text":"做暂定判断","labelFontSize":28,"fontSize":32,"fontWeight":780},
+        {"type":"textBox","x":286,"y":1056,"w":638,"minHeight":130,"paddingX":38,"paddingY":24,"text":"清醒不是永远正确\n而是知道何时修改","fontSize":36,"fontWeight":880,"lineHeight":1.48,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"事实与解释：同一件事，\n别急着只留一种解释",
+      "titleSize":46,
+      "elements":[
+        {"type":"textBox","x":174,"y":322,"w":732,"minHeight":106,"paddingX":38,"paddingY":20,"text":"消息发出半天，还没有收到回复","fontSize":35,"fontWeight":820,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":540,"y1":448,"x2":540,"y2":516,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"card","x":108,"y":536,"w":404,"h":264,"title":"事实","body":"截至现在，\n没有收到回复。","accent":"#879B82","titleSize":34,"bodySize":31},
+        {"type":"card","x":568,"y":536,"w":404,"h":264,"title":"解释","body":"“对方不重视我。”\n这是一个可能原因。","accent":"#718395","titleSize":34,"bodySize":31},
+        {"type":"textBox","x":144,"y":848,"w":792,"minHeight":126,"paddingX":40,"paddingY":22,"text":"未知：对方在忙、没看见、还在思考……\n目前没有足够信息确认","fontSize":32,"fontWeight":760,"lineHeight":1.48,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":168,"y":1028,"w":744,"minHeight":144,"paddingX":38,"paddingY":24,"text":"先问：哪些能核对？\n哪些是我的解释？哪些还不知道？","fontSize":34,"fontWeight":840,"lineHeight":1.48,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"问题质量：问题越具体，答案才越有用",
+      "titleSize":46,
+      "elements":[
+        {"type":"textBox","x":124,"y":270,"w":832,"minHeight":126,"paddingX":42,"paddingY":22,"text":"“我是不是不适合这份工作？”","fontSize":38,"fontWeight":860,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"pill","x":346,"y":426,"w":388,"h":68,"text":"它在要求一个身份判决","fill":"#718395","fontSize":28},
+        {"type":"arrow","x1":540,"y1":512,"x2":540,"y2":572,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":116,"y":588,"w":848,"h":96,"labelW":278,"gap":40,"label":"具体对象","labelFill":"#879B82","text":"最近哪类任务反复卡住？","labelFontSize":31,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":728,"w":848,"h":96,"labelW":278,"gap":40,"label":"可观察差距","labelFill":"#718395","text":"预期结果与实际差在哪里？","labelFontSize":30,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":868,"w":848,"h":96,"labelW":278,"gap":40,"label":"待补信息","labelFill":"#B97855","text":"缺知识、资源，还是反馈？","labelFontSize":31,"fontSize":32,"fontWeight":760},
+        {"type":"textBox","x":156,"y":1018,"w":768,"minHeight":142,"paddingX":40,"paddingY":24,"text":"好问题不急着定义你是谁\n它帮助你找到下一条信息","fontSize":35,"fontWeight":850,"lineHeight":1.48,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"判断偏差：主动找一条不支持自己的证据",
+      "titleSize":46,
+      "elements":[
+        {"type":"textBox","x":212,"y":272,"w":656,"minHeight":112,"paddingX":38,"paddingY":22,"text":"当前判断：“这个方案一定不行”","fontSize":35,"fontWeight":850,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 540 404 C 452 472 366 494 270 540 M 540 404 C 628 472 714 494 810 540","stroke":"#D9C9A5","strokeWidth":6,"fill":"none"},
+        {"type":"card","x":104,"y":522,"w":416,"h":260,"title":"只找支持","body":"以前失败过；\n模糊信息也被当成反对。","accent":"#718395","titleSize":34,"bodySize":29},
+        {"type":"card","x":560,"y":522,"w":416,"h":260,"title":"主动找反证","body":"哪些条件已不同？\n什么结果与判断不一致？","accent":"#B97855","titleSize":34,"bodySize":29},
+        {"type":"labelRow","x":116,"y":822,"w":848,"h":88,"labelW":254,"gap":38,"label":"支持证据","labelFill":"#879B82","text":"哪些事实确实支持它","labelFontSize":29,"fontSize":31,"fontWeight":750},
+        {"type":"labelRow","x":116,"y":942,"w":848,"h":88,"labelW":254,"gap":38,"label":"反向证据","labelFill":"#718395","text":"哪条可信信息不一致","labelFontSize":29,"fontSize":31,"fontWeight":750},
+        {"type":"labelRow","x":116,"y":1062,"w":848,"h":88,"labelW":254,"gap":38,"label":"更新条件","labelFill":"#B97855","text":"出现什么结果，我会改判断","labelFontSize":29,"fontSize":31,"fontWeight":750}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"面对不确定性：先决定现在能走哪一步",
+      "titleSize":46,
+      "elements":[
+        {"type":"textBox","x":134,"y":272,"w":812,"minHeight":120,"paddingX":42,"paddingY":22,"text":"不确定，不等于不能行动\n行动尺度要配得上证据强度","fontSize":35,"fontWeight":850,"lineHeight":1.45,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"spectrum","x":150,"y":544,"w":780,"leftLabel":"容易撤回","rightLabel":"很难撤回","markers":[{"at":0.28,"label":"小范围试"},{"at":0.72,"label":"多找关键证据"}]},
+        {"type":"card","x":112,"y":660,"w":394,"h":282,"title":"成本较低","body":"先做一个小测试，\n用结果补充信息。","accent":"#879B82","titleSize":34,"bodySize":30},
+        {"type":"card","x":574,"y":660,"w":394,"h":282,"title":"影响较大","body":"寻找第二个视角，\n减少难以撤回的承诺。","accent":"#B97855","titleSize":34,"bodySize":30},
+        {"type":"textBox","x":128,"y":994,"w":824,"minHeight":174,"paddingX":42,"paddingY":24,"text":"目前我倾向于___（低／中／高信心）\n依据是___；如果出现___，我会重新评估","fontSize":33,"fontWeight":820,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"thinking",
+      "title":"一直怀疑自己，就是更清醒吗？",
+      "titleSize":48,
+      "elements":[
+        {"type":"comparison","x":100,"y":272,"w":880,"h":650,"left":{"title":"反复动摇","items":["没有新证据，也重新推翻一次","把不确定理解成不能选择","不停寻找绝对保证"]},"right":{"title":"开放修正","items":["按当前证据作暂时判断","写清什么时候需要复查","行动后继续接收反馈"]},"leftColor":"#718395","rightColor":"#B97855","itemSize":28},
+        {"type":"textBox","x":150,"y":980,"w":780,"minHeight":150,"paddingX":42,"paddingY":26,"text":"开放修正，不是拒绝判断\n也不是永远站在所有观点中间","fontSize":37,"fontWeight":870,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":182,"y":1178,"w":716,"minHeight":92,"paddingX":34,"paddingY":18,"text":"判断可以暂时成立，也可以保留修改权","fontSize":30,"fontWeight":760,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":24}
+      ],
+      "footer":"勤学慢思"
+    }
+  ]
+}
