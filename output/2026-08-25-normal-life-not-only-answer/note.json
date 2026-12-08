@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "topic": "正常的人生与人生进度",
+    "publishTitle": "正常的人生很好，但不是唯一答案",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1.1",
+    "coverPromise": "借《人类简史》重新观察正常的人生与人生进度焦虑，不否定普通生活，也不提供唯一人生答案"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "所谓正常的人生\n真的正常吗？",
+      "titleSize": 66,
+      "subtitle": "《人类简史》让我重新理解人生进度",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"line","x1":150,"y1":620,"x2":900,"y2":620,"stroke":"#718395","strokeWidth":5},
+        {"type":"circle","cx":210,"cy":620,"r":20,"fill":"#B97855"},
+        {"type":"circle","cx":520,"cy":620,"r":20,"fill":"#B97855"},
+        {"type":"circle","cx":830,"cy":620,"r":20,"fill":"#B97855"},
+        {"type":"text","x":135,"y":525,"w":150,"text":"25岁","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":445,"y":525,"w":150,"text":"30岁","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":755,"y":525,"w":150,"text":"35岁","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"pill","x":120,"y":680,"w":180,"text":"要稳定","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":430,"y":680,"w":180,"text":"要结婚","fill":"#718395","fontSize":30},
+        {"type":"pill","x":740,"y":680,"w":180,"text":"要成功","fill":"#879B82","fontSize":30},
+        {"type":"textBox","x":150,"y":875,"w":780,"minHeight":150,"paddingX":42,"paddingY":26,"text":"正常的人生可以是选择\n但不是唯一答案","fontSize":41,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":140,"y":1085,"w":800,"text":"谁规定人生必须这样走？","fontSize":37,"fontWeight":680,"color":"#3F433E","align":"center"},
+        {"type":"text","x":120,"y":1270,"w":840,"text":"参考：《人类简史》、Yuval Noah Harari FAQ","fontSize":28,"fontWeight":500,"color":"#6C706A","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们从小就被放进一张\n人生时间表",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":140,"y":320,"w":800,"minHeight":108,"paddingX":38,"paddingY":22,"text":"一条常见的人生路径","fontSize":38,"fontWeight":740,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"steps","x":180,"y":500,"w":720,"items":["读书毕业","找到稳定工作","到年龄恋爱结婚","买房、生育、升职","成为“看起来不错的大人”"],"direction":"vertical","fontSize":35,"gap":115},
+        {"type":"textBox","x":120,"y":1045,"w":840,"minHeight":165,"paddingX":42,"paddingY":27,"text":"这条路没有错。\n但当它被当成唯一答案，\n“不一样”就容易被理解成“失败”。","fontSize":36,"fontWeight":720,"lineHeight":1.43,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "很多社会秩序，\n是被共同相信出来的",
+      "titleSize": 50,
+      "elements": [
+        {"type":"circle","cx":540,"cy":445,"r":108,"fill":"#879B82","opacity":0.20},
+        {"type":"text","x":420,"y":416,"w":240,"text":"共同相信","fontSize":40,"fontWeight":770,"color":"#3F433E","align":"center"},
+        {"type":"pill","x":130,"y":350,"w":190,"text":"金钱","fill":"#718395","fontSize":30},
+        {"type":"pill","x":760,"y":350,"w":190,"text":"公司","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":130,"y":540,"w":190,"text":"法律","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":760,"y":540,"w":190,"text":"国家","fill":"#718395","fontSize":30},
+        {"type":"line","x1":320,"y1":390,"x2":430,"y2":425,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":760,"y1":390,"x2":650,"y2":425,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":320,"y1":580,"x2":440,"y2":490,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":760,"y1":580,"x2":640,"y2":490,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":130,"y":690,"w":820,"minHeight":125,"paddingX":40,"paddingY":24,"text":"当足够多人共同相信并遵循，\n它们就会真实影响生活","fontSize":37,"fontWeight":720,"lineHeight":1.43,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":845,"x2":540,"y2":905,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":120,"y":935,"w":840,"minHeight":145,"paddingX":42,"paddingY":25,"text":"借用这个视角：\n“正常的人生”也可以被重新观察","fontSize":38,"fontWeight":750,"lineHeight":1.43,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":140,"y":1135,"w":800,"text":"这是本文的延伸思考，不是书中的原话","fontSize":29,"fontWeight":560,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "让人着急的，不只年龄，\n还有进度表",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":100,"y":320,"w":880,"h":590,"left":{"title":"年龄只是时间","items":["25岁","30岁","35岁"]},"right":{"title":"任务表规定“应该”","items":["工作稳定","结婚买房","成为别人眼里的成功者"]}},
+        {"type":"textBox","x":120,"y":965,"w":840,"minHeight":155,"paddingX":42,"paddingY":26,"text":"有些年龄焦虑中，\n还夹着“没有按时完成任务”的担心","fontSize":38,"fontWeight":740,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":140,"y":1190,"w":800,"text":"人生真的有统一进度条吗？","fontSize":39,"fontWeight":760,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "正常可以是一种选择\n但不该只因为害怕",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":140,"y":320,"w":800,"minHeight":125,"paddingX":40,"paddingY":24,"text":"结婚、稳定、努力赚钱，\n都可以是好的选择","fontSize":39,"fontWeight":740,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":110,"y":570,"w":380,"minHeight":175,"paddingX":36,"paddingY":28,"text":"我愿意选择\n这是我想要的生活","fontSize":37,"fontWeight":730,"lineHeight":1.48,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"textBox","x":590,"y":570,"w":380,"minHeight":175,"paddingX":36,"paddingY":28,"text":"我害怕偏离\n怕自己显得“不正常”","fontSize":37,"fontWeight":730,"lineHeight":1.48,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"line","x1":300,"y1":800,"x2":780,"y2":800,"stroke":"#B97855","strokeWidth":3,"opacity":0.55},
+        {"type":"textBox","x":120,"y":900,"w":840,"minHeight":220,"paddingX":46,"paddingY":32,"text":"这是我想要的人生，\n还是我只是害怕不一样？","fontSize":45,"fontWeight":770,"lineHeight":1.48,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":32},
+        {"type":"text","x":150,"y":1195,"w":780,"text":"不比较生活方式的高低，只看见选择的依据","fontSize":30,"fontWeight":560,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
