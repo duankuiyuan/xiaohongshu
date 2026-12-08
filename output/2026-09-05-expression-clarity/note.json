@@ -1,0 +1,482 @@
+{
+  "meta": {
+    "topic": "表达力与思考清晰度",
+    "publishTitle": "表达力差，其实是思考不够清晰",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "表达不清的一种常见原因，是还没有把想法整理清楚"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "表达力差是为什么？",
+      "titleSize": 82,
+      "subtitle": "可能原因不在说\n而是在于思考",
+      "subtitleSize": 36,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-thinking-clear.png",
+          "x": 100,
+          "y": 470,
+          "w": 880,
+          "h": 790,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 246,
+          "y": 1212,
+          "w": 588,
+          "minHeight": 84,
+          "text": "清晰的表达，来自清晰的思考。",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "fill": "#F4F0E6",
+          "fillOpacity": 0.9,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 24
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很多人误解了表达力",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 278,
+          "w": 864,
+          "text": "我们以为，表达好的人只是：",
+          "fontSize": 34,
+          "fontWeight": 620
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 340,
+          "w": 864,
+          "text": "口才好  ·  反应快  ·  会聊天",
+          "fontSize": 38,
+          "fontWeight": 800,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 430,
+          "w": 864,
+          "text": "但表达力不只是把更多话说出来。",
+          "fontSize": 34,
+          "fontWeight": 620,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 500,
+          "w": 840,
+          "minHeight": 112,
+          "text": "把复杂的事情，变成别人能理解的话。",
+          "fontSize": 39,
+          "fontWeight": 820,
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.9,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "image",
+          "src": "./assets/misunderstanding-expression.png",
+          "x": 155,
+          "y": 635,
+          "w": 770,
+          "h": 610,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 1265,
+          "w": 560,
+          "text": "表达，是思考的出口。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "表达差，往往因为想法没有结构",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 278,
+          "w": 500,
+          "text": "很多人的表达：\n想到哪里说到哪里。",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 390,
+          "w": 500,
+          "text": "脑中的信息，\n像一堆散落的拼图。",
+          "fontSize": 32,
+          "lineHeight": 1.45,
+          "color": "#565A55"
+        },
+        {
+          "type": "image",
+          "src": "./assets/thoughts-to-structure.png",
+          "x": 610,
+          "y": 248,
+          "w": 362,
+          "h": 330,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 550,
+          "w": 864,
+          "minHeight": 168,
+          "text": "会表达的人不一定知道更多，\n而是知道什么先说、什么后说。\n结论 → 原因 → 例子 → 行动",
+          "fontSize": 32,
+          "fontWeight": 820,
+          "lineHeight": 1.35,
+          "fill": "#E8EDE6",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 730,
+          "w": 260,
+          "text": "普通表达",
+          "fontSize": 30,
+          "fontWeight": 780,
+          "color": "#B97855"
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 774,
+          "w": 864,
+          "minHeight": 102,
+          "text": "“这个方案可能不太好，有一些问题。”",
+          "fontSize": 33,
+          "fontWeight": 620,
+          "align": "left",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.9,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 910,
+          "w": 260,
+          "text": "结构表达",
+          "fontSize": 30,
+          "fontWeight": 780,
+          "color": "#879B82"
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 948,
+          "w": 864,
+          "minHeight": 270,
+          "text": "“我认为这个方案暂时不适合推进。\n原因有两个：成本较高；用户需求还没有验证。\n建议先做小规模测试。”",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.52,
+          "align": "left",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.9,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "提升表达力，先训练理解力",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "comparison",
+          "x": 96,
+          "y": 282,
+          "w": 888,
+          "h": 390,
+          "itemSize": 29,
+          "leftColor": "#879B82",
+          "rightColor": "#B97855",
+          "left": {
+            "title": "真正理解",
+            "items": ["用简单的话解释", "举生活中的例子", "回答别人的追问"]
+          },
+          "right": {
+            "title": "可能只是记住",
+            "items": ["引用专业术语", "重复书上的话"]
+          }
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 714,
+          "w": 840,
+          "minHeight": 126,
+          "text": "费曼技巧：试着不用专业术语，\n用自己的话把它讲清楚。",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "fill": "#EEF0F2",
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/understanding-to-clarity.png",
+          "x": 100,
+          "y": 840,
+          "w": 880,
+          "h": 370,
+          "fit": "cover"
+        },
+        {
+          "type": "textBox",
+          "x": 142,
+          "y": 1218,
+          "w": 796,
+          "minHeight": 88,
+          "text": "不是背更多词，而是理解更深。",
+          "fontSize": 34,
+          "fontWeight": 820,
+          "fill": "#F4F0E6",
+          "fillOpacity": 0.92,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "练习表达，最有效的方法是输出",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 282,
+          "w": 840,
+          "minHeight": 124,
+          "text": "一直输入：看书、听课、收藏。\n但表达能力来自不断输出。",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "fill": "#F3E9DF",
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "steps",
+          "x": 126,
+          "y": 480,
+          "w": 828,
+          "gap": 178,
+          "fontSize": 34,
+          "color": "#879B82",
+          "items": [
+            {"title": "每天讲清一个观点", "body": "今天学到什么？为什么重要？"},
+            {"title": "用自己的话复述", "body": "不要背原句，重新组织。"},
+            {"title": "写下来", "body": "文字会逼迫你的思考变清晰。"}
+          ]
+        },
+        {
+          "type": "image",
+          "src": "./assets/input-thinking-output.png",
+          "x": 500,
+          "y": 880,
+          "w": 480,
+          "h": 290,
+          "fit": "cover",
+          "opacity": 0.9
+        },
+        {
+          "type": "textBox",
+          "x": 142,
+          "y": 1200,
+          "w": 796,
+          "minHeight": 96,
+          "text": "输出，是整理思维的过程。",
+          "fontSize": 36,
+          "fontWeight": 820,
+          "fill": "#E8EDE6",
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "好的表达，是让别人少费力",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 288,
+          "w": 400,
+          "minHeight": 174,
+          "text": "低质量表达\n“我讲了一堆，但别人不知道重点。”",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "fill": "#F3E9DF",
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "textBox",
+          "x": 572,
+          "y": 288,
+          "w": 400,
+          "minHeight": 174,
+          "text": "高质量表达\n“我说得不多，但别人马上明白。”",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "fill": "#E8EDE6",
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/expression-bridge.png",
+          "x": 100,
+          "y": 500,
+          "w": 880,
+          "h": 410,
+          "fit": "cover"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 936,
+          "w": 840,
+          "minHeight": 132,
+          "text": "提升表达力，不是让自己显得厉害，\n而是降低别人理解你的成本。",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "fill": "#F4F0E6",
+          "fillOpacity": 0.94,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "textBox",
+          "x": 174,
+          "y": 1125,
+          "w": 732,
+          "minHeight": 132,
+          "text": "表达力\n= 清晰的思考 × 准确的表达",
+          "fontSize": 39,
+          "fontWeight": 850,
+          "lineHeight": 1.35,
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.36,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "真正高级的表达：\n不是说服别人。\n而是让别人看见你的思考。",
+      "titleSize": 47,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 390,
+          "w": 864,
+          "text": "很多时候，我们不是缺少想法，\n只是还没有把它整理成别人能理解的样子。",
+          "fontSize": 34,
+          "fontWeight": 620,
+          "lineHeight": 1.52
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 570,
+          "w": 480,
+          "text": "表达之前，先问自己：",
+          "fontSize": 32,
+          "fontWeight": 780,
+          "color": "#718395"
+        },
+        {
+          "type": "list",
+          "x": 126,
+          "y": 642,
+          "w": 490,
+          "items": ["我真正想表达什么？", "为什么？", "别人为什么需要知道？"],
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "rowGap": 32,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/writing-thought.png",
+          "x": 570,
+          "y": 560,
+          "w": 410,
+          "h": 410,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 136,
+          "y": 1040,
+          "w": 808,
+          "minHeight": 146,
+          "text": "清晰的表达，\n来自清晰的内心。",
+          "fontSize": 44,
+          "fontWeight": 850,
+          "lineHeight": 1.35,
+          "fill": "#EEF0F2",
+          "fillOpacity": 0.8,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
