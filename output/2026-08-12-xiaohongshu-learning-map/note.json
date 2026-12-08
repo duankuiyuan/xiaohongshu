@@ -1,0 +1,153 @@
+{
+  "meta": {
+    "topic": "从零学习做小红书的问题地图",
+    "publishTitle": "从零学做小红书，我先把问题分成4类",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "section": "勤学慢思",
+      "kicker": "从零学习做小红书",
+      "title": "先看懂\n这4类问题",
+      "subtitle": "平台 · 定位 · 内容 · 反馈",
+      "footer": "先有一张地图，再决定下一步学什么",
+      "elements": [
+        {"type":"path","d":"M 230 850 C 310 720, 465 720, 540 850 C 620 980, 775 980, 850 850 C 775 720, 620 720, 540 850 C 465 980, 310 980, 230 850","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.55},
+        {"type":"circle","cx":230,"cy":850,"r":70,"fill":"#879B82","opacity":0.28},
+        {"type":"circle","cx":540,"cy":740,"r":70,"fill":"#D9C9A5","opacity":0.46},
+        {"type":"circle","cx":850,"cy":850,"r":70,"fill":"#718395","opacity":0.25},
+        {"type":"circle","cx":540,"cy":980,"r":70,"fill":"#B97855","opacity":0.23},
+        {"type":"text","x":160,"y":825,"w":140,"text":"平台","fontSize":38,"fontWeight":700,"align":"center"},
+        {"type":"text","x":470,"y":715,"w":140,"text":"定位","fontSize":38,"fontWeight":700,"align":"center"},
+        {"type":"text","x":780,"y":825,"w":140,"text":"内容","fontSize":38,"fontWeight":700,"align":"center"},
+        {"type":"text","x":470,"y":955,"w":140,"text":"反馈","fontSize":38,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇",
+      "kicker": "先整理，再学习",
+      "title": "概念很多，缺的是一张地图",
+      "subtitle": "赛道、标题、流量、AI、变现……混在一起，很难判断下一步该学什么。",
+      "elements": [
+        {"type":"pill","x":120,"y":530,"w":150,"text":"赛道","fill":"#D9C9A5","color":"#252724"},
+        {"type":"pill","x":310,"y":500,"w":160,"text":"标题","fill":"#718395"},
+        {"type":"pill","x":510,"y":545,"w":150,"text":"流量","fill":"#B97855"},
+        {"type":"pill","x":700,"y":500,"w":150,"text":"封面","fill":"#879B82"},
+        {"type":"pill","x":810,"y":590,"w":150,"text":"变现","fill":"#D9C9A5","color":"#252724"},
+        {"type":"pill","x":185,"y":635,"w":160,"text":"算法","fill":"#879B82"},
+        {"type":"pill","x":420,"y":625,"w":150,"text":"AI","fill":"#718395"},
+        {"type":"pill","x":625,"y":670,"w":170,"text":"复盘","fill":"#B97855"},
+        {"type":"path","d":"M 205 760 C 310 875, 420 820, 540 910 C 655 820, 775 875, 875 760","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"arrow","x1":540,"y1":880,"x2":540,"y2":1010,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":145,"y":1040,"w":790,"h":160,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":190,"y":1078,"w":700,"text":"先问：我卡住的是平台、定位、内容，还是反馈？","fontSize":39,"fontWeight":700,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 01",
+      "kicker": "平台问题：我在哪里创作？",
+      "title": "先看懂创作发生的环境",
+      "subtitle": "平台分析不是破解算法，而是观察用户、内容形态和规则边界。",
+      "elements": [
+        {"type":"path","d":"M 170 780 C 300 590, 455 590, 540 780 C 630 975, 790 975, 910 780","stroke":"#718395","strokeWidth":5,"fill":"none","opacity":0.55},
+        {"type":"node","cx":170,"cy":780,"r":24,"fill":"#879B82","label":"为何而来","labelX":105,"labelY":835,"labelW":130,"fontSize":30},
+        {"type":"node","cx":420,"cy":650,"r":24,"fill":"#718395","label":"怎样发现","labelX":350,"labelY":705,"labelW":140,"fontSize":30},
+        {"type":"node","cx":660,"cy":870,"r":24,"fill":"#D9C9A5","label":"如何阅读","labelX":590,"labelY":925,"labelW":140,"fontSize":30},
+        {"type":"node","cx":910,"cy":780,"r":24,"fill":"#B97855","label":"如何反馈","labelX":840,"labelY":835,"labelW":140,"fontSize":30},
+        {"type":"rect","x":190,"y":1065,"w":700,"h":130,"radius":24,"fill":"#718395","opacity":0.13,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":235,"y":1096,"w":610,"text":"同时分清：哪些是平台公开规则，哪些只是创作者经验。","fontSize":34,"fontWeight":650,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 02",
+      "kicker": "定位问题：我为谁解决什么？",
+      "title": "先找到一个可验证的坐标",
+      "subtitle": "起步阶段不必一次定终身，但要让读者理解这些内容为什么属于同一个账号。",
+      "elements": [
+        {"type":"circle","cx":390,"cy":755,"r":205,"fill":"#879B82","opacity":0.25,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":690,"cy":755,"r":205,"fill":"#718395","opacity":0.22,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":965,"r":205,"fill":"#D9C9A5","opacity":0.35,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":225,"y":625,"w":260,"text":"读者正在经历的\n具体问题","fontSize":34,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":595,"y":625,"w":260,"text":"自己拥有的\n真实材料","fontSize":34,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":410,"y":1030,"w":260,"text":"愿意持续学习的\n内容方向","fontSize":34,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"rect","x":425,"y":790,"w":230,"h":135,"radius":60,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":450,"y":818,"w":180,"text":"阶段性\n定位","fontSize":38,"fontWeight":750,"lineHeight":1.2,"align":"center","color":"#B97855"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 03",
+      "kicker": "内容问题：怎样做出一篇笔记？",
+      "title": "把一个问题变成完整表达",
+      "subtitle": "选题不是标题清单；标题和封面，也只是内容生产中的一部分。",
+      "elements": [
+        {"type":"steps","x":140,"y":535,"w":800,"gap":120,"items":[
+          {"title":"发现一个具体问题","body":"先说清谁在什么情境下遇到了困难。"},
+          {"title":"收集能够支撑的材料","body":"区分事实、他人观点与自己的判断。"},
+          {"title":"形成一个中心判断","body":"明确读者看完新增什么理解或行动。"},
+          {"title":"组织结构与图文关系","body":"让每一页只完成一个认知任务。"},
+          {"title":"用标题和封面准确承诺","body":"吸引点击，也要由正文真正兑现。"},
+          {"title":"发布","body":"让内容进入真实环境，开始获得反馈。"}
+        ]}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 04",
+      "kicker": "反馈问题：下一步改什么？",
+      "title": "数据是现象，不自动等于原因",
+      "subtitle": "一篇笔记的结果，只能帮助提出解释；还需要下一次发布继续验证。",
+      "elements": [
+        {"type":"path","d":"M 250 770 C 250 580, 820 580, 820 770 C 820 1010, 250 1010, 250 770","stroke":"#879B82","strokeWidth":5,"fill":"none","opacity":0.5},
+        {"type":"node","cx":250,"cy":770,"r":28,"fill":"#879B82","label":"发布","labelX":180,"labelY":825,"labelW":140,"fontSize":32},
+        {"type":"node","cx":535,"cy":610,"r":28,"fill":"#718395","label":"观察现象","labelX":455,"labelY":665,"labelW":160,"fontSize":32},
+        {"type":"node","cx":820,"cy":770,"r":28,"fill":"#D9C9A5","label":"提出解释","labelX":740,"labelY":825,"labelW":160,"fontSize":32},
+        {"type":"node","cx":535,"cy":1010,"r":28,"fill":"#B97855","label":"调整一个变量","labelX":425,"labelY":1065,"labelW":220,"fontSize":32},
+        {"type":"text","x":325,"y":775,"w":420,"text":"不要因为一次结果\n就断定“方向不行”\n或“平台不推”","fontSize":39,"fontWeight":700,"lineHeight":1.4,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇",
+      "kicker": "AI辅助线",
+      "title": "AI不是第五类问题",
+      "subtitle": "它可以穿过四个环节提高效率，却不能替代其中的关键判断。",
+      "elements": [
+        {"type":"line","x1":205,"y1":590,"x2":205,"y2":1125,"stroke":"#B97855","strokeWidth":5,"opacity":0.55},
+        {"type":"pill","x":130,"y":520,"w":150,"text":"AI","fill":"#B97855"},
+        {"type":"node","cx":205,"cy":650,"r":20,"fill":"#879B82"},
+        {"type":"node","cx":205,"cy":805,"r":20,"fill":"#D9C9A5"},
+        {"type":"node","cx":205,"cy":960,"r":20,"fill":"#718395"},
+        {"type":"node","cx":205,"cy":1115,"r":20,"fill":"#B97855"},
+        {"type":"text","x":270,"y":615,"w":650,"text":"平台｜整理资料，但要核实来源","fontSize":34,"fontWeight":650},
+        {"type":"text","x":270,"y":770,"w":650,"text":"定位｜发散方向，但由自己取舍","fontSize":34,"fontWeight":650},
+        {"type":"text","x":270,"y":925,"w":650,"text":"内容｜梳理表达，但不能虚构经历","fontSize":34,"fontWeight":650},
+        {"type":"text","x":270,"y":1080,"w":650,"text":"反馈｜寻找变量，但不能代替验证","fontSize":34,"fontWeight":650},
+        {"type":"rect","x":160,"y":1210,"w":760,"h":86,"radius":22,"fill":"#D9C9A5","opacity":0.32,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":195,"y":1231,"w":690,"text":"AI可以辅助流程，不能替你决定什么值得做。","fontSize":31,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "section": "思考篇",
+      "kicker": "平台分析很重要，但它有边界",
+      "title": "平台要分析到什么程度\n才应该开始发布？",
+      "titleSize": 52,
+      "subtitle": "只靠观察无法真正理解平台；有些认识，必须等内容进入真实环境后才能形成。",
+      "elements": [
+        {"type":"rect","x":120,"y":610,"w":355,"h":360,"radius":26,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":2},
+        {"type":"rect","x":605,"y":610,"w":355,"h":360,"radius":26,"fill":"#718395","opacity":0.20,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":160,"y":660,"w":275,"text":"发布前","fontSize":41,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"text","x":158,"y":745,"w":280,"text":"理解基本规则\n看懂内容形态\n形成一个初步假设","fontSize":33,"fontWeight":550,"lineHeight":1.65,"align":"center"},
+        {"type":"text","x":645,"y":660,"w":275,"text":"发布后","fontSize":41,"fontWeight":750,"align":"center","color":"#718395"},
+        {"type":"text","x":643,"y":745,"w":280,"text":"观察真实反馈\n检验原来判断\n逐步修正理解","fontSize":33,"fontWeight":550,"lineHeight":1.65,"align":"center"},
+        {"type":"path","d":"M 455 790 C 500 745, 580 745, 625 790","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"text","x":170,"y":1070,"w":740,"text":"分析的目的，是让第一次尝试更有方向；\n不是等到完全看懂，才允许自己开始。","fontSize":37,"fontWeight":700,"lineHeight":1.5,"align":"center"}
+      ]
+    }
+  ]
+}
