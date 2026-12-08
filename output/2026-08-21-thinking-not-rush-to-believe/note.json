@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "topic": "思考，是不着急相信",
+    "publishTitle": "思考，是不着急相信｜学习后的下一步",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "看见之后", "learningPage": 1},
+      {"coverText": "候选解释", "learningPage": 2},
+      {"coverText": "暂时判断", "learningPage": 3}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "思考，是\n不着急相信",
+      "titleSize": 80,
+      "subtitle": "看见之后，先别把解释当答案",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"labelRow","x":132,"y":560,"w":816,"h":104,"labelW":238,"gap":36,"label":"看见之后","labelFill":"#879B82","text":"一个新概念，解释了过去的经历","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"arrow","x1":540,"y1":680,"x2":540,"y2":728,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":132,"y":744,"w":816,"h":104,"labelW":238,"gap":36,"label":"候选解释","labelFill":"#718395","text":"它说得通，但还不是唯一答案","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"arrow","x1":540,"y1":864,"x2":540,"y2":912,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":132,"y":928,"w":816,"h":104,"labelW":238,"gap":36,"label":"暂时判断","labelFill":"#B97855","text":"能用于行动，也能根据结果修改","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"textBox","x":132,"y":1096,"w":816,"minHeight":128,"paddingX":42,"paddingY":24,"text":"让新知识参与判断\n而不是接管判断","fontSize":38,"fontWeight":860,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.38,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "看见之后，为什么容易立刻相信？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":124,"y":276,"w":832,"minHeight":124,"paddingX":42,"paddingY":24,"text":"一个新概念对上了几段经历\n过去零散的事情，突然有了联系","fontSize":35,"fontWeight":800,"lineHeight":1.44,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":430,"x2":540,"y2":486,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"pill","x":302,"y":502,"w":476,"h":92,"text":"“原来如此”","fill":"#879B82","fontSize":42,"fontWeight":900},
+        {"type":"comparison","x":100,"y":656,"w":880,"h":390,"left":{"title":"感觉说得通","items":["经验突然连起来","一种解释变得醒目"]},"right":{"title":"真的解释完整吗","items":["它依赖哪些条件","它遗漏了哪些原因"]}},
+        {"type":"textBox","x":132,"y":1096,"w":816,"minHeight":112,"paddingX":40,"paddingY":24,"text":"“它能解释一部分”\n不等于“事情就是这样”","fontSize":36,"fontWeight":860,"lineHeight":1.42,"align":"center","fill":"#F3E9DF","fillOpacity":0.92,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "候选解释：解释了什么，又漏掉了什么？",
+      "titleSize": 46,
+      "elements": [
+        {"type":"textBox","x":124,"y":276,"w":832,"minHeight":132,"paddingX":42,"paddingY":24,"text":"假设：学到“目标拆得越具体，越容易行动”\n一个业余项目迟迟没有开始","fontSize":34,"fontWeight":800,"lineHeight":1.44,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"comparison","x":100,"y":472,"w":880,"h":468,"left":{"title":"最先出现的解释","items":["目标还不够具体","继续拆成更小步骤"]},"right":{"title":"其他可信的可能","items":["精力已经不足","优先级发生冲突","目标并不真正认同"]}},
+        {"type":"textBox","x":132,"y":998,"w":816,"minHeight":150,"paddingX":42,"paddingY":26,"text":"“拆解目标”仍然可能有用\n但它只是一种候选解释，不是所有卡点的答案","fontSize":34,"fontWeight":840,"lineHeight":1.46,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "暂时判断：让相信有程度，也能被修改",
+      "titleSize": 46,
+      "elements": [
+        {"type":"labelRow","x":116,"y":276,"w":848,"h":112,"labelW":224,"gap":40,"label":"说清范围","labelFill":"#879B82","text":"它能说明哪一部分，不替所有情况做结论","labelFontSize":30,"fontSize":33,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":440,"w":848,"h":112,"labelW":224,"gap":40,"label":"再找一种","labelFill":"#718395","text":"至少保留一种同样说得通的其他解释","labelFontSize":30,"fontSize":33,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":604,"w":848,"h":112,"labelW":224,"gap":40,"label":"改判条件","labelFill":"#B97855","text":"出现什么证据或结果时，我会修改理解","labelFontSize":30,"fontSize":33,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":768,"w":848,"h":112,"labelW":224,"gap":40,"label":"小步验证","labelFill":"#879B82","text":"代价低、可撤回时，先行动再根据结果更新","labelFontSize":30,"fontSize":33,"fontWeight":760},
+        {"type":"textBox","x":132,"y":964,"w":816,"minHeight":174,"paddingX":42,"paddingY":28,"text":"不是“事情就是这样”\n而是“根据目前的信息，我暂时这样理解”","fontSize":36,"fontWeight":860,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.4,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不着急相信，会不会变成迟迟不决定？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":100,"y":280,"w":880,"h":486,"left":{"title":"代价低、可以撤回","items":["先做一个小尝试","用结果更新理解","不必等到完全确定"]},"right":{"title":"影响大、难以撤回","items":["增加证据与视角","核对适用条件","必要时寻求专业判断"]}},
+        {"type":"textBox","x":132,"y":826,"w":816,"minHeight":126,"paddingX":42,"paddingY":24,"text":"让确信的程度匹配证据\n让思考的深度匹配后果","fontSize":37,"fontWeight":860,"lineHeight":1.44,"align":"center","fill":"#EEF0F2","fillOpacity":0.9,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"pill","x":180,"y":1016,"w":720,"h":64,"text":"学习，是不断看见 · 思考，是不着急相信","fill":"#879B82","fontSize":29,"fontWeight":800}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
