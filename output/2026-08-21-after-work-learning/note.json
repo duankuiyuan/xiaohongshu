@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "topic": "下班后学不动：分清精力、启动成本与目标",
+    "publishTitle": "下班后什么都不想学，不一定是不自律",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "精力", "learningPage": 1},
+      {"coverText": "启动成本", "learningPage": 1},
+      {"coverText": "目标", "learningPage": 1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "下班后学不动\n不一定是不自律",
+      "subtitle": "先分清：精力 · 启动成本 · 目标",
+      "elements": [
+        {"type":"textBox","x":180,"y":540,"w":720,"h":112,"paddingX":42,"paddingY":20,"text":"今晚不一定需要更用力","fontSize":42,"fontWeight":760,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":2,"radius":34},
+        {"type":"arrow","x1":540,"y1":668,"x2":290,"y2":736,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":540,"y1":668,"x2":790,"y2":736,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":540,"y1":668,"x2":540,"y2":978,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":120,"y":744,"w":340,"h":154,"paddingX":30,"paddingY":22,"text":"精力\n今天更需要恢复","fontSize":36,"fontWeight":720,"lineHeight":1.3,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":620,"y":744,"w":340,"h":154,"paddingX":30,"paddingY":22,"text":"启动成本\n先把第一步备好","fontSize":36,"fontWeight":720,"lineHeight":1.3,"align":"center","fill":"#F7F3EA","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":370,"y":988,"w":340,"h":154,"paddingX":30,"paddingY":22,"text":"目标\n先缩小，再确认理由","fontSize":36,"fontWeight":720,"lineHeight":1.3,"align":"center","fill":"#F7F3EA","stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":150,"y":1210,"w":780,"text":"先判断卡点，再安排今晚。","fontSize":34,"fontWeight":650,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "精力、启动成本、目标：先分清你卡在哪",
+      "elements": [
+        {"type":"labelRow","x":112,"y":348,"w":856,"h":142,"labelW":224,"gap":36,"label":"精力","labelFill":"#879B82","text":"坐下也难集中，身体只想停下来。\n今晚把学习换成恢复，不算失败。","labelFontSize":34,"fontSize":32,"fontWeight":650,"lineHeight":1.36},
+        {"type":"labelRow","x":112,"y":576,"w":856,"h":142,"labelW":224,"gap":36,"label":"启动成本","labelFill":"#718395","text":"想学，却在选资料、定任务、估时间。\n把这些决定提前到白天。","labelFontSize":31,"fontSize":32,"fontWeight":650,"lineHeight":1.36},
+        {"type":"labelRow","x":112,"y":804,"w":856,"h":142,"labelW":224,"gap":36,"label":"目标","labelFill":"#B97855","text":"总是拖到明天，也说不清为什么要学。\n先缩小到本周能完成的一件事。","labelFontSize":34,"fontSize":32,"fontWeight":650,"lineHeight":1.36},
+        {"type":"textBox","x":148,"y":1060,"w":784,"h":124,"paddingX":42,"paddingY":20,"text":"不要急着评价自己，先给卡点命名。","fontSize":36,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.32,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "启动成本：别在下班后临时决定学什么",
+      "elements": [
+        {"type":"comparison","x":100,"y":344,"w":880,"h":536,"left":{"title":"把决定留到晚上","items":["要选什么资料？","从哪一节开始？","今天要学多久？"]},"right":{"title":"白天留一张今晚卡","items":["打开哪一页或哪一节","只做一个明确动作","做到哪里就可以停"]}},
+        {"type":"textBox","x":140,"y":954,"w":800,"h":154,"paddingX":42,"paddingY":22,"text":"把“我要学习”改成一句 if–then：\n到家洗漱后，打开第 3 节，做 10 分钟。","fontSize":35,"fontWeight":700,"lineHeight":1.38,"align":"center","fill":"#879B82","fillOpacity":0.16,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":165,"y":1176,"w":750,"text":"你不是靠临场斗志开始，而是顺着准备好的入口开始。","fontSize":32,"fontWeight":600,"color":"#718395","lineHeight":1.4,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "低能量学习：只完成一个最小动作",
+      "elements": [
+        {"type":"steps","x":142,"y":280,"w":796,"gap":162,"items":[{"title":"只选一个动作","body":"不写“今晚学习”，写“完成哪一步”。"},{"title":"限定 10–15 分钟","body":"让任务小到不需要先说服自己。"},{"title":"到终点就停","body":"给明天留一个容易接上的入口。"}]},
+        {"type":"textBox","x":136,"y":890,"w":808,"h":150,"paddingX":42,"paddingY":22,"text":"示例：不是“今晚学英语”\n而是“跟读 8 分钟，再录一句”。","fontSize":36,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"#D9C9A5","fillOpacity":0.32,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"textBox","x":152,"y":1112,"w":776,"h":112,"paddingX":38,"paddingY":18,"text":"最小动作不是敷衍，是为低能量的晚上保留连续性。","fontSize":33,"fontWeight":650,"lineHeight":1.38,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "什么时候，该直接休息？",
+      "elements": [
+        {"type":"text","x":150,"y":270,"w":780,"text":"把任务切小，不能替代真正的恢复。","fontSize":38,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"spectrum","x":140,"y":592,"w":800,"leftLabel":"偶尔累，但还想学","rightLabel":"长期疲惫影响生活","markers":[{"at":0.24,"label":"降低难度"},{"at":0.54,"label":"先睡一晚"},{"at":0.83,"label":"评估负荷"}]},
+        {"type":"textBox","x":148,"y":810,"w":784,"h":156,"paddingX":42,"paddingY":22,"text":"若连续睡不够、工作压力过高，\n先恢复，再谈学习安排。","fontSize":36,"fontWeight":700,"lineHeight":1.36,"align":"center","fill":"#718395","fillOpacity":0.14,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"textBox","x":148,"y":1044,"w":784,"h":150,"paddingX":42,"paddingY":22,"text":"长期疲惫已影响睡眠、工作或生活时，\n别只给自己加计划；必要时寻求专业支持。","fontSize":33,"fontWeight":650,"lineHeight":1.38,"align":"center","fill":"#F7F3EA","stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
