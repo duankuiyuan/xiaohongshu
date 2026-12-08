@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "topic": "用系统思考拆解一个复杂的项目问题",
+    "publishTitle": "用系统思考拆解一个复杂的项目问题",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"系统思考","learningPage":1},
+      {"coverText":"案例：People Express","learningPage":2},
+      {"coverText":"机制：增长与投资不足","learningPage":3},
+      {"coverText":"项目","learningPage":4}
+    ],
+    "pageCountReason": "为满足“先解释系统思考、再进入案例”的阅读顺序，保留概念页、案例页、机制页、项目映射页与行动页；合并会使案例事实与项目类比混在同页，削弱边界与可读性。"
+  },
+  "pages": [
+    {
+      "kind":"cover",
+      "title":"项目为什么越推进\n越失控？",
+      "titleSize":70,
+      "subtitle":"用系统思考拆解一个复杂的项目问题",
+      "subtitleSize":31,
+      "elements":[
+        {"type":"textBox","x":112,"y":518,"w":856,"minHeight":96,"paddingX":34,"paddingY":20,"text":"不是每次延期，都该用“更努力”来解释","fontSize":34,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"circle","cx":540,"cy":886,"r":202,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":328,"y":824,"w":424,"text":"工作量增长\n≠\n交付能力增长","fontSize":46,"fontWeight":850,"lineHeight":1.3,"align":"center"},
+        {"type":"path","d":"M 364 792 C 250 740, 210 910, 316 972","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 716 792 C 830 740, 870 910, 764 972","stroke":"#B97855","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":316,"y1":972,"x2":365,"y2":980,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":764,"y1":972,"x2":715,"y2":980,"stroke":"#B97855","strokeWidth":5},
+        {"type":"pill","x":150,"y":1180,"w":340,"text":"案例：People Express","fill":"#718395","fontSize":30},
+        {"type":"pill","x":550,"y":1180,"w":380,"text":"机制：增长与投资不足","fill":"#879B82","fontSize":29}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"什么是系统思考？",
+      "titleSize":53,
+      "elements":[
+        {"type":"textBox","x":110,"y":280,"w":860,"minHeight":108,"paddingX":42,"paddingY":22,"text":"系统思考 = 不只看单点，而是看结果怎样影响下一次行动。","fontSize":38,"fontWeight":820,"lineHeight":1.4,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"circle","cx":540,"cy":742,"r":108,"fill":"#D9C9A5","fillOpacity":0.45,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":438,"y":704,"w":204,"text":"团队的\n行动","fontSize":36,"fontWeight":820,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":250,"cy":635,"r":88,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":178,"y":604,"w":144,"text":"交付\n结果","fontSize":32,"fontWeight":790,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":830,"cy":635,"r":88,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":758,"y":604,"w":144,"text":"项目\n条件","fontSize":32,"fontWeight":790,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":540,"cy":1020,"r":88,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":468,"y":989,"w":144,"text":"下一次\n选择","fontSize":32,"fontWeight":790,"lineHeight":1.2,"align":"center"},
+        {"type":"arrow","x1":322,"y1":664,"x2":443,"y2":716,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":637,"y1":716,"x2":758,"y2":664,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":790,"y1":708,"x2":610,"y2":947,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":470,"y1":947,"x2":290,"y2":708,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":132,"y":1178,"w":816,"minHeight":106,"paddingX":38,"paddingY":20,"text":"回路图不是给谁定责，而是把分散在不同时间、不同岗位的连接画出来。","fontSize":34,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"#718395","fillOpacity":0.14,"stroke":"#718395","strokeWidth":2,"radius":27}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"案例：People Express 的增长困境",
+      "titleSize":48,
+      "elements":[
+        {"type":"textBox","x":110,"y":278,"w":860,"minHeight":108,"paddingX":40,"paddingY":22,"text":"航班与乘客增长很快；经验型服务能力却没有同步跟上。","fontSize":37,"fontWeight":800,"lineHeight":1.38,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"steps","x":160,"y":470,"w":760,"gap":160,"fontSize":36,"color":"#718395","items":[{"title":"扩张加快","body":"更多航班与乘客，带来增长动力"},{"title":"服务承压","body":"服务质量与声誉开始受到影响"},{"title":"能力缺口显现","body":"总人数增加，不等于服务能力已形成"}]},
+        {"type":"textBox","x":122,"y":1018,"w":836,"minHeight":148,"paddingX":42,"paddingY":24,"text":"案例提醒：\n扩张得快的资源，和需要训练、协作、积累后才发挥作用的能力，不是同一件事。","fontSize":37,"fontWeight":820,"lineHeight":1.43,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":31},
+        {"type":"text","x":156,"y":1240,"w":768,"text":"本页为商业案例事实；下一页才开始做项目类比。","fontSize":30,"fontWeight":670,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"机制：增长与投资不足",
+      "titleSize":50,
+      "elements":[
+        {"type":"pill","x":112,"y":276,"w":282,"text":"增强回路","fill":"#879B82","fontSize":29},
+        {"type":"text","x":426,"y":290,"w":520,"text":"增长带来收入与继续扩张的动力","fontSize":34,"fontWeight":740,"color":"#4C504B"},
+        {"type":"circle","cx":250,"cy":510,"r":70,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":186,"y":482,"w":128,"text":"航班\n增加","fontSize":31,"fontWeight":810,"lineHeight":1.18,"align":"center"},
+        {"type":"circle","cx":540,"cy":510,"r":70,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":476,"y":482,"w":128,"text":"乘客\n增加","fontSize":31,"fontWeight":810,"lineHeight":1.18,"align":"center"},
+        {"type":"circle","cx":830,"cy":510,"r":70,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":766,"y":482,"w":128,"text":"收入\n增加","fontSize":31,"fontWeight":810,"lineHeight":1.18,"align":"center"},
+        {"type":"arrow","x1":320,"y1":510,"x2":465,"y2":510,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":610,"y1":510,"x2":745,"y2":510,"stroke":"#879B82","strokeWidth":5},
+        {"type":"path","d":"M 830 580 C 770 670, 345 670, 250 580","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":250,"y1":580,"x2":300,"y2":566,"stroke":"#879B82","strokeWidth":5},
+        {"type":"pill","x":112,"y":746,"w":350,"text":"调节回路（有延迟）","fill":"#B97855","fontSize":28},
+        {"type":"circle","cx":285,"cy":962,"r":66,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":223,"y":934,"w":124,"text":"服务\n压力↑","fontSize":30,"fontWeight":810,"lineHeight":1.18,"align":"center"},
+        {"type":"circle","cx":540,"cy":962,"r":66,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":478,"y":934,"w":124,"text":"质量\n下降","fontSize":30,"fontWeight":810,"lineHeight":1.18,"align":"center"},
+        {"type":"circle","cx":795,"cy":962,"r":66,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":733,"y":934,"w":124,"text":"能力\n补建","fontSize":30,"fontWeight":810,"lineHeight":1.18,"align":"center"},
+        {"type":"arrow","x1":351,"y1":962,"x2":469,"y2":962,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":606,"y1":962,"x2":724,"y2":962,"stroke":"#B97855","strokeWidth":5},
+        {"type":"path","d":"M 795 1028 C 660 1122, 395 1122, 285 1028","stroke":"#B97855","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":285,"y1":1028,"x2":332,"y2":1048,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":128,"y":1190,"w":824,"minHeight":96,"paddingX":34,"paddingY":20,"text":"关键不是停止增长，而是让能力建设赶在问题爆发之前。","fontSize":34,"fontWeight":810,"align":"center","fill":"#D9C9A5","fillOpacity":0.36,"stroke":"#B97855","strokeWidth":2,"radius":27}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"映射：项目里被忽略的能力",
+      "titleSize":49,
+      "elements":[
+        {"type":"textBox","x":110,"y":274,"w":860,"minHeight":102,"paddingX":38,"paddingY":20,"text":"把“服务能力”类比到项目：它不等于人头，而是让多人能稳定交付的条件。","fontSize":35,"fontWeight":790,"lineHeight":1.38,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":29},
+        {"type":"comparison","x":102,"y":458,"w":876,"h":470,"left":{"title":"容易被看见","items":["需求数量","并行任务","项目人数","发布次数"]},"right":{"title":"容易被忽略","items":["需求是否澄清","问题能否早发现","接口与测试是否稳定","决策能否及时完成"]},"leftColor":"#718395","rightColor":"#879B82","itemSize":31},
+        {"type":"textBox","x":118,"y":1030,"w":844,"minHeight":138,"paddingX":42,"paddingY":23,"text":"项目类比：\n如果工作量增长快于这些能力，返工与等待可能会把进度重新拖慢。","fontSize":37,"fontWeight":800,"lineHeight":1.42,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":164,"y":1236,"w":752,"text":"这是一种观察假设，需由团队自己的数据与经历验证。","fontSize":30,"fontWeight":670,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"行动：别只扩张，先补能力",
+      "titleSize":50,
+      "elements":[
+        {"type":"labelRow","x":112,"y":282,"w":856,"h":94,"labelW":226,"gap":36,"label":"01 分开看","labelFill":"#718395","labelFontSize":28,"text":"工作量增长，与稳定交付能力是否同步？","fontSize":35,"fontWeight":790},
+        {"type":"labelRow","x":112,"y":470,"w":856,"h":94,"labelW":226,"gap":36,"label":"02 找最晚","labelFill":"#B97855","labelFontSize":28,"text":"返工通常在哪一步才被发现？","fontSize":35,"fontWeight":790},
+        {"type":"labelRow","x":112,"y":658,"w":856,"h":94,"labelW":226,"gap":36,"label":"03 只补一项","labelFill":"#879B82","labelFontSize":28,"text":"下一周期只改善一个限制因素。","fontSize":35,"fontWeight":790},
+        {"type":"textBox","x":118,"y":846,"w":844,"minHeight":166,"paddingX":42,"paddingY":25,"text":"可选的能力投资：\n缩小并行任务／把验收前移／固定决策窗口","fontSize":39,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.36,"stroke":"#B97855","strokeWidth":3,"radius":31},
+        {"type":"textBox","x":146,"y":1110,"w":788,"minHeight":116,"paddingX":38,"paddingY":20,"text":"同时看返工、等待时间和交付质量，不只看“完成了多少”。","fontSize":35,"fontWeight":780,"lineHeight":1.38,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind":"thinking",
+      "title":"项目变慢，都是团队不够努力吗？",
+      "titleSize":50,
+      "elements":[
+        {"type":"comparison","x":106,"y":276,"w":868,"h":440,"left":{"title":"团队可先调整","items":["工作如何进入项目","问题能否更早暴露","协作与决策怎样缩短反馈"]},"right":{"title":"需要共同改变","items":["目标是否持续变化","外部依赖是否可控","资源与项目边界是否匹配"]},"leftColor":"#879B82","rightColor":"#718395","itemSize":30},
+        {"type":"textBox","x":120,"y":822,"w":840,"minHeight":168,"paddingX":44,"paddingY":26,"text":"系统思考不是把结构问题变成执行者的自责，\n而是更早分清：什么能在团队内改变，什么需要改变条件。","fontSize":39,"fontWeight":820,"lineHeight":1.43,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"text","x":170,"y":1116,"w":740,"text":"看见边界，不是放弃行动；是让行动落在真正有杠杆的位置。","fontSize":35,"fontWeight":760,"lineHeight":1.4,"color":"#4C504B","align":"center"}
+      ]
+    }
+  ]
+}
