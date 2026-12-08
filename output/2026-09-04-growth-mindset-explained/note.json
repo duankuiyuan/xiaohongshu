@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "topic": "什么是成长型思维",
+    "publishTitle": "什么是成长型思维？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "解释成长型思维是什么，并说明它不等于相信自己一定能成功"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "什么是成长型思维？",
+      "titleSize": 76,
+      "titleY": 320,
+      "subtitle": "相信能力可以通过学习、练习和调整继续发展",
+      "subtitleSize": 32,
+      "subtitleY": 430,
+      "elements": [
+        {"type":"path","d":"M 126 947 C 136 922, 165 918, 181 944 C 169 972, 139 975, 126 947 Z","fill":"#B97855","stroke":"#9A6548","strokeWidth":3},
+
+        {"type":"path","d":"M 380 972 C 380 930, 378 892, 383 852","stroke":"#879B82","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 382 888 C 362 876, 348 860, 341 842","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 382 874 C 399 862, 412 846, 418 828","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"path","d":"M 337 838 C 353 831, 367 837, 371 852 C 355 859, 342 854, 337 838 Z","fill":"#879B82","opacity":0.48},
+        {"type":"path","d":"M 420 824 C 406 817, 394 823, 391 839 C 406 845, 417 839, 420 824 Z","fill":"#879B82","opacity":0.62},
+
+        {"type":"path","d":"M 625 974 C 625 900, 624 815, 631 737","stroke":"#879B82","strokeWidth":9,"fill":"none"},
+        {"type":"path","d":"M 628 820 C 600 800, 578 776, 566 748","stroke":"#879B82","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 629 790 C 655 770, 675 746, 688 716","stroke":"#879B82","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 626 870 C 653 858, 675 841, 691 820","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"circle","cx":562,"cy":741,"r":22,"fill":"#879B82","opacity":0.50},
+        {"type":"circle","cx":691,"cy":708,"r":24,"fill":"#879B82","opacity":0.64},
+        {"type":"circle","cx":694,"cy":815,"r":21,"fill":"#879B82","opacity":0.44},
+        {"type":"circle","cx":604,"cy":780,"r":19,"fill":"#879B82","opacity":0.38},
+
+        {"type":"path","d":"M 875 976 C 875 864, 876 728, 885 578","stroke":"#718395","strokeWidth":12,"fill":"none"},
+        {"type":"path","d":"M 881 720 C 844 690, 817 657, 799 617","stroke":"#718395","strokeWidth":8,"fill":"none"},
+        {"type":"path","d":"M 882 680 C 916 653, 941 621, 956 584","stroke":"#718395","strokeWidth":8,"fill":"none"},
+        {"type":"path","d":"M 878 810 C 842 791, 816 766, 801 737","stroke":"#718395","strokeWidth":7,"fill":"none"},
+        {"type":"path","d":"M 878 834 C 914 819, 939 798, 957 770","stroke":"#718395","strokeWidth":7,"fill":"none"},
+        {"type":"path","d":"M 884 645 C 864 623, 850 596, 846 566","stroke":"#718395","strokeWidth":6,"fill":"none"},
+        {"type":"circle","cx":796,"cy":609,"r":25,"fill":"#879B82","opacity":0.56},
+        {"type":"circle","cx":958,"cy":576,"r":27,"fill":"#879B82","opacity":0.72},
+        {"type":"circle","cx":798,"cy":730,"r":23,"fill":"#879B82","opacity":0.44},
+        {"type":"circle","cx":960,"cy":762,"r":24,"fill":"#879B82","opacity":0.54},
+        {"type":"circle","cx":845,"cy":558,"r":24,"fill":"#879B82","opacity":0.62},
+        {"type":"circle","cx":909,"cy":630,"r":21,"fill":"#879B82","opacity":0.42},
+
+        {"type":"arrow","x1":220,"y1":935,"x2":300,"y2":935,"stroke":"#B97855","strokeWidth":4,"opacity":0.55},
+        {"type":"arrow","x1":455,"y1":935,"x2":530,"y2":935,"stroke":"#B97855","strokeWidth":4,"opacity":0.55},
+        {"type":"arrow","x1":705,"y1":935,"x2":780,"y2":935,"stroke":"#B97855","strokeWidth":4,"opacity":0.55},
+        {"type":"line","x1":108,"y1":990,"x2":972,"y2":990,"stroke":"#879B82","strokeWidth":3,"opacity":0.35},
+        {"type":"textBox","x":150,"y":1080,"w":780,"minHeight":104,"text":"它不是“相信自己一定能成功”。","fontSize":33,"fontWeight":650,"align":"center","fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#B97855","strokeWidth":2,"radius":26}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "成长型思维，究竟是什么？",
+      "elements": [
+        {"type":"text","x":108,"y":290,"w":864,"text":"能力，是可以发展的","fontSize":52,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"text","x":145,"y":430,"w":790,"text":"成长型思维认为：\n人的能力、技能和认知，\n并不是完全固定不变的。","fontSize":38,"fontWeight":600,"lineHeight":1.55,"color":"#252724","align":"center"},
+        {"type":"pill","x":100,"y":720,"w":152,"text":"学习","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":282,"y":720,"w":152,"text":"练习","fill":"#718395","fontSize":30},
+        {"type":"pill","x":464,"y":720,"w":152,"text":"策略","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":646,"y":720,"w":152,"text":"反馈","fill":"#718395","fontSize":30},
+        {"type":"pill","x":828,"y":720,"w":152,"text":"经验","fill":"#879B82","fontSize":30},
+        {"type":"text","x":140,"y":850,"w":800,"text":"在原有基础上继续发展","fontSize":38,"fontWeight":700,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":140,"y":1010,"w":800,"minHeight":150,"paddingX":44,"text":"“现在是什么样”\n不等于“以后只能是什么样”","fontSize":39,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "它和固定型思维有什么不同？",
+      "elements": [
+        {"type":"textBox","x":140,"y":285,"w":800,"minHeight":105,"text":"差别在于：你怎么看“能力”","fontSize":39,"fontWeight":780,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"radius":26},
+        {"type":"comparison","x":96,"y":440,"w":888,"h":550,"itemSize":30,"leftColor":"#718395","rightColor":"#879B82","left":{"title":"固定型思维","items":["能力相对固定","我有没有天赋？","我是不是不擅长？","我是不是不够聪明？"]},"right":{"title":"成长型思维","items":["能力具有发展空间","我现在处于什么水平？","我哪里还需要学习？","什么方法能帮助我进步？"]}},
+        {"type":"textBox","x":130,"y":1060,"w":820,"minHeight":144,"paddingX":40,"text":"一个关注“我是什么”，\n一个关注“我还能怎样发展”。","fontSize":37,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "成长型思维不是“努力就行”",
+      "elements": [
+        {"type":"text","x":108,"y":290,"w":864,"text":"成长型思维 ≠ 盲目努力","fontSize":49,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"textBox","x":120,"y":430,"w":840,"minHeight":145,"paddingX":46,"text":"不是：\n“只要足够努力，我什么都能做到。”","fontSize":36,"fontWeight":650,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":120,"y":650,"w":840,"minHeight":145,"paddingX":46,"text":"更接近：\n“能力可以发展，所以我需要寻找有效的发展方式。”","fontSize":36,"fontWeight":720,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"pill","x":100,"y":900,"w":152,"text":"努力","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":282,"y":900,"w":152,"text":"方法","fill":"#718395","fontSize":29},
+        {"type":"pill","x":464,"y":900,"w":152,"text":"反馈","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":646,"y":900,"w":152,"text":"调整","fill":"#718395","fontSize":29},
+        {"type":"pill","x":828,"y":900,"w":152,"text":"时间","fill":"#879B82","fontSize":29},
+        {"type":"textBox","x":140,"y":1060,"w":800,"minHeight":116,"text":"不是重复用力，而是在行动中不断修正。","fontSize":37,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么“错误”和“困难”会被重新理解？",
+      "titleSize": 43,
+      "elements": [
+        {"type":"text","x":108,"y":285,"w":864,"text":"困难，不再只是能力证明","fontSize":46,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"labelRow","x":108,"y":425,"w":864,"h":110,"labelW":240,"gap":38,"label":"固定型思维","labelFill":"#718395","text":"“这么难，说明我不行。”","labelFontSize":29,"fontSize":35,"fontWeight":700},
+        {"type":"labelRow","x":108,"y":590,"w":864,"h":110,"labelW":240,"gap":38,"label":"成长型思维","labelFill":"#879B82","text":"“这么难，说明这里还有东西要学。”","labelFontSize":29,"fontSize":34,"fontWeight":700,"maxLines":2},
+        {"type":"text","x":108,"y":775,"w":864,"text":"失败也是一样","fontSize":36,"fontWeight":750,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":130,"y":860,"w":820,"minHeight":92,"text":"不是：失败 = 我没有能力","fontSize":34,"fontWeight":650,"align":"center","fill":"#718395","fillOpacity":0.11,"radius":24},
+        {"type":"textBox","x":130,"y":980,"w":820,"minHeight":120,"paddingX":38,"text":"而是：失败 = 当前方法、能力或理解还不够","fontSize":34,"fontWeight":720,"align":"center","fill":"#879B82","fillOpacity":0.15,"radius":24},
+        {"type":"textBox","x":180,"y":1145,"w":720,"minHeight":104,"text":"结果从“判决”，变成了“反馈”。","fontSize":38,"fontWeight":780,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":26}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "所以成长型思维到底包含什么？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":280,"w":864,"text":"成长型思维的5个核心","fontSize":45,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"labelRow","x":108,"y":390,"w":864,"h":86,"labelW":260,"gap":38,"label":"① 能力可以发展","labelFill":"#879B82","text":"不把现在的水平看成终点。","labelFontSize":28,"fontSize":31,"fontWeight":650},
+        {"type":"labelRow","x":108,"y":520,"w":864,"h":86,"labelW":260,"gap":38,"label":"② 困难可以学习","labelFill":"#718395","text":"困难暴露了还没有掌握的部分。","labelFontSize":28,"fontSize":31,"fontWeight":650},
+        {"type":"labelRow","x":108,"y":650,"w":864,"h":86,"labelW":260,"gap":38,"label":"③ 错误可以反馈","labelFill":"#879B82","text":"错误提供了调整的信息。","labelFontSize":28,"fontSize":31,"fontWeight":650},
+        {"type":"labelRow","x":108,"y":780,"w":864,"h":86,"labelW":260,"gap":38,"label":"④ 方法可以改变","labelFill":"#718395","text":"努力无效时，不只是继续加力。","labelFontSize":28,"fontSize":31,"fontWeight":650},
+        {"type":"labelRow","x":108,"y":910,"w":864,"h":86,"labelW":260,"gap":38,"label":"⑤ 进步需要过程","labelFill":"#879B82","text":"发展通常需要练习、反馈和时间。","labelFontSize":28,"fontSize":31,"fontWeight":650},
+        {"type":"textBox","x":108,"y":1080,"w":864,"minHeight":145,"paddingX":36,"text":"成长型思维\n= 可发展 × 学习 × 反馈 × 调整 × 时间","fontSize":36,"fontWeight":780,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正改变的，是怎么看待“自己”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":140,"y":285,"w":800,"text":"成长型思维最重要的，\n也许不是让人始终相信自己。","fontSize":38,"fontWeight":620,"lineHeight":1.6,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":135,"y":505,"w":810,"minHeight":210,"paddingX":48,"paddingY":30,"text":"而是让人知道：\n现在的自己，\n只是成长过程中的一个状态。","fontSize":38,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"text","x":180,"y":780,"w":720,"text":"今天不会的，可以继续学。\n今天不足的，可以继续发展。","fontSize":39,"fontWeight":680,"lineHeight":1.65,"color":"#252724","align":"center"},
+        {"type":"line","x1":330,"y1":995,"x2":750,"y2":995,"stroke":"#B97855","strokeWidth":3,"opacity":0.55},
+        {"type":"text","x":145,"y":1060,"w":790,"text":"别把一个阶段的自己，\n当成最终的自己。","fontSize":46,"fontWeight":820,"lineHeight":1.42,"color":"#B97855","align":"center"}
+      ]
+    }
+  ]
+}
