@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "topic": "学习，是不断看见",
+    "publishTitle": "学习，是不断看见：一个慢思者的学习观",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "浅层学习", "learningPage": 1},
+      {"coverText": "深度学习", "learningPage": 1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学习，是\n不断看见",
+      "titleSize": 82,
+      "subtitle": "从浅层学习到深度学习",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"circle","cx":278,"cy":790,"r":132,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":158,"y":700,"w":240,"text":"记住\n一个结论","fontSize":43,"fontWeight":850,"lineHeight":1.4,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":426,"y1":790,"x2":536,"y2":790,"stroke":"#B97855","strokeWidth":8},
+        {"type":"circle","cx":758,"cy":790,"r":224,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":568,"y":665,"w":380,"text":"看见","fontSize":76,"fontWeight":900,"color":"#4F6750","align":"center"},
+        {"type":"pill","x":600,"y":790,"w":316,"text":"联系 · 条件 · 视角","fill":"#879B82","fontSize":27},
+        {"type":"text","x":608,"y":884,"w":300,"text":"知识开始参与判断","fontSize":32,"fontWeight":720,"color":"#4F6750","align":"center"},
+        {"type":"textBox","x":136,"y":1090,"w":808,"minHeight":128,"paddingX":42,"paddingY":26,"text":"不是为了知道更多\n而是看见原本看不见的东西","fontSize":38,"fontWeight":840,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.38,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "浅层学习与深度学习，差别在哪里？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":100,"y":270,"w":880,"h":550,"left":{"title":"浅层学习","items":["囤积知识","追求数量","记住结论"]},"right":{"title":"深度学习","items":["寻找联系","检查条件","修正视角"]}},
+        {"type":"textBox","x":124,"y":876,"w":832,"minHeight":112,"paddingX":42,"paddingY":24,"text":"浅层学习并非无用：入门、记忆、建立知识地图，都需要它","fontSize":32,"fontWeight":720,"lineHeight":1.42,"align":"center","fill":"#EEF0F2","fillOpacity":0.9,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":124,"y":1040,"w":832,"minHeight":112,"paddingX":42,"paddingY":24,"text":"真正的问题，是把“记住结论”当成学习的终点","fontSize":35,"fontWeight":850,"lineHeight":1.42,"align":"center","fill":"#F3E9DF","fillOpacity":0.9,"stroke":"#B97855","strokeWidth":3,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "三个问题，让一个概念变得立体",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":150,"y":270,"w":780,"minHeight":190,"paddingX":46,"paddingY":28,"text":"① 它和我知道的什么有关？\n看见联系：让新知识接上旧经验","fontSize":35,"fontWeight":780,"lineHeight":1.48,"align":"left","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":540,"y1":476,"x2":540,"y2":524,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":150,"y":540,"w":780,"minHeight":190,"paddingX":46,"paddingY":28,"text":"② 它在什么条件下不成立？\n看见边界：判断对象、情境和前提","fontSize":35,"fontWeight":780,"lineHeight":1.48,"align":"left","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":540,"y1":746,"x2":540,"y2":794,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":150,"y":810,"w":780,"minHeight":190,"paddingX":46,"paddingY":28,"text":"③ 它改变了我看问题的哪个角度？\n看见变化：让知识参与下一次判断","fontSize":34,"fontWeight":780,"lineHeight":1.48,"align":"left","fill":"#F3E9DF","fillOpacity":0.92,"stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"pill","x":194,"y":1072,"w":692,"h":84,"text":"知识不再是一座孤岛，而是一种新的观察方式","fill":"#879B82","fontSize":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "三个问题，怎样改变一次判断？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":132,"y":270,"w":816,"minHeight":126,"paddingX":40,"paddingY":24,"text":"假设：一想到写报告就拖延\n原来的解释——“我就是太懒”","fontSize":34,"fontWeight":800,"lineHeight":1.44,"align":"center","fill":"#F3E9DF","fillOpacity":0.92,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"line","x1":212,"y1":460,"x2":212,"y2":954,"stroke":"#D9C9A5","strokeWidth":8},
+        {"type":"node","cx":212,"cy":516,"r":24,"fill":"#718395","label":"联系","labelX":148,"labelY":555},
+        {"type":"textBox","x":302,"y":440,"w":646,"minHeight":154,"paddingX":38,"paddingY":24,"text":"越是不知道从哪里开始的任务，\n越容易被推迟","fontSize":32,"fontWeight":720,"lineHeight":1.46,"align":"left","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"node","cx":212,"cy":712,"r":24,"fill":"#879B82","label":"条件","labelX":148,"labelY":751},
+        {"type":"textBox","x":302,"y":636,"w":646,"minHeight":154,"paddingX":38,"paddingY":24,"text":"拖延也可能来自疲惫、害怕评价，\n不能只用一个原因解释","fontSize":32,"fontWeight":720,"lineHeight":1.46,"align":"left","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"node","cx":212,"cy":908,"r":24,"fill":"#B97855","label":"视角","labelX":148,"labelY":947},
+        {"type":"textBox","x":302,"y":832,"w":646,"minHeight":154,"paddingX":38,"paddingY":24,"text":"先别急着贴“懒”的标签，\n先写下第一个可执行动作","fontSize":32,"fontWeight":720,"lineHeight":1.46,"align":"left","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":132,"y":1044,"w":816,"minHeight":118,"paddingX":40,"paddingY":22,"text":"概念没有替你下结论\n它只是提供了一个可以检验的新解释","fontSize":34,"fontWeight":850,"lineHeight":1.42,"align":"center","fill":"#F8F5ED","stroke":"#718395","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "一个新解释，值得立刻相信吗？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"circle","cx":300,"cy":450,"r":178,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":170,"y":350,"w":260,"text":"它可能\n照亮经验","fontSize":43,"fontWeight":850,"lineHeight":1.4,"color":"#4F6750","align":"center"},
+        {"type":"text","x":178,"y":504,"w":244,"text":"把零散经历\n连接成一种解释","fontSize":29,"fontWeight":650,"lineHeight":1.42,"align":"center"},
+        {"type":"circle","cx":780,"cy":450,"r":178,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":650,"y":350,"w":260,"text":"它也可能\n遮住原因","fontSize":43,"fontWeight":850,"lineHeight":1.4,"color":"#9A5C3F","align":"center"},
+        {"type":"text","x":658,"y":504,"w":244,"text":"把所有问题\n装进同一个框架","fontSize":29,"fontWeight":650,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":474,"y":402,"w":132,"text":"↔","fontSize":70,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"textBox","x":132,"y":700,"w":816,"minHeight":164,"paddingX":44,"paddingY":28,"text":"看见之后，再检查三件事\n有什么证据？依赖什么条件？有没有反例？","fontSize":34,"fontWeight":780,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","fillOpacity":0.88,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":132,"y":938,"w":816,"minHeight":152,"paddingX":44,"paddingY":28,"text":"学习，是不断看见\n思考，是不着急相信","fontSize":40,"fontWeight":880,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":34}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
