@@ -1,0 +1,137 @@
+{
+  "meta": {
+    "topic": "向上管理所处理的工作关系",
+    "publishTitle": "工作做得好，为什么还要向上管理？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "通过两个人各自关注的内容呈现上下级视角差异，并说明向上管理让工作能力形成真正价值"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "向上管理，\n到底在管理什么？",
+      "titleSize": 72,
+      "elements": [
+        {"type":"path","d":"M 92 650 C 78 560, 132 478, 230 458 C 310 442, 378 472, 412 526","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.48},
+        {"type":"circle","cx":145,"cy":525,"r":7,"fill":"#879B82","opacity":0.65},
+        {"type":"text","x":165,"y":503,"w":210,"text":"执行","fontSize":32,"fontWeight":780,"color":"#4A5548"},
+        {"type":"circle","cx":115,"cy":588,"r":7,"fill":"#879B82","opacity":0.65},
+        {"type":"text","x":135,"y":565,"w":250,"text":"专业判断","fontSize":34,"fontWeight":820,"color":"#4A5548"},
+        {"type":"circle","cx":172,"cy":650,"r":7,"fill":"#879B82","opacity":0.65},
+        {"type":"text","x":192,"y":628,"w":220,"text":"一线情况","fontSize":31,"fontWeight":760,"color":"#4A5548"},
+        {"type":"path","d":"M 988 650 C 1002 560, 948 478, 850 458 C 770 442, 702 472, 668 526","stroke":"#718395","strokeWidth":3,"fill":"none","opacity":0.48},
+        {"type":"circle","cx":935,"cy":525,"r":7,"fill":"#718395","opacity":0.65},
+        {"type":"text","x":705,"y":503,"w":210,"text":"方向","fontSize":32,"fontWeight":780,"color":"#4D5964","align":"right"},
+        {"type":"circle","cx":965,"cy":588,"r":7,"fill":"#718395","opacity":0.65},
+        {"type":"text","x":695,"y":565,"w":250,"text":"优先级","fontSize":34,"fontWeight":820,"color":"#4D5964","align":"right"},
+        {"type":"circle","cx":908,"cy":650,"r":7,"fill":"#718395","opacity":0.65},
+        {"type":"text","x":670,"y":628,"w":218,"text":"资源与决定","fontSize":31,"fontWeight":760,"color":"#4D5964","align":"right"},
+        {"type":"circle","cx":420,"cy":705,"r":12,"fill":"#879B82","opacity":0.55},
+        {"type":"circle","cx":446,"cy":728,"r":7,"fill":"#879B82","opacity":0.55},
+        {"type":"circle","cx":660,"cy":705,"r":12,"fill":"#718395","opacity":0.55},
+        {"type":"circle","cx":634,"cy":728,"r":7,"fill":"#718395","opacity":0.55},
+        {"type":"circle","cx":472,"cy":770,"r":42,"fill":"#879B82","opacity":0.24,"stroke":"#4A514A","strokeWidth":4},
+        {"type":"circle","cx":608,"cy":770,"r":42,"fill":"#718395","opacity":0.24,"stroke":"#4A514A","strokeWidth":4},
+        {"type":"path","d":"M 493 812 C 516 842, 527 882, 526 934","stroke":"#4A514A","strokeWidth":8,"fill":"none"},
+        {"type":"path","d":"M 587 812 C 564 842, 553 882, 554 934","stroke":"#4A514A","strokeWidth":8,"fill":"none"},
+        {"type":"path","d":"M 497 830 C 468 842, 442 866, 432 898 C 427 872, 437 832, 448 804","stroke":"#4A514A","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 583 830 C 612 842, 638 866, 648 898 C 653 872, 643 832, 632 804","stroke":"#4A514A","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 500 858 C 474 892, 450 900, 432 898","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 580 858 C 606 892, 630 900, 648 898","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 526 934 C 510 987, 490 1038, 477 1093 M 526 934 C 536 986, 538 1040, 536 1093","stroke":"#4A514A","strokeWidth":8,"fill":"none"},
+        {"type":"path","d":"M 554 934 C 544 986, 542 1040, 544 1093 M 554 934 C 570 987, 590 1038, 603 1093","stroke":"#4A514A","strokeWidth":8,"fill":"none"},
+        {"type":"line","x1":442,"y1":1098,"x2":482,"y2":1098,"stroke":"#4A514A","strokeWidth":8},
+        {"type":"line","x1":528,"y1":1098,"x2":560,"y2":1098,"stroke":"#4A514A","strokeWidth":8},
+        {"type":"line","x1":598,"y1":1098,"x2":638,"y2":1098,"stroke":"#4A514A","strokeWidth":8},
+        {"type":"line","x1":300,"y1":1110,"x2":780,"y2":1110,"stroke":"#D9C9A5","strokeWidth":3,"opacity":0.75},
+        {"type":"textBox","x":120,"y":1160,"w":840,"minHeight":120,"paddingX":42,"paddingY":24,"text":"向上管理让你把工作能力\n变成真正的价值","fontSize":37,"fontWeight":860,"lineHeight":1.4,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很多工作，靠一个人做不成",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":120,"y":285,"w":840,"minHeight":120,"paddingX":42,"paddingY":24,"text":"把自己负责的事情做好，是工作能力。\n但有些工作条件，并不完全掌握在你手里。","fontSize":34,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#F8F5ED","stroke":"#D9C9A5","strokeWidth":2,"radius":26},
+        {"type":"pill","x":135,"y":500,"w":300,"text":"你更接近具体执行","fill":"#879B82","color":"#F4F0E6","fontSize":28},
+        {"type":"list","x":145,"y":610,"w":330,"items":["实际进展","专业判断","一线情况"],"fontSize":34,"fontWeight":760,"lineHeight":1.4,"rowGap":30,"bulletColor":"#879B82"},
+        {"type":"pill","x":645,"y":500,"w":300,"text":"上级通常掌握","fill":"#718395","color":"#F4F0E6","fontSize":28},
+        {"type":"list","x":650,"y":610,"w":330,"items":["目标方向","任务优先级","资源与决定"],"fontSize":34,"fontWeight":760,"lineHeight":1.4,"rowGap":30,"bulletColor":"#718395"},
+        {"type":"arrow","x1":330,"y1":950,"x2":475,"y2":1040,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":750,"y1":950,"x2":605,"y2":1040,"stroke":"#718395","strokeWidth":5},
+        {"type":"textBox","x":220,"y":1070,"w":640,"minHeight":130,"paddingX":40,"paddingY":26,"text":"双方各自提供一部分，\n工作才能继续推进。","fontSize":37,"fontWeight":850,"lineHeight":1.42,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "向上管理，管的是怎样一起工作",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":130,"y":290,"w":820,"text":"这里的“管理”，不是控制领导，\n也不是替领导做管理。","fontSize":38,"fontWeight":790,"lineHeight":1.48,"color":"#4A4D48","align":"center"},
+        {"type":"textBox","x":125,"y":505,"w":830,"minHeight":205,"paddingX":50,"paddingY":34,"text":"主动把自己和上级之间的工作关系理顺，\n让双方知道要做成什么、怎样配合，\n以及各自需要提供什么。","fontSize":36,"fontWeight":820,"lineHeight":1.5,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"pill","x":120,"y":845,"w":210,"text":"你","fill":"#879B82","color":"#F4F0E6","fontSize":30},
+        {"type":"textBox","x":385,"y":815,"w":310,"minHeight":120,"paddingX":28,"paddingY":22,"text":"怎样一起\n把工作做成","fontSize":33,"fontWeight":840,"lineHeight":1.35,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"pill","x":750,"y":845,"w":210,"text":"上级","fill":"#718395","color":"#F4F0E6","fontSize":30},
+        {"type":"arrow","x1":340,"y1":865,"x2":375,"y2":865,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":385,"y1":915,"x2":340,"y2":915,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":705,"y1":865,"x2":740,"y2":865,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":750,"y1":915,"x2":705,"y2":915,"stroke":"#718395","strokeWidth":5},
+        {"type":"textBox","x":155,"y":1080,"w":770,"minHeight":115,"paddingX":38,"paddingY":24,"text":"目的很直接：\n减少误解，把工作做成。","fontSize":35,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "这段关系里，有四件事要说清楚",
+      "titleSize": 47,
+      "elements": [
+        {"type":"labelRow","x":115,"y":285,"w":850,"h":100,"labelW":245,"gap":36,"label":"做到什么","labelFill":"#879B82","text":"目标、完成标准、先后顺序","labelFontSize":29,"fontSize":33,"fontWeight":780},
+        {"type":"labelRow","x":115,"y":450,"w":850,"h":100,"labelW":245,"gap":36,"label":"怎样配合","labelFill":"#718395","text":"怎么沟通，何时讨论或决定","labelFontSize":29,"fontSize":33,"fontWeight":780},
+        {"type":"labelRow","x":115,"y":615,"w":850,"h":125,"labelW":245,"gap":36,"label":"各自提供什么","labelFill":"#B97855","text":"你提供执行与事实；\n上级提供资源与决定","labelFontSize":28,"fontSize":32,"fontWeight":780},
+        {"type":"labelRow","x":115,"y":810,"w":850,"h":125,"labelW":245,"gap":36,"label":"有分歧怎么办","labelFill":"#879B82","text":"把影响和取舍说出来，\n再决定下一步","labelFontSize":28,"fontSize":32,"fontWeight":780},
+        {"type":"textBox","x":135,"y":1050,"w":810,"minHeight":150,"paddingX":42,"paddingY":28,"text":"这些内容如果一直靠猜，\n即使工作很认真，也可能返工、等待，\n或者让双方都觉得对方“不配合”。","fontSize":34,"fontWeight":800,"lineHeight":1.44,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一句“尽快做”，可能有四种理解",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":205,"y":285,"w":670,"minHeight":105,"paddingX":45,"paddingY":24,"text":"“尽快做一版方案。”","fontSize":39,"fontWeight":860,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"line","x1":540,"y1":420,"x2":540,"y2":500,"stroke":"#B97855","strokeWidth":4},
+        {"type":"labelRow","x":120,"y":515,"w":840,"h":92,"labelW":240,"gap":34,"label":"什么时候要？","labelFill":"#879B82","text":"今天、明天，还是本周？","labelFontSize":28,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":120,"y":660,"w":840,"h":92,"labelW":240,"gap":34,"label":"做到哪一步？","labelFill":"#718395","text":"讨论初稿，还是可用成品？","labelFontSize":28,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":120,"y":805,"w":840,"h":92,"labelW":240,"gap":34,"label":"哪项优先？","labelFill":"#B97855","text":"新任务还是正在做的任务？","labelFontSize":28,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":120,"y":950,"w":840,"h":92,"labelW":240,"gap":34,"label":"谁来决定？","labelFill":"#879B82","text":"哪些关键选择需要上级拍板？","labelFontSize":28,"fontSize":31,"fontWeight":760},
+        {"type":"textBox","x":145,"y":1130,"w":790,"minHeight":115,"paddingX":38,"paddingY":24,"text":"先确认这些，是把一句模糊的要求，\n变成双方理解相同的任务。","fontSize":34,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "配合方式，要照顾双方",
+      "titleSize": 51,
+      "elements": [
+        {"type":"textBox","x":125,"y":285,"w":830,"minHeight":110,"paddingX":42,"paddingY":23,"text":"了解上级怎样接收信息，\n也说明自己完成工作需要什么。","fontSize":35,"fontWeight":800,"lineHeight":1.42,"align":"center","fill":"#F8F5ED","stroke":"#D9C9A5","strokeWidth":2,"radius":26},
+        {"type":"labelRow","x":115,"y":500,"w":850,"h":115,"labelW":250,"gap":36,"label":"上级要结论","labelFill":"#879B82","text":"先说结论，\n需要时再补细节","labelFontSize":28,"fontSize":33,"fontWeight":780},
+        {"type":"labelRow","x":115,"y":685,"w":850,"h":115,"labelW":250,"gap":36,"label":"你需要确认","labelFill":"#718395","text":"谈完后发一段短总结，\n确认关键决定","labelFontSize":28,"fontSize":32,"fontWeight":780},
+        {"type":"labelRow","x":115,"y":870,"w":850,"h":115,"labelW":250,"gap":36,"label":"任务有冲突","labelFill":"#B97855","text":"说明各自影响，\n请上级明确优先级","labelFontSize":28,"fontSize":32,"fontWeight":780},
+        {"type":"textBox","x":145,"y":1110,"w":790,"minHeight":120,"paddingX":38,"paddingY":24,"text":"调整配合方式，\n不等于把所有安排都默默接受下来。","fontSize":35,"fontWeight":830,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "你能改善配合，不能替领导当好领导",
+      "titleSize": 46,
+      "elements": [
+        {"type":"comparison","x":95,"y":285,"w":890,"h":650,"left":{"title":"下属能做的","items":["主动确认目标","提供真实信息","调整表达方式","说清需要的支持"]},"right":{"title":"管理者要做的","items":["说明目标与优先级","作出必要决定","提供资源与支持","允许不同意见"]},"leftColor":"#879B82","rightColor":"#718395"},
+        {"type":"textBox","x":125,"y":1035,"w":830,"minHeight":185,"paddingX":44,"paddingY":30,"text":"如果上级长期拒绝沟通、反复改变标准，\n或者惩罚如实反馈，\n问题不能全部由下属承担。","fontSize":35,"fontWeight":820,"lineHeight":1.46,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":155,"y":1260,"w":770,"text":"关系需要双方参与，权力更大的一方也承担更多责任。","fontSize":31,"fontWeight":760,"color":"#4A4D48","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
