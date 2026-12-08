@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "topic": "成年人如何锻炼成长型思维",
+    "publishTitle": "成年人如何练出成长型思维？先别急着给自己下结论",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "没做好时\n先别定义自己",
+      "subtitle": "成长型思维，从一次失败开始练",
+      "elements": [
+        {"type":"circle","cx":540,"cy":690,"r":88,"fill":"#D9C9A5","opacity":0.40,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":445,"y":646,"w":190,"text":"这次\n没做好","fontSize":36,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"path","d":"M 480 770 C 410 825, 330 835, 265 900","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 600 770 C 670 825, 750 835, 815 900","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"rect","x":120,"y":900,"w":330,"h":205,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":155,"y":935,"w":260,"text":"定义自己","fontSize":31,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":155,"y":1000,"w":260,"text":"“我没有能力”","fontSize":37,"fontWeight":780,"align":"center"},
+        {"type":"rect","x":630,"y":900,"w":330,"h":205,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":665,"y":935,"w":260,"text":"诊断问题","fontSize":31,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"text","x":665,"y":992,"w":260,"text":"“哪个环节\n可以改变？”","fontSize":35,"fontWeight":780,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":150,"y":1205,"w":780,"text":"成长，发生在右边这条路上","fontSize":38,"fontWeight":780,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一次没做好，怎么变成了“我不行”？",
+      "elements": [
+        {"type":"rect","x":150,"y":380,"w":780,"h":165,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":190,"y":425,"text":"事实","fill":"#879B82","color":"#F4F0E6"},
+        {"type":"text","x":335,"y":425,"w":530,"text":"这次汇报没讲清楚","fontSize":39,"fontWeight":750},
+        {"type":"arrow","x1":540,"y1":575,"x2":540,"y2":700,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":640,"y":610,"w":260,"text":"偷偷扩大范围","fontSize":30,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"rect","x":150,"y":735,"w":780,"h":180,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"pill","x":190,"y":785,"text":"解释","fill":"#B97855","color":"#F4F0E6"},
+        {"type":"text","x":335,"y":785,"w":530,"text":"我没有表达能力","fontSize":41,"fontWeight":780},
+        {"type":"arrow","x1":540,"y1":945,"x2":540,"y2":1060,"stroke":"#718395","strokeWidth":5},
+        {"type":"rect","x":215,"y":1090,"w":650,"h":155,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":260,"y":1128,"w":560,"text":"一次结果\n变成对整个人的判决","fontSize":39,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "真正的成长型思维，不是盲目积极",
+      "elements": [
+        {"type":"rect","x":105,"y":365,"w":870,"h":205,"radius":28,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":145,"y":403,"w":220,"text":"固定型判断","fontSize":33,"fontWeight":760,"color":"#718395"},
+        {"type":"text","x":395,"y":403,"w":520,"text":"“我没有表达能力”","fontSize":37,"fontWeight":780},
+        {"type":"text","x":395,"y":480,"w":520,"text":"结果：回避下一次机会","fontSize":31,"fontWeight":650,"color":"#718395"},
+        {"type":"rect","x":105,"y":620,"w":870,"h":205,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":145,"y":658,"w":220,"text":"虚假成长","fontSize":33,"fontWeight":760,"color":"#B97855"},
+        {"type":"text","x":395,"y":658,"w":520,"text":"“只要努力，一定能行”","fontSize":37,"fontWeight":780},
+        {"type":"text","x":395,"y":735,"w":520,"text":"结果：重复原来的做法","fontSize":31,"fontWeight":650,"color":"#B97855"},
+        {"type":"rect","x":105,"y":875,"w":870,"h":230,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":145,"y":913,"w":220,"text":"成长型诊断","fontSize":33,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":395,"y":905,"w":520,"text":"“哪个环节还不会？”","fontSize":37,"fontWeight":780},
+        {"type":"text","x":395,"y":982,"w":520,"text":"结果：换策略，再验证","fontSize":31,"fontWeight":650,"color":"#879B82"},
+        {"type":"text","x":150,"y":1190,"w":780,"text":"不是把“我不行”换成“我能行”\n而是把“我是谁”换成“问题在哪里”","fontSize":37,"fontWeight":780,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第1步：只描述发生了什么",
+      "elements": [
+        {"type":"rect","x":130,"y":390,"w":340,"h":305,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":165,"y":435,"w":270,"text":"身份判断","fontSize":33,"fontWeight":720,"color":"#718395","align":"center"},
+        {"type":"text","x":165,"y":535,"w":270,"text":"我没有\n表达能力","fontSize":43,"fontWeight":790,"lineHeight":1.45,"align":"center"},
+        {"type":"arrow","x1":495,"y1":540,"x2":585,"y2":540,"stroke":"#B97855","strokeWidth":5},
+        {"type":"rect","x":610,"y":390,"w":340,"h":305,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":645,"y":435,"w":270,"text":"结果描述","fontSize":33,"fontWeight":720,"color":"#879B82","align":"center"},
+        {"type":"text","x":645,"y":510,"w":270,"text":"听众没能复述\n方案的三个差异","fontSize":36,"fontWeight":780,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":150,"y":810,"w":780,"text":"判断一段话能否继续分析：","fontSize":36,"fontWeight":720,"align":"center"},
+        {"type":"line","x1":250,"y1":970,"x2":830,"y2":970,"stroke":"#D9C9A5","strokeWidth":10},
+        {"type":"node","cx":300,"cy":970,"r":19,"fill":"#718395","label":"描述“我是谁”","labelX":205,"labelY":1020},
+        {"type":"node","cx":780,"cy":970,"r":19,"fill":"#879B82","label":"描述“发生了什么”","labelX":650,"labelY":1020},
+        {"type":"rect","x":175,"y":1150,"w":730,"h":130,"radius":28,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":215,"y":1185,"w":650,"text":"只描述事实，问题才有入口","fontSize":40,"fontWeight":790,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第2步：只选一个能改变的环节",
+      "elements": [
+        {"type":"circle","cx":540,"cy":690,"r":125,"fill":"#D9C9A5","opacity":0.35,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":415,"y":642,"w":250,"text":"听众没听懂\n方案差异","fontSize":37,"fontWeight":780,"lineHeight":1.45,"align":"center"},
+        {"type":"node","cx":245,"cy":470,"r":23,"fill":"#718395","label":"信息太多","labelX":165,"labelY":520},
+        {"type":"node","cx":835,"cy":470,"r":23,"fill":"#879B82","label":"例子不足","labelX":755,"labelY":520},
+        {"type":"node","cx":245,"cy":920,"r":23,"fill":"#879B82","label":"没有演练","labelX":165,"labelY":970},
+        {"type":"node","cx":835,"cy":920,"r":29,"fill":"#B97855","label":"开头没说结论","labelX":720,"labelY":980},
+        {"type":"line","x1":280,"y1":500,"x2":440,"y2":605,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":800,"y1":500,"x2":640,"y2":605,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":280,"y1":890,"x2":440,"y2":780,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":800,"y1":890,"x2":640,"y2":780,"stroke":"#B97855","strokeWidth":5},
+        {"type":"rect","x":150,"y":1100,"w":780,"h":175,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":195,"y":1135,"w":690,"text":"下一次只练一件事：\n开头30秒先说清结论","fontSize":39,"fontWeight":790,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第3步：用一个小实验验证",
+      "elements": [
+        {"type":"steps","x":145,"y":380,"w":790,"gap":205,"items":[
+          {"title":"压缩","body":"把问题、方案、差异各写成一句话。"},
+          {"title":"试讲","body":"讲给一个不了解项目的人听。"},
+          {"title":"复述","body":"请对方说出他听到的三个要点。"},
+          {"title":"比较","body":"看哪一句仍然含糊，只修改那里。"}
+        ]},
+        {"type":"rect","x":150,"y":1170,"w":780,"h":120,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":190,"y":1203,"w":700,"text":"成长型思维，要落在新的做法上","fontSize":39,"fontWeight":790,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "失败后，填写这张“转译卡”",
+      "elements": [
+        {"type":"rect","x":125,"y":355,"w":830,"h":820,"radius":34,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":175,"y":410,"text":"事实","fill":"#718395","color":"#F4F0E6"},
+        {"type":"text","x":330,"y":398,"w":565,"text":"听众没能复述方案的三个差异","fontSize":34,"fontWeight":720},
+        {"type":"line","x1":175,"y1":535,"x2":895,"y2":535,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"pill","x":175,"y":590,"text":"判断","fill":"#B97855","color":"#F4F0E6"},
+        {"type":"text","x":330,"y":578,"w":565,"text":"我正在把它解释成：\n“我没有表达能力”","fontSize":34,"fontWeight":720,"lineHeight":1.45},
+        {"type":"line","x1":175,"y1":735,"x2":895,"y2":735,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"pill","x":175,"y":790,"text":"变量","fill":"#879B82","color":"#F4F0E6"},
+        {"type":"text","x":330,"y":778,"w":565,"text":"开头没有先说核心结论","fontSize":34,"fontWeight":720},
+        {"type":"line","x1":175,"y1":915,"x2":895,"y2":915,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"pill","x":175,"y":970,"text":"实验","fill":"#879B82","color":"#F4F0E6"},
+        {"type":"text","x":330,"y":958,"w":565,"text":"先用三句话试讲，\n请对方复述三个要点","fontSize":34,"fontWeight":720,"lineHeight":1.45},
+        {"type":"text","x":165,"y":1220,"w":750,"text":"事实 → 判断 → 变量 → 实验","fontSize":42,"fontWeight":800,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "所有失败，都能靠心态改变吗？",
+      "elements": [
+        {"type":"circle","cx":330,"cy":670,"r":205,"fill":"#D9C9A5","opacity":0.32,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":185,"y":535,"w":290,"text":"可以改变的\n\n策略\n练习\n反馈与求助","fontSize":37,"fontWeight":750,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":755,"cy":670,"r":205,"fill":"#718395","opacity":0.18,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":610,"y":515,"w":290,"text":"也要承认的\n\n时间与资源\n健康与环境\n目标的真实限制","fontSize":35,"fontWeight":750,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":155,"y":990,"w":770,"h":205,"radius":30,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":200,"y":1025,"w":680,"text":"成长型思维不是否认限制\n而是不在证据不足时\n把限制判成永久","fontSize":38,"fontWeight":770,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":175,"y":1260,"w":730,"text":"换策略、寻求帮助，也可能比硬撑更成长","fontSize":34,"fontWeight":750,"color":"#B97855","align":"center"}
+      ]
+    }
+  ]
+}
