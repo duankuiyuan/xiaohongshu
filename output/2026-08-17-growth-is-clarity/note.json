@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "topic": "成长不是一味变强，而是看清具体努力点",
+    "publishTitle": "30岁才明白：真正的成长，是知道该改哪里",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"不够努力","learningPage":1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "成长不是变强",
+      "subtitle": "而是越来越清楚，\n需要努力的具体点是什么",
+      "elements": [
+        {"type":"rect","x":112,"y":510,"w":856,"h":650,"radius":46,"fill":"#F8F5ED","stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"pill","x":206,"y":556,"w":210,"text":"模糊的加码","fill":"#718395","fontSize":28},
+        {"type":"text","x":156,"y":650,"w":310,"text":"我不够好","fontSize":42,"fontWeight":700,"color":"#718395","opacity":0.72},
+        {"type":"text","x":156,"y":758,"w":310,"text":"还不够努力","fontSize":45,"fontWeight":760,"color":"#718395","opacity":0.88},
+        {"type":"text","x":156,"y":872,"w":310,"text":"再坚持一下","fontSize":40,"fontWeight":680,"color":"#718395","opacity":0.62},
+        {"type":"line","x1":486,"y1":590,"x2":486,"y2":1084,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":426,"y1":804,"x2":532,"y2":804,"stroke":"#B97855","strokeWidth":6},
+        {"type":"circle","cx":726,"cy":804,"r":188,"fill":"#879B82","opacity":0.24,"stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":726,"cy":804,"r":145,"fill":"#F4F0E6","opacity":0.68,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":570,"y":736,"w":312,"text":"问题具体\n卡在哪里？","fontSize":52,"fontWeight":820,"lineHeight":1.34,"align":"center"},
+        {"type":"text","x":516,"y":1018,"w":420,"text":"目标 · 方法 · 练习与反馈","fontSize":28,"fontWeight":720,"color":"#B97855","align":"center"},
+        {"type":"pill","x":198,"y":1202,"w":684,"text":"从模糊加码，走向针对性调整","fill":"#B97855","fontSize":32}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "越迷茫，越容易只怪自己不够努力",
+      "elements": [
+        {"type":"rect","x":110,"y":280,"w":350,"h":724,"radius":40,"fill":"#718395","opacity":0.15,"stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":183,"y":320,"w":204,"text":"惯性的解释","fill":"#718395","fontSize":28},
+        {"type":"text","x":156,"y":420,"w":258,"text":"没进步\n↓\n我不够好\n↓\n再逼自己一把","fontSize":43,"fontWeight":780,"lineHeight":1.58,"align":"center"},
+        {"type":"text","x":154,"y":900,"w":262,"text":"力气更大\n方向没有改变","fontSize":31,"fontWeight":680,"lineHeight":1.42,"color":"#718395","align":"center"},
+        {"type":"pill","x":655,"y":300,"w":246,"text":"真正要检查","fill":"#879B82","fontSize":28},
+        {"type":"line","x1":554,"y1":406,"x2":554,"y2":890,"stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":554,"cy":448,"r":13,"fill":"#B97855"},
+        {"type":"rect","x":584,"y":380,"w":350,"h":138,"radius":28,"fill":"#879B82","opacity":0.18,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":622,"y":408,"w":274,"text":"目标\n是不是太宽？","fontSize":35,"fontWeight":740,"lineHeight":1.38,"align":"left"},
+        {"type":"circle","cx":554,"cy":652,"r":13,"fill":"#B97855"},
+        {"type":"rect","x":584,"y":584,"w":388,"h":138,"radius":28,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":622,"y":612,"w":312,"text":"方法\n是否匹配？","fontSize":35,"fontWeight":740,"lineHeight":1.38,"align":"left"},
+        {"type":"circle","cx":554,"cy":856,"r":13,"fill":"#B97855"},
+        {"type":"rect","x":584,"y":788,"w":334,"h":138,"radius":28,"fill":"#879B82","opacity":0.18,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":622,"y":816,"w":258,"text":"练习\n有没有反馈？","fontSize":35,"fontWeight":740,"lineHeight":1.38,"align":"left"},
+        {"type":"rect","x":118,"y":1060,"w":844,"h":186,"radius":34,"fill":"#D9C9A5","opacity":0.38,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":170,"y":1096,"w":740,"text":"同一个“没进步”，可能卡在不同位置\n问题没说清楚时，“更努力”只是模糊指令","fontSize":35,"fontWeight":720,"lineHeight":1.48,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "元认知：回头看看自己是怎么想的",
+      "elements": [
+        {"type":"circle","cx":540,"cy":560,"r":178,"fill":"#879B82","opacity":0.22,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":360,"y":489,"w":360,"text":"一边解决问题\n一边观察并调整\n自己的思考过程","fontSize":39,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"arrow","x1":254,"y1":760,"x2":826,"y2":760,"stroke":"#D9C9A5","strokeWidth":5},
+        {"type":"node","cx":254,"cy":760,"r":22,"fill":"#B97855","label":"做之前","labelX":194,"labelY":812},
+        {"type":"node","cx":540,"cy":760,"r":22,"fill":"#B97855","label":"做的时候","labelX":466,"labelY":812},
+        {"type":"node","cx":826,"cy":760,"r":22,"fill":"#B97855","label":"做之后","labelX":766,"labelY":812},
+        {"type":"text","x":144,"y":855,"w":220,"text":"我真正要\n解决什么？","fontSize":33,"fontWeight":690,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":430,"y":855,"w":220,"text":"这个方法\n有效吗？","fontSize":33,"fontWeight":690,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":716,"y":855,"w":220,"text":"卡点到底\n在哪里？","fontSize":33,"fontWeight":690,"lineHeight":1.4,"align":"center"},
+        {"type":"rect","x":150,"y":1082,"w":780,"h":172,"radius":32,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":200,"y":1121,"w":680,"text":"觉察不是站在旁边批评自己\n而是给下一次调整提供信息","fontSize":35,"fontWeight":720,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把“我不行”改写成能解决的问题",
+      "elements": [
+        {"type":"pill","x":128,"y":374,"w":250,"text":"假设情境","fill":"#718395","fontSize":29},
+        {"type":"text","x":128,"y":440,"w":824,"text":"一篇文章读了三遍，还是说不清重点","fontSize":42,"fontWeight":760,"align":"left"},
+        {"type":"comparison","x":100,"y":542,"w":880,"h":456,"left":{"title":"模糊结论","items":["我理解能力差","只能再读几遍"]},"right":{"title":"具体诊断","items":["只在重复输入","没有合上书回忆","也没检查遗漏"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"arrow","x1":272,"y1":1080,"x2":808,"y2":1080,"stroke":"#B97855","strokeWidth":6},
+        {"type":"text","x":142,"y":1132,"w":796,"text":"下一步不再是“更用力地读”\n而是“读完一段，合书复述一次”","fontSize":38,"fontWeight":760,"lineHeight":1.44,"align":"center"},
+        {"type":"pill","x":316,"y":1272,"w":448,"text":"清楚，把自责变成可调整的动作","fill":"#B97855","fontSize":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "每天用4句话，把模糊感写具体",
+      "elements": [
+        {"type":"steps","x":148,"y":380,"w":784,"items":["事实：今天具体发生了什么？","解释：我把它理解成了什么？","卡点：目标、方法、练习，先检查哪一点？","调整：明天只改变哪一个动作？"],"direction":"vertical"},
+        {"type":"rect","x":146,"y":968,"w":788,"h":202,"radius":34,"fill":"#879B82","opacity":0.16,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":198,"y":1010,"w":684,"text":"复盘不是重新审判自己\n而是留下能指导下一步的信息","fontSize":39,"fontWeight":760,"lineHeight":1.46,"align":"center"},
+        {"type":"text","x":164,"y":1222,"w":752,"text":"一次只改一点，才看得出什么真正有效","fontSize":34,"fontWeight":690,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "想清楚了，就一定更容易行动吗？",
+      "elements": [
+        {"type":"circle","cx":300,"cy":594,"r":156,"fill":"#718395","opacity":0.18,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":186,"y":521,"w":228,"text":"没有反馈时\n继续想\n不会更清楚","fontSize":38,"fontWeight":740,"lineHeight":1.4,"align":"center"},
+        {"type":"circle","cx":780,"cy":594,"r":156,"fill":"#879B82","opacity":0.22,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":666,"y":521,"w":228,"text":"先做一个\n小尝试\n才能得到信息","fontSize":38,"fontWeight":740,"lineHeight":1.4,"align":"center"},
+        {"type":"arrow","x1":466,"y1":594,"x2":614,"y2":594,"stroke":"#B97855","strokeWidth":6},
+        {"type":"rect","x":148,"y":844,"w":784,"h":226,"radius":34,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":204,"y":886,"w":672,"text":"如果一次反思没有落到\n一个可尝试、可观察的调整\n它可能只是更精致的拖延","fontSize":36,"fontWeight":710,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":150,"y":1152,"w":780,"text":"清楚与行动不是先后关系\n而是在一次次反馈中相互推进","fontSize":42,"fontWeight":770,"lineHeight":1.42,"align":"center"},
+        {"type":"pill","x":322,"y":1280,"w":436,"text":"今天，你准备验证哪一点？","fill":"#718395","fontSize":28}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
