@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "topic": "优化自己，等待相逢",
+    "publishTitle": "优化自己，等待相逢",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "优化认知", "learningPage": 1},
+      {"coverText": "优化习惯", "learningPage": 2},
+      {"coverText": "优化情绪", "learningPage": 3},
+      {"coverText": "优化沟通与表达", "learningPage": 4}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "优化自己，\n等待相逢",
+      "titleSize": 74,
+      "subtitle": "不是变得完美，而是把自己准备好",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"path","d":"M 190 554 C 132 668 132 940 190 1050","stroke":"#D9C9A5","strokeWidth":8,"fill":"none"},
+        {"type":"circle","cx":190,"cy":558,"r":14,"fill":"#B97855"},
+        {"type":"circle","cx":190,"cy":708,"r":14,"fill":"#879B82"},
+        {"type":"circle","cx":190,"cy":858,"r":14,"fill":"#718395"},
+        {"type":"circle","cx":190,"cy":1008,"r":14,"fill":"#B97855"},
+
+        {"type":"labelRow","x":116,"y":512,"w":848,"h":92,"labelW":286,"gap":38,"label":"优化认知","labelFill":"#B97855","text":"把事实、解释和可能分开","labelFontSize":31,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":662,"w":848,"h":92,"labelW":286,"gap":38,"label":"优化习惯","labelFill":"#879B82","text":"让重要的事更容易发生","labelFontSize":31,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":812,"w":848,"h":92,"labelW":286,"gap":38,"label":"优化情绪","labelFill":"#718395","text":"看见感受，再选择回应","labelFontSize":31,"fontSize":32,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":962,"w":848,"h":92,"labelW":286,"gap":38,"label":"优化沟通与表达","labelFill":"#B97855","text":"减少彼此理解的损耗","labelFontSize":29,"fontSize":32,"fontWeight":760},
+
+        {"type":"textBox","x":150,"y":1136,"w":780,"minHeight":118,"paddingX":38,"paddingY":24,"text":"相逢到来时：能识别 · 能选择 · 能回应","fontSize":34,"fontWeight":850,"align":"center","fill":"#D9C9A5","fillOpacity":0.38,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "优化认知：把事实、解释和可能分开",
+      "titleSize": 48,
+      "elements": [
+        {"type":"pill","x":282,"y":280,"w":516,"h":70,"text":"一个判断，至少拆成三层","fill":"#718395","fontSize":30},
+        {"type":"path","d":"M 252 402 C 220 526 220 712 252 824","stroke":"#D9C9A5","strokeWidth":8,"fill":"none"},
+        {"type":"labelRow","x":116,"y":390,"w":848,"h":104,"labelW":272,"gap":42,"label":"事实","labelFill":"#879B82","text":"已经发生、能够被核对的部分","labelFontSize":34,"fontSize":33,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":548,"w":848,"h":104,"labelW":272,"gap":42,"label":"解释","labelFill":"#718395","text":"我怎样理解它，其中是否有猜测","labelFontSize":34,"fontSize":33,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":706,"w":848,"h":104,"labelW":272,"gap":42,"label":"可能","labelFill":"#B97855","text":"还有哪些条件、解释或行动路径","labelFontSize":34,"fontSize":33,"fontWeight":760},
+        {"type":"textBox","x":124,"y":880,"w":832,"minHeight":150,"paddingX":42,"paddingY":24,"text":"下结论前，补一句：\n我现在知道什么？还不知道什么？","fontSize":35,"fontWeight":820,"lineHeight":1.48,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":172,"y":1080,"w":736,"minHeight":112,"paddingX":36,"paddingY":22,"text":"目标不是永远怀疑，而是证据变化时能修改判断","fontSize":31,"fontWeight":760,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "优化习惯：让重要的事更容易发生",
+      "titleSize": 48,
+      "elements": [
+        {"type":"steps","x":132,"y":270,"w":816,"gap":178,"items":[
+          {"title":"固定提示","body":"在一个已有动作之后开始，例如晚饭后。"},
+          {"title":"缩小第一步","body":"先读两页、写五十字，让行动容易启动。"},
+          {"title":"稳定重复","body":"先让动作在相似情境中反复发生。"},
+          {"title":"留下反馈","body":"简单打勾或记一句，看见行动是否发生。"}
+        ]},
+        {"type":"textBox","x":142,"y":1074,"w":796,"minHeight":134,"paddingX":42,"paddingY":24,"text":"如果晚饭结束，我就坐到书桌前读两页","fontSize":34,"fontWeight":840,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "优化情绪：看见感受，再选择回应",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":100,"y":288,"w":880,"h":650,"left":{"title":"被情绪推着走","items":["把第一个猜测当成事实","马上争辩、攻击或退开","事后才发现说重了"]},"right":{"title":"给情绪留一点空间","items":["先说出此刻的感受","确认发生了什么","再决定表达、行动或暂停"]},"leftColor":"#718395","rightColor":"#B97855","itemSize":28},
+        {"type":"textBox","x":132,"y":984,"w":816,"minHeight":154,"paddingX":42,"paddingY":24,"text":"我现在感到___；\n它可能在提醒___；我准备先___","fontSize":35,"fontWeight":820,"lineHeight":1.48,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":174,"y":1180,"w":732,"minHeight":94,"paddingX":34,"paddingY":18,"text":"长期影响睡眠、工作或安全时，及时寻求专业支持","fontSize":28,"fontWeight":700,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":2,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "优化沟通与表达：减少理解损耗",
+      "titleSize": 48,
+      "elements": [
+        {"type":"circle","cx":202,"cy":370,"r":104,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":112,"y":328,"w":180,"text":"我想\n表达什么","fontSize":34,"fontWeight":840,"lineHeight":1.4,"color":"#4F6750","align":"center"},
+        {"type":"arrow","x1":322,"y1":370,"x2":430,"y2":370,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"circle","cx":540,"cy":370,"r":104,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":450,"y":328,"w":180,"text":"我实际\n说了什么","fontSize":34,"fontWeight":840,"lineHeight":1.4,"color":"#9A5C3F","align":"center"},
+        {"type":"arrow","x1":660,"y1":370,"x2":768,"y2":370,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"circle","cx":878,"cy":370,"r":104,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":788,"y":328,"w":180,"text":"对方\n怎样理解","fontSize":34,"fontWeight":840,"lineHeight":1.4,"color":"#5A6E80","align":"center"},
+        {"type":"pill","x":306,"y":520,"w":468,"h":70,"text":"再确认：我们理解的是同一件事吗？","fill":"#718395","fontSize":28},
+        {"type":"labelRow","x":116,"y":644,"w":848,"h":92,"labelW":280,"gap":38,"label":"具体事实","labelFill":"#879B82","text":"少用“总是”“从来不”","labelFontSize":31,"fontSize":32,"fontWeight":740},
+        {"type":"labelRow","x":116,"y":780,"w":848,"h":92,"labelW":280,"gap":38,"label":"自己的感受","labelFill":"#718395","text":"说明影响，不替对方判断动机","labelFontSize":31,"fontSize":32,"fontWeight":740},
+        {"type":"labelRow","x":116,"y":916,"w":848,"h":92,"labelW":280,"gap":38,"label":"下一步请求","labelFill":"#B97855","text":"提出可以讨论的具体行动","labelFontSize":31,"fontSize":32,"fontWeight":740},
+        {"type":"textBox","x":184,"y":1060,"w":712,"minHeight":96,"paddingX":34,"paddingY":18,"text":"听完后复述一句，也是在减少误解","fontSize":30,"fontWeight":760,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":2,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "优化自己，会不会慢慢变成嫌弃自己？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":100,"y":272,"w":880,"h":650,"left":{"title":"从否定出发","items":["变好以后才值得被喜欢","总盯着不足和落后","等未来才允许生活开始"]},"right":{"title":"从尊重出发","items":["看见已有，也承认可以调整","选择真正重要的方向","一边生活，一边慢慢修整"]},"leftColor":"#718395","rightColor":"#B97855","itemSize":28},
+        {"type":"textBox","x":148,"y":978,"w":784,"minHeight":142,"paddingX":42,"paddingY":24,"text":"优化不是推翻自己，\n而是扩大自己的选择","fontSize":39,"fontWeight":880,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":182,"y":1166,"w":716,"minHeight":92,"paddingX":34,"paddingY":18,"text":"相逢不是奖赏；你仍然值得过好现在","fontSize":30,"fontWeight":740,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
