@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "topic": "总在迁就的感情合适吗",
+    "publishTitle": "合适练习题04｜总在迁就的感情合适吗",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "迁就", "learningPage": 1},
+      {"coverText": "双向调整", "learningPage": 3}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "总在迁就的感情，\n合适吗？",
+      "subtitle": "不是谁让得多，谁就更爱",
+      "elements": [
+        {"type":"pill","x":716,"y":86,"w":268,"text":"合适练习题 04","fill":"#718395","color":"#F4F0E6"},
+        {"type":"circle","cx":344,"cy":734,"r":178,"fill":"#E8EDE6","opacity":0.92,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":736,"cy":734,"r":178,"fill":"#F3E9DF","opacity":0.92,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":198,"y":644,"w":292,"text":"双向调整\n你的需要\n也被考虑","fontSize":39,"fontWeight":840,"lineHeight":1.3,"align":"center"},
+        {"type":"text","x":590,"y":644,"w":292,"text":"总在迁就\n只有你\n不断让步","fontSize":39,"fontWeight":840,"lineHeight":1.3,"align":"center"},
+        {"type":"textBox","x":174,"y":956,"w":732,"minHeight":122,"paddingX":38,"paddingY":22,"text":"差别不在“谁让得多”，\n而在调整能否回到彼此","fontSize":39,"fontWeight":820,"lineHeight":1.38,"fill":"#F7F3EA","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"textBox","x":132,"y":1140,"w":816,"minHeight":146,"paddingX":40,"paddingY":24,"text":"偶尔让一步，是相处\n长期只剩一方让步，才值得重新判断","fontSize":37,"fontWeight":800,"lineHeight":1.38,"fill":"#EEF0F2","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "迁就：偶尔调整，\n还是总在压缩自己",
+      "elements": [
+        {"type":"spectrum","x":138,"y":472,"w":804,"leftLabel":"偶尔调整","rightLabel":"总在迁就","markers":[{"at":0.25,"label":"愿意协商"},{"at":0.52,"label":"能说需要"},{"at":0.8,"label":"不敢表达"}]},
+        {"type":"labelRow","x":112,"y":644,"w":856,"h":92,"labelW":226,"gap":38,"label":"调整之后","labelFill":"#879B82","text":"你仍能做自己，也能说不同意见","labelFontSize":29,"fontSize":33,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":802,"w":856,"h":92,"labelW":226,"gap":38,"label":"迁就久了","labelFill":"#B97855","text":"你的时间、情绪和选择总在往后排","labelFontSize":29,"fontSize":33,"fontWeight":740},
+        {"type":"textBox","x":126,"y":1050,"w":828,"minHeight":176,"paddingX":40,"paddingY":24,"text":"让步本身不是问题，\n问题是你是否越来越没有位置。","fontSize":41,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "说出需要后，对方怎么回应",
+      "elements": [
+        {"type":"comparison","x":96,"y":282,"w":888,"h":526,"left":{"title":"能继续相处","items":["愿意听你在意什么","即使不同意，也会商量","说过的话会落到行动"]},"right":{"title":"总在压住自己","items":["总怕被说“太麻烦”","一提需求就被回避","最后只好自己消化"]},"leftColor":"#879B82","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":922,"w":832,"minHeight":184,"paddingX":42,"paddingY":26,"text":"不是每个需要都会被满足，\n但你的需要不该总是被忽略。","fontSize":40,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":260,"y":1208,"w":560,"text":"能表达，才有协商的开始","fill":"#718395","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "双向调整：变化有没有回到你身上",
+      "elements": [
+        {"type":"steps","x":144,"y":294,"w":792,"items":[{"title":"你提出一个困难","body":"例如联络频率、见面安排或边界"},{"title":"对方给出回应","body":"不只解释，也会一起想办法"},{"title":"之后看实际变化","body":"调整不是只发生在你一个人身上"}],"direction":"vertical"},
+        {"type":"textBox","x":126,"y":830,"w":828,"minHeight":202,"paddingX":42,"paddingY":28,"text":"双向调整不是事事五五分，\n而是当你让一步时，\n对方也愿意朝你走一步。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":280,"y":1144,"w":520,"text":"看行动，不只看承诺","fill":"#B97855","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "现实成本：你的时间和边界还在吗",
+      "elements": [
+        {"type":"list","x":146,"y":326,"w":784,"items":["为了配合对方，你是否总取消自己的计划","为了不吵架，你是否经常不说真实感受","关系出问题时，修复是否总由你发起"],"fontSize":36,"lineHeight":1.42,"rowGap":48,"bulletColor":"#B97855"},
+        {"type":"textBox","x":126,"y":784,"w":828,"minHeight":198,"paddingX":42,"paddingY":26,"text":"把这些事写下来，不是为了计较，\n而是看清：你的生活有没有\n被关系持续挤到边缘。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"textBox","x":172,"y":1080,"w":736,"minHeight":126,"paddingX":36,"paddingY":20,"text":"可以先选一件小事，清楚说出你希望怎样被对待。","fontSize":32,"fontWeight":740,"lineHeight":1.38,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":28,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "迁就，能证明爱吗？",
+      "elements": [
+        {"type":"comparison","x":96,"y":252,"w":888,"h":492,"left":{"title":"带着选择的让步","items":["我能说不，也能商量","对方看见并珍惜","让步后不失去自己"]},"right":{"title":"带着害怕的迁就","items":["怕冲突而不敢表达","让步被当成理所当然","越久越委屈、越孤单"]},"leftColor":"#879B82","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":852,"w":832,"minHeight":160,"paddingX":42,"paddingY":24,"text":"爱可以让人愿意调整，\n但不该要求一个人不断缩小自己。","fontSize":40,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"textBox","x":124,"y":1080,"w":832,"minHeight":128,"paddingX":34,"paddingY":20,"text":"若涉及威胁、强迫、暴力或持续羞辱，优先保证安全，并向可信亲友、当地专业或紧急服务求助。","fontSize":30,"fontWeight":720,"lineHeight":1.4,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28,"align":"center"}
+      ]
+    }
+  ]
+}
