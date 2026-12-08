@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "topic": "人生，是慢慢变好的",
+    "publishTitle": "人生，是慢慢变好的｜一周微变化练习",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"微小证据","learningPage":1},
+      {"coverText":"一周微变化","learningPage":2}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生，\n是慢慢变好的",
+      "subtitle": "为什么努力很久，却总觉得没变化？",
+      "elements": [
+        {"type":"textBox","x":116,"y":570,"w":330,"minHeight":286,"paddingX":34,"paddingY":42,"text":"等一次\n突然翻盘","fontSize":51,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.11,"stroke":"#718395","strokeWidth":2,"radius":34},
+        {"type":"arrow","x1":460,"y1":714,"x2":558,"y2":714,"stroke":"#B97855","strokeWidth":6},
+        {"type":"textBox","x":578,"y":540,"w":386,"minHeight":346,"paddingX":34,"paddingY":42,"text":"寻找\n微小证据","fontSize":58,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.20,"stroke":"#879B82","strokeWidth":4,"radius":42},
+        {"type":"text","x":136,"y":926,"w":808,"text":"变化往往先发生在这些地方","fontSize":38,"fontWeight":720,"align":"center"},
+        {"type":"pill","x":120,"y":1000,"w":220,"text":"行为变了","fill":"#D9C9A5","color":"#252724","fontSize":30},
+        {"type":"pill","x":430,"y":1000,"w":220,"text":"选择多了","fill":"#879B82","color":"#F4F0E6","fontSize":30},
+        {"type":"pill","x":740,"y":1000,"w":220,"text":"恢复快了","fill":"#718395","color":"#F4F0E6","fontSize":30},
+        {"type":"textBox","x":156,"y":1122,"w":768,"minHeight":120,"paddingX":34,"paddingY":24,"text":"一周微变化：行动 → 反馈 → 调整","fontSize":35,"fontWeight":760,"align":"center","fill":"#F4F0E6","fillOpacity":0.82,"stroke":"#B97855","strokeWidth":2,"radius":26}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"微小证据：你不是没进步，只是证据太小",
+      "elements":[
+        {"type":"comparison","x":100,"y":330,"w":880,"h":500,"left":{"title":"只盯最终结果","items":["目标还没有实现","能力没有明显跃升","情绪仍然会反复"]},"right":{"title":"开始寻找证据","items":["今天多做了一个动作","相同处境多了一种选择","失落之后更快回来"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"text","x":140,"y":878,"w":800,"text":"结果出现之前，方向往往已经留下痕迹。","fontSize":43,"fontWeight":780,"lineHeight":1.35,"align":"center"},
+        {"type":"textBox","x":142,"y":982,"w":796,"minHeight":146,"paddingX":38,"paddingY":28,"text":"先别问“我怎么还没变好”\n换成：哪些事情已经和以前不一样？","fontSize":34,"fontWeight":680,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"pill","x":320,"y":1188,"w":440,"text":"先看事实，再评价自己","fill":"#879B82","color":"#F4F0E6","fontSize":31}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"一周微变化：用7天完成一次小循环",
+      "elements":[
+        {"type":"steps","x":132,"y":280,"w":816,"gap":206,"items":[{"title":"选一个方向","body":"只选一件最近想改善的事：阅读、睡眠、表达或运动。"},{"title":"定一个看得见的动作","body":"例如每天读两页，或提前十分钟放下手机。"},{"title":"七天后只看事实","body":"什么条件更容易做到？哪一步总被卡住？下周再调整。"}]},
+        {"type":"textBox","x":136,"y":1000,"w":808,"minHeight":178,"paddingX":42,"paddingY":30,"text":"不追求七天满分\n只完成一次 行动 → 反馈 → 调整","fontSize":39,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":3,"radius":34}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"微小证据：从行为、选择、恢复里看见变化",
+      "elements":[
+        {"type":"path","d":"M 188 1005 C 288 928, 326 804, 438 750 S 590 625, 688 574 S 818 450, 910 418","stroke":"#879B82","strokeWidth":9,"fill":"none","opacity":0.58},
+        {"type":"circle","cx":228,"cy":956,"r":118,"fill":"#D9C9A5","opacity":0.52,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":520,"cy":702,"r":132,"fill":"#879B82","opacity":0.26,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":838,"cy":458,"r":142,"fill":"#718395","opacity":0.21,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":110,"y":862,"w":236,"text":"行为证据\n开始做以前\n总拖延的事","fontSize":32,"fontWeight":740,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":392,"y":594,"w":256,"text":"选择证据\n相同处境里\n多了一种反应","fontSize":32,"fontWeight":740,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":706,"y":348,"w":264,"text":"恢复证据\n仍然会失落\n但回来得更快","fontSize":32,"fontWeight":740,"lineHeight":1.42,"align":"center"},
+        {"type":"textBox","x":142,"y":1110,"w":796,"minHeight":164,"paddingX":38,"paddingY":26,"text":"阅读重新进入生活\n愿意翻开书 → 先读两页 → 中断后还能继续","fontSize":31,"fontWeight":680,"lineHeight":1.45,"align":"center","fill":"#F4F0E6","fillOpacity":0.76,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"thinking",
+      "title":"慢慢走，就一定会变好吗？",
+      "elements":[
+        {"type":"comparison","x":100,"y":276,"w":880,"h":480,"left":{"title":"慢慢积累","items":["持续有行动","能看到反馈","愿意做调整"]},"right":{"title":"只是硬熬","items":["长期没有变化","缺少必要支持","也不再检查方向"]},"leftColor":"#879B82","rightColor":"#718395"},
+        {"type":"text","x":120,"y":810,"w":840,"text":"变化可以很安静，但不能只有时间过去。","fontSize":43,"fontWeight":780,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":142,"y":904,"w":796,"text":"相似的事情再次发生时，\n你是否多了一种选择，也没那么慌？","fontSize":34,"fontWeight":650,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":142,"y":1058,"w":796,"minHeight":164,"paddingX":38,"paddingY":28,"text":"如果长期找不到任何证据，\n就调整方法、重选方向，或寻求帮助。","fontSize":33,"fontWeight":680,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.38,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer":"勤学慢思"
+    }
+  ]
+}
