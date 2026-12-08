@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "topic": "小时候的学习，长大后的学习",
+    "publishTitle": "小时候的学习，长大后的学习",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "呈现学习在童年与成年两个阶段的目的和方式变化"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "小时候的学习\n长大后的学习",
+      "titleSize": 78,
+      "subtitle": "从追求答案，到理解世界",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"image","src":"./assets/cover-two-stages.png","x":106,"y":440,"w":868,"h":850,"fit":"contain","opacity":1},
+        {"type":"textBox","x":160,"y":1190,"w":760,"minHeight":96,"paddingX":32,"paddingY":20,"text":"关于学习，到底是什么变了？","fontSize":36,"fontWeight":780,"align":"center","fill":"#F4F0E6","fillOpacity":0.9,"stroke":"#B97855","strokeWidth":2,"radius":18}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "小时候，\n学习是为了得到一个答案",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":342,"w":480,"text":"在许多学校学习场景里，\n世界似乎有明确的标准：\n对就是对，错就是错。\n100分比90分好，\n第一名常常得到更多肯定。\n\n所以我们努力学习：\n为了好成绩，也为了得到认可。","fontSize":29,"fontWeight":620,"lineHeight":1.38,"color":"#383B37","maxLines":8},
+        {"type":"image","src":"./assets/learning-score.png","x":542,"y":390,"w":430,"h":550,"fit":"contain","opacity":1},
+        {"type":"textBox","x":108,"y":1030,"w":864,"minHeight":126,"paddingX":36,"paddingY":24,"text":"小时候的学习，更像是在\n寻找被认可的正确答案。","fontSize":35,"fontWeight":800,"lineHeight":1.38,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "长大后，\n问题开始没有标准答案",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":342,"w":864,"text":"进入成年以后，很多问题没有参考答案：\n选择什么工作？什么时候改变方向？\n如何处理关系？怎样成为更好的自己？\n\n人生不是一场考试，很多问题没有唯一答案。","fontSize":29,"fontWeight":620,"lineHeight":1.4,"color":"#383B37","maxLines":5},
+        {"type":"text","x":108,"y":526,"w":864,"text":"工作  ·  生活  ·  成长  ·  关系","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"image","src":"./assets/learning-crossroads.png","x":178,"y":585,"w":724,"h":525,"fit":"contain","opacity":1},
+        {"type":"textBox","x":108,"y":1140,"w":864,"minHeight":112,"paddingX":34,"paddingY":22,"text":"成年后的学习，更多地从\n“寻找答案”变成“理解问题”。","fontSize":33,"fontWeight":800,"lineHeight":1.38,"align":"center","fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "小时候，我们记住答案\n长大后，我们寻找规律",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"小时候，老师告诉我们：1+1=2。\n我们先把答案记住。","fontSize":31,"fontWeight":680,"lineHeight":1.42,"color":"#383B37","maxLines":2},
+        {"type":"image","src":"./assets/learning-formula-patterns.png","x":128,"y":470,"w":824,"h":520,"fit":"contain","opacity":1},
+        {"type":"text","x":108,"y":990,"w":864,"text":"长大后，我们开始追问：\n为什么？规律是什么？怎样用到新的问题里？","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#383B37","maxLines":2},
+        {"type":"textBox","x":108,"y":1140,"w":864,"minHeight":116,"paddingX":32,"paddingY":22,"text":"学习不只是在记住更多内容，\n也在慢慢形成理解世界的能力。","fontSize":32,"fontWeight":790,"lineHeight":1.38,"align":"center","fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#718395","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "同一本书，\n不同年龄读出不同答案",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":342,"w":864,"text":"同一本书，在不同阶段重读，\n我们可能读到不同的东西：\n小时候看到故事，年轻时看到方法，\n经历更多以后，也可能看到自己。","fontSize":30,"fontWeight":630,"lineHeight":1.4,"color":"#383B37","maxLines":4},
+        {"type":"image","src":"./assets/learning-shared-book.png","x":176,"y":575,"w":728,"h":470,"fit":"contain","opacity":1},
+        {"type":"text","x":108,"y":1030,"w":864,"text":"书里的文字没有变，\n变化的是阅读者的经历和关注点。","fontSize":31,"fontWeight":700,"lineHeight":1.42,"color":"#383B37","align":"center","maxLines":2},
+        {"type":"textBox","x":108,"y":1170,"w":864,"minHeight":96,"paddingX":34,"paddingY":20,"text":"学习有时也会成为重新认识自己的过程。","fontSize":31,"fontWeight":790,"align":"center","fill":"#D9C9A5","fillOpacity":0.26,"stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正的学习，\n是一生保持更新",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":342,"w":864,"text":"小时候，学习常常为了进入更好的学校。\n后来，学习也为了拥有更多选择。\n再后来，学习帮助我们继续理解自己和世界。","fontSize":30,"fontWeight":640,"lineHeight":1.48,"color":"#383B37","maxLines":3},
+        {"type":"text","x":108,"y":650,"w":390,"text":"学习带来的一种成长，\n不是知道得越来越多，\n而是看见以前\n看不见的东西。","fontSize":36,"fontWeight":780,"lineHeight":1.45,"color":"#B97855","maxLines":4},
+        {"type":"image","src":"./assets/learning-open-door.png","x":470,"y":535,"w":500,"h":690,"fit":"contain","opacity":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "小时候，我们学习如何回答问题。\n后来，我们学习如何提出问题。",
+      "titleSize": 46,
+      "elements": [
+        {"type":"image","src":"./assets/thinking-journey.png","x":194,"y":340,"w":692,"h":830,"fit":"contain","opacity":1},
+        {"type":"text","x":150,"y":1190,"w":780,"text":"愿我们一直保持学习的能力，\n也保持重新认识世界的勇气。","fontSize":32,"fontWeight":680,"lineHeight":1.48,"color":"#718395","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
