@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "topic": "你要相信，人生一定可以慢慢变好",
+    "publishTitle": "你要相信，人生一定可以慢慢变好",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"坚持","learningPage":1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你要相信\n人生一定可以慢慢变好",
+      "titleSize": 68,
+      "subtitle": "没有突然翻盘，也可以一步一步靠近",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"pill","x":120,"y":520,"w":430,"h":68,"text":"那些暂时没有回声的日子","fontSize":29,"fontWeight":740,"fill":"#718395","color":"#F4F0E6"},
+        {"type":"rect","x":120,"y":620,"w":180,"h":92,"fill":"#718395","opacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"rect","x":326,"y":620,"w":180,"h":92,"fill":"#879B82","opacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"rect","x":532,"y":620,"w":180,"h":92,"fill":"#D9C9A5","opacity":0.26,"stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"rect","x":738,"y":620,"w":180,"h":92,"fill":"#718395","opacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"rect","x":120,"y":734,"w":180,"h":92,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"rect","x":326,"y":734,"w":180,"h":92,"fill":"#718395","opacity":0.11,"stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"rect","x":532,"y":734,"w":180,"h":92,"fill":"#879B82","opacity":0.16,"stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"rect","x":738,"y":734,"w":180,"h":92,"fill":"#D9C9A5","opacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"rect","x":120,"y":848,"w":180,"h":92,"fill":"#D9C9A5","opacity":0.24,"stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"rect","x":326,"y":848,"w":180,"h":92,"fill":"#879B82","opacity":0.16,"stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"rect","x":532,"y":848,"w":180,"h":92,"fill":"#718395","opacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"rect","x":738,"y":848,"w":180,"h":92,"fill":"#879B82","opacity":0.18,"stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"textBox","x":260,"y":700,"w":680,"minHeight":148,"paddingX":40,"paddingY":24,"text":"也在塑造你","fontSize":60,"fontWeight":880,"lineHeight":1.18,"align":"center","fill":"#F4F0E6","fillOpacity":0.90,"stroke":"#B97855","strokeWidth":4,"radius":40},
+        {"type":"textBox","x":140,"y":1008,"w":800,"minHeight":210,"paddingX":44,"paddingY":28,"text":"坚持不保证每次都如愿\n却会让你拥有更多选择\n和重新出发的底气","fontSize":36,"fontWeight":780,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.18,"stroke":"#879B82","strokeWidth":3,"radius":36}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "相信坚持的力量",
+      "elements": [
+        {"type":"text","x":140,"y":276,"w":800,"text":"没有回声，不等于没有发生。","fontSize":37,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"circle","cx":720,"cy":510,"r":190,"fill":"#D9C9A5","opacity":0.42},
+        {"type":"line","x1":720,"y1":278,"x2":720,"y2":342,"stroke":"#B97855","strokeWidth":6,"opacity":0.50},
+        {"type":"line","x1":520,"y1":350,"x2":570,"y2":398,"stroke":"#B97855","strokeWidth":6,"opacity":0.38},
+        {"type":"line","x1":920,"y1":350,"x2":870,"y2":398,"stroke":"#B97855","strokeWidth":6,"opacity":0.38},
+        {"type":"rect","x":318,"y":528,"w":480,"h":292,"fill":"#718395","opacity":0.16,"radius":26},
+        {"type":"textBox","x":300,"y":508,"w":480,"minHeight":292,"paddingX":30,"paddingY":26,"text":"坚持","fontSize":103,"fontWeight":920,"lineHeight":1.1,"align":"center","fill":"#F4F0E6","fillOpacity":0.90,"stroke":"#718395","strokeWidth":4,"radius":26},
+        {"type":"rect","x":220,"y":800,"w":640,"h":88,"fill":"#B97855","opacity":0.32,"stroke":"#B97855","strokeWidth":3,"radius":16},
+        {"type":"rect","x":170,"y":888,"w":740,"h":88,"fill":"#879B82","opacity":0.30,"stroke":"#879B82","strokeWidth":3,"radius":16},
+        {"type":"rect","x":120,"y":976,"w":840,"h":96,"fill":"#718395","opacity":0.27,"stroke":"#718395","strokeWidth":3,"radius":16},
+        {"type":"text","x":120,"y":1140,"w":840,"text":"你走过的每一步，都在托住未来。","fontSize":40,"fontWeight":790,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "相信习惯的力量",
+      "elements": [
+        {"type":"text","x":130,"y":372,"w":820,"text":"坚持不能永远依靠咬牙。\n习惯，会替你保存继续向前的力量。","fontSize":43,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"steps","x":145,"y":600,"w":790,"gap":192,"items":[{"title":"把行动缩小","body":"小到低状态时，也愿意开始。"},{"title":"放进固定场景","body":"用时间和地点，减少反复决定。"},{"title":"给中断留出口","body":"错过一次，下一次照常接上。"}]},
+        {"type":"rect","x":138,"y":1110,"w":804,"h":150,"radius":30,"fill":"#879B82","opacity":0.16,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":180,"y":1143,"w":720,"text":"不是每天拼尽全力，\n而是让重要的事能够每天发生一点。","fontSize":36,"fontWeight":720,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "相信积累的力量",
+      "elements": [
+        {"type":"textBox","x":120,"y":276,"w":840,"minHeight":154,"paddingX":40,"paddingY":24,"text":"有些努力不是没有结果\n只是结果先沉淀在你身上","fontSize":41,"fontWeight":790,"lineHeight":1.36,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":32},
+        {"type":"textBox","x":132,"y":482,"w":360,"minHeight":132,"paddingX":34,"paddingY":22,"text":"能力｜今天学会一点","fontSize":32,"fontWeight":730,"align":"left","fill":"#D9C9A5","fillOpacity":0.40,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":132,"y":636,"w":510,"minHeight":132,"paddingX":34,"paddingY":22,"text":"经验｜多解决一个问题","fontSize":33,"fontWeight":740,"align":"left","fill":"#879B82","fillOpacity":0.22,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":132,"y":790,"w":660,"minHeight":132,"paddingX":34,"paddingY":22,"text":"判断｜更清楚什么适合自己","fontSize":34,"fontWeight":760,"align":"left","fill":"#718395","fillOpacity":0.17,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":132,"y":944,"w":810,"minHeight":132,"paddingX":34,"paddingY":22,"text":"底气｜下一次拥有更多选择","fontSize":36,"fontWeight":800,"align":"left","fill":"#B97855","fillOpacity":0.17,"stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":150,"y":1130,"w":780,"minHeight":116,"paddingX":34,"paddingY":20,"text":"积累不保证事事如愿，却会扩大重新出发的空间。","fontSize":31,"fontWeight":720,"align":"center","fill":"#F4F0E6","fillOpacity":0.76,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "相信重新开始的力量",
+      "elements": [
+        {"type":"text","x":130,"y":370,"w":820,"text":"真正的坚持，不是从来没有停下，\n而是停下来以后，依然愿意重新出发。","fontSize":42,"fontWeight":780,"lineHeight":1.44,"align":"center"},
+        {"type":"line","x1":155,"y1":735,"x2":405,"y2":735,"stroke":"#718395","strokeWidth":10,"opacity":0.58},
+        {"type":"line","x1":660,"y1":735,"x2":925,"y2":735,"stroke":"#879B82","strokeWidth":10,"opacity":0.70},
+        {"type":"circle","cx":405,"cy":735,"r":22,"fill":"#718395"},
+        {"type":"circle","cx":660,"cy":735,"r":26,"fill":"#B97855"},
+        {"type":"text","x":390,"y":620,"w":300,"text":"中断不是归零","fontSize":38,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"text","x":425,"y":775,"w":230,"text":"把自己接回来","fontSize":30,"fontWeight":680,"align":"center"},
+        {"type":"steps","x":145,"y":860,"w":790,"gap":145,"items":[{"title":"承认中断","body":"不急着用一次停顿否定自己。"},{"title":"把行动缩小","body":"不追回进度，只做今天能做的。"},{"title":"从此刻接上","body":"重新开始，本身就是坚持。"}]}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "你坚持的，还是想要的人生吗？",
+      "elements": [
+        {"type":"text","x":150,"y":385,"w":780,"text":"坚持不是不分方向地忍耐，\n也不是逼自己证明“我不能输”。","fontSize":42,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"circle","cx":275,"cy":760,"r":142,"fill":"#879B82","opacity":0.24,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":760,"r":142,"fill":"#D9C9A5","opacity":0.44,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":805,"cy":760,"r":142,"fill":"#718395","opacity":0.20,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":165,"y":700,"w":220,"text":"继续走\n方向值得\n也仍有力量","fontSize":34,"fontWeight":740,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":430,"y":700,"w":220,"text":"换条路\n目标还在\n方法可以变","fontSize":34,"fontWeight":740,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":695,"y":700,"w":220,"text":"先停下来\n照顾自己\n也寻找支持","fontSize":34,"fontWeight":740,"lineHeight":1.42,"align":"center"},
+        {"type":"rect","x":135,"y":1030,"w":810,"h":225,"radius":36,"fill":"#F4F0E6","opacity":0.74,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":180,"y":1070,"w":720,"text":"真正值得坚持的，\n不是某一个固定的选择，\n而是那个你仍然想要靠近的人生。","fontSize":38,"fontWeight":760,"lineHeight":1.46,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
