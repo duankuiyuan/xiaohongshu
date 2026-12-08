@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "topic": "用费曼学习法，把知识真正变成自己的",
+    "publishTitle": "别把看懂当学会：用费曼学习法把知识变成自己的",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "别把看懂，\n当成学会",
+      "titleSize": 72,
+      "subtitle": "用费曼式解释，把知识真正变成自己的",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"pill","x":116,"y":638,"text":"知识不是看进去的，是重新生成出来的","fill":"#718395","color":"#F4F0E6","fontSize":27},
+        {"type":"circle","cx":254,"cy":888,"r":108,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":150,"y":846,"w":208,"text":"看过\n资料","fontSize":44,"fontWeight":850,"lineHeight":1.28,"align":"center"},
+        {"type":"circle","cx":540,"cy":800,"r":140,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":6},
+        {"type":"text","x":405,"y":742,"w":270,"text":"合上资料\n讲清楚","fontSize":46,"fontWeight":900,"lineHeight":1.28,"color":"#252724","align":"center"},
+        {"type":"circle","cx":826,"cy":888,"r":108,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":722,"y":846,"w":208,"text":"用在\n新情境","fontSize":44,"fontWeight":850,"lineHeight":1.28,"align":"center"},
+        {"type":"arrow","x1":365,"y1":850,"x2":395,"y2":832,"stroke":"#879B82","strokeWidth":6},
+        {"type":"arrow","x1":685,"y1":832,"x2":716,"y2":850,"stroke":"#879B82","strokeWidth":6},
+        {"type":"text","x":225,"y":1055,"w":630,"text":"“讲不下去”的地方，正是还没学会的地方","fontSize":37,"fontWeight":840,"lineHeight":1.42,"color":"#B97855","align":"center"},
+        {"type":"path","d":"M 260 1140 C 410 1210, 670 1210, 820 1140","stroke":"#D9C9A5","strokeWidth":8,"fill":"none"},
+        {"type":"rect","x":148,"y":1218,"w":784,"h":94,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":185,"y":1240,"w":710,"text":"解释不是展示懂了，而是检查自己到底懂了什么","fontSize":33,"fontWeight":820,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "解释时卡住，才看见知识的断点",
+      "titleSize": 50,
+      "elements": [
+        {"type":"circle","cx":540,"cy":560,"r":132,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":425,"y":512,"w":230,"text":"我知道\n但说不清","fontSize":43,"fontWeight":880,"lineHeight":1.3,"align":"center"},
+        {"type":"line","x1":540,"y1":694,"x2":540,"y2":755,"stroke":"#B97855","strokeWidth":5},
+        {"type":"rect","x":106,"y":790,"w":260,"h":300,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":138,"y":838,"w":196,"text":"只剩术语","fontSize":37,"fontWeight":850,"color":"#718395","align":"center"},
+        {"type":"text","x":135,"y":915,"w":202,"text":"换了词，却没说出它怎么运作","fontSize":30,"fontWeight":650,"lineHeight":1.42,"align":"center"},
+        {"type":"rect","x":410,"y":790,"w":260,"h":300,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":442,"y":838,"w":196,"text":"因果跳步","fontSize":37,"fontWeight":850,"color":"#879B82","align":"center"},
+        {"type":"text","x":439,"y":915,"w":202,"text":"知道结论，却接不上“为什么”","fontSize":30,"fontWeight":650,"lineHeight":1.42,"align":"center"},
+        {"type":"rect","x":714,"y":790,"w":260,"h":300,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":746,"y":838,"w":196,"text":"没有例子","fontSize":37,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":743,"y":915,"w":202,"text":"无法判断它在什么时候适用","fontSize":30,"fontWeight":650,"lineHeight":1.42,"align":"center"},
+        {"type":"rect","x":138,"y":1175,"w":804,"h":118,"radius":28,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":180,"y":1202,"w":720,"text":"别急着把它讲圆：先把每个断点圈出来","fontSize":36,"fontWeight":830,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先合上资料，再开始解释",
+      "titleSize": 52,
+      "elements": [
+        {"type":"comparison","x":96,"y":395,"w":888,"h":475,"left":{"title":"看着资料说","items":["内容在眼前，很容易顺着读","不确定哪些是自己会的"]},"right":{"title":"合上资料说","items":["必须自己提取、组织、连接","卡点会立刻浮出来"]}},
+        {"type":"path","d":"M 180 1000 C 350 910, 700 910, 900 1000","stroke":"#D9C9A5","strokeWidth":8,"fill":"none"},
+        {"type":"circle","cx":230,"cy":1010,"r":52,"fill":"#718395"},
+        {"type":"text","x":190,"y":982,"w":80,"text":"1","fontSize":38,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":145,"y":1090,"w":170,"text":"写下主题","fontSize":31,"fontWeight":800,"align":"center"},
+        {"type":"circle","cx":540,"cy":945,"r":60,"fill":"#879B82"},
+        {"type":"text","x":500,"y":915,"w":80,"text":"2","fontSize":38,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":430,"y":1050,"w":220,"text":"用自己的话\n讲“是什么、为什么、怎么用”","fontSize":30,"fontWeight":760,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":850,"cy":1010,"r":52,"fill":"#B97855"},
+        {"type":"text","x":810,"y":982,"w":80,"text":"3","fontSize":38,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":760,"y":1090,"w":180,"text":"标出卡壳处","fontSize":31,"fontWeight":800,"align":"center"},
+        {"type":"rect","x":150,"y":1215,"w":780,"h":90,"radius":24,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":185,"y":1235,"w":710,"text":"资料是校正器，不该一直当提示器","fontSize":34,"fontWeight":830,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "别只说定义：用一个例子把关系讲出来",
+      "titleSize": 47,
+      "elements": [
+        {"type":"pill","x":108,"y":375,"text":"例：解释“机会成本”","fill":"#718395","color":"#F4F0E6","fontSize":28},
+        {"type":"rect","x":108,"y":465,"w":864,"h":205,"radius":32,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":155,"y":510,"w":770,"text":"只会背定义","fontSize":34,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":155,"y":570,"w":770,"text":"“做一件事，会付出代价。”","fontSize":39,"fontWeight":760},
+        {"type":"rect","x":108,"y":735,"w":864,"h":340,"radius":32,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":155,"y":785,"w":770,"text":"能讲出关系","fontSize":34,"fontWeight":820,"color":"#879B82"},
+        {"type":"text","x":155,"y":845,"w":770,"text":"今晚选择加班，就放弃了原本最想做、也最有价值的另一件事。\n\n机会成本不是所有没选的事，而是其中最好的替代选择。","fontSize":34,"fontWeight":730,"lineHeight":1.47},
+        {"type":"rect","x":150,"y":1160,"w":780,"h":130,"radius":28,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":190,"y":1188,"w":700,"text":"检查问题：我能举例、解释差异、判断边界吗？","fontSize":33,"fontWeight":820,"lineHeight":1.35,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一次练习，要完成这个闭环",
+      "titleSize": 53,
+      "elements": [
+        {"type":"line","x1":190,"y1":455,"x2":190,"y2":1130,"stroke":"#D9C9A5","strokeWidth":8},
+        {"type":"circle","cx":190,"cy":470,"r":53,"fill":"#718395"},
+        {"type":"text","x":155,"y":436,"w":70,"text":"1","fontSize":42,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":285,"y":425,"w":650,"text":"选小一点｜只解决一个概念或问题","fontSize":36,"fontWeight":830},
+        {"type":"circle","cx":190,"cy":650,"r":53,"fill":"#879B82"},
+        {"type":"text","x":155,"y":616,"w":70,"text":"2","fontSize":42,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":285,"y":605,"w":650,"text":"脱离资料解释｜写下或说出来","fontSize":36,"fontWeight":830},
+        {"type":"circle","cx":190,"cy":830,"r":53,"fill":"#B97855"},
+        {"type":"text","x":155,"y":796,"w":70,"text":"3","fontSize":42,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":285,"y":785,"w":650,"text":"回查断点｜只补卡住的那一段","fontSize":36,"fontWeight":830},
+        {"type":"circle","cx":190,"cy":1010,"r":53,"fill":"#718395"},
+        {"type":"text","x":155,"y":976,"w":70,"text":"4","fontSize":42,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":285,"y":965,"w":650,"text":"换个问题再用｜验证能否迁移","fontSize":36,"fontWeight":830},
+        {"type":"path","d":"M 760 1115 C 960 1135, 945 455, 780 470","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":790,"y1":472,"x2":780,"y2":470,"stroke":"#879B82","strokeWidth":5},
+        {"type":"pill","x":660,"y":1160,"text":"隔一段时间，再讲一次","fill":"#879B82","color":"#F4F0E6","fontSize":27},
+        {"type":"rect","x":145,"y":1240,"w":790,"h":78,"radius":22,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":180,"y":1257,"w":720,"text":"解释 → 修补 → 应用 → 间隔重讲","fontSize":32,"fontWeight":850,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "讲得简单，就等于理解吗？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"rect","x":106,"y":415,"w":410,"h":555,"radius":34,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":145,"y":465,"w":332,"text":"只是变简单","fontSize":41,"fontWeight":870,"color":"#B97855","align":"center"},
+        {"type":"text","x":152,"y":590,"w":318,"text":"把术语换成大白话\n\n省掉关键条件\n\n听起来顺，却经不起追问","fontSize":34,"fontWeight":730,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":564,"y":415,"w":410,"h":555,"radius":34,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":603,"y":465,"w":332,"text":"既简单又准确","fontSize":41,"fontWeight":870,"color":"#718395","align":"center"},
+        {"type":"text","x":610,"y":590,"w":318,"text":"保留必要条件\n\n给出具体例子\n\n能面对“为什么”和反例","fontSize":34,"fontWeight":730,"lineHeight":1.55,"align":"center"},
+        {"type":"path","d":"M 230 1080 C 390 1005, 685 1005, 850 1080","stroke":"#D9C9A5","strokeWidth":8,"fill":"none"},
+        {"type":"rect","x":132,"y":1115,"w":816,"h":170,"radius":30,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":182,"y":1152,"w":716,"text":"费曼式解释不是“假装能教”，\n而是把解释当成一张诊断单。","fontSize":39,"fontWeight":820,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
