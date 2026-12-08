@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "topic": "为什么在职场中要学会保护自己？",
+    "publishTitle": "为什么在职场中要学会保护自己？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明认真工作的人为什么需要保护时间、边界、责任和价值，并学会在合作中避免无限承担。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么在职场中\n要学会保护自己？",
+      "titleColor": "transparent",
+      "titleSize": 66,
+      "elements": [
+        {"type":"text","x":118,"y":202,"w":844,"text":"为什么在职场中","fontSize":68,"fontWeight":760,"lineHeight":1.2,"color":"#252724"},
+        {"type":"text","x":118,"y":304,"w":230,"text":"要学会","fontSize":58,"fontWeight":760,"lineHeight":1.2,"color":"#252724"},
+        {"type":"image","src":"./assets/cover-art-title.png","x":338,"y":274,"w":512,"h":138,"fit":"contain"},
+        {"type":"text","x":856,"y":302,"w":70,"text":"？","fontSize":62,"fontWeight":760,"lineHeight":1.2,"color":"#252724"},
+        {"type":"text","x":120,"y":438,"w":840,"text":"不是变得圆滑，\n而是别让自己的负责，最后变成负担。","fontSize":31,"fontWeight":520,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"path","d":"M 122 530 C 300 518, 430 526, 574 520","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.5},
+        {"type":"image","src":"./assets/cover-stop-trim.png","x":145,"y":612,"w":790,"h":660,"fit":"contain"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "负责的人，更容易接到更多责任",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":270,"w":864,"text":"别人愿意把事情交给我，可能是因为信任。","fontSize":34,"fontWeight":450,"lineHeight":1.4,"color":"#4C504B"},
+        {"type":"labelRow","x":108,"y":338,"w":864,"h":72,"labelW":220,"gap":34,"label":"一次帮忙","labelFill":"#718395","text":"“谢谢你帮我。”","fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":108,"y":430,"w":864,"h":72,"labelW":220,"gap":34,"label":"反复发生","labelFill":"#B97855","text":"“这件事你能做。”","fontSize":34,"fontWeight":680},
+        {"type":"textBox","x":118,"y":524,"w":844,"minHeight":112,"paddingX":34,"paddingY":22,"text":"很多额外工作，\n都是从一次“顺手帮忙”开始的。","fontSize":36,"fontWeight":760,"lineHeight":1.34,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"image","src":"./assets/responsibility-load-trim.png","x":84,"y":668,"w":912,"h":632,"fit":"contain"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "额外付出，很容易变成新的标准",
+      "titleSize": 52,
+      "elements": [
+        {"type":"labelRow","x":108,"y":270,"w":864,"h":72,"labelW":210,"gap":34,"label":"第一次","labelFill":"#879B82","text":"“辛苦你了。”","fontSize":34,"fontWeight":680},
+        {"type":"labelRow","x":108,"y":362,"w":864,"h":72,"labelW":210,"gap":34,"label":"反复发生","labelFill":"#B97855","text":"“你以前不都是这样的吗？”","fontSize":34,"fontWeight":680},
+        {"type":"textBox","x":112,"y":458,"w":856,"minHeight":126,"paddingX":36,"paddingY":24,"text":"你反复接受的边界，\n最后很可能会变成别人眼里的标准。","fontSize":36,"fontWeight":760,"lineHeight":1.36,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"image","src":"./assets/expectation-line-trim.png","x":96,"y":650,"w":888,"h":620,"fit":"contain"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "保护自己，也是在保护责任边界",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":112,"y":270,"w":856,"minHeight":106,"paddingX":36,"paddingY":20,"text":"真正需要保护的，\n往往不是面子，而是责任边界。","fontSize":36,"fontWeight":760,"lineHeight":1.34,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"text","x":108,"y":430,"w":864,"text":"出问题以后，需要说清这些关键位置：","fontSize":32,"fontWeight":520,"lineHeight":1.4,"color":"#4C504B"},
+        {"type":"pill","x":108,"y":488,"w":144,"text":"需求","fill":"#718395","fontSize":28},
+        {"type":"pill","x":278,"y":488,"w":144,"text":"时间","fill":"#879B82","fontSize":28},
+        {"type":"pill","x":448,"y":488,"w":144,"text":"方案","fill":"#B97855","fontSize":28},
+        {"type":"pill","x":618,"y":488,"w":144,"text":"风险","fill":"#718395","fontSize":28},
+        {"type":"pill","x":788,"y":488,"w":144,"text":"同步","fill":"#879B82","fontSize":28},
+        {"type":"image","src":"./assets/responsibility-flow-trim.png","x":96,"y":610,"w":888,"h":580,"fit":"contain"},
+        {"type":"textBox","x":184,"y":1200,"w":712,"minHeight":88,"paddingX":28,"paddingY":18,"text":"确认清楚 · 留下记录 · 提前说明","fontSize":30,"fontWeight":720,"lineHeight":1.2,"align":"center","fill":"#F4F0E6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":2,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "能力强，不等于无限承担",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":108,"y":270,"w":864,"minHeight":132,"paddingX":36,"paddingY":22,"text":"能解决问题，是能力。\n不让所有问题都变成自己的问题，是成熟。","fontSize":39,"fontWeight":780,"lineHeight":1.34,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":108,"y":430,"w":864,"text":"会做，不代表所有问题都应该你做。","fontSize":33,"fontWeight":520,"lineHeight":1.4,"color":"#4C504B","align":"center"},
+        {"type":"image","src":"./assets/task-bins-trim.png","x":118,"y":570,"w":844,"h":620,"fit":"contain"},
+        {"type":"pill","x":72,"y":1134,"w":260,"text":"我的责任","fill":"#879B82","fontSize":28},
+        {"type":"pill","x":410,"y":1134,"w":260,"text":"可以协助","fill":"#718395","fontSize":28},
+        {"type":"pill","x":748,"y":1134,"w":260,"text":"不属于我","fill":"#B97855","fontSize":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正的边界，不是冷漠",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":108,"y":270,"w":864,"text":"不是“这不关我的事”，\n而是：“我可以帮，但我们先把范围说清楚。”","fontSize":33,"fontWeight":520,"lineHeight":1.42,"color":"#4C504B"},
+        {"type":"labelRow","x":108,"y":382,"w":864,"h":72,"labelW":230,"gap":32,"label":"先说范围","labelFill":"#879B82","text":"我要负责到什么程度？","fontSize":31,"fontWeight":670},
+        {"type":"labelRow","x":108,"y":470,"w":864,"h":72,"labelW":230,"gap":32,"label":"再排优先级","labelFill":"#718395","text":"做这件事，原来的安排怎么办？","fontSize":31,"fontWeight":670},
+        {"type":"labelRow","x":108,"y":558,"w":864,"h":72,"labelW":230,"gap":32,"label":"风险早说明","labelFill":"#B97855","text":"不要等问题发生后才解释。","fontSize":31,"fontWeight":670},
+        {"type":"image","src":"./assets/shared-work-trim.png","x":72,"y":646,"w":936,"h":500,"fit":"contain"},
+        {"type":"textBox","x":116,"y":1162,"w":848,"minHeight":108,"paddingX":34,"paddingY":22,"text":"边界不是拒绝合作，\n而是让合作可以长期持续。","fontSize":36,"fontWeight":760,"lineHeight":1.34,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "别让自己的优点，最后变成消耗自己的理由",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":136,"y":332,"w":808,"minHeight":98,"paddingX":32,"paddingY":20,"text":"好的品质，也需要边界。","fontSize":43,"fontWeight":780,"lineHeight":1.2,"align":"center","fill":"#D9C9A5","fillOpacity":0.4,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"list","x":136,"y":458,"w":808,"items":[{"text":"可以负责，但不是替所有人负责。","fontWeight":620},{"text":"可以帮助别人，但不需要每次都牺牲自己。","fontWeight":620},{"text":"可以有能力，但不必用无限承担来证明能力。","fontWeight":620}],"fontSize":31,"lineHeight":1.36,"rowGap":18,"bulletColor":"#718395"},
+        {"type":"image","src":"./assets/self-protection-trim.png","x":40,"y":590,"w":1000,"h":600,"fit":"contain"},
+        {"type":"textBox","x":112,"y":1100,"w":856,"minHeight":116,"paddingX":34,"paddingY":22,"text":"保护自己，不是变得冷漠。\n而是保护自己的时间、精力、责任和价值。","fontSize":32,"fontWeight":740,"lineHeight":1.38,"align":"center","fill":"#D9C9A5","fillOpacity":0.9,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"text","x":108,"y":1250,"w":864,"text":"因为只有一个不被长期透支的人，才有可能把路走得更远。","fontSize":28,"fontWeight":560,"lineHeight":1.3,"color":"#4C504B","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
