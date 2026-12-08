@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "topic": "合适到底有多重要",
+    "publishTitle": "合适练习题01｜合适到底有多重要",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "目标匹配", "learningPage": 3},
+      {"coverText": "方法匹配", "learningPage": 3},
+      {"coverText": "环境匹配", "learningPage": 3},
+      {"coverText": "阶段匹配", "learningPage": 3}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "合适，到底有多重要？",
+      "subtitle": "不是感觉，是四种匹配",
+      "elements": [
+        {"type":"pill","x":716,"y":86,"w":268,"text":"合适练习题 01","fill":"#718395","color":"#F4F0E6"},
+        {"type":"textBox","x":112,"y":490,"w":340,"minHeight":150,"paddingX":28,"paddingY":18,"text":"目标匹配\n想要的，是自己要的吗？","fontSize":29,"fontWeight":760,"lineHeight":1.35,"fill":"#F7F3EA","stroke":"#B97855","strokeWidth":2,"radius":26,"align":"center"},
+        {"type":"textBox","x":628,"y":490,"w":340,"minHeight":150,"paddingX":28,"paddingY":18,"text":"方法匹配\n做法，适合你的起点吗？","fontSize":29,"fontWeight":760,"lineHeight":1.35,"fill":"#F7F3EA","stroke":"#718395","strokeWidth":2,"radius":26,"align":"center"},
+        {"type":"textBox","x":112,"y":1010,"w":340,"minHeight":150,"paddingX":28,"paddingY":18,"text":"环境匹配\n周围，在支持还是抵消？","fontSize":29,"fontWeight":760,"lineHeight":1.35,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":26,"align":"center"},
+        {"type":"textBox","x":628,"y":1010,"w":340,"minHeight":150,"paddingX":28,"paddingY":18,"text":"阶段匹配\n现在，承受得起吗？","fontSize":29,"fontWeight":760,"lineHeight":1.35,"fill":"#F7F3EA","stroke":"#B97855","strokeWidth":2,"radius":26,"align":"center"},
+        {"type":"circle","cx":540,"cy":830,"r":130,"fill":"#D9C9A5","opacity":0.56,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":405,"y":760,"w":270,"text":"合适\n不是轻松","fontSize":48,"fontWeight":840,"lineHeight":1.25,"align":"center"},
+        {"type":"line","x1":408,"y1":634,"x2":470,"y2":722,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":672,"y1":634,"x2":610,"y2":722,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":408,"y1":1010,"x2":470,"y2":938,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":672,"y1":1010,"x2":610,"y2":938,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":225,"y":1222,"w":630,"minHeight":78,"paddingX":26,"paddingY":16,"text":"努力  →  合适  →  积累","fontSize":34,"fontWeight":820,"fill":"#F4F0E6","stroke":"#879B82","strokeWidth":2,"radius":26,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很多努力，为什么没有留下结果？",
+      "elements": [
+        {"type":"textBox","x":112,"y":256,"w":856,"minHeight":92,"paddingX":32,"paddingY":18,"text":"同样投入，差别不一定只在能力与意志。","fontSize":36,"fontWeight":780,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":26,"align":"center"},
+        {"type":"labelRow","x":118,"y":424,"w":844,"h":90,"labelW":190,"gap":34,"label":"学习","labelFill":"#718395","text":"收藏很多方法，却越来越不想打开。","labelFontSize":31,"fontSize":35,"fontWeight":720},
+        {"type":"labelRow","x":118,"y":588,"w":844,"h":90,"labelW":190,"gap":34,"label":"工作","labelFill":"#879B82","text":"做得不差，却每天都在消耗。","labelFontSize":31,"fontSize":35,"fontWeight":720},
+        {"type":"labelRow","x":118,"y":752,"w":844,"h":90,"labelW":190,"gap":34,"label":"感情","labelFill":"#B97855","text":"明明喜欢，却不断委屈自己。","labelFontSize":31,"fontSize":35,"fontWeight":720},
+        {"type":"textBox","x":126,"y":988,"w":828,"minHeight":164,"paddingX":40,"paddingY":24,"text":"有些问题，不是“努力不够”，\n而是投入一直被不匹配抵消。","fontSize":42,"fontWeight":820,"lineHeight":1.38,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么合适会影响结果？",
+      "elements": [
+        {"type":"labelRow","x":116,"y":274,"w":848,"h":118,"labelW":220,"gap":38,"label":"结果","labelFill":"#B97855","text":"方向或方法不匹配，投入会被抵消","labelFontSize":33,"fontSize":35,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":474,"w":848,"h":118,"labelW":220,"gap":38,"label":"持续","labelFill":"#879B82","text":"短期能靠意志，长期还要看成本。","labelFontSize":33,"fontSize":35,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":674,"w":848,"h":118,"labelW":220,"gap":38,"label":"自我认识","labelFill":"#718395","text":"长期不匹配，容易把环境问题当成自己不够好。","labelFontSize":31,"fontSize":34,"fontWeight":760},
+        {"type":"textBox","x":130,"y":956,"w":820,"minHeight":190,"paddingX":42,"paddingY":26,"text":"让努力变得有价值的，\n不只是投入更多，\n而是投入没有一直被抵消。","fontSize":40,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "目标匹配、方法匹配、\n环境匹配、阶段匹配",
+      "elements": [
+        {"type":"card","x":108,"y":326,"w":408,"h":244,"title":"目标匹配","body":"你追求的结果，真是你想要的吗？","accent":"#B97855","titleSize":39,"bodySize":31},
+        {"type":"card","x":564,"y":326,"w":408,"h":244,"title":"方法匹配","body":"这套做法，适合你的起点和问题吗？","accent":"#718395","titleSize":39,"bodySize":31},
+        {"type":"card","x":108,"y":652,"w":408,"h":244,"title":"环境匹配","body":"周围条件在支持你，还是抵消你？","accent":"#879B82","titleSize":39,"bodySize":31},
+        {"type":"card","x":564,"y":652,"w":408,"h":244,"title":"阶段匹配","body":"现在的时间、精力与资源承受得起吗？","accent":"#B97855","titleSize":39,"bodySize":31},
+        {"type":"textBox","x":130,"y":1018,"w":820,"minHeight":122,"paddingX":38,"paddingY":22,"text":"不用一次答对四题。\n先找出当前最卡的那一题。","fontSize":38,"fontWeight":800,"lineHeight":1.42,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "合不合适，要让结果来回答",
+      "elements": [
+        {"type":"labelRow","x":116,"y":264,"w":848,"h":82,"labelW":236,"gap":38,"label":"做得下去","labelFill":"#879B82","text":"这件事能否持续，而不只靠硬撑？","labelFontSize":30,"fontSize":34,"fontWeight":730},
+        {"type":"labelRow","x":116,"y":408,"w":848,"h":82,"labelW":236,"gap":38,"label":"付得起代价","labelFill":"#B97855","text":"时间、精力和情绪成本能承受吗？","labelFontSize":30,"fontSize":34,"fontWeight":730},
+        {"type":"labelRow","x":116,"y":552,"w":848,"h":82,"labelW":236,"gap":38,"label":"留下点什么","labelFill":"#718395","text":"有没有能力、经验或成果在积累？","labelFontSize":30,"fontSize":34,"fontWeight":730},
+        {"type":"labelRow","x":116,"y":696,"w":848,"h":82,"labelW":236,"gap":38,"label":"现实有回应","labelFill":"#879B82","text":"调整以后，反馈有没有慢慢变好？","labelFontSize":30,"fontSize":34,"fontWeight":730},
+        {"type":"labelRow","x":116,"y":840,"w":848,"h":82,"labelW":236,"gap":38,"label":"值得继续吗","labelFill":"#B97855","text":"得到的东西，是否值得付出的代价？","labelFontSize":30,"fontSize":34,"fontWeight":730},
+        {"type":"textBox","x":130,"y":1038,"w":820,"minHeight":116,"paddingX":38,"paddingY":20,"text":"合适不是一开始就笃定，\n而是在投入后，看到自己是否在积累。","fontSize":37,"fontWeight":810,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "难，不一定是不合适",
+      "elements": [
+        {"type":"comparison","x":96,"y":268,"w":888,"h":540,"left":{"title":"成长的难","items":["有具体的学习与改进","调整后，能看到一些变化","休息后，仍愿意继续"]},"right":{"title":"不匹配的累","items":["反复消耗，却没有积累","调整很久，主要问题不变","不断忽略自己的需要"]},"leftColor":"#879B82","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":926,"w":832,"minHeight":190,"paddingX":42,"paddingY":26,"text":"不合适，不等于立刻离开。\n曾经合适的，也会随着目标、能力和阶段变化。","fontSize":39,"fontWeight":800,"lineHeight":1.42,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":256,"y":1184,"w":568,"text":"下一次，先重新判断，再决定怎么做","fill":"#718395","color":"#F4F0E6"}
+      ]
+    }
+  ]
+}
