@@ -1,0 +1,578 @@
+{
+  "meta": {
+    "topic": "沉没成本",
+    "publishTitle": "已经投入这么多，还要继续吗？看懂沉没成本",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "用一句直接定义讲清沉没成本，并帮助读者区分过去投入与未来选择"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "“都坚持这么久了”：\n一句话看懂沉没成本",
+      "titleSize": 64,
+      "titleColor": "#252724",
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 130,
+          "y": 422,
+          "w": 820,
+          "minHeight": 220,
+          "paddingX": 54,
+          "paddingY": 36,
+          "text": "沉没成本，是已经发生、\n无法收回的投入。",
+          "fontSize": 44,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.25,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 32
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 692,
+          "w": 640,
+          "text": "它不能单独决定",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "color": "#718395",
+          "maxLines": 1
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 752,
+          "x2": 540,
+          "y2": 808,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 250,
+          "y": 840,
+          "w": 580,
+          "minHeight": 128,
+          "paddingX": 38,
+          "paddingY": 26,
+          "text": "还要不要继续",
+          "fontSize": 44,
+          "fontWeight": 800,
+          "lineHeight": 1.35,
+          "align": "center",
+          "color": "#F4F0E6",
+          "fill": "#879B82",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1018,
+          "w": 780,
+          "text": "下一步，要比较未来的成本和可能收益。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#4C504B",
+          "maxLines": 1
+        },
+        {
+          "type": "pill",
+          "x": 270,
+          "y": 1216,
+          "w": 540,
+          "h": 68,
+          "text": "普通人的思维模型 01｜ 沉没成本",
+          "fontSize": 27,
+          "fontWeight": 680,
+          "fill": "#718395",
+          "color": "#F4F0E6"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "什么是沉没成本？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 292,
+          "w": 840,
+          "minHeight": 286,
+          "paddingX": 54,
+          "paddingY": 38,
+          "text": "已经发生，\n无论接下来怎么选，\n都无法收回的投入",
+          "fontSize": 43,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.25,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 32
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 612,
+          "x2": 540,
+          "y2": 690,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "pill",
+          "x": 350,
+          "y": 718,
+          "w": 380,
+          "h": 76,
+          "text": "沉没成本",
+          "fontSize": 38,
+          "fontWeight": 800,
+          "fill": "#879B82",
+          "color": "#F4F0E6"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 884,
+          "w": 840,
+          "text": "常见形式",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "pill",
+          "x": 132,
+          "y": 950,
+          "w": 240,
+          "text": "时间",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "fill": "#F4F0E6",
+          "color": "#B97855"
+        },
+        {
+          "type": "pill",
+          "x": 420,
+          "y": 950,
+          "w": 240,
+          "text": "金钱",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "fill": "#F4F0E6",
+          "color": "#B97855"
+        },
+        {
+          "type": "pill",
+          "x": 708,
+          "y": 950,
+          "w": 240,
+          "text": "精力",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "fill": "#F4F0E6",
+          "color": "#B97855"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1088,
+          "w": 840,
+          "minHeight": 126,
+          "paddingX": 38,
+          "paddingY": 24,
+          "text": "判断关键：不是投入多少，而是能否收回。",
+          "fontSize": 34,
+          "fontWeight": 730,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#879B82",
+          "fillOpacity": 0.14,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "它是怎样影响选择的？",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "pill",
+          "x": 405,
+          "y": 286,
+          "w": 270,
+          "text": "假设场景",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "fill": "#718395",
+          "color": "#F4F0E6"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 382,
+          "w": 840,
+          "minHeight": 190,
+          "paddingX": 44,
+          "paddingY": 30,
+          "text": "一门课程花了 3000 元，\n学了一个月后发现并不适合。",
+          "fontSize": 37,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.24,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 626,
+          "w": 840,
+          "text": "还要继续吗？",
+          "fontSize": 44,
+          "fontWeight": 800,
+          "lineHeight": 1.35,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 742,
+          "w": 840,
+          "h": 104,
+          "labelW": 220,
+          "gap": 34,
+          "label": "过去理由",
+          "labelFill": "#B97855",
+          "labelFontSize": 28,
+          "text": "钱都花了，已经学了一个月",
+          "fontSize": 32,
+          "fontWeight": 680
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 884,
+          "w": 840,
+          "h": 118,
+          "labelW": 220,
+          "gap": 34,
+          "label": "未来理由",
+          "labelFill": "#879B82",
+          "labelFontSize": 28,
+          "text": "剩余内容是否有帮助，继续还要投入多少",
+          "fontSize": 32,
+          "fontWeight": 680
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1070,
+          "w": 840,
+          "minHeight": 158,
+          "paddingX": 42,
+          "paddingY": 28,
+          "text": "如果继续的主要理由只是第一种，\n过去投入正在影响当前选择。",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#879B82",
+          "fillOpacity": 0.14,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "过去的投入，两个选择都拿不回来",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "comparison",
+          "x": 100,
+          "y": 266,
+          "w": 880,
+          "h": 650,
+          "itemSize": 29,
+          "left": {
+            "title": "选择停止",
+            "accent": "#718395",
+            "items": [
+              "过去投入：无法收回",
+              "未来：不再继续投入",
+              "可能放弃剩余收益"
+            ]
+          },
+          "right": {
+            "title": "选择继续",
+            "accent": "#879B82",
+            "items": [
+              "过去投入：同样无法收回",
+              "未来：仍要继续投入",
+              "可能获得剩余收益"
+            ]
+          }
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1006,
+          "w": 840,
+          "minHeight": 176,
+          "paddingX": 46,
+          "paddingY": 30,
+          "text": "真正需要比较的，\n是从现在开始的成本和可能收益。",
+          "fontSize": 36,
+          "fontWeight": 780,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "做决定时，问这两个问题",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 272,
+          "w": 840,
+          "minHeight": 278,
+          "paddingX": 54,
+          "paddingY": 40,
+          "text": "01\n如果今天还没有投入过，\n我还会选择它吗？",
+          "fontSize": 39,
+          "fontWeight": 760,
+          "lineHeight": 1.5,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.26,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 620,
+          "w": 840,
+          "minHeight": 316,
+          "paddingX": 54,
+          "paddingY": 40,
+          "text": "02\n从现在开始，继续和停止\n分别还要付出什么、可能得到什么？",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "lineHeight": 1.5,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#879B82",
+          "fillOpacity": 0.18,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1018,
+          "w": 840,
+          "minHeight": 154,
+          "paddingX": 44,
+          "paddingY": 28,
+          "text": "它们帮助暂时放下过去投入，\n但不能替代对未来信息的判断。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#4C504B",
+          "fill": "#F4F0E6",
+          "stroke": "#718395",
+          "strokeWidth": 1.5,
+          "radius": 24
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "继续，也可能是合理的选择",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "comparison",
+          "x": 100,
+          "y": 272,
+          "w": 880,
+          "h": 570,
+          "itemSize": 30,
+          "left": {
+            "title": "只是在回看过去",
+            "accent": "#B97855",
+            "items": [
+              "都坚持这么久了",
+              "不想让投入白费"
+            ]
+          },
+          "right": {
+            "title": "是在判断未来",
+            "accent": "#879B82",
+            "items": [
+              "剩余价值仍值得",
+              "新增投入可以接受"
+            ]
+          }
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 908,
+          "w": 840,
+          "minHeight": 126,
+          "paddingX": 42,
+          "paddingY": 24,
+          "text": "未来理由成立，继续就可能是合理选择。",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1078,
+          "w": 840,
+          "minHeight": 142,
+          "paddingX": 42,
+          "paddingY": 26,
+          "text": "还能收回的资源不属于沉没成本；\n退出或转换的新增成本，也要纳入判断。",
+          "fontSize": 30,
+          "fontWeight": 640,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#4C504B",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.22,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 1.5,
+          "radius": 24
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "停止，不等于过去白费了",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 270,
+          "w": 840,
+          "text": "已经发生的成本，\n无法改变。",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 300,
+          "y1": 478,
+          "x2": 780,
+          "y2": 478,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 548,
+          "w": 780,
+          "minHeight": 244,
+          "paddingX": 52,
+          "paddingY": 42,
+          "text": "停止，只是在决定\n不再增加未来投入。",
+          "fontSize": 44,
+          "fontWeight": 800,
+          "lineHeight": 1.48,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 32
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 904,
+          "w": 760,
+          "text": "过去留下的经验、信息\n或可迁移能力，\n仍可能继续有价值。",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.54,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
