@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "topic": "新手做小红书需要关注的三个问题",
+    "publishTitle": "新手做小红书，一定要关注这3个问题",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "新手做小红书，\n一定要关注这3个问题",
+      "titleSize": 61,
+      "subtitle": "没人点・没读完・没人关注，改法不同",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"rect","x":110,"y":600,"w":860,"h":165,"radius":34,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":2},
+        {"type":"pill","x":145,"y":642,"w":132,"text":"01","fill":"#718395","fontSize":30},
+        {"type":"text","x":315,"y":630,"w":600,"text":"看到笔记，却不想点","fontSize":42,"fontWeight":810,"align":"center"},
+        {"type":"arrow","x1":540,"y1":780,"x2":540,"y2":835,"stroke":"#718395","strokeWidth":5},
+        {"type":"rect","x":175,"y":850,"w":730,"h":165,"radius":34,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":210,"y":892,"w":132,"text":"02","fill":"#B97855","fontSize":30},
+        {"type":"text","x":375,"y":880,"w":475,"text":"点进来了，却没读完","fontSize":40,"fontWeight":810,"align":"center"},
+        {"type":"arrow","x1":540,"y1":1030,"x2":540,"y2":1085,"stroke":"#B97855","strokeWidth":5},
+        {"type":"rect","x":240,"y":1100,"w":600,"h":165,"radius":34,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":275,"y":1142,"w":132,"text":"03","fill":"#879B82","fontSize":30},
+        {"type":"text","x":430,"y":1130,"w":355,"text":"读完了，却没关注","fontSize":38,"fontWeight":810,"align":"center"},
+        {"type":"text","x":175,"y":1268,"w":730,"text":"先找读者停在哪一环，再决定改什么","fontSize":32,"fontWeight":760,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "数据不好，先看读者停在哪一步",
+      "titleSize": 49,
+      "elements": [
+        {"type":"line","x1":185,"y1":520,"x2":895,"y2":520,"stroke":"#D9C9A5","strokeWidth":6},
+        {"type":"circle","cx":190,"cy":520,"r":78,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":112,"y":485,"w":156,"text":"看到\n笔记","fontSize":34,"fontWeight":800,"lineHeight":1.3,"align":"center"},
+        {"type":"circle","cx":540,"cy":520,"r":78,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":462,"y":485,"w":156,"text":"点开\n阅读","fontSize":34,"fontWeight":800,"lineHeight":1.3,"align":"center"},
+        {"type":"circle","cx":890,"cy":520,"r":78,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":812,"y":485,"w":156,"text":"读完\n关注","fontSize":34,"fontWeight":800,"lineHeight":1.3,"align":"center"},
+        {"type":"card","x":95,"y":700,"w":280,"h":350,"title":"不想点","body":"重点检查\n标题与封面\n有没有说清价值","accent":"#718395","titleSize":38,"bodySize":31},
+        {"type":"card","x":400,"y":700,"w":280,"h":350,"title":"没读完","body":"重点检查\n开头是否兑现承诺\n阅读路径是否清楚","accent":"#B97855","titleSize":38,"bodySize":29},
+        {"type":"card","x":705,"y":700,"w":280,"h":350,"title":"没关注","body":"重点检查\n以后还能提供什么\n是否容易被理解","accent":"#879B82","titleSize":38,"bodySize":29},
+        {"type":"rect","x":140,"y":1135,"w":800,"h":130,"radius":26,"fill":"#D9C9A5","opacity":0.3,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":185,"y":1166,"w":710,"text":"别笼统地说“内容不行”\n三个结果，需要三种修改","fontSize":36,"fontWeight":800,"lineHeight":1.4,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "问题1：看到笔记，为什么不点？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"comparison","x":100,"y":340,"w":880,"h":410,"left":{"title":"读者需要猜","items":["新手必看","分享一点心得","封面塞满小字"]},"right":{"title":"读者一眼看懂","items":["写给哪类人","解决哪个问题","看完得到什么"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"pill","x":390,"y":815,"w":300,"h":60,"text":"发布前：3秒封面检查","fill":"#B97855","fontSize":30},
+        {"type":"card","x":95,"y":920,"w":280,"h":220,"title":"写给谁？","body":"对象是否具体？","accent":"#718395","titleSize":35,"bodySize":29},
+        {"type":"card","x":400,"y":920,"w":280,"h":220,"title":"解决什么？","body":"问题是否清楚？","accent":"#B97855","titleSize":35,"bodySize":29},
+        {"type":"card","x":705,"y":920,"w":280,"h":220,"title":"得到什么？","body":"收获能否预期？","accent":"#879B82","titleSize":35,"bodySize":29},
+        {"type":"text","x":130,"y":1215,"w":820,"text":"有一个答不出来，就重写标题或封面","fontSize":35,"fontWeight":800,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "问题2：点进来了，为什么没读完？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"rect","x":100,"y":340,"w":880,"h":165,"radius":28,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":135,"y":382,"w":170,"text":"常见开头","fill":"#B97855","fontSize":28},
+        {"type":"text","x":340,"y":370,"w":590,"text":"先讲写作背景，再重复标题\n很久才进入正题","fontSize":35,"fontWeight":750,"lineHeight":1.4,"align":"center"},
+        {"type":"arrow","x1":540,"y1":530,"x2":540,"y2":590,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":100,"y":610,"w":880,"h":380,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":135,"y":650,"w":220,"text":"直接用这3步","fill":"#879B82","fontSize":28},
+        {"type":"text","x":150,"y":735,"w":170,"text":"结论","fontSize":35,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":340,"y":725,"w":580,"text":"数据不好，不一定是内容没价值","fontSize":34,"fontWeight":760,"align":"left"},
+        {"type":"text","x":150,"y":825,"w":170,"text":"原因","fontSize":35,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":340,"y":815,"w":580,"text":"读者可能停在不同环节","fontSize":34,"fontWeight":760,"align":"left"},
+        {"type":"text","x":150,"y":915,"w":170,"text":"路径","fontSize":35,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":340,"y":905,"w":580,"text":"下面分别给3个修改动作","fontSize":34,"fontWeight":760,"align":"left"},
+        {"type":"rect","x":135,"y":1060,"w":810,"h":180,"radius":28,"fill":"#F7F3EA","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":185,"y":1090,"w":710,"text":"图文开头 = 第二张图＋正文前三行\n先兑现承诺，再展开细节","fontSize":36,"fontWeight":800,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "问题3：内容有用，为什么没人关注？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"comparison","x":100,"y":340,"w":880,"h":390,"left":{"title":"这一篇值得看","items":["解决了当前问题","读完得到一个方法","但不知道以后讲什么"]},"right":{"title":"这个账号值得关注","items":["服务的人群清楚","持续解决相邻问题","表达角度容易识别"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"text","x":140,"y":800,"w":800,"text":"别只补一句“记得关注”\n先写清你的持续关注理由","fontSize":38,"fontWeight":810,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":125,"y":930,"w":830,"h":235,"radius":30,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":165,"y":965,"w":210,"text":"可以这样写","fill":"#879B82","fontSize":28},
+        {"type":"text","x":170,"y":1040,"w":740,"text":"继续记录普通人从零学习小红书的\n选题、制作和复盘，\n也会判断AI在哪些环节真正有用","fontSize":34,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":130,"y":1230,"w":820,"text":"主页简介、最近笔记、当前结尾，要指向同一条内容线","fontSize":31,"fontWeight":780,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "数据低，就一定是内容有问题吗？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"circle","cx":335,"cy":690,"r":215,"fill":"#D9C9A5","opacity":0.35,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":175,"y":575,"w":320,"text":"内容信号\n\n标题不清楚\n开头太慢\n关注理由模糊","fontSize":35,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"circle","cx":745,"cy":690,"r":215,"fill":"#718395","opacity":0.2,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":585,"y":575,"w":320,"text":"其他影响\n\n样本还太少\n选题受众较窄\n流量来源不同","fontSize":35,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"rect","x":145,"y":1010,"w":790,"h":220,"radius":30,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":195,"y":1048,"w":690,"text":"数据是定位问题的线索，不是判决\n先提出一个原因假设\n每次只改一个明显因素","fontSize":37,"fontWeight":790,"lineHeight":1.45,"align":"center"}
+      ]
+    }
+  ]
+}
