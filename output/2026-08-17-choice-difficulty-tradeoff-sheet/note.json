@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "topic": "用得失表减少选择纠结",
+    "publishTitle": "选择困难时，用一张表看清自己愿意承担什么",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "选择困难？\n先画这张表",
+      "subtitle": "把想得到的，与愿意承担的放在一起",
+      "elements": [
+        {"type":"rect","x":130,"y":610,"w":820,"h":430,"radius":36,"fill":"#F4F0E6","opacity":0.88,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":632,"x2":540,"y2":1018,"stroke":"#718395","strokeWidth":3,"opacity":0.65},
+        {"type":"rect","x":150,"y":634,"w":370,"h":88,"radius":24,"fill":"#879B82","opacity":0.24},
+        {"type":"rect","x":560,"y":634,"w":370,"h":88,"radius":24,"fill":"#B97855","opacity":0.20},
+        {"type":"text","x":180,"y":656,"w":310,"text":"想得到什么","fontSize":37,"fontWeight":780,"align":"center","color":"#415044"},
+        {"type":"text","x":590,"y":656,"w":310,"text":"愿意承担什么","fontSize":37,"fontWeight":780,"align":"center","color":"#754B36"},
+        {"type":"text","x":188,"y":780,"w":290,"text":"机会\n时间\n确定感","fontSize":40,"fontWeight":680,"lineHeight":1.62,"align":"center"},
+        {"type":"text","x":600,"y":780,"w":280,"text":"放弃\n成本\n不确定","fontSize":40,"fontWeight":680,"lineHeight":1.62,"align":"center"},
+        {"type":"arrow","x1":540,"y1":1070,"x2":540,"y2":1155,"stroke":"#B97855","strokeWidth":5},
+        {"type":"pill","x":345,"y":1170,"w":390,"text":"答案藏在取舍里","fill":"#B97855","fontSize":32}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你不是没得选，是两边都舍不得",
+      "elements": [
+        {"type":"circle","cx":346,"cy":610,"r":212,"fill":"#879B82","opacity":0.24,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":734,"cy":610,"r":212,"fill":"#718395","opacity":0.20,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":190,"y":510,"w":310,"text":"选 A\n想留下它的\n确定与安稳","fontSize":39,"fontWeight":750,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":580,"y":510,"w":310,"text":"选 B\n又舍不得它的\n自由与可能","fontSize":39,"fontWeight":750,"lineHeight":1.42,"align":"center"},
+        {"type":"path","d":"M 318 818 C 408 932, 466 960, 540 976 C 614 960, 672 932, 762 818","stroke":"#B97855","strokeWidth":6,"fill":"none"},
+        {"type":"rect","x":144,"y":950,"w":792,"h":244,"radius":34,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":194,"y":986,"w":692,"text":"真正没被写下来的，是代价","fontSize":43,"fontWeight":800,"align":"center","color":"#6D4634"},
+        {"type":"text","x":206,"y":1062,"w":668,"text":"每个“得到”，都对应一些放弃、成本或不确定。\n选择困难，常发生在只比较好处的时候。","fontSize":32,"fontWeight":620,"lineHeight":1.48,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把每个选择的交换条件写出来",
+      "elements": [
+        {"type":"pill","x":132,"y":360,"w":242,"text":"例：这个周末","fill":"#718395","fontSize":28},
+        {"type":"rect","x":120,"y":432,"w":840,"h":600,"radius":32,"fill":"#F4F0E6","opacity":0.80,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":302,"y1":432,"x2":302,"y2":1032,"stroke":"#718395","strokeWidth":2,"opacity":0.6},
+        {"type":"line","x1":631,"y1":432,"x2":631,"y2":1032,"stroke":"#718395","strokeWidth":2,"opacity":0.6},
+        {"type":"line","x1":120,"y1":560,"x2":960,"y2":560,"stroke":"#718395","strokeWidth":2,"opacity":0.6},
+        {"type":"line","x1":120,"y1":794,"x2":960,"y2":794,"stroke":"#718395","strokeWidth":2,"opacity":0.6},
+        {"type":"rect","x":122,"y":434,"w":836,"h":124,"radius":30,"fill":"#879B82","opacity":0.15},
+        {"type":"text","x":146,"y":472,"w":132,"text":"选项","fontSize":34,"fontWeight":760,"align":"center"},
+        {"type":"text","x":330,"y":472,"w":273,"text":"得到什么","fontSize":34,"fontWeight":760,"align":"center","color":"#415044"},
+        {"type":"text","x":660,"y":472,"w":270,"text":"承担什么","fontSize":34,"fontWeight":760,"align":"center","color":"#754B36"},
+        {"type":"text","x":152,"y":630,"w":118,"text":"休息","fontSize":38,"fontWeight":780,"align":"center"},
+        {"type":"text","x":336,"y":606,"w":260,"text":"恢复精力\n完整空闲","fontSize":34,"fontWeight":650,"lineHeight":1.55,"align":"center"},
+        {"type":"text","x":670,"y":606,"w":250,"text":"学习计划\n晚一天","fontSize":34,"fontWeight":650,"lineHeight":1.55,"align":"center"},
+        {"type":"text","x":152,"y":864,"w":118,"text":"学习","fontSize":38,"fontWeight":780,"align":"center"},
+        {"type":"text","x":336,"y":838,"w":260,"text":"完成一章\n减少拖延","fontSize":34,"fontWeight":650,"lineHeight":1.55,"align":"center"},
+        {"type":"text","x":670,"y":838,"w":250,"text":"用掉半天\n休息时间","fontSize":34,"fontWeight":650,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":146,"y":1082,"w":788,"h":164,"radius":30,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":188,"y":1118,"w":704,"text":"写具体：不是“更自由”\n而是“每周多出两个晚上”","fontSize":36,"fontWeight":720,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "分数接近时，再问两个问题",
+      "elements": [
+        {"type":"text","x":136,"y":366,"w":808,"text":"先给每项得失标注重要度 1—5 分\n找出重要项，不按条目多少机械相加","fontSize":35,"fontWeight":650,"lineHeight":1.46,"align":"center","color":"#555A54"},
+        {"type":"circle","cx":326,"cy":712,"r":196,"fill":"#B97855","opacity":0.18,"stroke":"#B97855","strokeWidth":4},
+        {"type":"circle","cx":754,"cy":712,"r":196,"fill":"#718395","opacity":0.19,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":176,"y":612,"w":300,"text":"01\n哪个代价\n我不能接受？","fontSize":40,"fontWeight":790,"lineHeight":1.4,"align":"center","color":"#6D4634"},
+        {"type":"text","x":604,"y":612,"w":300,"text":"02\n如果选错\n还能调整吗？","fontSize":40,"fontWeight":790,"lineHeight":1.4,"align":"center","color":"#4F5F6D"},
+        {"type":"path","d":"M 324 928 C 412 1028, 472 1048, 540 1066 C 608 1048, 668 1028, 756 928","stroke":"#879B82","strokeWidth":6,"fill":"none"},
+        {"type":"rect","x":140,"y":1040,"w":800,"h":210,"radius":34,"fill":"#879B82","opacity":0.16,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":186,"y":1080,"w":708,"text":"底线先排除，可逆性再降压","fontSize":42,"fontWeight":800,"align":"center","color":"#415044"},
+        {"type":"text","x":196,"y":1150,"w":688,"text":"容易调整的选择，可以先小范围试一次；\n难以撤回的选择，再补足关键信息。","fontSize":31,"fontWeight":630,"lineHeight":1.43,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "选得好，就一定不会后悔吗？",
+      "elements": [
+        {"type":"circle","cx":340,"cy":642,"r":192,"fill":"#879B82","opacity":0.20,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":740,"cy":642,"r":192,"fill":"#718395","opacity":0.19,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":198,"y":558,"w":284,"text":"决定质量\n当时的信息\n判断与取舍","fontSize":38,"fontWeight":760,"lineHeight":1.48,"align":"center","color":"#415044"},
+        {"type":"text","x":598,"y":558,"w":284,"text":"最终结果\n运气、变化\n意外与时机","fontSize":38,"fontWeight":760,"lineHeight":1.48,"align":"center","color":"#4F5F6D"},
+        {"type":"line","x1":532,"y1":642,"x2":548,"y2":642,"stroke":"#B97855","strokeWidth":7},
+        {"type":"text","x":150,"y":890,"w":780,"text":"认真权衡，也可能遇到坏结果；\n偶然选对，也不代表判断过程很好。","fontSize":40,"fontWeight":740,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":144,"y":1078,"w":792,"h":190,"radius":32,"fill":"#D9C9A5","opacity":0.36,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":190,"y":1112,"w":700,"text":"减少后悔，不是保证未来正确\n而是知道：我为什么选，也愿意适时调整","fontSize":36,"fontWeight":760,"lineHeight":1.48,"align":"center","color":"#604538"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
