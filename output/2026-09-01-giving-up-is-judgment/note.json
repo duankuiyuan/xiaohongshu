@@ -1,0 +1,381 @@
+{
+  "meta": {
+    "topic": "坚持不了的时候，其实可以放弃",
+    "publishTitle": "坚持不了的时候，其实可以放弃",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "当坚持已经变成惯性时，人可以重新判断这件事是否还值得继续"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "坚持不了的时候，\n其实可以放弃",
+      "titleSize": 76,
+      "subtitle": "坚持是一种能力，\n放弃也是一种判断力。",
+      "subtitleSize": 34,
+      "subtitleY": 432,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-01-cover-alpha-v3.png",
+          "x": 68,
+          "y": 610,
+          "w": 944,
+          "h": 790,
+          "fit": "contain",
+          "opacity": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们为什么那么害怕放弃？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 288,
+          "w": 864,
+          "text": "不是因为真的还想坚持，\n而是害怕承认：",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 430,
+          "w": 796,
+          "text": "“是不是我失败了？”\n“之前是不是都白费了？”",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 620,
+          "w": 864,
+          "text": "于是很多时候，我们不是舍不得那件事，\n而是舍不得已经付出的自己。",
+          "fontSize": 39,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02-rope-trim.png",
+          "x": 150,
+          "y": 760,
+          "w": 780,
+          "h": 530,
+          "fit": "contain",
+          "opacity": 0.82
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "坚持得久，不代表方向是对的",
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 288,
+          "w": 864,
+          "text": "我们很容易告诉自己：\n都已经走到这里了，再坚持一下吧。\n\n可过去投入的时间，\n并不能证明未来还值得投入。",
+          "fontSize": 32,
+          "fontWeight": 520,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 626,
+          "w": 848,
+          "text": "已经走了很远，\n不是继续走错路的理由。",
+          "fontSize": 43,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03-footprints-alpha-rotated-v3.png",
+          "x": 70,
+          "y": 718,
+          "w": 940,
+          "h": 602,
+          "fit": "contain",
+          "opacity": 0.74
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "比能不能坚持更重要的，是值不值得",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 288,
+          "w": 864,
+          "text": "想放弃的时候，不妨先问自己：",
+          "fontSize": 33,
+          "fontWeight": 540,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "list",
+          "x": 132,
+          "y": 374,
+          "w": 816,
+          "items": [
+            "它还重要吗？",
+            "它还通向我想要的生活吗？",
+            "继续投入，会得到什么？"
+          ],
+          "fontSize": 34,
+          "lineHeight": 1.4,
+          "rowGap": 25,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 626,
+          "w": 848,
+          "text": "如果今天重新开始，\n我还会选择它吗？",
+          "fontSize": 44,
+          "fontWeight": 790,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 148,
+          "y": 796,
+          "w": 784,
+          "text": "先不看过去投入了多少，\n只看今天还愿不愿意选择。",
+          "fontSize": 29,
+          "fontWeight": 500,
+          "lineHeight": 1.44,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04-compass-trim.png",
+          "x": 260,
+          "y": 890,
+          "w": 560,
+          "h": 390,
+          "fit": "contain",
+          "opacity": 0.86
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些放弃，其实是在止损",
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 288,
+          "w": 864,
+          "text": "可以重新评估：",
+          "fontSize": 33,
+          "fontWeight": 560,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "list",
+          "x": 132,
+          "y": 370,
+          "w": 816,
+          "items": [
+            "不再适合自己的目标",
+            "不断消耗自己的关系",
+            "别人定义的“成功”",
+            "已经失去意义的计划"
+          ],
+          "fontSize": 32,
+          "lineHeight": 1.4,
+          "rowGap": 19,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 136,
+          "y": 654,
+          "w": 808,
+          "text": "关键词是评估，不是冲动。",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "lineHeight": 1.4,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 744,
+          "w": 848,
+          "text": "停止继续付出代价，\n不等于否定曾经的选择。",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05-stone-trim.png",
+          "x": 288,
+          "y": 896,
+          "w": 504,
+          "h": 390,
+          "fit": "contain",
+          "opacity": 0.88
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "放弃之后，你并没有回到原点",
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 288,
+          "w": 864,
+          "text": "那些走过的路，\n不会因为你停下来就消失。\n\n它们会变成：\n经验、判断和边界。",
+          "fontSize": 32,
+          "fontWeight": 540,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 148,
+          "y": 596,
+          "w": 784,
+          "text": "停止一件事，不等于抹掉一段经历。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 686,
+          "w": 848,
+          "text": "让过去停在过去，\n把未来重新还给自己。",
+          "fontSize": 43,
+          "fontWeight": 790,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06-new-road.png",
+          "x": 140,
+          "y": 760,
+          "w": 800,
+          "h": 560,
+          "fit": "cover",
+          "opacity": 0.56
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有时候，放弃也是一种成长",
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 288,
+          "w": 864,
+          "text": "人生不是把每一条路，\n都走到尽头。",
+          "fontSize": 37,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 452,
+          "w": 864,
+          "text": "有些继续，叫坚持。\n有些停下，叫清醒。",
+          "fontSize": 37,
+          "fontWeight": 690,
+          "lineHeight": 1.52,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 646,
+          "w": 848,
+          "text": "真正的成长，\n是越来越知道什么值得坚持，\n什么可以放下。",
+          "fontSize": 41,
+          "fontWeight": 790,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07-forward-alpha-v3.png",
+          "x": 140,
+          "y": 770,
+          "w": 800,
+          "h": 550,
+          "fit": "cover",
+          "opacity": 0.62
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
