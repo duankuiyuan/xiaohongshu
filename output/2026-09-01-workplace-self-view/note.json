@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "topic": "如何在职场中看自己",
+    "publishTitle": "职位、绩效和评价，能说明你的全部吗？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者理解职场反馈能提供哪些信息，以及为什么不能仅凭一次反馈判断整个人"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何在职场中\n看自己？",
+      "subtitle": "职位、绩效和别人的评价\n到底能说明什么？",
+      "elements": [
+        {"type":"rect","x":300,"y":585,"w":480,"h":590,"fill":"#F7F3EA","stroke":"#718395","strokeWidth":5,"radius":210},
+        {"type":"rect","x":326,"y":611,"w":428,"h":538,"fill":"#DCE2E4","stroke":"#AAB5BA","strokeWidth":2,"radius":190},
+        {"type":"line","x1":380,"y1":705,"x2":470,"y2":645,"stroke":"#F7F3EA","strokeWidth":10},
+        {"type":"line","x1":405,"y1":760,"x2":525,"y2":675,"stroke":"#F7F3EA","strokeWidth":7},
+        {"type":"pill","x":350,"y":795,"w":170,"text":"职位","fill":"#718395","fontSize":30},
+        {"type":"pill","x":560,"y":795,"w":170,"text":"收入","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":350,"y":920,"w":170,"text":"绩效","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":560,"y":920,"w":170,"text":"评价","fill":"#B97855","fontSize":30},
+        {"type":"line","x1":365,"y1":1160,"x2":300,"y2":1245,"stroke":"#718395","strokeWidth":5},
+        {"type":"line","x1":715,"y1":1160,"x2":780,"y2":1245,"stroke":"#718395","strokeWidth":5}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一件事没做好，\n不等于你整个人不行",
+      "elements": [
+        {"type":"textBox","x":220,"y":310,"w":640,"minHeight":104,"paddingX":44,"paddingY":24,"text":"项目没做好","fontSize":38,"fontWeight":720,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":540,"y1":440,"x2":540,"y2":500,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":220,"y":520,"w":640,"minHeight":130,"paddingX":44,"paddingY":24,"text":"我这次有些地方\n没处理好","fontSize":38,"fontWeight":720,"lineHeight":1.4,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":540,"y1":680,"x2":540,"y2":740,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":220,"y":760,"w":640,"minHeight":150,"paddingX":44,"paddingY":24,"text":"我能力不行\n我不适合这里","fontSize":38,"fontWeight":720,"lineHeight":1.4,"align":"center","fill":"#F0DED3","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"pill","x":360,"y":940,"w":360,"text":"这个结论说得太远","fill":"#B97855","fontSize":29},
+        {"type":"text","x":145,"y":1070,"w":790,"text":"结果只是发生在你身上的一件事，\n不是对你整个人的判决。","fontSize":38,"fontWeight":720,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一份结果里，不只有能力",
+      "elements": [
+        {"type":"textBox","x":390,"y":495,"w":300,"minHeight":150,"paddingX":36,"paddingY":32,"text":"这次结果","fontSize":42,"fontWeight":760,"align":"center","fill":"#F7F3EA","stroke":"#B97855","strokeWidth":4,"radius":34},
+        {"type":"textBox","x":120,"y":280,"w":300,"minHeight":100,"paddingX":32,"paddingY":22,"text":"个人能力","fontSize":34,"fontWeight":720,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":660,"y":280,"w":300,"minHeight":100,"paddingX":32,"paddingY":22,"text":"任务情况","fontSize":34,"fontWeight":720,"align":"center","fill":"#DFE5E8","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":120,"y":760,"w":300,"minHeight":100,"paddingX":32,"paddingY":22,"text":"岗位要求","fontSize":34,"fontWeight":720,"align":"center","fill":"#DFE5E8","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":660,"y":760,"w":300,"minHeight":100,"paddingX":32,"paddingY":22,"text":"资源与合作","fontSize":34,"fontWeight":720,"align":"center","fill":"#E8DDC5","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"line","x1":420,"y1":380,"x2":470,"y2":495,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":660,"y1":380,"x2":610,"y2":495,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":420,"y1":760,"x2":470,"y2":645,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":660,"y1":760,"x2":610,"y2":645,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":150,"y":970,"w":780,"minHeight":150,"paddingX":44,"paddingY":28,"text":"一次成功不能证明全部，\n一次失败也不能否定全部。","fontSize":37,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "听评价，也要看它在评价什么",
+      "elements": [
+        {"type":"pill","x":365,"y":270,"w":350,"text":"听到的评价","fill":"#718395","fontSize":29},
+        {"type":"textBox","x":170,"y":365,"w":740,"minHeight":120,"paddingX":44,"paddingY":26,"text":"这次方案不够完整","fontSize":40,"fontWeight":740,"align":"center","fill":"#DFE5E8","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":510,"x2":540,"y2":580,"stroke":"#718395","strokeWidth":4},
+        {"type":"pill","x":150,"y":610,"w":330,"text":"先问具体问题","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":600,"y":610,"w":330,"text":"不要急着变成","fill":"#B97855","fontSize":29},
+        {"type":"textBox","x":120,"y":710,"w":410,"minHeight":180,"paddingX":34,"paddingY":28,"text":"缺了哪一部分？\n下次要补什么？","fontSize":35,"fontWeight":700,"lineHeight":1.5,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":550,"y":710,"w":410,"minHeight":180,"paddingX":34,"paddingY":28,"text":"我能力不行","fontSize":38,"fontWeight":740,"align":"center","fill":"#F0DED3","stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"text","x":135,"y":1010,"w":810,"text":"每个人都站在自己的位置上看你。\n先听清楚，对方具体看见了什么。","fontSize":36,"fontWeight":700,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "看能力，也要看岗位需要什么",
+      "elements": [
+        {"type":"circle","cx":410,"cy":525,"r":235,"fill":"#879B82","opacity":0.22,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":670,"cy":525,"r":235,"fill":"#718395","opacity":0.19,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":205,"y":405,"w":260,"text":"我已经会的","fontSize":36,"fontWeight":740,"align":"center"},
+        {"type":"text","x":615,"y":405,"w":260,"text":"当前任务\n需要的","fontSize":36,"fontWeight":740,"lineHeight":1.4,"align":"center"},
+        {"type":"textBox","x":430,"y":540,"w":220,"minHeight":120,"paddingX":28,"paddingY":24,"text":"这次能\n用上的","fontSize":33,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"#F7F3EA","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"text","x":160,"y":790,"w":760,"text":"没有用上，不等于不存在；\n岗位需要的，也不能忽略。","fontSize":36,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"textBox","x":140,"y":945,"w":800,"minHeight":140,"paddingX":42,"paddingY":28,"text":"有时候，换了一个位置以后，\n你的优势才被用上。","fontSize":37,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#E8DDC5","fillOpacity":0.62,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "除了结果，也记录这些变化",
+      "elements": [
+        {"type":"text","x":125,"y":295,"w":830,"text":"别只看“我现在在哪里”，\n也看看“我比以前多会了什么”。","fontSize":38,"fontWeight":720,"lineHeight":1.5,"align":"center"},
+        {"type":"labelRow","x":110,"y":465,"w":860,"h":104,"labelW":210,"gap":32,"label":"独立处理","labelFill":"#879B82","text":"以前要人帮，现在能自己解决吗？","labelFontSize":28,"fontSize":32,"fontWeight":700},
+        {"type":"labelRow","x":110,"y":595,"w":860,"h":104,"labelW":210,"gap":32,"label":"判断","labelFill":"#718395","text":"遇到问题时，判断更准了吗？","labelFontSize":28,"fontSize":32,"fontWeight":700},
+        {"type":"labelRow","x":110,"y":725,"w":860,"h":104,"labelW":210,"gap":32,"label":"理解任务","labelFill":"#879B82","text":"不只完成任务，也知道为什么做吗？","labelFontSize":28,"fontSize":32,"fontWeight":700},
+        {"type":"labelRow","x":110,"y":855,"w":860,"h":104,"labelW":210,"gap":32,"label":"处理复杂","labelFill":"#B97855","text":"面对复杂事情，处理办法更多了吗？","labelFontSize":28,"fontSize":32,"fontWeight":700},
+        {"type":"textBox","x":135,"y":1040,"w":810,"minHeight":145,"paddingX":42,"paddingY":28,"text":"这些变化，有时没有职位变化那么显眼。\n不能代替绩效，但能补充绩效没说到的部分。","fontSize":32,"fontWeight":700,"lineHeight":1.45,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "评价要听，别急着给自己下结论",
+      "elements": [
+        {"type":"textBox","x":155,"y":275,"w":770,"minHeight":105,"paddingX":40,"paddingY":24,"text":"职位、收入、绩效、评价，都值得看。","fontSize":36,"fontWeight":730,"align":"center","fill":"#E8DDC5","fillOpacity":0.55,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"pill","x":155,"y":460,"w":330,"text":"外部反馈","fill":"#718395","fontSize":30},
+        {"type":"pill","x":595,"y":460,"w":330,"text":"自己的记录","fill":"#879B82","fontSize":30},
+        {"type":"textBox","x":120,"y":565,"w":400,"minHeight":220,"paddingX":34,"paddingY":30,"text":"这次结果怎样\n哪些地方影响了工作","fontSize":34,"fontWeight":700,"lineHeight":1.55,"align":"center","fill":"#DFE5E8","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":560,"y":565,"w":400,"minHeight":220,"paddingX":34,"paddingY":30,"text":"多会了什么\n还有哪里不会","fontSize":34,"fontWeight":700,"lineHeight":1.55,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":150,"y":865,"w":780,"minHeight":125,"paddingX":42,"paddingY":26,"text":"先回到具体事情，\n再看一段时间里的变化。","fontSize":36,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"text","x":145,"y":1060,"w":790,"text":"认真听取反馈，\n不等于用一次反馈定义自己。","fontSize":40,"fontWeight":760,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    }
+  ]
+}
