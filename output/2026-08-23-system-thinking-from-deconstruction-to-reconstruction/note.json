@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "topic": "普通人成长的必经之路：系统思维",
+    "publishTitle": "普通人成长的必经之路：系统思维",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明系统思维如何通过看整体、看关系、看变化与找杠杆，帮助普通人成长从解构走向重新认识。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "普通人成长的\n必经之路：系统思维",
+      "titleSize": 62,
+      "subtitle": "看整体 → 看关系 → 看变化 → 找杠杆",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"path","d":"M 126 652 L 236 520 L 346 652","stroke":"#B97855","strokeWidth":7,"fill":"none"},
+        {"type":"line","x1":126,"y1":652,"x2":346,"y2":652,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":122,"y":688,"w":228,"text":"见山是山","fontSize":31,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":122,"y":734,"w":228,"text":"表象","fontSize":28,"fontWeight":650,"color":"#B97855","align":"center"},
+
+        {"type":"path","d":"M 408 652 L 474 570 L 524 610","stroke":"#718395","strokeWidth":6,"fill":"none"},
+        {"type":"path","d":"M 544 590 L 588 524 L 672 652","stroke":"#718395","strokeWidth":6,"fill":"none"},
+        {"type":"line","x1":414,"y1":652,"x2":672,"y2":652,"stroke":"#718395","strokeWidth":5},
+        {"type":"circle","cx":494,"cy":554,"r":10,"fill":"#718395"},
+        {"type":"circle","cx":548,"cy":616,"r":10,"fill":"#718395"},
+        {"type":"circle","cx":610,"cy":564,"r":10,"fill":"#718395"},
+        {"type":"line","x1":494,"y1":554,"x2":548,"y2":616,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":548,"y1":616,"x2":610,"y2":564,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":410,"y":688,"w":260,"text":"见山不是山","fontSize":31,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":410,"y":734,"w":260,"text":"拆解","fontSize":28,"fontWeight":650,"color":"#718395","align":"center"},
+
+        {"type":"path","d":"M 736 652 L 842 500 L 954 652","stroke":"#879B82","strokeWidth":8,"fill":"none"},
+        {"type":"path","d":"M 768 652 C 798 590, 824 578, 842 500 C 862 580, 906 604, 930 652","stroke":"#879B82","strokeWidth":3,"fill":"none","opacity":0.62},
+        {"type":"line","x1":736,"y1":652,"x2":954,"y2":652,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":724,"y":688,"w":266,"text":"见山还是山","fontSize":31,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":724,"y":734,"w":266,"text":"重新认识","fontSize":28,"fontWeight":650,"color":"#879B82","align":"center"},
+
+        {"type":"arrow","x1":350,"y1":846,"x2":448,"y2":846,"stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":448,"y":812,"w":226,"h":68,"text":"系统思维","fill":"#879B82","fontSize":31},
+        {"type":"arrow","x1":674,"y1":846,"x2":772,"y2":846,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":140,"y":968,"w":800,"minHeight":130,"paddingX":42,"paddingY":24,"text":"看见复杂之后\n重新形成有边界、可修正的判断","fontSize":38,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.31,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "三次看山，三种认识问题的方式",
+      "titleSize": 50,
+      "elements": [
+        {"type":"labelRow","x":112,"y":272,"w":856,"h":104,"labelW":270,"gap":34,"label":"见山是山","labelFill":"#B97855","labelFontSize":31,"text":"相信表象与单一、直接的因果","fontSize":34,"fontWeight":730},
+        {"type":"labelRow","x":112,"y":456,"w":856,"h":104,"labelW":270,"gap":34,"label":"见山不是山","labelFill":"#718395","labelFontSize":31,"text":"拆解答案，看见条件与关系","fontSize":34,"fontWeight":730},
+        {"type":"labelRow","x":112,"y":640,"w":856,"h":104,"labelW":270,"gap":34,"label":"见山还是山","labelFill":"#879B82","labelFontSize":31,"text":"理解复杂后，重新形成判断","fontSize":34,"fontWeight":730},
+        {"type":"line","x1":240,"y1":878,"x2":840,"y2":878,"stroke":"#D9C9A5","strokeWidth":5},
+        {"type":"circle","cx":408,"cy":878,"r":13,"fill":"#718395"},
+        {"type":"circle","cx":672,"cy":878,"r":13,"fill":"#879B82"},
+        {"type":"arrow","x1":426,"y1":878,"x2":654,"y2":878,"stroke":"#879B82","strokeWidth":5},
+        {"type":"pill","x":427,"y":922,"w":226,"h":68,"text":"系统思维","fill":"#879B82","fontSize":31},
+        {"type":"textBox","x":132,"y":1044,"w":816,"minHeight":142,"paddingX":42,"paddingY":24,"text":"不让思考停在“事情很复杂”\n而是把碎片重新放回整体","fontSize":38,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "见山是山：\n相信一个简单答案",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":126,"y":352,"w":828,"minHeight":106,"paddingX":40,"paddingY":22,"text":"简单的表象导致简单的结果，以努力一定有回报为例","fontSize":36,"fontWeight":730,"lineHeight":1.4,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"circle","cx":302,"cy":674,"r":104,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":210,"y":640,"w":184,"text":"努力","fontSize":46,"fontWeight":820,"align":"center"},
+        {"type":"arrow","x1":414,"y1":674,"x2":666,"y2":674,"stroke":"#B97855","strokeWidth":6},
+        {"type":"circle","cx":778,"cy":674,"r":104,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":686,"y":640,"w":184,"text":"回报","fontSize":46,"fontWeight":820,"align":"center"},
+        {"type":"text","x":150,"y":848,"w":780,"text":"看见一个结果，就把它归因于最近、最明显的原因","fontSize":35,"fontWeight":680,"lineHeight":1.42,"color":"#4C504B","align":"center"},
+        {"type":"textBox","x":140,"y":1016,"w":800,"minHeight":142,"paddingX":42,"paddingY":24,"text":"它的局限是：\n把一种可能成立的关系，当成事情的全部","fontSize":38,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.3,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "见山不是山：\n看见答案背后的条件",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":128,"y":350,"w":824,"minHeight":106,"paddingX":40,"paddingY":22,"text":"经历增加后，简单答案开始松动。","fontSize":38,"fontWeight":760,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"circle","cx":540,"cy":748,"r":104,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":448,"y":690,"w":184,"text":"结果\n如何形成？","fontSize":36,"fontWeight":820,"lineHeight":1.22,"align":"center"},
+        {"type":"node","cx":250,"cy":590,"r":16,"fill":"#B97855","label":"努力","labelX":180,"labelY":526,"labelW":140,"fontSize":31},
+        {"type":"node","cx":540,"cy":520,"r":16,"fill":"#879B82","label":"方向","labelX":470,"labelY":456,"labelW":140,"fontSize":31},
+        {"type":"node","cx":830,"cy":590,"r":16,"fill":"#718395","label":"资源","labelX":760,"labelY":526,"labelW":140,"fontSize":31},
+        {"type":"node","cx":260,"cy":960,"r":16,"fill":"#879B82","label":"环境","labelX":190,"labelY":998,"labelW":140,"fontSize":31},
+        {"type":"node","cx":540,"cy":1030,"r":16,"fill":"#B97855","label":"反馈","labelX":470,"labelY":1068,"labelW":140,"fontSize":31},
+        {"type":"node","cx":820,"cy":960,"r":16,"fill":"#718395","label":"时机","labelX":750,"labelY":998,"labelW":140,"fontSize":31},
+        {"type":"line","x1":266,"y1":600,"x2":444,"y2":704,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":540,"y1":536,"x2":540,"y2":644,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":814,"y1":600,"x2":636,"y2":704,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":276,"y1":948,"x2":452,"y2":810,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":1014,"x2":540,"y2":852,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":804,"y1":948,"x2":628,"y2":810,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":134,"y":1162,"w":812,"minHeight":110,"paddingX":38,"paddingY":20,"text":"很多结论并非绝对错误，而是有自己的成立条件。","fontSize":36,"fontWeight":760,"lineHeight":1.4,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#718395","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "见山不是山：\n懂得越多，反而越难判断",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":132,"y":346,"w":816,"text":"看见复杂以后，也可能停留在另一种困境：","fontSize":36,"fontWeight":720,"color":"#4C504B","align":"center"},
+        {"type":"labelRow","x":112,"y":450,"w":856,"h":92,"labelW":250,"gap":34,"label":"观点有条件","labelFill":"#718395","labelFontSize":29,"text":"于是，不敢相信任何观点","fontSize":33,"fontWeight":720},
+        {"type":"labelRow","x":112,"y":600,"w":856,"h":92,"labelW":250,"gap":34,"label":"选择有代价","labelFill":"#B97855","labelFontSize":29,"text":"于是，迟迟无法形成判断","fontSize":33,"fontWeight":720},
+        {"type":"labelRow","x":112,"y":750,"w":856,"h":92,"labelW":250,"gap":34,"label":"擅长拆答案","labelFill":"#879B82","labelFontSize":29,"text":"却建立不了自己的答案","fontSize":33,"fontWeight":720},
+        {"type":"labelRow","x":112,"y":900,"w":856,"h":92,"labelW":250,"gap":34,"label":"信息越来越多","labelFill":"#718395","labelFontSize":29,"text":"判断的中心越来越模糊","fontSize":33,"fontWeight":720},
+        {"type":"textBox","x":132,"y":1100,"w":816,"minHeight":130,"paddingX":42,"paddingY":23,"text":"解构打开了复杂性，\n但不会自动把复杂重新组织起来。","fontSize":38,"fontWeight":780,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.31,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "系统思维：\n把碎片重新放回整体",
+      "titleSize": 51,
+      "elements": [
+        {"type":"textBox","x":130,"y":320,"w":820,"minHeight":102,"paddingX":38,"paddingY":20,"text":"先看整体：方向、努力、反馈和环境，都在同一系统里","fontSize":37,"fontWeight":760,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"circle","cx":540,"cy":770,"r":274,"fill":"#EFF2EC","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":374,"y":466,"w":332,"text":"一个系统的边界","fontSize":29,"fontWeight":730,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":500,"y1":634,"x2":370,"y2":730,"stroke":"#B97855","strokeWidth":6},
+        {"type":"arrow","x1":370,"y1":810,"x2":492,"y2":922,"stroke":"#B97855","strokeWidth":5},
+        {"type":"path","d":"M 588 922 C 700 860, 700 654, 588 610","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":620,"y1":628,"x2":588,"y2":610,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":692,"y1":770,"x2":388,"y2":770,"stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":540,"cy":590,"r":64,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":476,"y":558,"w":128,"text":"方向","fontSize":35,"fontWeight":800,"align":"center"},
+        {"type":"circle","cx":320,"cy":770,"r":64,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":256,"y":738,"w":128,"text":"努力","fontSize":35,"fontWeight":800,"align":"center"},
+        {"type":"circle","cx":540,"cy":970,"r":64,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":476,"y":938,"w":128,"text":"反馈","fontSize":35,"fontWeight":800,"align":"center"},
+        {"type":"circle","cx":760,"cy":770,"r":64,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":696,"y":738,"w":128,"text":"环境","fontSize":35,"fontWeight":800,"align":"center"},
+        {"type":"textBox","x":128,"y":1110,"w":824,"minHeight":130,"paddingX":40,"paddingY":22,"text":"看整体：先确定边界和关键要素\n看关系：再看它们怎样互相影响","fontSize":36,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "系统思维：\n在变化中重新辨认主次",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":120,"y":348,"w":230,"h":68,"text":"看变化","fill":"#718395","fontSize":31},
+        {"type":"text","x":388,"y":354,"w":560,"text":"把一次结果放回形成过程","fontSize":35,"fontWeight":740,"align":"left"},
+        {"type":"path","d":"M 150 642 C 300 610, 328 770, 474 706 C 622 642, 716 500, 916 566","stroke":"#718395","strokeWidth":6,"fill":"none"},
+        {"type":"circle","cx":204,"cy":632,"r":13,"fill":"#718395"},
+        {"type":"circle","cx":474,"cy":706,"r":13,"fill":"#B97855"},
+        {"type":"circle","cx":858,"cy":550,"r":13,"fill":"#879B82"},
+        {"type":"text","x":150,"y":760,"w":780,"text":"一次结果，可能来自积累、反馈或延迟。","fontSize":34,"fontWeight":680,"color":"#4C504B","align":"center"},
+        {"type":"pill","x":120,"y":884,"w":230,"h":68,"text":"找杠杆","fill":"#879B82","fontSize":31},
+        {"type":"text","x":388,"y":890,"w":560,"text":"不把所有因素看得同样重要","fontSize":35,"fontWeight":740,"align":"left"},
+        {"type":"line","x1":236,"y1":1054,"x2":844,"y2":1054,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"node","cx":294,"cy":1054,"r":16,"fill":"#718395","label":"背景","labelX":224,"labelY":1100,"labelW":140,"fontSize":31},
+        {"type":"node","cx":540,"cy":1054,"r":22,"fill":"#B97855","label":"关键关系","labelX":444,"labelY":1100,"labelW":192,"fontSize":31},
+        {"type":"node","cx":786,"cy":1054,"r":16,"fill":"#879B82","label":"条件","labelX":716,"labelY":1100,"labelW":140,"fontSize":31},
+        {"type":"textBox","x":130,"y":1216,"w":820,"minHeight":82,"paddingX":36,"paddingY":16,"text":"考虑之后，还要重新区分主次。","fontSize":34,"fontWeight":760,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "见山还是山：\n形成有条件的判断",
+      "titleSize": 51,
+      "elements": [
+        {"type":"textBox","x":128,"y":348,"w":824,"minHeight":106,"paddingX":40,"paddingY":22,"text":"不是回到最初的简单，也不是终于看清了一切","fontSize":36,"fontWeight":760,"lineHeight":1.4,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"labelRow","x":120,"y":514,"w":840,"h":78,"labelW":212,"gap":34,"label":"有边界","labelFill":"#879B82","labelFontSize":29,"text":"知道自己正在讨论什么范围","fontSize":32,"fontWeight":720},
+        {"type":"labelRow","x":120,"y":640,"w":840,"h":78,"labelW":212,"gap":34,"label":"讲条件","labelFill":"#718395","labelFontSize":29,"text":"说得清判断在何时成立","fontSize":32,"fontWeight":720},
+        {"type":"labelRow","x":120,"y":766,"w":840,"h":78,"labelW":212,"gap":34,"label":"分主次","labelFill":"#B97855","labelFontSize":29,"text":"不把所有因素等量对待","fontSize":32,"fontWeight":720},
+        {"type":"labelRow","x":120,"y":892,"w":840,"h":78,"labelW":212,"gap":34,"label":"可修正","labelFill":"#879B82","labelFontSize":29,"text":"情况变化时，愿意更新结论","fontSize":32,"fontWeight":720},
+        {"type":"textBox","x":128,"y":1044,"w":824,"minHeight":188,"paddingX":44,"paddingY":27,"text":"努力不能保证结果，也不是毫无意义。\n它可能改变能力、经验与机会的积累；\n这种影响仍受方向、环境、反馈和时间限制。","fontSize":34,"fontWeight":750,"lineHeight":1.4,"align":"center","fill":"#D9C9A5","fillOpacity":0.31,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "看山还是山，\n也不等于看清一切",
+      "titleSize": 51,
+      "elements": [
+        {"type":"path","d":"M 206 466 C 300 288, 442 240, 540 352","stroke":"#718395","strokeWidth":7,"fill":"none"},
+        {"type":"path","d":"M 540 352 C 650 230, 796 298, 874 466","stroke":"#879B82","strokeWidth":7,"fill":"none"},
+        {"type":"line","x1":206,"y1":466,"x2":874,"y2":466,"stroke":"#D9C9A5","strokeWidth":5},
+        {"type":"circle","cx":540,"cy":352,"r":16,"fill":"#B97855"},
+        {"type":"textBox","x":132,"y":584,"w":816,"minHeight":186,"paddingX":48,"paddingY":28,"text":"系统思维不会消除不确定。\n我们形成的判断，始终只是\n对现实的一种有限理解。","fontSize":40,"fontWeight":750,"lineHeight":1.46,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":32},
+        {"type":"pill","x":170,"y":878,"w":286,"h":70,"text":"不停止判断","fill":"#879B82","fontSize":31},
+        {"type":"arrow","x1":470,"y1":913,"x2":610,"y2":913,"stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":624,"y":878,"w":286,"h":70,"text":"也保留修正","fill":"#718395","fontSize":31},
+        {"type":"text","x":150,"y":1024,"w":780,"text":"不因复杂而停住，也不把当前判断当成永久答案。","fontSize":35,"fontWeight":720,"color":"#4C504B","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
