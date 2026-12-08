@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "topic": "系统思维入门：反复出现的问题如何被关系持续产生",
+    "publishTitle": "解决问题，先别急着“对症下药”",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者理解系统思维是什么、怎样看待反复出现的问题"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "解决问题，先别急着\n“对症下药”",
+      "titleSize": 68,
+      "subtitle": "帮助读者理解系统思维是什么、\n怎样看待反复出现的问题。",
+      "subtitleSize": 28,
+      "elements": [
+        {"type":"image","src":"./assets/cover-system-thinking-illustration.png","x":230,"y":540,"w":620,"h":620,"fit":"contain"},
+        {"type":"textBox","x":145,"y":1190,"w":790,"minHeight":112,"paddingX":38,"paddingY":24,"text":"修复表象 vs 寻找根源","fontSize":40,"fontWeight":850,"align":"center","fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3,"radius":18}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么问题处理了，还会回来？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"pill","x":110,"y":285,"w":310,"text":"假设：学习进度变慢","fill":"#718395","color":"#F4F0E6","fontSize":28},
+        {"type":"text","x":120,"y":405,"w":230,"text":"眼前看","fontSize":32,"fontWeight":800,"color":"#718395"},
+        {"type":"circle","cx":210,"cy":600,"r":76,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":130,"y":552,"w":160,"text":"进度\n变慢","fontSize":33,"fontWeight":820,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":540,"cy":600,"r":76,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":460,"y":552,"w":160,"text":"增加\n时长","fontSize":33,"fontWeight":820,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":870,"cy":600,"r":76,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":790,"y":552,"w":160,"text":"短期\n推进","fontSize":33,"fontWeight":820,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":300,"y1":600,"x2":445,"y2":600,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":635,"y1":600,"x2":775,"y2":600,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":120,"y":780,"w":300,"text":"过一阵再看","fontSize":32,"fontWeight":800,"color":"#B97855"},
+        {"type":"textBox","x":120,"y":855,"w":840,"minHeight":190,"paddingX":46,"paddingY":28,"text":"如果额外时间挤占了休息，\n疲惫、注意力下降和返工\n可能在后来出现。","fontSize":34,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":145,"y":1135,"w":790,"minHeight":125,"paddingX":38,"paddingY":24,"text":"办法不一定错。\n问题是：我们是否只看了前半段？","fontSize":34,"fontWeight":800,"lineHeight":1.4,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "什么是系统思维？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":115,"y":290,"w":850,"minHeight":210,"paddingX":48,"paddingY":30,"text":"把问题放回一个由多个要素构成的整体中，\n观察它们怎样相互影响、怎样随时间共同产生结果，\n再判断可以从哪里介入。","fontSize":35,"fontWeight":760,"lineHeight":1.48,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"pill","x":135,"y":600,"w":230,"text":"只看一个结果","fill":"#B97855","color":"#F4F0E6","fontSize":28},
+        {"type":"circle","cx":250,"cy":800,"r":96,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":145,"y":752,"w":210,"text":"学习进度\n变慢","fontSize":35,"fontWeight":850,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":370,"y1":800,"x2":505,"y2":800,"stroke":"#718395","strokeWidth":5},
+        {"type":"text","x":355,"y":843,"w":165,"text":"扩大观察范围","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"circle","cx":745,"cy":800,"r":76,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":665,"y":775,"w":160,"text":"学习进度","fontSize":31,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":620,"cy":650,"r":52,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":563,"y":633,"w":114,"text":"时间","fontSize":28,"fontWeight":760,"align":"center"},
+        {"type":"circle","cx":870,"cy":650,"r":52,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":813,"y":633,"w":114,"text":"休息","fontSize":28,"fontWeight":760,"align":"center"},
+        {"type":"circle","cx":620,"cy":965,"r":52,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":555,"y":946,"w":130,"text":"任务难度","fontSize":28,"fontWeight":760,"align":"center"},
+        {"type":"circle","cx":870,"cy":965,"r":52,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":805,"y":946,"w":130,"text":"反馈速度","fontSize":28,"fontWeight":760,"align":"center"},
+        {"type":"line","x1":660,"y1":690,"x2":700,"y2":735,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":830,"y1":690,"x2":790,"y2":735,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":660,"y1":925,"x2":700,"y2":865,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":830,"y1":925,"x2":790,"y2":865,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":145,"y":1125,"w":790,"minHeight":125,"paddingX":40,"paddingY":24,"text":"重点不是罗列更多因素，\n而是看清它们怎样影响彼此。","fontSize":35,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "别只看这一次，要看它怎样变化",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":130,"y":290,"w":820,"minHeight":100,"paddingY":22,"text":"一次事件：今晚没有完成学习计划","fontSize":34,"fontWeight":780,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"pill","x":125,"y":470,"w":260,"text":"假设的变化轨迹","fill":"#879B82","color":"#F4F0E6","fontSize":28},
+        {"type":"line","x1":170,"y1":970,"x2":920,"y2":970,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":170,"y1":560,"x2":170,"y2":970,"stroke":"#718395","strokeWidth":3},
+        {"type":"path","d":"M 180 900 C 300 860, 390 650, 500 625 C 620 600, 700 720, 790 820 C 835 870, 875 890, 910 900","stroke":"#B97855","strokeWidth":8,"fill":"none"},
+        {"type":"circle","cx":300,"cy":815,"r":14,"fill":"#B97855"},
+        {"type":"text","x":200,"y":735,"w":210,"text":"提高强度","fontSize":30,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"circle","cx":505,"cy":625,"r":14,"fill":"#B97855"},
+        {"type":"text","x":415,"y":540,"w":210,"text":"短期上升","fontSize":30,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"circle","cx":790,"cy":820,"r":14,"fill":"#B97855"},
+        {"type":"text","x":690,"y":735,"w":220,"text":"随后回落","fontSize":30,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":790,"y":990,"w":150,"text":"时间 →","fontSize":28,"fontWeight":700,"color":"#718395","align":"right"},
+        {"type":"textBox","x":105,"y":1085,"w":870,"minHeight":145,"paddingX":38,"paddingY":25,"text":"回顾一段时间内的变化，\n比只盯着某一天更能帮助我们判断问题如何形成。","fontSize":34,"fontWeight":790,"lineHeight":1.45,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "问题可能被一条循环维持",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":190,"y":285,"w":700,"text":"假设：增加学习时长挤压了休息","fill":"#718395","color":"#F4F0E6","fontSize":28},
+        {"type":"circle","cx":540,"cy":455,"r":78,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":455,"y":407,"w":170,"text":"进度\n变慢","fontSize":33,"fontWeight":840,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":825,"cy":650,"r":78,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":740,"y":602,"w":170,"text":"增加\n时长","fontSize":33,"fontWeight":840,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":745,"cy":980,"r":78,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":660,"y":932,"w":170,"text":"休息\n减少","fontSize":33,"fontWeight":840,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":335,"cy":1030,"r":78,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":250,"y":982,"w":170,"text":"注意力\n下降","fontSize":33,"fontWeight":840,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":210,"cy":680,"r":78,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":125,"y":632,"w":170,"text":"返工\n增加","fontSize":33,"fontWeight":840,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":610,"y1":500,"x2":750,"y2":600,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":810,"y1":735,"x2":770,"y2":890,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":660,"y1":990,"x2":425,"y2":1020,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":295,"y1":965,"x2":230,"y2":770,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":275,"y1":620,"x2":470,"y2":500,"stroke":"#B97855","strokeWidth":5},
+        {"type":"pill","x":460,"y":875,"w":210,"text":"延迟出现","fill":"#B97855","color":"#F4F0E6","fontSize":27},
+        {"type":"textBox","x":145,"y":1165,"w":790,"minHeight":120,"paddingX":38,"paddingY":22,"text":"这张图只表示一种可能关系，\n需要用实际记录验证。","fontSize":34,"fontWeight":800,"lineHeight":1.4,"align":"center","fill":"#F8F5ED","stroke":"#B97855","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先画出一张“最小系统图”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":115,"y":290,"w":410,"text":"① 写下反复出现的结果","fill":"#718395","color":"#F4F0E6","fontSize":28},
+        {"type":"circle","cx":800,"cy":330,"r":62,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":730,"y":308,"w":140,"text":"进度慢","fontSize":29,"fontWeight":820,"align":"center"},
+        {"type":"pill","x":115,"y":500,"w":650,"text":"② 加少量直接因素　③ 写清影响方向","fill":"#879B82","color":"#F4F0E6","fontSize":28},
+        {"type":"circle","cx":230,"cy":720,"r":58,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":165,"y":697,"w":130,"text":"进度慢","fontSize":29,"fontWeight":760,"align":"center"},
+        {"type":"circle","cx":540,"cy":720,"r":58,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":475,"y":697,"w":130,"text":"增加时长","fontSize":29,"fontWeight":760,"align":"center"},
+        {"type":"circle","cx":850,"cy":720,"r":58,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":785,"y":697,"w":130,"text":"返工增加","fontSize":29,"fontWeight":760,"align":"center"},
+        {"type":"arrow","x1":300,"y1":720,"x2":470,"y2":720,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":610,"y1":720,"x2":780,"y2":720,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":315,"y":656,"w":140,"text":"可能促使","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":610,"y":656,"w":170,"text":"若挤占休息","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"pill","x":115,"y":900,"w":690,"text":"④ 标出延迟与回到起点的路径","fill":"#B97855","color":"#F4F0E6","fontSize":28},
+        {"type":"path","d":"M 850 800 C 850 980, 250 1015, 230 800","stroke":"#B97855","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":265,"y1":825,"x2":230,"y2":790,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":350,"y":970,"w":380,"text":"延迟后可能回到原问题","fontSize":29,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":135,"y":1105,"w":810,"minHeight":140,"paddingX":42,"paddingY":26,"text":"⑤ 选择一处小而可逆的改变，\n再观察系统怎样回应。","fontSize":35,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "什么时候不必使用系统思维？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"comparison","x":95,"y":270,"w":890,"h":720,"left":{"title":"可以直接处理","items":["原因比较明确","处理成本较低","结果很快可见"]},"right":{"title":"值得多看一层","items":["同类结果反复出现","多个因素相互影响","效果过一阵才出现","旧办法带来新问题"]},"leftColor":"#718395","rightColor":"#879B82"},
+        {"type":"textBox","x":145,"y":1090,"w":790,"minHeight":125,"paddingX":40,"paddingY":24,"text":"存在紧急风险时：\n先止损，再分析系统。","fontSize":36,"fontWeight":850,"lineHeight":1.4,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"text","x":145,"y":1265,"w":790,"text":"系统思维不是让行动变慢，而是让观察范围匹配问题。","fontSize":30,"fontWeight":720,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "系统图不是答案",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":130,"y":280,"w":820,"text":"它只是把目前的判断，\n摊开来看。","fontSize":46,"fontWeight":820,"lineHeight":1.45,"color":"#383B37","align":"center"},
+        {"type":"circle","cx":280,"cy":695,"r":64,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":570,"r":64,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":800,"cy":695,"r":64,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":860,"r":64,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":340,"y1":665,"x2":480,"y2":600,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":600,"y1":600,"x2":740,"y2":665,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"line","x1":750,"y1":745,"x2":590,"y2":825,"stroke":"#B97855","strokeWidth":5},
+        {"type":"line","x1":490,"y1":825,"x2":330,"y2":745,"stroke":"#879B82","strokeWidth":4},
+        {"type":"path","d":"M 620 545 C 720 460, 820 490, 870 570","stroke":"#B97855","strokeWidth":4,"fill":"none"},
+        {"type":"text","x":675,"y":465,"w":240,"text":"干预后，重新连接","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":135,"y":1000,"w":810,"minHeight":155,"paddingX":42,"paddingY":28,"text":"做一次小范围干预后，\n再根据系统的回应修改关系图。","fontSize":36,"fontWeight":800,"lineHeight":1.45,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"text","x":150,"y":1215,"w":780,"text":"少把第一个解释，当成最后的答案。","fontSize":36,"fontWeight":820,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
