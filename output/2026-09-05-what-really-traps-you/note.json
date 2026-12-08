@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "topic": "真正困住你的，到底是什么？",
+    "publishTitle": "真正困住你的，到底是什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "带读者辨认五种可能长期限制自己的状态，不否定现实限制，也不承诺快速改变"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "真正困住你的\n到底是什么？",
+      "titleSize": 74,
+      "titleColor": "#252724",
+      "subtitle": "人是怎么被自己的认知、惯性、恐惧和过去困住的。",
+      "subtitleSize": 30,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.34
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你以为，\n是现实困住了你",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.32
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 350,
+          "w": 760,
+          "text": "没时间、没机会、没资源，\n年纪大了、环境不好。",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 505,
+          "w": 620,
+          "text": "这些限制当然真实存在。",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#383B37",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 1082,
+          "x2": 236,
+          "y2": 1082,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1115,
+          "w": 820,
+          "text": "它是在限制你，\n还是已经替你决定了“不可能”？",
+          "fontSize": 36,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一个笼子，\n是“我一直都这样”",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.36
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 350,
+          "w": 650,
+          "text": "“我不擅长表达。”\n“我就是学不会。”\n“我性格就这样。”",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.55,
+          "color": "#718395",
+          "maxLines": 3
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 1082,
+          "x2": 236,
+          "y2": 1082,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1115,
+          "w": 820,
+          "text": "当一句话说得足够久，\n它就会从描述，慢慢变成边界。",
+          "fontSize": 36,
+          "fontWeight": 790,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二个笼子，\n是已经付出的过去",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.38
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 350,
+          "w": 720,
+          "text": "有时候不是舍不得现在，\n而是舍不得过去。",
+          "fontSize": 34,
+          "fontWeight": 730,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 515,
+          "w": 820,
+          "text": "因为已经坚持了几年，所以不敢换方向；\n因为已经付出了很多，所以不愿意停下来。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 1082,
+          "x2": 236,
+          "y2": 1082,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1115,
+          "w": 840,
+          "text": "过去的投入，\n不应该替未来做决定。",
+          "fontSize": 37,
+          "fontWeight": 800,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三个笼子，\n是对未知的恐惧",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.34
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 350,
+          "w": 720,
+          "text": "很多人不是喜欢现在，\n只是更害怕未知。",
+          "fontSize": 34,
+          "fontWeight": 730,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 515,
+          "w": 790,
+          "text": "至少现在虽然不满意，却是熟悉的。\n改变意味着重新学习、重新选择、重新承担结果。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 1082,
+          "x2": 236,
+          "y2": 1082,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1115,
+          "w": 840,
+          "text": "人很容易在一个\n“不舒服，但熟悉”的地方待很久。",
+          "fontSize": 36,
+          "fontWeight": 800,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第四个笼子，\n是别人眼里的“应该”",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.27
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 350,
+          "w": 760,
+          "text": "应该稳定。应该结婚。\n应该有一份体面的工作。\n应该在某个年纪做到什么。",
+          "fontSize": 31,
+          "fontWeight": 680,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 3
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 1082,
+          "x2": 236,
+          "y2": 1082,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1115,
+          "w": 840,
+          "text": "我们只是还没有认真问过：\n这真的是我想要的吗？",
+          "fontSize": 36,
+          "fontWeight": 800,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第五个笼子，\n是“再等等”",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.34
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 350,
+          "w": 760,
+          "text": "有些困境不会突然消失。\n有些答案也不会自己出现。",
+          "fontSize": 33,
+          "fontWeight": 690,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 515,
+          "w": 650,
+          "text": "等待有时是耐心，\n有时只是把决定推迟。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 1082,
+          "x2": 236,
+          "y2": 1082,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1115,
+          "w": 840,
+          "text": "真正的变化，常常开始于一个很小的动作：\n先试着往边界外走一步。",
+          "fontSize": 33,
+          "fontWeight": 800,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有些牢笼，\n从来没有锁。",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-08.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "cover",
+          "opacity": 0.4
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 380,
+          "w": 800,
+          "text": "只是我们在那里待得太久，\n慢慢忘了门在哪里。",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
