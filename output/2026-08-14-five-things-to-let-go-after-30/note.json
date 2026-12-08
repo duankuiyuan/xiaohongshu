@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "topic": "30岁以后，学着扔掉5样东西",
+    "publishTitle": "30岁以后，学着扔掉5样东西",
+    "nickname": "勤学慢思",
+    "pageCountReason": "用户要求五个主题分别使用“扔掉×××”作为独立页面标题；每页需要同时说明误区、边界与判断动作，继续合并会让一页出现两套无关的判断关系，并破坏连续五次放下的阅读节奏。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "30岁以后，\n学着扔掉5样东西",
+      "subtitle": "不是把生活清空，而是停止五种隐形消耗",
+      "elements": [
+        {"type":"rect","x":105,"y":620,"w":390,"h":570,"radius":38,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":145,"y":665,"w":310,"text":"一直在消耗","fontSize":39,"fontWeight":860,"color":"#B97855","align":"center"},
+        {"type":"text","x":155,"y":785,"w":290,"text":"替人扛情绪\n为合群透支\n把计划推迟\n因便宜囤积\n用否定逼自己","fontSize":34,"fontWeight":760,"lineHeight":1.65,"align":"center"},
+        {"type":"arrow","x1":505,"y1":905,"x2":575,"y2":905,"stroke":"#718395","strokeWidth":6},
+        {"type":"rect","x":585,"y":620,"w":390,"h":570,"radius":38,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":625,"y":665,"w":310,"text":"开始还给自己","fontSize":39,"fontWeight":860,"color":"#879B82","align":"center"},
+        {"type":"text","x":640,"y":805,"w":280,"text":"情绪\n精力\n时间\n金钱\n自我信任","fontSize":41,"fontWeight":820,"lineHeight":1.55,"align":"center"},
+        {"type":"pill","x":320,"y":1245,"text":"减掉惯性，留下真正重要的生活","fill":"#718395","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "扔掉过度责任感",
+      "elements": [
+        {"type":"text","x":130,"y":365,"w":820,"text":"关心可以给，责任不能替","fontSize":46,"fontWeight":880,"color":"#B97855","align":"center"},
+        {"type":"line","x1":540,"y1":485,"x2":540,"y2":1035,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"pill","x":180,"y":470,"text":"我能负责","fill":"#879B82","color":"#F4F0E6"},
+        {"type":"pill","x":660,"y":470,"text":"需要还给对方","fill":"#718395","color":"#F4F0E6"},
+        {"type":"circle","cx":175,"cy":650,"r":24,"fill":"#879B82"},
+        {"type":"text","x":220,"y":620,"w":260,"text":"表达真实立场","fontSize":36,"fontWeight":790},
+        {"type":"circle","cx":175,"cy":780,"r":24,"fill":"#879B82"},
+        {"type":"text","x":220,"y":735,"w":270,"text":"提供能力范围内\n的帮助","fontSize":35,"fontWeight":760,"lineHeight":1.45},
+        {"type":"circle","cx":175,"cy":930,"r":24,"fill":"#879B82"},
+        {"type":"text","x":220,"y":885,"w":270,"text":"为自己的选择\n承担后果","fontSize":35,"fontWeight":760,"lineHeight":1.45},
+        {"type":"circle","cx":615,"cy":650,"r":24,"fill":"#718395"},
+        {"type":"text","x":660,"y":620,"w":285,"text":"对方的情绪","fontSize":36,"fontWeight":790},
+        {"type":"circle","cx":615,"cy":780,"r":24,"fill":"#718395"},
+        {"type":"text","x":660,"y":750,"w":285,"text":"对方的决定","fontSize":36,"fontWeight":790},
+        {"type":"circle","cx":615,"cy":930,"r":24,"fill":"#718395"},
+        {"type":"text","x":660,"y":885,"w":285,"text":"对方应承担的\n结果","fontSize":35,"fontWeight":760,"lineHeight":1.45},
+        {"type":"rect","x":125,"y":1100,"w":830,"h":190,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":175,"y":1135,"w":730,"text":"答应之前先问：\n这是我能做的，还是他需要自己面对的？","fontSize":38,"fontWeight":820,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "扔掉无效社交",
+      "elements": [
+        {"type":"text","x":130,"y":365,"w":820,"text":"聚会多，不等于关系深","fontSize":45,"fontWeight":870,"color":"#718395","align":"center"},
+        {"type":"pill","x":120,"y":480,"text":"投入一段关系前，问3次","fill":"#718395","color":"#F4F0E6"},
+        {"type":"line","x1":205,"y1":610,"x2":205,"y2":1010,"stroke":"#879B82","strokeWidth":5},
+        {"type":"circle","cx":205,"cy":635,"r":42,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":170,"y":605,"w":70,"text":"1","fontSize":40,"fontWeight":880,"color":"#879B82","align":"center"},
+        {"type":"text","x":290,"y":585,"w":630,"text":"这段关系是双向的吗？\n不是每次都只有我主动、倾听和迁就","fontSize":36,"fontWeight":780,"lineHeight":1.45},
+        {"type":"circle","cx":205,"cy":820,"r":42,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":170,"y":790,"w":70,"text":"2","fontSize":40,"fontWeight":880,"color":"#718395","align":"center"},
+        {"type":"text","x":290,"y":770,"w":630,"text":"在这里能做自己吗？\n不必持续表演合群、成功或情绪稳定","fontSize":36,"fontWeight":780,"lineHeight":1.45},
+        {"type":"circle","cx":205,"cy":1005,"r":42,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":170,"y":975,"w":70,"text":"3","fontSize":40,"fontWeight":880,"color":"#B97855","align":"center"},
+        {"type":"text","x":290,"y":955,"w":630,"text":"相处后是舒展，还是长期透支？\n偶尔疲惫正常，持续消耗值得警惕","fontSize":36,"fontWeight":780,"lineHeight":1.45},
+        {"type":"rect","x":135,"y":1135,"w":810,"h":155,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":180,"y":1168,"w":720,"text":"下一次答应前：我是真的想去，\n还是只怕拒绝后被评价？","fontSize":37,"fontWeight":820,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "扔掉“等以后再说”",
+      "elements": [
+        {"type":"text","x":125,"y":365,"w":830,"text":"不要求立刻做完，只要求今天留下开始的证据","fontSize":39,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"circle","cx":175,"cy":620,"r":88,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":100,"y":575,"w":150,"text":"想做\n一件事","fontSize":36,"fontWeight":820,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":280,"y1":620,"x2":430,"y2":620,"stroke":"#B97855","strokeWidth":6},
+        {"type":"circle","cx":540,"cy":620,"r":125,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":425,"y":555,"w":230,"text":"今天\n最小的一步","fontSize":42,"fontWeight":880,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":670,"y1":620,"x2":805,"y2":620,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"circle","cx":900,"cy":620,"r":78,"fill":"#F8F5ED","stroke":"#D9C9A5","strokeWidth":3,"opacity":0.72},
+        {"type":"text","x":835,"y":590,"w":130,"text":"模糊的\n以后","fontSize":31,"fontWeight":730,"lineHeight":1.35,"color":"#718395","align":"center"},
+        {"type":"rect","x":115,"y":825,"w":850,"h":340,"radius":34,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":155,"y":865,"w":250,"text":"想学英语","fontSize":34,"fontWeight":820,"color":"#718395"},
+        {"type":"text","x":420,"y":865,"w":480,"text":"→ 今天先听10分钟","fontSize":34,"fontWeight":780},
+        {"type":"line","x1":155,"y1":935,"x2":925,"y2":935,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":155,"y":970,"w":250,"text":"想开始运动","fontSize":34,"fontWeight":820,"color":"#879B82"},
+        {"type":"text","x":420,"y":970,"w":480,"text":"→ 今晚先走15分钟","fontSize":34,"fontWeight":780},
+        {"type":"line","x1":155,"y1":1040,"x2":925,"y2":1040,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":155,"y":1075,"w":250,"text":"想尝试写作","fontSize":34,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":420,"y":1075,"w":480,"text":"→ 先写下3句话","fontSize":34,"fontWeight":780},
+        {"type":"pill","x":300,"y":1230,"text":"开始，比等待完美时机更具体","fill":"#879B82","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "扔掉廉价感消费",
+      "elements": [
+        {"type":"text","x":125,"y":355,"w":830,"text":"问题不在价格低\n而在为便宜买下不需要的东西","fontSize":38,"fontWeight":850,"lineHeight":1.4,"color":"#B97855","align":"center"},
+        {"type":"rect","x":115,"y":500,"w":850,"h":220,"radius":36,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":155,"y":545,"w":770,"text":"真实成本","fontSize":36,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":155,"y":620,"w":770,"text":"价格 ＋ 占空间 ＋ 闲置 ＋ 处理","fontSize":43,"fontWeight":880,"color":"#252724","align":"center"},
+        {"type":"text","x":145,"y":785,"w":790,"text":"付款前，先过3道判断","fontSize":39,"fontWeight":850,"color":"#718395","align":"center"},
+        {"type":"line","x1":185,"y1":875,"x2":185,"y2":1095,"stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":185,"cy":890,"r":23,"fill":"#879B82"},
+        {"type":"text","x":150,"y":865,"w":70,"text":"1","fontSize":30,"fontWeight":850,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":245,"y":860,"w":650,"text":"我会高频使用它吗？","fontSize":35,"fontWeight":780},
+        {"type":"circle","cx":185,"cy":995,"r":23,"fill":"#879B82"},
+        {"type":"text","x":150,"y":970,"w":70,"text":"2","fontSize":30,"fontWeight":850,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":245,"y":965,"w":650,"text":"家里已经有替代品吗？","fontSize":35,"fontWeight":780},
+        {"type":"circle","cx":185,"cy":1100,"r":23,"fill":"#B97855"},
+        {"type":"text","x":150,"y":1075,"w":70,"text":"3","fontSize":30,"fontWeight":850,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":245,"y":1070,"w":650,"text":"如果不打折，我还会买吗？","fontSize":35,"fontWeight":780},
+        {"type":"rect","x":125,"y":1160,"w":830,"h":145,"radius":28,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":165,"y":1190,"w":750,"text":"“精”不等于贵\n而是更适合、更耐用、真正会用","fontSize":37,"fontWeight":830,"lineHeight":1.4,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "扔掉自我否定",
+      "elements": [
+        {"type":"rect","x":315,"y":370,"w":450,"h":115,"radius":26,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":355,"y":400,"w":370,"text":"这一次没有做好","fontSize":39,"fontWeight":840,"align":"center"},
+        {"type":"arrow","x1":455,"y1":500,"x2":315,"y2":610,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":625,"y1":500,"x2":765,"y2":610,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":105,"y":635,"w":410,"h":250,"radius":32,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":145,"y":680,"w":330,"text":"身份审判","fontSize":35,"fontWeight":830,"color":"#B97855","align":"center"},
+        {"type":"text","x":145,"y":760,"w":330,"text":"“我就是不行”\n问题变成了整个人","fontSize":37,"fontWeight":820,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":565,"y":635,"w":410,"h":250,"radius":32,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":605,"y":680,"w":330,"text":"事实复盘","fontSize":35,"fontWeight":830,"color":"#879B82","align":"center"},
+        {"type":"text","x":605,"y":745,"w":330,"text":"“我还缺什么？”\n问题回到\n可改变之处","fontSize":34,"fontWeight":820,"lineHeight":1.35,"align":"center"},
+        {"type":"steps","x":145,"y":965,"w":790,"items":["描述事实","找到差距","做一个最小改进"],"direction":"horizontal"},
+        {"type":"rect","x":125,"y":1155,"w":830,"h":155,"radius":28,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":165,"y":1188,"w":750,"text":"接受普通，是停止攻击自己\n不是停止成长","fontSize":40,"fontWeight":850,"lineHeight":1.4,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "扔掉“一刀切”的减法",
+      "elements": [
+        {"type":"text","x":130,"y":365,"w":820,"text":"不是所有“留下”都叫负担\n也不是所有“扔掉”都叫清醒","fontSize":40,"fontWeight":850,"lineHeight":1.45,"color":"#718395","align":"center"},
+        {"type":"rect","x":105,"y":535,"w":410,"h":500,"radius":36,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":145,"y":575,"w":330,"text":"真正要扔掉","fontSize":39,"fontWeight":860,"color":"#B97855","align":"center"},
+        {"type":"text","x":155,"y":690,"w":310,"text":"过量承担\n讨好式连接\n拖延与冲动\n对自己的敌意","fontSize":37,"fontWeight":770,"lineHeight":1.75,"align":"center"},
+        {"type":"rect","x":565,"y":535,"w":410,"h":500,"radius":36,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":605,"y":575,"w":330,"text":"仍然值得保留","fontSize":39,"fontWeight":860,"color":"#879B82","align":"center"},
+        {"type":"text","x":615,"y":690,"w":310,"text":"适度责任\n真正的关系\n审慎与节制\n继续行动的勇气","fontSize":37,"fontWeight":770,"lineHeight":1.75,"align":"center"},
+        {"type":"rect","x":125,"y":1090,"w":830,"h":215,"radius":30,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":170,"y":1125,"w":740,"text":"每次准备“扔掉”之前，再问一句：\n我是在减少消耗，\n还是在逃避该承担的部分？","fontSize":38,"fontWeight":830,"lineHeight":1.45,"align":"center"}
+      ]
+    }
+  ]
+}
