@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "topic": "什么是成长型思维",
+    "publishTitle": "什么是成长型思维？它不只是“再努力一点”",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者理解成长型思维的含义，以及它为什么与面对困难时的解释和行动有关"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "什么是\n成长型思维？",
+      "subtitle": "你在证明能力，还是发展能力？",
+      "elements": [
+        {"type":"pill","x":407,"y":535,"w":266,"text":"面对困难时","fill":"#718395","fontSize":30},
+        {"type":"line","x1":540,"y1":610,"x2":540,"y2":675,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":540,"y1":675,"x2":305,"y2":735,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":540,"y1":675,"x2":775,"y2":735,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":110,"y":735,"w":390,"minHeight":190,"paddingX":34,"paddingY":28,"text":"证明能力\n别人会怎么看我？","fontSize":38,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#DFE5E8","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":580,"y":735,"w":390,"minHeight":190,"paddingX":34,"paddingY":28,"text":"发展能力\n我还缺什么？","fontSize":38,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":145,"y":1030,"w":790,"minHeight":140,"paddingX":42,"paddingY":26,"text":"成长型思维，\n更关注能力怎样继续发展","fontSize":36,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#E8DDC5","fillOpacity":0.52,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "它是一种关于能力的看法",
+      "elements": [
+        {"type":"textBox","x":120,"y":285,"w":840,"minHeight":170,"paddingX":48,"paddingY":30,"text":"成长型思维，是相信人的能力\n并非完全固定。","fontSize":40,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"text","x":145,"y":525,"w":790,"text":"通过学习、练习、有效的方法、\n反馈和帮助，一项能力可以继续发展。","fontSize":36,"fontWeight":680,"lineHeight":1.5,"color":"#252724","align":"center"},
+        {"type":"textBox","x":180,"y":735,"w":720,"minHeight":150,"paddingX":42,"paddingY":28,"text":"“可以发展”\n不等于“没有上限”","fontSize":38,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#E8DDC5","fillOpacity":0.55,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":150,"y":985,"w":780,"text":"它也不是一个永久标签。\n每个人都可能在某些时刻觉得：\n我大概只能这样了。","fontSize":34,"fontWeight":650,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一种看法，怎样影响行动",
+      "elements": [
+        {"type":"textBox","x":220,"y":285,"w":640,"minHeight":110,"paddingX":38,"paddingY":24,"text":"我相信能力还可以发展","fontSize":36,"fontWeight":730,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":540,"y1":415,"x2":540,"y2":475,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":220,"y":500,"w":640,"minHeight":110,"paddingX":38,"paddingY":24,"text":"更关注：怎样学会","fontSize":36,"fontWeight":730,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":540,"y1":630,"x2":540,"y2":690,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":190,"y":715,"w":700,"minHeight":130,"paddingX":40,"paddingY":26,"text":"遇到困难时，问：\n我具体卡在哪里？","fontSize":35,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#DFE5E8","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":540,"y1":870,"x2":540,"y2":930,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":190,"y":955,"w":700,"minHeight":120,"paddingX":40,"paddingY":26,"text":"调整方法、补练习、找反馈","fontSize":35,"fontWeight":730,"align":"center","fill":"#E8DDC5","fillOpacity":0.55,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"text","x":170,"y":1160,"w":740,"text":"这是一条可能的影响路径，\n不是结果保证。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "同样是不会，会有不同解释",
+      "elements": [
+        {"type":"textBox","x":190,"y":285,"w":700,"minHeight":135,"paddingX":40,"paddingY":26,"text":"学一项新技能，\n练了几次还是不会","fontSize":38,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#F7F3EA","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"line","x1":540,"y1":440,"x2":540,"y2":485,"stroke":"#B97855","strokeWidth":4},
+        {"type":"line","x1":540,"y1":485,"x2":305,"y2":525,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":540,"y1":485,"x2":775,"y2":525,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":100,"y":525,"w":410,"minHeight":170,"paddingX":32,"paddingY":28,"text":"这说明我没有\n这方面的能力","fontSize":34,"fontWeight":720,"lineHeight":1.5,"align":"center","fill":"#DFE5E8","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":570,"y":525,"w":410,"minHeight":170,"paddingX":32,"paddingY":28,"text":"我具体卡在\n哪一步？","fontSize":34,"fontWeight":720,"lineHeight":1.5,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":305,"y1":720,"x2":305,"y2":780,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":775,"y1":720,"x2":775,"y2":780,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":100,"y":805,"w":410,"minHeight":180,"paddingX":32,"paddingY":28,"text":"怕再做不好，\n开始回避练习","fontSize":32,"fontWeight":680,"lineHeight":1.5,"align":"center","fill":"#F7F3EA","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":570,"y":805,"w":410,"minHeight":180,"paddingX":32,"paddingY":28,"text":"检查方法、练习和反馈，\n再决定下一步","fontSize":32,"fontWeight":680,"lineHeight":1.5,"align":"center","fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":180,"y":1070,"w":720,"minHeight":135,"paddingX":40,"paddingY":26,"text":"这是两种可能的反应，\n不是两种固定的人。","fontSize":34,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#E8DDC5","fillOpacity":0.48,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "成长型思维，\n不只是更努力",
+      "elements": [
+        {"type":"labelRow","x":110,"y":345,"w":860,"h":120,"labelW":230,"gap":34,"label":"只要努力","labelFill":"#718395","text":"方法一直无效时，重复投入不一定带来进步。","labelFontSize":29,"fontSize":32,"fontWeight":680,"lineHeight":1.4,"maxLines":2},
+        {"type":"labelRow","x":110,"y":545,"w":860,"h":120,"labelW":230,"gap":34,"label":"相信自己","labelFill":"#879B82","text":"积极想法不能代替练习、反馈和指导。","labelFontSize":29,"fontSize":32,"fontWeight":680,"lineHeight":1.4,"maxLines":2},
+        {"type":"labelRow","x":110,"y":745,"w":860,"h":120,"labelW":230,"gap":34,"label":"坚持到底","labelFill":"#B97855","text":"能力可以发展，不表示任何目标都一定实现。","labelFontSize":29,"fontSize":32,"fontWeight":680,"lineHeight":1.4,"maxLines":2},
+        {"type":"textBox","x":150,"y":980,"w":780,"minHeight":155,"paddingX":42,"paddingY":28,"text":"努力，需要和方法、反馈、\n指导与支持一起工作。","fontSize":36,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#E8DDC5","fillOpacity":0.55,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把“我不行”拆成具体问题",
+      "elements": [
+        {"type":"textBox","x":150,"y":280,"w":780,"minHeight":115,"paddingX":42,"paddingY":24,"text":"当“我不行”出现时，先别急着相信它。","fontSize":34,"fontWeight":720,"align":"center","fill":"#E8DDC5","fillOpacity":0.52,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"labelRow","x":105,"y":450,"w":870,"h":92,"labelW":210,"gap":32,"label":"具体事情","labelFill":"#718395","text":"这次到底是什么没做好？","labelFontSize":28,"fontSize":33,"fontWeight":700},
+        {"type":"labelRow","x":105,"y":585,"w":870,"h":92,"labelW":210,"gap":32,"label":"卡点","labelFill":"#879B82","text":"我具体卡在哪一步？","labelFontSize":28,"fontSize":33,"fontWeight":700},
+        {"type":"labelRow","x":105,"y":720,"w":870,"h":92,"labelW":210,"gap":32,"label":"反馈","labelFill":"#718395","text":"现在的方法给了我什么反馈？","labelFontSize":28,"fontSize":33,"fontWeight":700},
+        {"type":"labelRow","x":105,"y":855,"w":870,"h":110,"labelW":210,"gap":32,"label":"下一次","labelFill":"#879B82","text":"增加练习、换方法、找指导，\n还是调整目标？","labelFontSize":28,"fontSize":32,"fontWeight":700,"lineHeight":1.4,"maxLines":2},
+        {"type":"textBox","x":155,"y":1055,"w":770,"minHeight":150,"paddingX":42,"paddingY":28,"text":"把一句笼统的“我不行”，\n拆成一个可以处理的问题。","fontSize":36,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "信念不能替代学习条件",
+      "elements": [
+        {"type":"textBox","x":140,"y":285,"w":800,"minHeight":160,"paddingX":44,"paddingY":28,"text":"它可能影响你怎样面对困难，\n但不能单独决定结果。","fontSize":38,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#E8DDC5","fillOpacity":0.52,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":150,"y":525,"w":780,"text":"学习结果还会受到这些条件影响：","fontSize":34,"fontWeight":680,"color":"#252724","align":"center"},
+        {"type":"pill","x":115,"y":625,"w":230,"text":"方法与练习","fill":"#879B82","fontSize":28},
+        {"type":"pill","x":425,"y":625,"w":230,"text":"反馈与指导","fill":"#718395","fontSize":28},
+        {"type":"pill","x":735,"y":625,"w":230,"text":"时间与资源","fill":"#879B82","fontSize":28},
+        {"type":"pill","x":365,"y":735,"w":350,"text":"所处的学习环境","fill":"#B97855","fontSize":29},
+        {"type":"textBox","x":135,"y":865,"w":810,"minHeight":155,"paddingX":42,"paddingY":28,"text":"研究还没有证明，单靠一次思维训练，\n就能稳定提高每个人的成绩。","fontSize":32,"fontWeight":680,"lineHeight":1.5,"align":"center","fill":"#F7F3EA","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":155,"y":1080,"w":770,"minHeight":145,"paddingX":42,"paddingY":28,"text":"把它当作一个看待困难的角度，\n比当作成功公式更合适。","fontSize":36,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#DCE4DC","stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    }
+  ]
+}
