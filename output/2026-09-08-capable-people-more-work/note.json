@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "topic": "为什么越能干的人越容易被加工作",
+    "publishTitle": "为什么越能干的人，越容易被加工作？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释能力可靠为什么可能带来更多任务，并提示真正需要警惕的是多劳变成默认"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么越能干的人，\n越容易被加工作？",
+      "titleSize": 72,
+      "subtitle": "多劳慢慢变成了默认。",
+      "subtitleSize": 34,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-illustration.png",
+          "x": 60,
+          "y": 525,
+          "w": 960,
+          "h": 745,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一层：这是一套很现实的\n“奖惩机制”",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "comparison",
+          "x": 100,
+          "y": 320,
+          "w": 880,
+          "h": 430,
+          "itemSize": 30,
+          "left": {
+            "title": "A｜能力一般",
+            "items": ["可能延期、返工", "更容易出问题"]
+          },
+          "right": {
+            "title": "B｜一直靠谱",
+            "items": ["大概率按时完成", "结果更可预期"]
+          }
+        },
+        {
+          "type": "textBox",
+          "x": 135,
+          "y": 820,
+          "w": 810,
+          "minHeight": 145,
+          "paddingX": 42,
+          "paddingY": 24,
+          "text": "做得越好的人，\n越容易得到更多工作。",
+          "fontSize": 40,
+          "fontWeight": 750,
+          "lineHeight": 1.36,
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.34,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1030,
+          "w": 780,
+          "text": "不是因为这一定公平，\n而是因为：把任务给你，管理成本最低。",
+          "fontSize": 35,
+          "fontWeight": 680,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#4C504B"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二层：奖励能力，\n和奖励工作量，不是一回事",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 340,
+          "w": 840,
+          "h": 96,
+          "labelW": 210,
+          "gap": 34,
+          "label": "你以为",
+          "labelFill": "#718395",
+          "text": "“这个人能力强。”",
+          "labelFontSize": 29,
+          "fontSize": 39,
+          "fontWeight": 750
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 470,
+          "x2": 540,
+          "y2": 540,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 575,
+          "w": 840,
+          "h": 96,
+          "labelW": 210,
+          "gap": 34,
+          "label": "长期以后",
+          "labelFill": "#B97855",
+          "text": "“这个人还能接。”",
+          "labelFontSize": 29,
+          "fontSize": 39,
+          "fontWeight": 750
+        },
+        {
+          "type": "textBox",
+          "x": 130,
+          "y": 775,
+          "w": 820,
+          "minHeight": 150,
+          "text": "能力本来应该让你去做：\n更重要、更有价值的事。",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "textBox",
+          "x": 130,
+          "y": 995,
+          "w": 820,
+          "minHeight": 165,
+          "text": "但如果没有边界，能力也可能只是让你：\n承担更多别人不愿意承担的事。",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.32,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三层：边界不是说出来的，\n是被一次次试出来的",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "labelRow",
+          "x": 115,
+          "y": 330,
+          "w": 850,
+          "h": 112,
+          "labelW": 180,
+          "gap": 32,
+          "label": "第一次",
+          "labelFill": "#718395",
+          "text": "“这个能不能顺手帮一下？”\n你做了。",
+          "labelFontSize": 28,
+          "fontSize": 33,
+          "fontWeight": 650,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 115,
+          "y": 535,
+          "w": 850,
+          "h": 112,
+          "labelW": 180,
+          "gap": 32,
+          "label": "第二次",
+          "labelFill": "#879B82",
+          "text": "“上次也是你处理的。”\n你又做了。",
+          "labelFontSize": 28,
+          "fontSize": 33,
+          "fontWeight": 650,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 115,
+          "y": 740,
+          "w": 850,
+          "h": 112,
+          "labelW": 180,
+          "gap": 32,
+          "label": "第三次",
+          "labelFill": "#B97855",
+          "text": "“这个本来不就是你负责吗？”\n边界已经改变。",
+          "labelFontSize": 28,
+          "fontSize": 33,
+          "fontWeight": 650,
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 145,
+          "y": 935,
+          "w": 790,
+          "minHeight": 118,
+          "text": "临时帮忙，已经变成了默认职责。",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.38,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 145,
+          "y": 1115,
+          "w": 790,
+          "text": "别人判断你的边界，不只看你说了什么。\n更重要的是：你过去接受过什么。",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#4C504B"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四层：没有成本反馈，\n额外付出就会被“正常化”",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "comparison",
+          "x": 100,
+          "y": 350,
+          "w": 880,
+          "h": 510,
+          "itemSize": 29,
+          "leftColor": "#718395",
+          "rightColor": "#B97855",
+          "left": {
+            "title": "组织看见",
+            "items": ["准时交付", "“这件事可以完成”"]
+          },
+          "right": {
+            "title": "实际付出",
+            "items": ["加班 2 小时", "推迟原计划", "压缩休息"]
+          }
+        },
+        {
+          "type": "textBox",
+          "x": 135,
+          "y": 925,
+          "w": 810,
+          "minHeight": 132,
+          "text": "你的极限状态，\n就会被误认为正常产能。",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.4,
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1130,
+          "w": 780,
+          "text": "太努力，\n却没有让成本被看见。",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.35,
+          "align": "center",
+          "color": "#B97855"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "真正需要管理的，\n不是工作，而是边界",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 130,
+          "y": 340,
+          "w": 820,
+          "text": "不要让每一次额外承担，\n都变成无成本扩容。",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "align": "center",
+          "color": "#4C504B"
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 505,
+          "w": 860,
+          "h": 102,
+          "labelW": 230,
+          "gap": 30,
+          "label": "01｜排优先级",
+          "labelFill": "#718395",
+          "text": "“可以做，那 A 和 B 哪一个往后排？”",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 670,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 700,
+          "w": 860,
+          "h": 120,
+          "labelW": 230,
+          "gap": 30,
+          "label": "02｜保留临时性",
+          "labelFill": "#879B82",
+          "text": "“这次我先补位，\n后续最好确认一下长期负责人。”",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 670,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 910,
+          "w": 860,
+          "h": 130,
+          "labelW": 230,
+          "gap": 30,
+          "label": "03｜留下记录",
+          "labelFill": "#B97855",
+          "text": "解决了什么问题、承担了什么额外责任、\n产生了什么结果。",
+          "labelFontSize": 28,
+          "fontSize": 31,
+          "fontWeight": 670,
+          "maxLines": 3
+        },
+        {
+          "type": "textBox",
+          "x": 145,
+          "y": 1130,
+          "w": 790,
+          "minHeight": 120,
+          "text": "真正能交换的，不是辛苦，\n而是可被看见的价值。",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "lineHeight": 1.38,
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.38,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "为什么越能干的人，\n越要有边界？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 110,
+          "y": 345,
+          "w": 330,
+          "minHeight": 130,
+          "text": "永远说\n“可以”",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.35,
+          "fill": "#718395",
+          "fillOpacity": 0.15,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "arrow",
+          "x1": 470,
+          "y1": 410,
+          "x2": 610,
+          "y2": 410,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "textBox",
+          "x": 640,
+          "y": 345,
+          "w": 330,
+          "minHeight": 130,
+          "text": "被理解成\n“还有容量”",
+          "fontSize": 35,
+          "fontWeight": 750,
+          "lineHeight": 1.35,
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.36,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 135,
+          "y": 590,
+          "w": 810,
+          "h": 82,
+          "labelW": 210,
+          "gap": 34,
+          "label": "时间",
+          "labelFill": "#718395",
+          "text": "我的时间有成本",
+          "labelFontSize": 28,
+          "fontSize": 35,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 135,
+          "y": 725,
+          "w": 810,
+          "h": 82,
+          "labelW": 210,
+          "gap": 34,
+          "label": "精力",
+          "labelFill": "#879B82",
+          "text": "我的精力有上限",
+          "labelFontSize": 28,
+          "fontSize": 35,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 135,
+          "y": 860,
+          "w": 810,
+          "h": 96,
+          "labelW": 210,
+          "gap": 34,
+          "label": "能力",
+          "labelFill": "#B97855",
+          "text": "应该被用在更重要的地方",
+          "labelFontSize": 28,
+          "fontSize": 34,
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 135,
+          "y": 985,
+          "w": 810,
+          "text": "成熟，不是：什么都能接。\n而是知道什么值得接，什么应该排序，\n什么需要重新谈条件。",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#4C504B"
+        },
+        {
+          "type": "textBox",
+          "x": 135,
+          "y": 1140,
+          "w": 810,
+          "minHeight": 120,
+          "text": "能干，是能力。\n不让能力变成无限责任，也是能力。",
+          "fontSize": 34,
+          "fontWeight": 770,
+          "lineHeight": 1.4,
+          "fill": "#718395",
+          "fillOpacity": 0.14,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        }
+      ]
+    }
+  ]
+}
