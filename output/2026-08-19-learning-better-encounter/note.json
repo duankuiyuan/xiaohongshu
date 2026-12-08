@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "topic": "学习是为了更好的遇见",
+    "publishTitle": "学习是为了更好的遇见",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText": "看清自己", "learningPage": 1},
+      {"coverText": "见世界", "learningPage": 2},
+      {"coverText": "见他人", "learningPage": 3},
+      {"coverText": "再见自己", "learningPage": 4}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学习是为了更好的遇见",
+      "titleSize": 68,
+      "subtitle": "从见自己，到再见自己",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"path","d":"M 540 530 C 720 530 840 610 840 770 C 840 940 720 1040 540 1040 C 360 1040 240 940 240 770 C 240 610 360 530 540 530","stroke":"#D9C9A5","strokeWidth":18,"fill":"none","opacity":0.48},
+        {"type":"arrow","x1":650,"y1":560,"x2":756,"y2":650,"stroke":"#718395","strokeWidth":7},
+        {"type":"arrow","x1":805,"y1":858,"x2":660,"y2":990,"stroke":"#B97855","strokeWidth":7},
+        {"type":"arrow","x1":430,"y1":1000,"x2":282,"y2":860,"stroke":"#B97855","strokeWidth":7},
+        {"type":"arrow","x1":275,"y1":675,"x2":430,"y2":555,"stroke":"#879B82","strokeWidth":7},
+
+        {"type":"circle","cx":540,"cy":540,"r":92,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":452,"y":500,"w":176,"text":"见自己","fontSize":39,"fontWeight":850,"color":"#4F6750","align":"center"},
+        {"type":"text","x":454,"y":559,"w":172,"text":"看清自己","fontSize":28,"fontWeight":650,"color":"#4F6750","align":"center"},
+
+        {"type":"circle","cx":840,"cy":770,"r":92,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":752,"y":730,"w":176,"text":"见世界","fontSize":39,"fontWeight":850,"color":"#5A6E80","align":"center"},
+        {"type":"text","x":754,"y":789,"w":172,"text":"打开视野","fontSize":28,"fontWeight":650,"color":"#5A6E80","align":"center"},
+
+        {"type":"circle","cx":540,"cy":1040,"r":92,"fill":"#F2E8D3","stroke":"#D0A962","strokeWidth":4},
+        {"type":"text","x":452,"y":1000,"w":176,"text":"见他人","fontSize":39,"fontWeight":850,"color":"#8A6A32","align":"center"},
+        {"type":"text","x":454,"y":1059,"w":172,"text":"理解不同","fontSize":28,"fontWeight":650,"color":"#8A6A32","align":"center"},
+
+        {"type":"circle","cx":240,"cy":770,"r":98,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":142,"y":716,"w":196,"text":"再见自己","fontSize":36,"fontWeight":880,"color":"#9A5C3F","align":"center"},
+        {"type":"text","x":148,"y":783,"w":184,"text":"重新出发","fontSize":28,"fontWeight":700,"color":"#9A5C3F","align":"center"},
+
+        {"type":"circle","cx":540,"cy":780,"r":122,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":410,"y":740,"w":260,"text":"每次返回\n都带着新的理解","fontSize":30,"fontWeight":820,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"pill","x":346,"y":1178,"w":388,"h":72,"text":"再见自己 ↺ 下一次学习","fill":"#879B82","fontSize":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "看清自己：先清楚自己的情况",
+      "titleSize": 49,
+      "elements": [
+        {"type":"circle","cx":540,"cy":477,"r":184,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":540,"cy":477,"r":102,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":420,"y":432,"w":240,"text":"现在的我\n是什么情况？","fontSize":40,"fontWeight":880,"lineHeight":1.4,"color":"#4F6750","align":"center"},
+        {"type":"pill","x":110,"y":286,"w":292,"text":"我真正想解决什么","fill":"#718395","fontSize":28},
+        {"type":"pill","x":676,"y":286,"w":294,"text":"我已经会什么","fill":"#879B82","fontSize":28},
+        {"type":"pill","x":367,"y":686,"w":346,"text":"我还不会什么","fill":"#B97855","fontSize":28},
+        {"type":"line","x1":402,"y1":350,"x2":452,"y2":395,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":676,"y1":350,"x2":628,"y2":395,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":540,"y1":660,"x2":540,"y2":686,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":124,"y":822,"w":832,"minHeight":144,"paddingX":42,"paddingY":24,"text":"不要笼统地说“我不够好”\n要具体看见：哪里不会、缺少什么、什么在阻碍自己","fontSize":32,"fontWeight":760,"lineHeight":1.46,"align":"center","fill":"#F3E9DF","fillOpacity":0.9,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":176,"y":1012,"w":728,"minHeight":102,"paddingX":36,"paddingY":22,"text":"看清自己，就是看见那个有不足的自己","fontSize":34,"fontWeight":850,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "见世界：获得更大的参照系",
+      "titleSize": 49,
+      "elements": [
+        {"type":"comparison","x":100,"y":280,"w":880,"h":620,"left":{"title":"只看自己的经验","items":["熟悉的做法，容易被当成唯一答案","没见过的选择，容易先被否定","判断常常停在“我觉得”"]},"right":{"title":"看见更大的世界","items":["先看事实到底是什么","再看条件是否相同","知道还有别的做法"]},"leftColor":"#879B82","rightColor":"#718395","itemSize":28},
+        {"type":"textBox","x":144,"y":958,"w":792,"minHeight":136,"paddingX":42,"paddingY":24,"text":"参照系变大，不是为了否定过去\n而是判断时不再只剩自己的经验","fontSize":33,"fontWeight":780,"lineHeight":1.46,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"pill","x":244,"y":1146,"w":592,"h":76,"text":"先比较，再判断什么适合自己","fill":"#718395","fontSize":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "见他人：不同视角照见自己的盲区",
+      "titleSize": 49,
+      "elements": [
+        {"type":"circle","cx":540,"cy":638,"r":146,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":420,"y":583,"w":240,"text":"同一个问题\n不止一种经验","fontSize":38,"fontWeight":860,"lineHeight":1.45,"align":"center"},
+        {"type":"circle","cx":260,"cy":388,"r":118,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":160,"y":340,"w":200,"text":"做过这件事的人\n看见过程","fontSize":30,"fontWeight":760,"lineHeight":1.45,"color":"#5A6E80","align":"center"},
+        {"type":"circle","cx":820,"cy":388,"r":118,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":720,"y":340,"w":200,"text":"处境不同的人\n看见条件","fontSize":30,"fontWeight":760,"lineHeight":1.45,"color":"#4F6750","align":"center"},
+        {"type":"circle","cx":540,"cy":948,"r":124,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":430,"y":898,"w":220,"text":"意见相反的人\n看见盲区","fontSize":31,"fontWeight":780,"lineHeight":1.45,"color":"#9A5C3F","align":"center"},
+        {"type":"line","x1":338,"y1":478,"x2":438,"y2":563,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":742,"y1":478,"x2":642,"y2":563,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":540,"y1":784,"x2":540,"y2":824,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":124,"y":1118,"w":832,"minHeight":112,"paddingX":40,"paddingY":22,"text":"他人的经验不是答案，而是校正自己判断的参照","fontSize":34,"fontWeight":850,"align":"center","fill":"#D9C9A5","fillOpacity":0.38,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "再见自己：带着新的理解重新出发",
+      "titleSize": 49,
+      "elements": [
+        {"type":"circle","cx":224,"cy":428,"r":128,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":109,"y":378,"w":230,"text":"最初的自己\n一个模糊问题","fontSize":34,"fontWeight":820,"lineHeight":1.45,"color":"#4F6750","align":"center"},
+        {"type":"arrow","x1":370,"y1":428,"x2":500,"y2":428,"stroke":"#D9C9A5","strokeWidth":8},
+        {"type":"circle","cx":640,"cy":428,"r":160,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":512,"y":318,"w":256,"text":"带回来的理解","fontSize":38,"fontWeight":860,"color":"#5A6E80","align":"center"},
+        {"type":"list","x":542,"y":398,"w":250,"items":["新的事实","不同的视角","更清楚的问题"],"fontSize":29,"fontWeight":700,"rowGap":24,"bulletColor":"#B97855"},
+        {"type":"path","d":"M 792 438 C 940 478 930 678 760 718","stroke":"#B97855","strokeWidth":7,"fill":"none"},
+        {"type":"arrow","x1":820,"y1":678,"x2":742,"y2":724,"stroke":"#B97855","strokeWidth":7},
+        {"type":"circle","cx":540,"cy":788,"r":180,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":395,"y":698,"w":290,"text":"重新出发","fontSize":48,"fontWeight":900,"color":"#9A5C3F","align":"center"},
+        {"type":"text","x":405,"y":778,"w":270,"text":"改写问题\n选择下一步行动","fontSize":34,"fontWeight":740,"lineHeight":1.5,"color":"#9A5C3F","align":"center"},
+        {"type":"textBox","x":142,"y":1028,"w":796,"minHeight":118,"paddingX":40,"paddingY":22,"text":"再见自己，也是下一轮“见自己”的开始","fontSize":36,"fontWeight":860,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "回到自己，就一定不是回到原点吗？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"comparison","x":100,"y":290,"w":880,"h":650,"left":{"title":"看过却没有改变","items":["看了很多，却说不清学到了什么","觉得有道理，却没有自己的判断","很快开始下一条，原来的问题没变"]},"right":{"title":"理解带来改变","items":["原来的问题变得更具体","知道结论在什么条件下成立","下一步行动因此发生调整"]},"leftColor":"#718395","rightColor":"#B97855","itemSize":28},
+        {"type":"textBox","x":184,"y":1000,"w":712,"minHeight":200,"paddingX":42,"paddingY":30,"text":"答案不是终点\n问题不是开端","fontSize":46,"fontWeight":880,"lineHeight":1.5,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":34}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
