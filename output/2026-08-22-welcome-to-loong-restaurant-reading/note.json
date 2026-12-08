@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "topic": "从《欢迎来龙餐馆》练习分层表达",
+    "publishTitle": "《欢迎来龙餐馆》之外：怎样不急着给一部电影下结论",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "给出一个适用于电影、书和热点文本的分层表达方式"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "看完电影，\n先别急着下结论",
+      "titleSize": 76,
+      "subtitle": "从《欢迎来龙餐馆》练习分层表达",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"textBox","x":132,"y":520,"w":816,"minHeight":108,"paddingX":38,"paddingY":22,"text":"一部电影让人有感受\n不等于感受就是它的全部","fontSize":38,"fontWeight":840,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":666,"x2":540,"y2":716,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":132,"y":734,"w":816,"h":94,"labelW":220,"gap":34,"label":"看见","labelFill":"#879B82","text":"影片直接呈现了什么","labelFontSize":31,"fontSize":35,"fontWeight":780},
+        {"type":"arrow","x1":540,"y1":850,"x2":540,"y2":890,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":132,"y":908,"w":816,"h":94,"labelW":220,"gap":34,"label":"表达","labelFill":"#718395","text":"它怎样让我们看到","labelFontSize":31,"fontSize":35,"fontWeight":780},
+        {"type":"arrow","x1":540,"y1":1024,"x2":540,"y2":1064,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":132,"y":1082,"w":816,"h":94,"labelW":220,"gap":34,"label":"感受","labelFill":"#B97855","text":"我为什么被触动","labelFontSize":31,"fontSize":35,"fontWeight":780}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "别让预设替你看电影",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":124,"y":278,"w":832,"minHeight":120,"paddingX":40,"paddingY":23,"text":"片名、主演和“中餐馆”这些信息\n很容易让我们在观影前先写好一种想象","fontSize":35,"fontWeight":800,"lineHeight":1.44,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"comparison","x":100,"y":466,"w":880,"h":364,"left":{"title":"观影前的预设","items":["我以为它会是什么","我期待它提供什么"]},"right":{"title":"影片实际信息","items":["它具体拍了什么","它把人物放在何种处境"]}},
+        {"type":"textBox","x":132,"y":904,"w":816,"minHeight":156,"paddingX":42,"paddingY":26,"text":"先把预设放在一边\n再让影片自己提供信息\n观后感才不会只是在证明原来的判断","fontSize":36,"fontWeight":860,"lineHeight":1.46,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一层：它具体拍了什么？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":124,"y":278,"w":832,"minHeight":106,"paddingX":40,"paddingY":22,"text":"先记录能被复述、能回到影片核对的内容\n暂时不急着解释“它象征什么”","fontSize":35,"fontWeight":800,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"labelRow","x":116,"y":468,"w":848,"h":96,"labelW":214,"gap":38,"label":"人物","labelFill":"#879B82","text":"谁在什么处境中，做了什么选择","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":616,"w":848,"h":96,"labelW":214,"gap":38,"label":"变化","labelFill":"#718395","text":"什么事件改变了人物或环境","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":764,"w":848,"h":96,"labelW":214,"gap":38,"label":"细节","labelFill":"#B97855","text":"哪些动作、物件或画面反复出现","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"textBox","x":132,"y":952,"w":816,"minHeight":128,"paddingX":42,"paddingY":24,"text":"先说“我看见了什么”\n再说“我认为它意味着什么”","fontSize":37,"fontWeight":860,"lineHeight":1.44,"align":"center","fill":"#F3E9DF","fillOpacity":0.9,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二层：它怎样让你看到？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"comparison","x":100,"y":282,"w":880,"h":420,"left":{"title":"发生了什么","items":["人物遇到了什么","故事怎样推进"]},"right":{"title":"怎样呈现","items":["镜头和声音怎样安排","人物与环境如何并置"]}},
+        {"type":"textBox","x":132,"y":770,"w":816,"minHeight":152,"paddingX":42,"paddingY":26,"text":"同一件事，用不同的声音、画面和顺序呈现\n观众得到的感受也会不同","fontSize":36,"fontWeight":850,"lineHeight":1.46,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"pill","x":202,"y":1004,"w":676,"h":78,"text":"表达方式不是剧情事实，但值得被看见","fill":"#718395","fontSize":31,"fontWeight":820}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三层：我被什么触动？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"circle","cx":540,"cy":564,"r":288,"fill":"#D9C9A5","opacity":0.3},
+        {"type":"circle","cx":540,"cy":564,"r":202,"fill":"#E8EDE6","opacity":0.9},
+        {"type":"circle","cx":540,"cy":564,"r":116,"fill":"#F3E9DF","opacity":0.95},
+        {"type":"text","x":332,"y":384,"w":416,"text":"影片细节","fontSize":36,"fontWeight":820,"color":"#252724","align":"center"},
+        {"type":"text","x":350,"y":528,"w":380,"text":"我的联想","fontSize":34,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"text","x":374,"y":592,"w":332,"text":"我的感受","fontSize":34,"fontWeight":860,"color":"#252724","align":"center"},
+        {"type":"textBox","x":132,"y":924,"w":816,"minHeight":142,"paddingX":42,"paddingY":25,"text":"可以写“我注意到……，所以感到……”\n不必写成“它告诉我们，每个人都应该……”","fontSize":35,"fontWeight":850,"lineHeight":1.46,"align":"center","fill":"#F3E9DF","fillOpacity":0.9,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "发观后感前，做一次分层检查",
+      "titleSize": 48,
+      "elements": [
+        {"type":"labelRow","x":116,"y":286,"w":848,"h":110,"labelW":206,"gap":38,"label":"先问","labelFill":"#879B82","text":"这句话，是影片里能核对的事实吗？","labelFontSize":30,"fontSize":34,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":466,"w":848,"h":110,"labelW":206,"gap":38,"label":"再问","labelFill":"#718395","text":"这是我的解释，还是创作者说过的？","labelFontSize":30,"fontSize":34,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":646,"w":848,"h":110,"labelW":206,"gap":38,"label":"最后问","labelFill":"#B97855","text":"我把个人感受当成共识了吗？","labelFontSize":30,"fontSize":34,"fontWeight":780},
+        {"type":"textBox","x":132,"y":880,"w":816,"minHeight":154,"paddingX":42,"paddingY":27,"text":"不是把感受收起来\n而是让每一句话知道自己站在哪一层","fontSize":38,"fontWeight":860,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "解释电影，不必抢着给它定性",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":124,"y":272,"w":832,"minHeight":150,"paddingX":42,"paddingY":26,"text":"分层不是让观后感变得冷静\n而是让感受有出处，让解释知道边界","fontSize":38,"fontWeight":860,"lineHeight":1.46,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"comparison","x":100,"y":520,"w":880,"h":326,"left":{"title":"可以保留","items":["我被哪一处打动","我由此想到什么"]},"right":{"title":"不必抢答","items":["它只有一个主题","所有人都该这样理解"]}},
+        {"type":"pill","x":180,"y":942,"w":720,"h":76,"text":"事实、解释、感受，可以同时存在","fill":"#718395","fontSize":31,"fontWeight":820},
+        {"type":"text","x":188,"y":1082,"w":704,"text":"你最想保留的是哪一层？","fontSize":36,"fontWeight":820,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
