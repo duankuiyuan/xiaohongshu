@@ -1,0 +1,639 @@
+{
+  "meta": {
+    "topic": "努力与职场结果",
+    "publishTitle": "努力很重要，但它不是职场结果的全部",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者检查，努力之外，还有哪些环节影响工作投入转化为职场结果"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "努力，为什么没有\n变成相应的结果？",
+      "titleSize": 70,
+      "titleColor": "#252724",
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 100,
+          "y": 442,
+          "w": 286,
+          "minHeight": 178,
+          "paddingX": 34,
+          "paddingY": 30,
+          "text": "努力",
+          "fontSize": 58,
+          "fontWeight": 820,
+          "lineHeight": 1.3,
+          "align": "center",
+          "color": "#F4F0E6",
+          "fill": "#B97855",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 34
+        },
+        {
+          "type": "arrow",
+          "x1": 416,
+          "y1": 532,
+          "x2": 660,
+          "y2": 532,
+          "stroke": "#718395",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 430,
+          "y": 454,
+          "w": 220,
+          "text": "还差什么？",
+          "fontSize": 30,
+          "fontWeight": 720,
+          "lineHeight": 1.3,
+          "align": "center",
+          "color": "#718395",
+          "maxLines": 1
+        },
+        {
+          "type": "textBox",
+          "x": 694,
+          "y": 442,
+          "w": 286,
+          "minHeight": 178,
+          "paddingX": 34,
+          "paddingY": 30,
+          "text": "结果",
+          "fontSize": 58,
+          "fontWeight": 820,
+          "lineHeight": 1.3,
+          "align": "center",
+          "color": "#F4F0E6",
+          "fill": "#879B82",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 34
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 728,
+          "w": 780,
+          "text": "中间还要检查",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "color": "#4C504B",
+          "maxLines": 1
+        },
+        {
+          "type": "pill",
+          "x": 104,
+          "y": 814,
+          "w": 248,
+          "h": 84,
+          "text": "方向",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "fill": "#718395",
+          "color": "#F4F0E6"
+        },
+        {
+          "type": "pill",
+          "x": 416,
+          "y": 814,
+          "w": 248,
+          "h": 84,
+          "text": "价值",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "fill": "#B97855",
+          "color": "#F4F0E6"
+        },
+        {
+          "type": "pill",
+          "x": 728,
+          "y": 814,
+          "w": 248,
+          "h": 84,
+          "text": "被看见",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "fill": "#879B82",
+          "color": "#F4F0E6"
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 1010,
+          "w": 780,
+          "minHeight": 174,
+          "paddingX": 42,
+          "paddingY": 30,
+          "text": "问题不一定是\n你还不够努力",
+          "fontSize": 43,
+          "fontWeight": 800,
+          "lineHeight": 1.38,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很忙，不一定等于事情在推进",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "pill",
+          "x": 405,
+          "y": 276,
+          "w": 270,
+          "h": 68,
+          "text": "假设场景",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "fill": "#718395",
+          "color": "#F4F0E6"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 382,
+          "w": 840,
+          "minHeight": 220,
+          "paddingX": 48,
+          "paddingY": 32,
+          "text": "项目临近交付。\n一天里处理了很多临时任务，\n但影响交付的关键问题仍未推进。",
+          "fontSize": 35,
+          "fontWeight": 680,
+          "lineHeight": 1.48,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.25,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "comparison",
+          "x": 100,
+          "y": 668,
+          "w": 880,
+          "h": 390,
+          "itemSize": 29,
+          "left": {
+            "title": "今天完成",
+            "accent": "#B97855",
+            "items": [
+              "回复消息",
+              "修改临时需求",
+              "参加多场会议"
+            ]
+          },
+          "right": {
+            "title": "关键交付",
+            "accent": "#879B82",
+            "items": [
+              "最重要的问题仍未得到推进"
+            ]
+          }
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1124,
+          "w": 840,
+          "minHeight": 120,
+          "paddingX": 40,
+          "paddingY": 24,
+          "text": "忙，说明投入很多；不自动说明目标在推进。",
+          "fontSize": 33,
+          "fontWeight": 740,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#879B82",
+          "fillOpacity": 0.14,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "动手之前，先确认什么最重要",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 286,
+          "w": 840,
+          "minHeight": 160,
+          "paddingX": 44,
+          "paddingY": 28,
+          "text": "这里的方向，不是宏大的职业选择，\n而是先把眼前目标问清楚。",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.24,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 1.5,
+          "radius": 26
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 532,
+          "w": 840,
+          "h": 112,
+          "labelW": 244,
+          "gap": 38,
+          "label": "要完成什么",
+          "labelFill": "#718395",
+          "labelFontSize": 28,
+          "text": "这次工作最终要交付什么？",
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 714,
+          "w": 840,
+          "h": 112,
+          "labelW": 244,
+          "gap": 38,
+          "label": "为什么优先",
+          "labelFill": "#879B82",
+          "labelFontSize": 28,
+          "text": "它是否影响当前最重要的目标？",
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 896,
+          "w": 840,
+          "h": 112,
+          "labelW": 244,
+          "gap": 38,
+          "label": "怎样算完成",
+          "labelFill": "#B97855",
+          "labelFontSize": 28,
+          "text": "到什么状态，才算真正完成？",
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 1104,
+          "w": 780,
+          "minHeight": 126,
+          "paddingX": 40,
+          "paddingY": 24,
+          "text": "任务同时出现时，不必默认同时推进。",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#4C504B",
+          "fill": "#879B82",
+          "fillOpacity": 0.13,
+          "stroke": "#879B82",
+          "strokeWidth": 1.5,
+          "radius": 24
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "工作的价值，要看它改变了什么",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 286,
+          "w": 840,
+          "minHeight": 176,
+          "paddingX": 44,
+          "paddingY": 30,
+          "text": "“我做了什么”描述过程；\n“完成后发生了什么变化”更能说明价值。",
+          "fontSize": 33,
+          "fontWeight": 690,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.24,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 1.5,
+          "radius": 26
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 524,
+          "w": 840,
+          "h": 104,
+          "labelW": 220,
+          "gap": 38,
+          "label": "解决问题",
+          "labelFill": "#718395",
+          "labelFontSize": 28,
+          "text": "关键故障得到处理",
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 680,
+          "w": 840,
+          "h": 104,
+          "labelW": 220,
+          "gap": 38,
+          "label": "缩短时间",
+          "labelFill": "#879B82",
+          "labelFontSize": 28,
+          "text": "交付或操作耗时减少",
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 836,
+          "w": 840,
+          "h": 104,
+          "labelW": 220,
+          "gap": 38,
+          "label": "减少返工",
+          "labelFill": "#B97855",
+          "labelFontSize": 28,
+          "text": "重复修改和沟通变少",
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 120,
+          "y": 992,
+          "w": 840,
+          "h": 104,
+          "labelW": 220,
+          "gap": 38,
+          "label": "提前发现",
+          "labelFill": "#718395",
+          "labelFontSize": 28,
+          "text": "风险在交付前被发现",
+          "fontSize": 32,
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 1168,
+          "w": 800,
+          "text": "这些只是常见例子，具体价值要回到实际目标。",
+          "fontSize": 29,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#4C504B",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "做出了结果，也要让相关的人知道",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 286,
+          "w": 840,
+          "minHeight": 176,
+          "paddingX": 44,
+          "paddingY": 30,
+          "text": "可见度不是邀功，\n而是让该知道的人了解必要信息。",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.24,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 1.5,
+          "radius": 26
+        },
+        {
+          "type": "steps",
+          "x": 160,
+          "y": 560,
+          "w": 760,
+          "gap": 180,
+          "fontSize": 34,
+          "color": "#879B82",
+          "items": [
+            {
+              "title": "开始前：确认目标和分工",
+              "body": "让参与者知道要完成什么"
+            },
+            {
+              "title": "进行中：同步进展与风险",
+              "body": "变化出现时及时说明"
+            },
+            {
+              "title": "完成后：总结结果与影响",
+              "body": "说明做成了什么、改变了什么"
+            }
+          ]
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1090,
+          "w": 840,
+          "minHeight": 154,
+          "paddingX": 42,
+          "paddingY": 28,
+          "text": "如果一直不说，别人可能只看到最终任务，\n看不到其中的判断和贡献。",
+          "fontSize": 31,
+          "fontWeight": 680,
+          "lineHeight": 1.46,
+          "align": "center",
+          "color": "#4C504B",
+          "fill": "#879B82",
+          "fillOpacity": 0.14,
+          "stroke": "#879B82",
+          "strokeWidth": 1.5,
+          "radius": 24
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "下一次，别只问自己够不够努力",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "labelRow",
+          "x": 116,
+          "y": 274,
+          "w": 848,
+          "h": 116,
+          "labelW": 210,
+          "gap": 34,
+          "label": "01 努力",
+          "labelFill": "#718395",
+          "labelFontSize": 28,
+          "text": "我是否认真、稳定地完成了工作？",
+          "fontSize": 31,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 116,
+          "y": 456,
+          "w": 848,
+          "h": 116,
+          "labelW": 210,
+          "gap": 34,
+          "label": "02 方向",
+          "labelFill": "#879B82",
+          "labelFontSize": 28,
+          "text": "我做的是当前最重要的事吗？",
+          "fontSize": 31,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 116,
+          "y": 638,
+          "w": 848,
+          "h": 116,
+          "labelW": 210,
+          "gap": 34,
+          "label": "03 价值",
+          "labelFill": "#B97855",
+          "labelFontSize": 28,
+          "text": "完成后，具体发生了什么变化？",
+          "fontSize": 31,
+          "fontWeight": 700
+        },
+        {
+          "type": "labelRow",
+          "x": 116,
+          "y": 820,
+          "w": 848,
+          "h": 116,
+          "labelW": 210,
+          "gap": 34,
+          "label": "04 可见度",
+          "labelFill": "#718395",
+          "labelFontSize": 28,
+          "text": "该知道的人了解进展和结果吗？",
+          "fontSize": 31,
+          "fontWeight": 700
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 1052,
+          "w": 780,
+          "minHeight": 136,
+          "paddingX": 42,
+          "paddingY": 26,
+          "text": "这是一组检查问题，\n不是保证结果的公式。",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "lineHeight": 1.44,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.27,
+          "stroke": "#B97855",
+          "strokeWidth": 1.5,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "如果价值长期不被承认，也要看看环境",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "comparison",
+          "x": 100,
+          "y": 272,
+          "w": 880,
+          "h": 560,
+          "itemSize": 29,
+          "left": {
+            "title": "可以主动调整",
+            "accent": "#879B82",
+            "items": [
+              "确认优先目标",
+              "改进工作方式",
+              "及时同步结果"
+            ]
+          },
+          "right": {
+            "title": "不能完全控制",
+            "accent": "#718395",
+            "items": [
+              "资源是否充足",
+              "评价是否合理",
+              "贡献能否被识别"
+            ]
+          }
+        },
+        {
+          "type": "textBox",
+          "x": 130,
+          "y": 918,
+          "w": 820,
+          "minHeight": 240,
+          "paddingX": 48,
+          "paddingY": 38,
+          "text": "如果长期做出了可以说明的结果，\n却始终得不到合理反馈，\n需要重新判断的，也包括所处的环境。",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.48,
+          "align": "center",
+          "color": "#252724",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeWidth": 1.5,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
