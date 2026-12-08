@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "topic": "没有时间学习是事实还是结论",
+    "publishTitle": "“我没有时间学习”，到底是事实还是结论？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者分清没有时间学习中哪些是现实条件，哪些是从条件得到的结论"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "“我没有时间学习”\n是事实，还是结论？",
+      "titleSize": 59,
+      "elements": [
+        {"type":"line","x1":205,"y1":425,"x2":205,"y2":975,"stroke":"#718395","strokeWidth":5,"opacity":0.72},
+        {"type":"textBox","x":250,"y":425,"w":470,"minHeight":120,"paddingX":34,"paddingY":22,"text":"已经安排的事务","fontSize":37,"fontWeight":730,"align":"center","fill":"#718395","fillOpacity":0.14,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"line","x1":205,"y1":485,"x2":245,"y2":485,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":250,"y":610,"w":470,"minHeight":120,"paddingX":34,"paddingY":22,"text":"睡眠与必要休息","fontSize":37,"fontWeight":730,"align":"center","fill":"#879B82","fillOpacity":0.15,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"line","x1":205,"y1":670,"x2":245,"y2":670,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":250,"y":795,"w":470,"minHeight":120,"paddingX":34,"paddingY":22,"text":"剩余时段：尚未核对","fontSize":36,"fontWeight":730,"align":"center","fill":"#D9C9A5","fillOpacity":0.24,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"line","x1":205,"y1":855,"x2":245,"y2":855,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":770,"y":495,"w":210,"minHeight":115,"paddingX":20,"paddingY":22,"text":"事实？","fontSize":39,"fontWeight":760,"align":"center","fill":"#879B82","fillOpacity":0.16,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":770,"y":725,"w":210,"minHeight":115,"paddingX":20,"paddingY":22,"text":"结论？","fontSize":39,"fontWeight":760,"align":"center","fill":"#B97855","fillOpacity":0.13,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"line","x1":720,"y1":555,"x2":765,"y2":555,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":720,"y1":785,"x2":765,"y2":785,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":150,"y":1040,"w":780,"minHeight":120,"paddingX":40,"paddingY":24,"text":"先核对时间，再作判断","fontSize":38,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先别急着反驳“没时间”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":120,"y":285,"w":840,"minHeight":145,"paddingX":42,"paddingY":26,"text":"“我没有时间学习”\n有时是在准确描述现实","fontSize":40,"fontWeight":750,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"pill","x":125,"y":555,"w":330,"text":"可能是现实条件","fill":"#879B82","fontSize":30},
+        {"type":"list","x":135,"y":670,"w":355,"items":["工作或照护已经占用时段","健康需要和必要休息","其他不能随意取消的责任"],"fontSize":32,"fontWeight":650,"lineHeight":1.4,"rowGap":29,"bulletColor":"#879B82"},
+        {"type":"pill","x":585,"y":555,"w":370,"text":"也可能包含学习要求","fill":"#718395","fontSize":29},
+        {"type":"list","x":600,"y":670,"w":350,"items":["必须连续进行","必须达到某个时长","必须一次完成完整内容"],"fontSize":32,"fontWeight":650,"lineHeight":1.4,"rowGap":29,"bulletColor":"#718395"},
+        {"type":"textBox","x":145,"y":1050,"w":790,"minHeight":135,"paddingX":40,"paddingY":25,"text":"把两部分分开之前，\n不先认定它是事实，也不先认定它是借口","fontSize":37,"fontWeight":720,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "什么是第一性原理？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"textBox","x":160,"y":285,"w":760,"minHeight":115,"paddingX":38,"paddingY":23,"text":"面对一个问题","fontSize":40,"fontWeight":740,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":425,"x2":540,"y2":500,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":120,"y":535,"w":840,"minHeight":130,"paddingX":42,"paddingY":25,"text":"不直接沿用现成结论","fontSize":41,"fontWeight":750,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":690,"x2":540,"y2":765,"stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":115,"y":800,"w":270,"text":"能核对的条件","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":405,"y":800,"w":270,"text":"现实限制","fill":"#718395","fontSize":29},
+        {"type":"pill","x":695,"y":800,"w":270,"text":"待确认的要求","fill":"#879B82","fontSize":29},
+        {"type":"arrow","x1":540,"y1":890,"x2":540,"y2":965,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":145,"y":1000,"w":790,"minHeight":125,"paddingX":40,"paddingY":24,"text":"先核对这些条件，再作判断","fontSize":39,"fontWeight":750,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"text","x":140,"y":1185,"w":800,"text":"不是为了证明你有时间，也不是否定现实限制","fontSize":32,"fontWeight":620,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一句话里，可能有三部分",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":150,"y":285,"w":780,"minHeight":145,"paddingX":40,"paddingY":25,"text":"时间事实\n哪些时段已经被占用","fontSize":39,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":455,"x2":540,"y2":535,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":150,"y":570,"w":780,"minHeight":165,"paddingX":40,"paddingY":27,"text":"学习要求\n我认为学习需要多少时间、什么环境、怎样才算完成","fontSize":37,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":760,"x2":540,"y2":840,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":150,"y":875,"w":780,"minHeight":145,"paddingX":40,"paddingY":25,"text":"最后结论\n在这些时间和要求下，现在不能学习","fontSize":38,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":165,"y":1115,"w":750,"minHeight":120,"paddingX":38,"paddingY":23,"text":"三部分都可能成立，但需要分别核对","fontSize":36,"fontWeight":720,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先核对时间怎么被占用",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":145,"y":285,"w":790,"minHeight":105,"paddingX":38,"paddingY":22,"text":"记录一个实际发生的日子","fontSize":38,"fontWeight":740,"align":"center","fill":"#D9C9A5","fillOpacity":0.25,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"labelRow","x":105,"y":505,"w":870,"h":120,"labelW":260,"gap":34,"label":"固定责任","labelFill":"#718395","text":"哪些时间已被工作、照护\n或其他责任占用？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":710,"w":870,"h":120,"labelW":260,"gap":34,"label":"必要生活","labelFill":"#879B82","text":"哪些时间需要留给睡眠、\n吃饭和必要休息？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":915,"w":870,"h":120,"labelW":260,"gap":34,"label":"剩余时段","labelFill":"#B97855","text":"还剩多少时间？\n是连续的还是零散的？","labelFontSize":29,"fontSize":33,"fontWeight":680},
+        {"type":"textBox","x":145,"y":1135,"w":790,"minHeight":115,"paddingX":40,"paddingY":23,"text":"只描述现实，不凭想象增加或减少时间","fontSize":36,"fontWeight":720,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "再核对学习任务需要什么",
+      "titleSize": 51,
+      "elements": [
+        {"type":"labelRow","x":105,"y":285,"w":870,"h":105,"labelW":255,"gap":34,"label":"具体任务","labelFill":"#879B82","text":"这次要完成什么？","labelFontSize":29,"fontSize":34,"fontWeight":690},
+        {"type":"labelRow","x":105,"y":465,"w":870,"h":105,"labelW":255,"gap":34,"label":"连续时间","labelFill":"#718395","text":"它是否必须连续进行？","labelFontSize":29,"fontSize":34,"fontWeight":690},
+        {"type":"labelRow","x":105,"y":645,"w":870,"h":105,"labelW":255,"gap":34,"label":"需要时长","labelFill":"#B97855","text":"是否真的需要预先设定的时长？","labelFontSize":29,"fontSize":33,"fontWeight":690},
+        {"type":"labelRow","x":105,"y":825,"w":870,"h":125,"labelW":255,"gap":34,"label":"环境与标准","labelFill":"#718395","text":"哪些是任务需要，\n哪些只是沿用的习惯？","labelFontSize":29,"fontSize":33,"fontWeight":690},
+        {"type":"textBox","x":140,"y":1065,"w":800,"minHeight":145,"paddingX":42,"paddingY":25,"text":"有些条件确实必要，\n有些则需要重新确认","fontSize":38,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "拆开后，可能得到不同答案",
+      "titleSize": 49,
+      "elements": [
+        {"type":"labelRow","x":105,"y":285,"w":870,"h":150,"labelW":280,"gap":34,"label":"确实没有合适时段","labelFill":"#718395","text":"可以考虑暂停、调整开始时间，\n或缩小当前目标","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":530,"w":870,"h":150,"labelW":280,"gap":34,"label":"时间与任务不匹配","labelFill":"#879B82","text":"可以调整任务安排，\n也可以等待合适时段","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"labelRow","x":105,"y":775,"w":870,"h":150,"labelW":280,"gap":34,"label":"部分要求并非必要","labelFill":"#B97855","text":"改变学习形式后，\n可能出现新的安排方式","labelFontSize":28,"fontSize":33,"fontWeight":680},
+        {"type":"textBox","x":140,"y":1055,"w":800,"minHeight":150,"paddingX":42,"paddingY":26,"text":"第一性原理不保证答案一定是“有时间”\n它只帮助我们核对结论依据","fontSize":37,"fontWeight":730,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "答案可能仍然是“现在没有”",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":145,"y":268,"w":790,"minHeight":170,"paddingX":44,"paddingY":28,"text":"如果现实条件确实不允许，\n不必先把问题解释成意志力不足","fontSize":39,"fontWeight":730,"lineHeight":1.46,"align":"center","fill":"#718395","fillOpacity":0.12,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"line","x1":540,"y1":468,"x2":540,"y2":548,"stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":145,"y":598,"w":230,"text":"暂停","fill":"#879B82","fontSize":31},
+        {"type":"pill","x":425,"y":598,"w":230,"text":"推迟","fill":"#718395","fontSize":31},
+        {"type":"pill","x":705,"y":598,"w":230,"text":"缩小目标","fill":"#879B82","fontSize":31},
+        {"type":"text","x":140,"y":758,"w":800,"text":"这些都可以是\n根据现实作出的选择","fontSize":42,"fontWeight":720,"lineHeight":1.48,"color":"#3F433E","align":"center"},
+        {"type":"line","x1":300,"y1":968,"x2":780,"y2":968,"stroke":"#B97855","strokeWidth":3,"opacity":0.5},
+        {"type":"textBox","x":130,"y":1038,"w":820,"minHeight":150,"paddingX":42,"paddingY":26,"text":"第一性原理让结论来自已经核对的条件，\n不是逼自己得到乐观答案","fontSize":37,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.27,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
