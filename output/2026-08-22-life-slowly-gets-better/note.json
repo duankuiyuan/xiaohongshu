@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "topic": "你要相信，人生一定可以慢慢变好",
+    "publishTitle": "你要相信，人生一定可以慢慢变好",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "读者会看到如何理解“慢慢变好”而不被它催促。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生，可以\n慢慢变好",
+      "subtitle": "不要求一直向上，也不急着替未来下结论",
+      "elements": [
+        {"type":"path","d":"M 144 850 C 305 710, 400 890, 544 770 C 680 658, 752 742, 930 552","stroke":"#879B82","strokeWidth":14,"fill":"none"},
+        {"type":"path","d":"M 144 850 C 305 710, 400 890, 544 770 C 680 658, 752 742, 930 552","stroke":"#F4F0E6","strokeWidth":4,"fill":"none","opacity":0.72},
+        {"type":"circle","cx":280,"cy":768,"r":17,"fill":"#B97855","stroke":"#F4F0E6","strokeWidth":5},
+        {"type":"circle","cx":543,"cy":770,"r":17,"fill":"#B97855","stroke":"#F4F0E6","strokeWidth":5},
+        {"type":"circle","cx":760,"cy":694,"r":17,"fill":"#B97855","stroke":"#F4F0E6","strokeWidth":5},
+        {"type":"circle","cx":930,"cy":552,"r":14,"fill":"#B97855","stroke":"#F4F0E6","strokeWidth":5},
+        {"type":"text","x":122,"y":906,"w":836,"text":"日子有起伏，也仍在向前展开","fontSize":34,"fontWeight":600,"color":"#718395","align":"center"},
+        {"type":"textBox","x":150,"y":990,"w":780,"minHeight":110,"paddingX":46,"paddingY":23,"text":"愿你不急着为此刻下最后的结论","fontSize":38,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"#D9C9A5","fillOpacity":0.33,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "今天，不等于全部",
+      "elements": [
+        {"type":"textBox","x":122,"y":276,"w":836,"minHeight":146,"paddingX":48,"paddingY":28,"text":"眼前的困难很真实。\n但不必替未来提前定论。","fontSize":44,"fontWeight":720,"lineHeight":1.4,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"circle","cx":265,"cy":696,"r":114,"fill":"#D9C9A5","opacity":0.46,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":154,"y":636,"w":222,"text":"今天","fontSize":50,"fontWeight":760,"align":"center"},
+        {"type":"text","x":154,"y":711,"w":222,"text":"只是其中一段","fontSize":29,"fontWeight":580,"color":"#718395","align":"center"},
+        {"type":"path","d":"M 396 696 C 506 616, 568 766, 675 684 C 770 611, 838 674, 930 596","stroke":"#718395","strokeWidth":7,"fill":"none"},
+        {"type":"node","cx":505,"cy":654,"r":14,"fill":"#879B82"},
+        {"type":"node","cx":676,"cy":684,"r":14,"fill":"#B97855"},
+        {"type":"node","cx":841,"cy":633,"r":14,"fill":"#879B82"},
+        {"type":"text","x":420,"y":796,"w":500,"text":"后面的路，还没有被今天写完","fontSize":38,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"textBox","x":146,"y":1016,"w":788,"minHeight":118,"paddingX":44,"paddingY":24,"text":"相信，不是忽略难处；\n而是不急着把难处当作结局。","fontSize":36,"fontWeight":680,"lineHeight":1.42,"align":"center","fill":"#F7F3EA","stroke":"#718395","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "变好，也会有起伏",
+      "elements": [
+        {"type":"text","x":126,"y":271,"w":828,"text":"没有一条人人相同的生活曲线","fontSize":41,"fontWeight":720,"align":"center"},
+        {"type":"path","d":"M 145 596 C 250 466, 350 748, 480 596 C 600 430, 687 738, 930 506","stroke":"#718395","strokeWidth":8,"fill":"none"},
+        {"type":"line","x1":145,"y1":596,"x2":930,"y2":596,"stroke":"#252724","strokeWidth":2,"opacity":0.20},
+        {"type":"node","cx":240,"cy":492,"r":14,"fill":"#879B82","label":"稳定","labelX":190,"labelY":416,"labelW":100,"fontSize":28},
+        {"type":"node","cx":480,"cy":596,"r":14,"fill":"#B97855","label":"波动","labelX":430,"labelY":668,"labelW":100,"fontSize":28},
+        {"type":"node","cx":748,"cy":616,"r":14,"fill":"#879B82","label":"长期变化","labelX":670,"labelY":690,"labelW":160,"fontSize":28},
+        {"type":"textBox","x":132,"y":806,"w":816,"minHeight":176,"paddingX":48,"paddingY":26,"text":"一项挪威 20 年随访观察到：\n生活满意度既有稳定，也有波动和长期变化。","fontSize":36,"fontWeight":680,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#B97855","strokeWidth":2,"radius":30},
+        {"type":"text","x":160,"y":1056,"w":760,"text":"它不能预测任何人的未来。\n它只提醒我们：轨迹并不单一。","fontSize":34,"fontWeight":600,"lineHeight":1.45,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "相信，不是逼自己乐观",
+      "elements": [
+        {"type":"rect","x":112,"y":276,"w":390,"h":560,"fill":"#F5E6D9","stroke":"#B97855","strokeWidth":2,"radius":32},
+        {"type":"rect","x":578,"y":276,"w":390,"h":560,"fill":"#E7EEE4","stroke":"#879B82","strokeWidth":2,"radius":32},
+        {"type":"pill","x":184,"y":320,"w":246,"text":"催促自己","fill":"#B97855","fontSize":30},
+        {"type":"text","x":156,"y":458,"w":302,"text":"“我应该\n快点好起来”","fontSize":43,"fontWeight":720,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":154,"y":646,"w":306,"text":"把相信变成\n另一种压力","fontSize":31,"fontWeight":580,"lineHeight":1.42,"color":"#718395","align":"center"},
+        {"type":"pill","x":650,"y":320,"w":246,"text":"留一点未知","fill":"#879B82","fontSize":30},
+        {"type":"text","x":622,"y":444,"w":302,"text":"“现在很难，\n但先不替以后定论”","fontSize":37,"fontWeight":720,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":620,"y":660,"w":306,"text":"允许自己\n暂时还不知道","fontSize":31,"fontWeight":580,"lineHeight":1.42,"color":"#718395","align":"center"},
+        {"type":"textBox","x":142,"y":966,"w":796,"minHeight":142,"paddingX":48,"paddingY":24,"text":"相信可以很轻：\n不是催促自己，而是为未来留一盏灯。","fontSize":38,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"#F7F3EA","stroke":"#718395","strokeWidth":2,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "给“慢慢”一点现实的位置",
+      "elements": [
+        {"type":"text","x":134,"y":276,"w":812,"text":"它不只靠意志，也可以有现实的支点。","fontSize":39,"fontWeight":680,"align":"center"},
+        {"type":"line","x1":292,"y1":652,"x2":540,"y2":530,"stroke":"#879B82","strokeWidth":5},
+        {"type":"line","x1":540,"y1":530,"x2":788,"y2":652,"stroke":"#718395","strokeWidth":5},
+        {"type":"line","x1":292,"y1":652,"x2":788,"y2":652,"stroke":"#B97855","strokeWidth":5},
+        {"type":"circle","cx":292,"cy":652,"r":118,"fill":"#D9C9A5","opacity":0.57,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":530,"r":118,"fill":"#879B82","opacity":0.30,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":788,"cy":652,"r":118,"fill":"#718395","opacity":0.24,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":202,"y":606,"w":180,"text":"休息","fontSize":45,"fontWeight":740,"align":"center"},
+        {"type":"text","x":450,"y":484,"w":180,"text":"调整","fontSize":45,"fontWeight":740,"align":"center"},
+        {"type":"text","x":698,"y":606,"w":180,"text":"支持","fontSize":45,"fontWeight":740,"align":"center"},
+        {"type":"text","x":154,"y":866,"w":772,"text":"休息、调整、向人求助，\n都不和相信冲突。","fontSize":40,"fontWeight":700,"lineHeight":1.45,"align":"center"},
+        {"type":"textBox","x":142,"y":1056,"w":796,"minHeight":106,"paddingX":44,"paddingY":22,"text":"不必只靠硬扛，才算在往前走。","fontSize":36,"fontWeight":680,"lineHeight":1.4,"align":"center","fill":"#879B82","fillOpacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "愿这句话是陪伴，\n不是命令",
+      "elements": [
+        {"type":"circle","cx":540,"cy":570,"r":222,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"circle","cx":540,"cy":570,"r":153,"fill":"#F4F0E6","opacity":0.93,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":370,"y":500,"w":340,"text":"不要求\n立刻好起来","fontSize":47,"fontWeight":740,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":180,"y":874,"w":720,"text":"当困难过重时，\n先获得具体支持，也是在照顾生活。","fontSize":40,"fontWeight":680,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":142,"y":1100,"w":796,"minHeight":108,"paddingX":46,"paddingY":24,"text":"愿你慢慢来，也愿你不必独自承担。","fontSize":37,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"#718395","fillOpacity":0.13,"stroke":"#718395","strokeWidth":2,"radius":30}
+      ]
+    }
+  ]
+}
