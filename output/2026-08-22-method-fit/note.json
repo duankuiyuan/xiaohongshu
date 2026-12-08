@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "topic": "好方法为何总用不下去",
+    "publishTitle": "合适练习题02｜好方法为何总用不下去",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "从任务、代价和结果三个角度，判断一个好方法是否适合当前自己。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "好方法，也可能\n不合适",
+      "subtitle": "合适，要看任务、代价和结果",
+      "elements": [
+        {"type":"pill","x":716,"y":86,"w":268,"text":"合适练习题 02","fill":"#718395","color":"#F4F0E6"},
+        {"type":"textBox","x":346,"y":532,"w":388,"minHeight":102,"paddingX":32,"paddingY":20,"text":"好方法","fontSize":46,"fontWeight":840,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":34,"align":"center"},
+        {"type":"arrow","x1":540,"y1":654,"x2":540,"y2":730,"stroke":"#718395","strokeWidth":4},
+        {"type":"card","x":108,"y":770,"w":256,"h":214,"title":"任务","body":"它解决\n哪件学习事？","accent":"#879B82","titleSize":40,"bodySize":30},
+        {"type":"card","x":412,"y":770,"w":256,"h":214,"title":"代价","body":"现在的条件\n承受得起吗？","accent":"#B97855","titleSize":40,"bodySize":30},
+        {"type":"card","x":716,"y":770,"w":256,"h":214,"title":"结果","body":"有没有帮到\n要完成的事？","accent":"#718395","titleSize":40,"bodySize":30},
+        {"type":"arrow","x1":540,"y1":1012,"x2":540,"y2":1072,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":252,"y":1104,"w":576,"minHeight":112,"paddingX":36,"paddingY":22,"text":"适合现在的我","fontSize":42,"fontWeight":820,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "任务：它解决的是哪件事",
+      "elements": [
+        {"type":"labelRow","x":112,"y":300,"w":856,"h":108,"labelW":222,"gap":38,"label":"记住","labelFill":"#718395","text":"隔一段时间，还能回忆出要点","labelFontSize":32,"fontSize":35,"fontWeight":760},
+        {"type":"labelRow","x":112,"y":492,"w":856,"h":108,"labelW":222,"gap":38,"label":"理解","labelFill":"#879B82","text":"能说清内容之间的关系","labelFontSize":32,"fontSize":35,"fontWeight":760},
+        {"type":"labelRow","x":112,"y":684,"w":856,"h":108,"labelW":222,"gap":38,"label":"应用","labelFill":"#B97855","text":"能完成相似题目或真实任务","labelFontSize":32,"fontSize":35,"fontWeight":760},
+        {"type":"textBox","x":126,"y":966,"w":828,"minHeight":182,"paddingX":40,"paddingY":26,"text":"不是所有“学不会”，\n都需要同一种方法。","fontSize":43,"fontWeight":820,"lineHeight":1.4,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":3,"radius":30,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "代价：现在的条件撑得住吗",
+      "elements": [
+        {"type":"comparison","x":96,"y":262,"w":888,"h":518,"left":{"title":"方法的要求","items":["能留出一段完整时间","事先准备好材料","有足够专注来完成"]},"right":{"title":"我现在的条件","items":["时间常被切得很碎","材料还没整理出来","精力只够处理一小段"]},"leftColor":"#718395","rightColor":"#B97855"},
+        {"type":"textBox","x":124,"y":894,"w":832,"minHeight":188,"paddingX":42,"paddingY":26,"text":"条件不够，不等于你不够努力，\n它只是说明：这套做法暂时成本太高。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":248,"y":1188,"w":584,"text":"可以先缩小一次尝试的范围","fill":"#718395","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "结果：它有没有帮到你要完成的事",
+      "elements": [
+        {"type":"steps","x":144,"y":286,"w":792,"items":[{"title":"先选一个要完成的事","body":"例如记住要点、解释概念或完成题目"},{"title":"再用方法试一次","body":"不同时换多个方法，才看得清变化"},{"title":"最后看对应结果","body":"回忆、解释或应用有没有更容易"}],"direction":"vertical"},
+        {"type":"textBox","x":126,"y":836,"w":828,"minHeight":202,"paddingX":42,"paddingY":28,"text":"不只看用了几天，\n还要看它有没有帮到\n你原本要完成的学习任务。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"pill","x":276,"y":1152,"w":528,"text":"结果对得上，才值得继续投入","fill":"#879B82","color":"#F4F0E6"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "用不下去，不等于它没价值",
+      "elements": [
+        {"type":"comparison","x":96,"y":280,"w":888,"h":500,"left":{"title":"暂时不合适","items":["现在的任务并不需要它","当前条件很难承受","结果还没有对上要解决的事"]},"right":{"title":"换个情境再判断","items":["任务变了，方法可能有用","条件变了，成本可能降低","目标更清楚，结果也更容易看见"]},"leftColor":"#B97855","rightColor":"#879B82"},
+        {"type":"textBox","x":124,"y":886,"w":832,"minHeight":184,"paddingX":42,"paddingY":26,"text":"放下或调整一种方法，\n不是否定它，也不是否定自己。","fontSize":41,"fontWeight":820,"lineHeight":1.4,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30,"align":"center"},
+        {"type":"textBox","x":164,"y":1156,"w":752,"minHeight":112,"paddingX":36,"paddingY":20,"text":"它可能只是还没有匹配到现在的任务与条件。","fontSize":32,"fontWeight":740,"lineHeight":1.38,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2,"radius":28,"align":"center"}
+      ]
+    }
+  ]
+}
