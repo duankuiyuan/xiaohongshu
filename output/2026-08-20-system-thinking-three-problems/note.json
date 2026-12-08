@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "topic": "用系统思考去看3个复杂问题",
+    "publishTitle": "用系统思考去看3个复杂问题",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"越努力越焦虑？","learningPage":2},
+      {"coverText":"越想控制越失控？","learningPage":3},
+      {"coverText":"越讲道理关系越远？","learningPage":4}
+    ],
+    "pageCountReason": "按创作方案保留封面、系统思考引入、三个问题的独立回路页、总结页与思考页。三个问题各含不同基模与解法，合并会使回路图和字号难以在手机端阅读。"
+  },
+  "pages": [
+    {
+      "kind":"cover",
+      "title":"用系统思考去看\n3个复杂问题",
+      "titleSize":70,
+      "subtitle":"不是你的错，是系统在报警",
+      "subtitleSize":32,
+      "elements":[
+        {"type":"textBox","x":108,"y":520,"w":864,"minHeight":98,"paddingX":34,"paddingY":20,"text":"看起来是个人问题，其实是系统结构在维持问题","fontSize":34,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"#D9C9A5","fillOpacity":0.36,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"labelRow","x":128,"y":690,"w":824,"h":82,"labelW":308,"gap":34,"label":"越努力越焦虑？","labelFill":"#879B82","labelFontSize":29,"text":"增长极限：限制因素会反弹","fontSize":34,"fontWeight":760},
+        {"type":"labelRow","x":128,"y":822,"w":824,"h":82,"labelW":308,"gap":34,"label":"越想控制越失控？","labelFill":"#718395","labelFontSize":29,"text":"转移负担：依赖症状解","fontSize":34,"fontWeight":760},
+        {"type":"labelRow","x":128,"y":954,"w":824,"h":82,"labelW":308,"gap":34,"label":"越讲道理关系越远？","labelFill":"#B97855","labelFontSize":29,"text":"对抗回路：双方都在防御","fontSize":34,"fontWeight":760},
+        {"type":"path","d":"M 260 1148 C 400 1068, 690 1068, 820 1148","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":820,"y1":1148,"x2":715,"y2":1184,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":200,"y":1216,"w":680,"text":"不是加码，而是看见整个回路","fontSize":38,"fontWeight":830,"align":"center"}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"系统思考是什么？",
+      "titleSize":53,
+      "elements":[
+        {"type":"textBox","x":110,"y":278,"w":860,"minHeight":112,"paddingX":42,"paddingY":22,"text":"系统思考 = 不看单点，看回路。","fontSize":42,"fontWeight":840,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":150,"y":446,"w":780,"text":"A 影响 B，B 影响 C，C 又回来影响 A。","fontSize":36,"fontWeight":720,"color":"#4C504B","align":"center"},
+        {"type":"circle","cx":540,"cy":750,"r":108,"fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":446,"y":712,"w":188,"text":"A 的\n行动","fontSize":36,"fontWeight":820,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":250,"cy":650,"r":88,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":176,"y":619,"w":148,"text":"B 的\n变化","fontSize":32,"fontWeight":790,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":830,"cy":650,"r":88,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":756,"y":619,"w":148,"text":"C 的\n变化","fontSize":32,"fontWeight":790,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":540,"cy":1042,"r":88,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":466,"y":1011,"w":148,"text":"下一次\n行动","fontSize":32,"fontWeight":790,"lineHeight":1.2,"align":"center"},
+        {"type":"arrow","x1":322,"y1":680,"x2":443,"y2":723,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":637,"y1":723,"x2":758,"y2":680,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":790,"y1":720,"x2":610,"y2":970,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":470,"y1":970,"x2":290,"y2":720,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":136,"y":1196,"w":808,"minHeight":90,"paddingX":34,"paddingY":18,"text":"很多问题会反复出现，是因为我们只盯着局部，没看见整个回路。","fontSize":33,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"#718395","fillOpacity":0.14,"stroke":"#718395","strokeWidth":2,"radius":26}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"越努力越焦虑？增长极限",
+      "titleSize":50,
+      "elements":[
+        {"type":"textBox","x":110,"y":276,"w":860,"minHeight":102,"paddingX":36,"paddingY":20,"text":"增长会遇到限制因素；越用力推增长回路，限制因素反弹越强。","fontSize":35,"fontWeight":780,"lineHeight":1.38,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"pill","x":124,"y":446,"w":280,"text":"增强回路","fill":"#879B82","fontSize":29},
+        {"type":"circle","cx":250,"cy":620,"r":70,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":184,"y":593,"w":132,"text":"努力↑","fontSize":34,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":540,"cy":620,"r":70,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":474,"y":593,"w":132,"text":"成果↑","fontSize":34,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":830,"cy":620,"r":70,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":756,"y":580,"w":148,"text":"自我要求\n↑","fontSize":31,"fontWeight":820,"lineHeight":1.16,"align":"center"},
+        {"type":"arrow","x1":320,"y1":620,"x2":465,"y2":620,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":610,"y1":620,"x2":745,"y2":620,"stroke":"#879B82","strokeWidth":5},
+        {"type":"path","d":"M 830 690 C 780 780, 350 780, 250 690","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":250,"y1":690,"x2":300,"y2":675,"stroke":"#879B82","strokeWidth":5},
+        {"type":"pill","x":124,"y":840,"w":330,"text":"调节回路（有延迟）","fill":"#B97855","fontSize":28},
+        {"type":"circle","cx":540,"cy":930,"r":60,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":484,"y":907,"w":112,"text":"努力↑","fontSize":30,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":790,"cy":1035,"r":60,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":734,"y":1012,"w":112,"text":"疲劳↑","fontSize":30,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":694,"cy":1172,"r":60,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":638,"y":1149,"w":112,"text":"效率↓","fontSize":30,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":386,"cy":1172,"r":60,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":330,"y":1149,"w":112,"text":"成果↓","fontSize":30,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":290,"cy":1035,"r":60,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":224,"y":1012,"w":132,"text":"更努力↑","fontSize":29,"fontWeight":820,"align":"center"},
+        {"type":"arrow","x1":600,"y1":955,"x2":730,"y2":1010,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":755,"y1":1085,"x2":725,"y2":1122,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":634,"y1":1172,"x2":454,"y2":1172,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":355,"y1":1122,"x2":325,"y2":1085,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":350,"y1":1010,"x2":480,"y2":955,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":126,"y":1260,"w":828,"minHeight":70,"paddingX":28,"paddingY":15,"text":"系统解法：找限制因素（休息、方法、资源），而不是继续加码。","fontSize":30,"fontWeight":800,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":24}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"越想控制越失控？转移负担",
+      "titleSize":49,
+      "elements":[
+        {"type":"textBox","x":110,"y":276,"w":860,"minHeight":98,"paddingX":36,"paddingY":19,"text":"控制能短期缓解问题；一旦依赖它，根本解就更难长出来。","fontSize":35,"fontWeight":780,"lineHeight":1.35,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"steps","x":154,"y":462,"w":772,"gap":148,"fontSize":35,"color":"#718395","items":[{"title":"问题出现","body":"感到失控、害怕结果变差"},{"title":"用控制手段","body":"限制、压抑、替对方安排"},{"title":"短期缓解","body":"症状变轻，依赖控制"}]},
+        {"type":"textBox","x":124,"y":928,"w":832,"minHeight":120,"paddingX":38,"paddingY":20,"text":"控制 → 反弹／反抗 → 问题加剧 → 更想控制","fontSize":37,"fontWeight":840,"lineHeight":1.34,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"text","x":142,"y":1102,"w":796,"text":"常见场景：节食减肥、压抑情绪、管控孩子。","fontSize":34,"fontWeight":720,"color":"#4C504B","align":"center"},
+        {"type":"labelRow","x":112,"y":1180,"w":856,"h":82,"labelW":245,"gap":34,"label":"系统解法","labelFill":"#879B82","labelFontSize":28,"text":"调整饮食结构、接纳情绪、培养自主","fontSize":33,"fontWeight":790}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"越讲道理关系越远？对抗回路",
+      "titleSize":48,
+      "elements":[
+        {"type":"textBox","x":110,"y":272,"w":860,"minHeight":102,"paddingX":36,"paddingY":20,"text":"问题不只在内容对错，而在双方都触发了对方的防御回路。","fontSize":35,"fontWeight":780,"lineHeight":1.38,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"circle","cx":272,"cy":610,"r":96,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":180,"y":568,"w":184,"text":"A 讲道理","fontSize":36,"fontWeight":820,"align":"center"},
+        {"type":"circle","cx":810,"cy":610,"r":96,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":718,"y":550,"w":184,"text":"B 听到\n“被否定”","fontSize":34,"fontWeight":820,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":810,"cy":922,"r":96,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":718,"y":880,"w":184,"text":"B 防御\n或沉默","fontSize":34,"fontWeight":820,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":272,"cy":922,"r":96,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":180,"y":880,"w":184,"text":"A 觉得\n不被理解","fontSize":34,"fontWeight":820,"lineHeight":1.2,"align":"center"},
+        {"type":"arrow","x1":368,"y1":610,"x2":710,"y2":610,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":810,"y1":706,"x2":810,"y2":820,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":714,"y1":922,"x2":370,"y2":922,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":272,"y1":826,"x2":272,"y2":706,"stroke":"#718395","strokeWidth":5},
+        {"type":"textBox","x":122,"y":1132,"w":836,"minHeight":112,"paddingX":40,"paddingY":20,"text":"系统解法：先共情再沟通，或者暂停一下，让双方先退出防御。","fontSize":36,"fontWeight":820,"lineHeight":1.36,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":2,"radius":29}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"3个问题背后的共同智慧",
+      "titleSize":49,
+      "elements":[
+        {"type":"labelRow","x":112,"y":275,"w":856,"h":112,"labelW":245,"gap":34,"label":"越努力越焦虑","labelFill":"#879B82","labelFontSize":28,"text":"只看到了增强回路，没看到限制因素","fontSize":34,"fontWeight":790},
+        {"type":"labelRow","x":112,"y":467,"w":856,"h":112,"labelW":245,"gap":34,"label":"越想控制越失控","labelFill":"#718395","labelFontSize":28,"text":"依赖症状解，没找到根本解","fontSize":34,"fontWeight":790},
+        {"type":"labelRow","x":112,"y":659,"w":856,"h":112,"labelW":245,"gap":34,"label":"越讲道理关系越远","labelFill":"#B97855","labelFontSize":28,"text":"陷入对抗回路，没看见对方的心智模式","fontSize":33,"fontWeight":790},
+        {"type":"textBox","x":112,"y":895,"w":856,"minHeight":166,"paddingX":44,"paddingY":25,"text":"系统思考不是让你不努力、不控制、不讲道理，\n而是让你看见整个回路，找到杠杆点。","fontSize":41,"fontWeight":850,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.38,"stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"text","x":160,"y":1169,"w":760,"text":"先看结构，再选择下一步。","fontSize":36,"fontWeight":780,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind":"thinking",
+      "title":"所有反复挣扎，背后都有回路",
+      "titleSize":51,
+      "elements":[
+        {"type":"textBox","x":116,"y":280,"w":848,"minHeight":310,"paddingX":54,"paddingY":42,"text":"“所有让你反复挣扎的问题，\n背后都有一个你没看见的回路。\n看见它，问题就开始松动。”","fontSize":48,"fontWeight":820,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"path","d":"M 260 808 C 390 670, 690 670, 820 808 C 690 946, 390 946, 260 808","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"circle","cx":540,"cy":808,"r":94,"fill":"#D9C9A5","fillOpacity":0.45,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":448,"y":773,"w":184,"text":"看见\n回路","fontSize":39,"fontWeight":840,"lineHeight":1.2,"align":"center"},
+        {"type":"textBox","x":154,"y":1046,"w":772,"minHeight":110,"paddingX":40,"paddingY":20,"text":"不是立刻找到万能答案，\n而是从“继续用力”转向“重新观察”。","fontSize":37,"fontWeight":760,"lineHeight":1.4,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":2,"radius":29}
+      ]
+    }
+  ]
+}
