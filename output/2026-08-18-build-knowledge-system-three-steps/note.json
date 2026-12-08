@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "topic": "普通人建立知识体系",
+    "publishTitle": "普通人建立知识体系，3步就够",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"一个主题","learningPage":1},
+      {"coverText":"三个问题","learningPage":2},
+      {"coverText":"一张图","learningPage":3}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "知识体系\n没那么难",
+      "titleSize": 80,
+      "subtitle": "普通人，3步就够",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"pill","x":116,"y":572,"w":228,"h":76,"text":"01 一个主题","fill":"#718395","fontSize":28},
+        {"type":"text","x":386,"y":584,"w":558,"text":"缩小学习范围","fontSize":38,"fontWeight":850,"color":"#252724","align":"left"},
+        {"type":"line","x1":230,"y1":664,"x2":230,"y2":744,"stroke":"#D9C9A5","strokeWidth":6},
+        {"type":"pill","x":116,"y":760,"w":228,"h":76,"text":"02 三个问题","fill":"#879B82","fontSize":28},
+        {"type":"text","x":386,"y":772,"w":558,"text":"倒推需要学什么","fontSize":38,"fontWeight":850,"color":"#252724","align":"left"},
+        {"type":"line","x1":230,"y1":852,"x2":230,"y2":932,"stroke":"#D9C9A5","strokeWidth":6},
+        {"type":"pill","x":116,"y":948,"w":228,"h":76,"text":"03 一张图","fill":"#B97855","fontSize":28},
+        {"type":"text","x":386,"y":960,"w":558,"text":"把零散知识连起来","fontSize":38,"fontWeight":850,"color":"#252724","align":"left"},
+        {"type":"textBox","x":128,"y":1090,"w":824,"minHeight":126,"paddingX":40,"paddingY":24,"text":"主题决定边界，问题筛选知识，图建立关系","fontSize":33,"fontWeight":820,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一个主题：为什么你学得很乱？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"comparison","x":100,"y":268,"w":880,"h":490,"left":{"title":"看见什么学什么","items":["收藏文章和书摘","跟着新概念换方向","知识各自有用，却没有关系"]},"right":{"title":"围绕一个主题","items":["从反复出现的问题开始","只学习当前需要的内容","让新知识回答同一个问题"]}},
+        {"type":"textBox","x":124,"y":810,"w":832,"minHeight":158,"paddingX":40,"paddingY":24,"text":"范围太大：学习心理学\n缩小主题：为什么越重要的任务，越容易拖延？","fontSize":33,"fontWeight":760,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"textBox","x":124,"y":1026,"w":832,"minHeight":120,"paddingX":40,"paddingY":24,"text":"先选一个近期反复出现、确实想解决的问题","fontSize":35,"fontWeight":850,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "三个问题：从解决问题倒推学习",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":140,"y":268,"w":800,"minHeight":180,"paddingX":42,"paddingY":26,"text":"① 我具体想解决什么？\n例：读完一本书后，无法复述主要观点","fontSize":34,"fontWeight":790,"lineHeight":1.48,"align":"left","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":466,"x2":540,"y2":502,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":140,"y":518,"w":800,"minHeight":180,"paddingX":42,"paddingY":26,"text":"② 为了解决它，我必须弄懂什么？\n主动回忆、知识关联与间隔复习","fontSize":34,"fontWeight":790,"lineHeight":1.48,"align":"left","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":716,"x2":540,"y2":752,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":140,"y":768,"w":800,"minHeight":180,"paddingX":42,"paddingY":26,"text":"③ 我准备用什么行动验证？\n合上书复述，隔一天再次回忆","fontSize":34,"fontWeight":790,"lineHeight":1.48,"align":"left","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"pill","x":166,"y":1018,"w":748,"h":88,"text":"根据问题决定学什么，而不是遇到什么学什么","fill":"#879B82","fontSize":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一张图：把零散知识连起来",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":146,"y":284,"w":788,"minHeight":170,"paddingX":42,"paddingY":24,"text":"具体问题 → 可能原因\n读完说不出重点 → 只有重读，没有主动提取","fontSize":33,"fontWeight":780,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":472,"x2":540,"y2":520,"stroke":"#718395","strokeWidth":7},
+        {"type":"textBox","x":146,"y":536,"w":788,"minHeight":170,"paddingX":42,"paddingY":24,"text":"相关知识 → 可行方法\n主动回忆 → 合上书，用自己的话复述","fontSize":33,"fontWeight":780,"lineHeight":1.5,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":724,"x2":540,"y2":772,"stroke":"#879B82","strokeWidth":7},
+        {"type":"textBox","x":146,"y":788,"w":788,"minHeight":170,"paddingX":42,"paddingY":24,"text":"实际行动 → 使用反馈\n每章写下三个要点 → 隔一天检查哪里仍说不清","fontSize":33,"fontWeight":780,"lineHeight":1.5,"align":"center","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":130,"y":1034,"w":820,"minHeight":112,"paddingX":38,"paddingY":22,"text":"新知识加入前先问：它解释哪一步？改变哪个行动？","fontSize":32,"fontWeight":850,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "知识越多，体系就越完整吗？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"circle","cx":300,"cy":440,"r":172,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":170,"y":338,"w":260,"text":"收集规模\n越来越大","fontSize":42,"fontWeight":850,"lineHeight":1.42,"color":"#9A5C3F","align":"center"},
+        {"type":"text","x":180,"y":487,"w":240,"text":"资料更多\n分类更细","fontSize":29,"fontWeight":650,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"circle","cx":780,"cy":440,"r":172,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":650,"y":338,"w":260,"text":"解决能力\n越来越强","fontSize":42,"fontWeight":850,"lineHeight":1.42,"color":"#4F6750","align":"center"},
+        {"type":"text","x":660,"y":487,"w":240,"text":"能解释\n能行动、能修正","fontSize":29,"fontWeight":650,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":468,"y":382,"w":144,"text":"≠","fontSize":72,"fontWeight":850,"color":"#718395","align":"center"},
+        {"type":"textBox","x":128,"y":686,"w":824,"minHeight":168,"paddingX":42,"paddingY":26,"text":"三步给出的是起点\n体系仍要在使用、反馈和修正中继续生长","fontSize":35,"fontWeight":800,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"textBox","x":128,"y":924,"w":824,"minHeight":146,"paddingX":42,"paddingY":26,"text":"可以不完整，但要有方向\n可以很小，但要能够被使用","fontSize":37,"fontWeight":880,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
