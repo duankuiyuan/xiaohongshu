@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "topic": "普通人如何与AI协作",
+    "publishTitle": "普通人真正该学的是AI协作",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "不教某个AI工具，而是说明普通人怎样把AI当作协作者"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "普通人真正该学的，不是AI，\n而是怎么和AI一起工作",
+      "titleSize": 55,
+      "subtitle": "工具一直在变，协作能力不会",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"rect","x":112,"y":500,"w":856,"h":516,"fill":"#D9C9A5","opacity":0.14,"stroke":"#879B82","strokeWidth":2,"radius":42},
+        {"type":"line","x1":190,"y1":800,"x2":890,"y2":800,"stroke":"#879B82","strokeWidth":7},
+        {"type":"line","x1":245,"y1":800,"x2":225,"y2":955,"stroke":"#879B82","strokeWidth":6},
+        {"type":"line","x1":835,"y1":800,"x2":855,"y2":955,"stroke":"#879B82","strokeWidth":6},
+
+        {"type":"circle","cx":310,"cy":616,"r":48,"fill":"#B97855","opacity":0.88},
+        {"type":"path","d":"M 270 680 C 272 628, 348 628, 352 680 L 370 794 L 250 794 Z","fill":"#879B82","stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":286,"y1":794,"x2":276,"y2":926,"stroke":"#718395","strokeWidth":7},
+        {"type":"line","x1":336,"y1":794,"x2":346,"y2":926,"stroke":"#718395","strokeWidth":7},
+        {"type":"line","x1":352,"y1":700,"x2":446,"y2":768,"stroke":"#879B82","strokeWidth":7},
+
+        {"type":"rect","x":455,"y":724,"w":178,"h":76,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3,"radius":10},
+        {"type":"text","x":475,"y":743,"w":138,"text":"共同完成","fontSize":28,"fontWeight":740,"color":"#5F7182","align":"center"},
+        {"type":"arrow","x1":625,"y1":762,"x2":690,"y2":762,"stroke":"#B97855","strokeWidth":5},
+
+        {"type":"path","d":"M 710 600 L 710 760 L 842 760 L 842 600","stroke":"#718395","strokeWidth":7,"fill":"none","opacity":0.42},
+        {"type":"line","x1":708,"y1":670,"x2":842,"y2":670,"stroke":"#718395","strokeWidth":5,"opacity":0.42},
+        {"type":"line","x1":728,"y1":760,"x2":714,"y2":928,"stroke":"#718395","strokeWidth":7,"opacity":0.42},
+        {"type":"line","x1":824,"y1":760,"x2":838,"y2":928,"stroke":"#718395","strokeWidth":7,"opacity":0.42},
+        {"type":"pill","x":680,"y":940,"w":190,"h":64,"text":"新的协作者","fill":"#718395","fontSize":28,"fontWeight":760,"opacity":0.78},
+
+        {"type":"textBox","x":132,"y":1060,"w":816,"minHeight":108,"paddingX":40,"paddingY":24,"text":"从今天开始，你的工作桌上，\n多了一个新的协作者。","fontSize":36,"fontWeight":780,"lineHeight":1.42,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "工具一直在变，协作能力不会",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":132,"y":286,"w":816,"minHeight":118,"paddingX":40,"paddingY":22,"text":"提示词、图片、PPT、文案\n这些工具用法当然有用","fontSize":38,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#879B82","strokeWidth":2,"radius":28},
+
+        {"type":"pill","x":112,"y":486,"w":184,"h":70,"text":"提示词","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":336,"y":486,"w":184,"h":70,"text":"AI图片","fill":"#718395","fontSize":30},
+        {"type":"pill","x":560,"y":486,"w":184,"h":70,"text":"PPT","fill":"#B97855","fontSize":30},
+        {"type":"pill","x":784,"y":486,"w":184,"h":70,"text":"文案","fill":"#879B82","fontSize":30},
+        {"type":"path","d":"M 164 600 C 360 690, 720 540, 916 640","stroke":"#718395","strokeWidth":4,"fill":"none"},
+        {"type":"arrow","x1":890,"y1":627,"x2":916,"y2":640,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":166,"y":675,"w":748,"text":"具体工具会继续变化，今天的用法以后可能不再重要","fontSize":34,"fontWeight":690,"color":"#5F7182","align":"center"},
+
+        {"type":"textBox","x":126,"y":790,"w":828,"minHeight":152,"paddingX":42,"paddingY":25,"text":"所以问题不只是在问：\n“这个AI到底怎么用？”","fontSize":38,"fontWeight":760,"lineHeight":1.44,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"arrow","x1":540,"y1":966,"x2":540,"y2":1020,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":134,"y":1040,"w":812,"minHeight":148,"paddingX":42,"paddingY":25,"text":"更值得长期学习的是：\n“我怎么把AI变成自己的协作者？”","fontSize":39,"fontWeight":790,"lineHeight":1.44,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把任务交给AI，不等于和AI协作",
+      "titleSize": 47,
+      "elements": [
+        {"type":"textBox","x":138,"y":286,"w":804,"minHeight":116,"paddingX":40,"paddingY":22,"text":"工具思维：“帮我写一份活动策划。”\n然后直接复制结果。","fontSize":36,"fontWeight":740,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#879B82","strokeWidth":2,"radius":28},
+
+        {"type":"pill","x":390,"y":452,"w":300,"h":68,"text":"一起完成工作方案","fill":"#718395","fontSize":30,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":552,"w":848,"h":76,"labelW":212,"gap":34,"label":"我来做","labelFill":"#879B82","labelFontSize":29,"text":"先想清楚目标是什么","fontSize":34,"fontWeight":740},
+        {"type":"labelRow","x":116,"y":666,"w":848,"h":76,"labelW":212,"gap":34,"label":"AI协助","labelFill":"#718395","labelFontSize":29,"text":"搜集可能的思路","fontSize":34,"fontWeight":740},
+        {"type":"labelRow","x":116,"y":780,"w":848,"h":76,"labelW":212,"gap":34,"label":"我来做","labelFill":"#879B82","labelFontSize":29,"text":"判断哪些方向值得继续","fontSize":34,"fontWeight":740},
+        {"type":"labelRow","x":116,"y":894,"w":848,"h":76,"labelW":212,"gap":34,"label":"AI协助","labelFill":"#718395","labelFontSize":29,"text":"把选中的方向展开","fontSize":34,"fontWeight":740},
+        {"type":"labelRow","x":116,"y":1008,"w":848,"h":76,"labelW":212,"gap":34,"label":"我来做","labelFill":"#B97855","labelFontSize":29,"text":"决定最后留下什么","fontSize":34,"fontWeight":760},
+
+        {"type":"textBox","x":140,"y":1140,"w":800,"minHeight":108,"paddingX":40,"paddingY":22,"text":"前者是把任务交给AI\n后者是和AI一起完成任务","fontSize":36,"fontWeight":790,"lineHeight":1.42,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一件要学的：把问题说清楚",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":132,"y":286,"w":816,"text":"同样是“写方案”，AI面对的任务并不相同","fontSize":35,"fontWeight":720,"color":"#4C504B","align":"center"},
+        {"type":"card","x":94,"y":382,"w":370,"h":312,"title":"模糊的问题","titleSize":36,"body":"“帮我写个方案。”\n\n自己还没有说清楚\n到底想解决什么","bodySize":31,"accent":"#718395"},
+        {"type":"card","x":500,"y":382,"w":486,"h":312,"title":"清楚的问题","titleSize":36,"body":"“给第一次参加活动的新用户\n设计一场30分钟的入门活动，\n希望他们结束后愿意继续参加。”","bodySize":30,"accent":"#879B82"},
+        {"type":"arrow","x1":460,"y1":538,"x2":494,"y2":538,"stroke":"#B97855","strokeWidth":5},
+
+        {"type":"textBox","x":128,"y":778,"w":824,"minHeight":152,"paddingX":42,"paddingY":25,"text":"AI给出的答案不好，\n不一定是AI不够聪明。\n有时是我们还没想清楚要解决什么。","fontSize":36,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":140,"y":988,"w":800,"minHeight":110,"paddingX":40,"paddingY":23,"text":"把模糊的感觉，变成清楚的问题。","fontSize":40,"fontWeight":790,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"text","x":164,"y":1148,"w":752,"text":"这不仅是在训练AI，\n也是在训练我们自己思考。","fontSize":38,"fontWeight":750,"lineHeight":1.45,"color":"#4C504B","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二件要学的：把事情拆开",
+      "titleSize": 48,
+      "elements": [
+        {"type":"pill","x":390,"y":286,"w":300,"h":72,"text":"做一次旅行攻略","fill":"#B97855","fontSize":32,"fontWeight":780},
+        {"type":"line","x1":540,"y1":358,"x2":540,"y2":420,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"pill","x":86,"y":438,"w":190,"h":64,"text":"目的地选择","fill":"#879B82","fontSize":27},
+        {"type":"pill","x":326,"y":438,"w":190,"h":64,"text":"预算规划","fill":"#718395","fontSize":27},
+        {"type":"pill","x":566,"y":438,"w":190,"h":64,"text":"交通安排","fill":"#879B82","fontSize":27},
+        {"type":"pill","x":806,"y":438,"w":190,"h":64,"text":"住宿选择","fill":"#718395","fontSize":27},
+        {"type":"pill","x":166,"y":542,"w":190,"h":64,"text":"路线设计","fill":"#718395","fontSize":27},
+        {"type":"pill","x":446,"y":542,"w":190,"h":64,"text":"餐厅筛选","fill":"#879B82","fontSize":27},
+        {"type":"pill","x":726,"y":542,"w":190,"h":64,"text":"天气准备","fill":"#B97855","fontSize":27},
+
+        {"type":"text","x":128,"y":684,"w":824,"text":"拆开以后，再判断哪些可以交给AI，哪些需要自己决定","fontSize":34,"fontWeight":730,"align":"center"},
+        {"type":"comparison","x":96,"y":780,"w":888,"h":350,"left":{"title":"AI适合协助","items":["整理、比较","归纳、生成初稿"]},"right":{"title":"自己负责","items":["目标、取舍","判断、最终决定"]}},
+        {"type":"textBox","x":136,"y":1170,"w":808,"minHeight":94,"paddingX":40,"paddingY":21,"text":"会使用AI的人，也可能是更会拆问题的人。","fontSize":36,"fontWeight":780,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三件要学的：别急着相信AI",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":130,"y":286,"w":820,"minHeight":150,"paddingX":42,"paddingY":24,"text":"AI常常说得逻辑完整、语言流畅，\n甚至比我们自己说得还专业。","fontSize":37,"fontWeight":750,"lineHeight":1.43,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":174,"y":486,"w":732,"minHeight":98,"paddingX":38,"paddingY":21,"text":"说得像真的，和真的，是两回事。","fontSize":40,"fontWeight":790,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":3,"radius":28},
+
+        {"type":"labelRow","x":112,"y":658,"w":856,"h":76,"labelW":148,"gap":34,"label":"01","labelFill":"#879B82","labelFontSize":29,"text":"信息从哪里来？","fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":764,"w":856,"h":76,"labelW":148,"gap":34,"label":"02","labelFill":"#718395","labelFontSize":29,"text":"有没有遗漏条件？","fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":870,"w":856,"h":76,"labelW":148,"gap":34,"label":"03","labelFill":"#879B82","labelFontSize":29,"text":"这个结论适不适合我？","fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":976,"w":856,"h":76,"labelW":148,"gap":34,"label":"04","labelFill":"#718395","labelFontSize":29,"text":"有没有其他解释？","fontSize":35,"fontWeight":740},
+
+        {"type":"textBox","x":158,"y":1138,"w":764,"minHeight":112,"paddingX":40,"paddingY":23,"text":"思考，是不着急相信。","fontSize":43,"fontWeight":820,"align":"center","fill":"#B97855","fillOpacity":0.11,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第四件要学的：和AI反复修改",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":134,"y":280,"w":812,"text":"协作不是问一句、答一句，而是一轮轮反馈","fontSize":35,"fontWeight":720,"align":"center"},
+        {"type":"labelRow","x":110,"y":364,"w":860,"h":70,"labelW":152,"gap":30,"label":"第1轮","labelFill":"#879B82","labelFontSize":28,"text":"给我10个方向","fontSize":32,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":454,"w":860,"h":70,"labelW":152,"gap":30,"label":"第2轮","labelFill":"#718395","labelFontSize":28,"text":"第3个方向不错，展开","fontSize":32,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":544,"w":860,"h":70,"labelW":152,"gap":30,"label":"第3轮","labelFill":"#879B82","labelFontSize":28,"text":"太专业了，换成普通人听得懂的话","fontSize":31,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":634,"w":860,"h":70,"labelW":152,"gap":30,"label":"第4轮","labelFill":"#718395","labelFontSize":28,"text":"这个例子不贴近生活，换一个","fontSize":31,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":724,"w":860,"h":70,"labelW":152,"gap":30,"label":"第5轮","labelFill":"#B97855","labelFontSize":28,"text":"保留这一部分，其他全部重写","fontSize":31,"fontWeight":730},
+
+        {"type":"textBox","x":126,"y":842,"w":828,"minHeight":130,"paddingX":42,"paddingY":23,"text":"AI真正有价值的地方，不只是给出答案，\n还可以陪你把模糊的想法一点点变清楚。","fontSize":35,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":28},
+
+        {"type":"pill","x":104,"y":1020,"w":188,"h":64,"text":"提问","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":332,"y":1020,"w":188,"h":64,"text":"拆解","fill":"#718395","fontSize":29},
+        {"type":"pill","x":560,"y":1020,"w":188,"h":64,"text":"判断","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":788,"y":1020,"w":188,"h":64,"text":"迭代","fill":"#B97855","fontSize":29},
+
+        {"type":"textBox","x":132,"y":1132,"w":816,"minHeight":128,"paddingX":42,"paddingY":23,"text":"AI真正放大的，不只是效率，\n也是一个人提问、拆解和判断问题的能力。","fontSize":35,"fontWeight":790,"lineHeight":1.42,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "AI越强，人的价值就越小吗？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":126,"y":286,"w":828,"minHeight":118,"paddingX":42,"paddingY":22,"text":"当越来越多事情可以交给AI完成，\n我们仍然需要知道：","fontSize":37,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#718395","strokeWidth":2,"radius":28},
+
+        {"type":"labelRow","x":112,"y":474,"w":856,"h":76,"labelW":176,"gap":34,"label":"做什么","labelFill":"#879B82","labelFontSize":29,"text":"什么值得做","fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":580,"w":856,"h":76,"labelW":176,"gap":34,"label":"为什么","labelFill":"#718395","labelFontSize":29,"text":"为什么要做","fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":686,"w":856,"h":76,"labelW":176,"gap":34,"label":"到哪里","labelFill":"#879B82","labelFontSize":29,"text":"做到什么程度","fontSize":35,"fontWeight":740},
+        {"type":"labelRow","x":112,"y":792,"w":856,"h":76,"labelW":176,"gap":34,"label":"信什么","labelFill":"#B97855","labelFontSize":29,"text":"最后该相信什么","fontSize":35,"fontWeight":740},
+
+        {"type":"textBox","x":130,"y":936,"w":820,"minHeight":176,"paddingX":44,"paddingY":27,"text":"AI可以帮我们寻找答案。\n\n但决定问什么问题的人，\n依然是我们自己。","fontSize":38,"fontWeight":790,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"text","x":150,"y":1190,"w":780,"text":"AI可以更快地给出答案，\n但答案不是终点。","fontSize":39,"fontWeight":790,"lineHeight":1.44,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
