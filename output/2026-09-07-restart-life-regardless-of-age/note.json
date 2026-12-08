@@ -1,0 +1,104 @@
+{
+  "meta": {
+    "topic": "重启人生这件事，别管年龄",
+    "publishTitle": "重启人生这件事，别管年龄",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "已经走了很远，依然可以重新选择方向"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "重启人生这件事，\n别管年龄",
+      "titleSize": 78,
+      "subtitle": "20岁、30岁、40岁，都可以重新开始。",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"path","d":"M 540 813 C 518 798, 487 807, 470 833 C 456 853, 458 879, 471 894 C 487 908, 514 907, 531 891 C 546 875, 550 840, 540 813 Z","fill":"#252724","stroke":"none","opacity":0.94},
+        {"type":"image","src":"./assets/illustration-01-cover-fork.png","x":52,"y":500,"w":976,"h":730,"fit":"contain","opacity":0.9},
+        {"type":"text","x":140,"y":1250,"w":800,"text":"人生不是一次性选择题。","fontSize":31,"fontWeight":760,"align":"center","color":"#718395","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "有时候，困住你的不是年龄",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":290,"w":864,"text":"学了这么多年，做了这么多年，\n我们很容易担心：现在改变，\n前面的时间是不是都浪费了？","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#383B37","align":"center","maxLines":3},
+        {"type":"image","src":"./assets/illustration-02-long-road-fork.png","x":70,"y":480,"w":940,"h":555,"fit":"contain","opacity":0.95},
+        {"type":"textBox","x":124,"y":1052,"w":832,"minHeight":104,"paddingX":34,"paddingY":20,"text":"走得久，不等于应该继续走。","fontSize":35,"fontWeight":820,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"text","x":140,"y":1206,"w":800,"text":"过去的投入可以解释过去，\n不必替未来做决定。","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","color":"#718395","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "年龄最容易制造一种错觉",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":290,"w":864,"text":"站在今天，我们总觉得现在太晚。\n几年以后回头看，却常会发现：\n那时候明明还很早。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#383B37","align":"center","maxLines":3},
+        {"type":"image","src":"./assets/illustration-03-age-timeline.png","x":58,"y":465,"w":964,"h":380,"fit":"contain","opacity":0.96},
+        {"type":"text","x":74,"y":824,"w":170,"text":"22岁","fontSize":28,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":326,"y":824,"w":170,"text":"28岁","fontSize":28,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":580,"y":824,"w":170,"text":"35岁","fontSize":28,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":830,"y":824,"w":170,"text":"40岁","fontSize":28,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"textBox","x":124,"y":920,"w":832,"minHeight":130,"paddingX":34,"paddingY":22,"text":"你今天嫌晚的此刻，\n可能正是未来最年轻的一天。","fontSize":33,"fontWeight":800,"lineHeight":1.4,"align":"center","fill":"#E8EDE6","fillOpacity":0.82,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"text","x":140,"y":1110,"w":800,"text":"真正让人遗憾的，往往不是开始得晚，\n而是想了很多年，却一直没开始。","fontSize":29,"fontWeight":680,"lineHeight":1.42,"align":"center","color":"#B97855","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "重启，不是把过去全部推翻",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":290,"w":864,"text":"重新开始，不一定意味着辞职、搬家，\n或彻底换一种生活。\n它也可以是重新调整生活里的重要次序。","fontSize":30,"fontWeight":650,"lineHeight":1.42,"color":"#383B37","align":"center","maxLines":3},
+        {"type":"image","src":"./assets/illustration-04-reorder-blocks.png","x":70,"y":470,"w":940,"h":500,"fit":"contain","opacity":0.96},
+        {"type":"text","x":110,"y":918,"w":860,"text":"工作  ·  健康  ·  自己  ·  关系  ·  学习","fontSize":29,"fontWeight":730,"align":"center","color":"#718395","maxLines":1},
+        {"type":"textBox","x":124,"y":1000,"w":832,"minHeight":130,"paddingX":34,"paddingY":22,"text":"重启不是清零，\n而是重新排序。","fontSize":35,"fontWeight":820,"lineHeight":1.36,"align":"center","fill":"#D9C9A5","fillOpacity":0.3,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"text","x":140,"y":1185,"w":800,"text":"把重要的事情，\n重新放回重要的位置。","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","color":"#718395","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "过去没有白走",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":108,"y":294,"w":500,"text":"你踩过的坑、做错的选择，\n不喜欢的工作、绕过的远路，\n都可能让你更清楚：\n什么不适合自己，\n什么值得继续。","fontSize":30,"fontWeight":650,"lineHeight":1.45,"color":"#383B37","maxLines":5},
+        {"type":"image","src":"./assets/illustration-05-carry-experience.png","x":474,"y":350,"w":548,"h":600,"fit":"contain","opacity":0.98},
+        {"type":"text","x":108,"y":765,"w":420,"text":"知道“不想要什么”，\n本身也是一种答案。","fontSize":29,"fontWeight":720,"lineHeight":1.42,"align":"center","color":"#B97855","maxLines":2},
+        {"type":"textBox","x":124,"y":988,"w":832,"minHeight":132,"paddingX":34,"paddingY":22,"text":"你不是从零开始，\n你是带着过去重新出发。","fontSize":34,"fontWeight":820,"lineHeight":1.38,"align":"center","fill":"#E8EDE6","fillOpacity":0.82,"stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"text","x":140,"y":1188,"w":800,"text":"年龄带来的不只有限制，\n还有判断力。","fontSize":29,"fontWeight":690,"lineHeight":1.4,"align":"center","color":"#718395","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正该问的，从来不是\n“还来得及吗？”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":340,"w":864,"text":"如果继续这样过下去，\n五年后的我会不会后悔？","fontSize":37,"fontWeight":800,"lineHeight":1.4,"align":"center","color":"#B97855","maxLines":2},
+        {"type":"textBox","x":90,"y":492,"w":420,"minHeight":104,"paddingX":22,"paddingY":16,"text":"35岁 → 学习 / 尝试 / 改变\n→ 38岁","fontSize":28,"fontWeight":760,"lineHeight":1.34,"align":"center","fill":"#E8EDE6","fillOpacity":0.86,"stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":570,"y":492,"w":420,"minHeight":104,"paddingX":22,"paddingY":16,"text":"35岁 → 原地犹豫\n→ 38岁","fontSize":28,"fontWeight":760,"lineHeight":1.34,"align":"center","fill":"#EEF0F2","fillOpacity":0.86,"stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"image","src":"./assets/illustration-06-two-paths.png","x":56,"y":595,"w":968,"h":470,"fit":"contain","opacity":0.96},
+        {"type":"textBox","x":124,"y":1085,"w":832,"minHeight":106,"paddingX":34,"paddingY":20,"text":"时间不会因为你犹豫，就停止往前走。","fontSize":33,"fontWeight":820,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"text","x":140,"y":1230,"w":800,"text":"既然年龄一定会增长，\n不如让自己也一起改变。","fontSize":28,"fontWeight":680,"lineHeight":1.38,"align":"center","color":"#718395","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "人生真正的重启，\n是重新拿回选择权",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":340,"w":864,"text":"年龄可以带来的，\n不只是越来越不敢改变，\n也可以是越来越清楚：\n什么值得继续，什么已经可以放下。","fontSize":30,"fontWeight":650,"lineHeight":1.42,"align":"center","color":"#383B37","maxLines":4},
+        {"type":"image","src":"./assets/illustration-07-open-door.png","x":56,"y":535,"w":968,"h":520,"fit":"contain","opacity":0.96},
+        {"type":"text","x":140,"y":1038,"w":800,"text":"你不需要否定过去，\n也不必证明自己还能“逆袭”。","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","color":"#718395","maxLines":2},
+        {"type":"textBox","x":124,"y":1118,"w":832,"minHeight":112,"paddingX":34,"paddingY":18,"text":"只是从今天开始，\n把剩下的人生，认真活一次。","fontSize":30,"fontWeight":800,"lineHeight":1.38,"align":"center","fill":"#EEF0F2","fillOpacity":0.84,"stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"text","x":150,"y":1252,"w":780,"text":"重启人生这件事，别管年龄。","fontSize":29,"fontWeight":820,"align":"center","color":"#B97855","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
