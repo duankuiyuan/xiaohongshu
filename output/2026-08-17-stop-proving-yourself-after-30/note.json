@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "topic": "30岁后，不再急着证明自己",
+    "publishTitle": "为什么我们总想证明自己？可能是把评价当成了价值",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "30岁后，\n不再急着证明自己",
+      "subtitle": "外界评价是信息，不是自我价值的判决",
+      "elements": [
+        {"type":"pill","x":132,"y":690,"w":240,"text":"别人怎么看","fill":"#718395","color":"#F4F0E6","fontSize":30},
+        {"type":"arrow","x1":375,"y1":722,"x2":510,"y2":722,"stroke":"#718395","strokeWidth":5},
+        {"type":"rect","x":520,"y":632,"w":430,"h":188,"radius":36,"fill":"#B97855","opacity":0.16,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":560,"y":670,"w":350,"text":"我够好吗？","fontSize":58,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":548,"y":752,"w":374,"text":"评价变成自我判决","fontSize":30,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"line","x1":152,"y1":950,"x2":928,"y2":950,"stroke":"#718395","strokeWidth":3,"opacity":0.45},
+        {"type":"circle","cx":230,"cy":950,"r":22,"fill":"#718395"},
+        {"type":"circle","cx":540,"cy":950,"r":22,"fill":"#B97855"},
+        {"type":"circle","cx":850,"cy":950,"r":22,"fill":"#879B82"},
+        {"type":"text","x":115,"y":996,"w":230,"text":"收到评价","fontSize":31,"fontWeight":700,"align":"center"},
+        {"type":"text","x":425,"y":996,"w":230,"text":"拼命证明","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":735,"y":996,"w":230,"text":"把标准拿回来","fontSize":31,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"rect","x":142,"y":1120,"w":796,"h":154,"radius":32,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":186,"y":1151,"w":708,"text":"真正要停止的，不是成长，\n而是用每一次表现证明“我值得”。","fontSize":35,"fontWeight":740,"lineHeight":1.42,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你是在解决事情，还是证明自己？",
+      "elements": [
+        {"type":"comparison","x":100,"y":380,"w":880,"h":560,"left":{"title":"解决事情","items":["确认问题具体出在哪里","判断反馈是否有依据","调整下一次行动"]},"right":{"title":"证明自己","items":["急着解释：我不是不行","把不同意见当成否定","不断加码，只为被认可"]}},
+        {"type":"rect","x":126,"y":996,"w":828,"h":232,"radius":32,"fill":"#879B82","opacity":0.14,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":166,"y":1030,"w":748,"text":"同样是被质疑：","fontSize":31,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"text","x":166,"y":1092,"w":748,"text":"“哪里需要改？”关注事情\n“他是不是觉得我不够好？”审判自己","fontSize":36,"fontWeight":760,"lineHeight":1.48,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么一次认可，只能让人安心一会儿？",
+      "elements": [
+        {"type":"circle","cx":540,"cy":755,"r":160,"fill":"#D9C9A5","opacity":0.42,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":405,"y":674,"w":270,"text":"自我价值\n绑在评价上","fontSize":42,"fontWeight":820,"lineHeight":1.38,"color":"#B97855","align":"center"},
+        {"type":"node","cx":540,"cy":420,"r":20,"fill":"#718395","label":"收到评价","labelX":430,"labelY":454,"labelW":220,"fontSize":31},
+        {"type":"node","cx":842,"cy":660,"r":20,"fill":"#B97855","label":"感到被否定","labelX":722,"labelY":696,"labelW":240,"fontSize":31},
+        {"type":"node","cx":728,"cy":1040,"r":20,"fill":"#B97855","label":"解释、表现、加码","labelX":585,"labelY":1076,"labelW":286,"fontSize":30},
+        {"type":"node","cx":352,"cy":1040,"r":20,"fill":"#879B82","label":"暂时获得认可","labelX":222,"labelY":1076,"labelW":260,"fontSize":31},
+        {"type":"node","cx":238,"cy":660,"r":20,"fill":"#718395","label":"更依赖下一次认可","labelX":105,"labelY":696,"labelW":266,"fontSize":30},
+        {"type":"path","d":"M 566 432 C 710 455, 805 520, 832 635","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 842 690 C 840 845, 810 945, 748 1022","stroke":"#B97855","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 700 1050 C 590 1100, 485 1100, 380 1050","stroke":"#879B82","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 330 1022 C 266 930, 232 830, 238 690","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"path","d":"M 248 635 C 284 520, 390 448, 514 432","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"text","x":126,"y":1200,"w":828,"text":"认可带来短暂安定，却没有改变评价权在别人手里。","fontSize":34,"fontWeight":720,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "证明自己，真正消耗了什么？",
+      "elements": [
+        {"type":"card","x":110,"y":388,"w":400,"h":300,"title":"注意力","body":"反复猜别人怎么看\n很难专注于问题本身","accent":"#718395","titleSize":36,"bodySize":31},
+        {"type":"card","x":570,"y":388,"w":400,"h":300,"title":"选择权","body":"更容易选择“显得厉害”\n而不是“真正重要”","accent":"#B97855","titleSize":36,"bodySize":31},
+        {"type":"rect","x":182,"y":760,"w":716,"h":228,"radius":40,"fill":"#D9C9A5","opacity":0.42,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":228,"y":804,"w":624,"text":"犯错的空间","fontSize":38,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"text","x":228,"y":876,"w":624,"text":"如果失败意味着“我不够好”，\n人就更难尝试、求助和承认不知道。","fontSize":33,"fontWeight":680,"lineHeight":1.46,"align":"center"},
+        {"type":"arrow","x1":540,"y1":1010,"x2":540,"y2":1094,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":124,"y":1112,"w":832,"h":152,"radius":30,"fill":"#879B82","opacity":0.15,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":166,"y":1143,"w":748,"text":"你越忙着证明“我没问题”，\n越难真正看见问题。","fontSize":38,"fontWeight":790,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把评价权拿回来，不必逼自己不在乎",
+      "elements": [
+        {"type":"steps","x":128,"y":374,"w":824,"gap":205,"items":[{"title":"先分开","body":"事实：这次方案没通过\n判决：我就是能力不行"},{"title":"再筛选","body":"它有证据、与目标相关，\n而且来自了解情况的人吗？"},{"title":"最后决定","body":"保留能改进行动的部分，\n其余不升级为自我审判。"}]},
+        {"type":"rect","x":120,"y":1030,"w":840,"h":236,"radius":34,"fill":"#718395","opacity":0.12,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":164,"y":1060,"w":752,"text":"被否定时，先不用急着解释","fontSize":34,"fontWeight":690,"color":"#718395","align":"center"},
+        {"type":"text","x":164,"y":1128,"w":752,"text":"问一句：“这条评价能帮助我改进什么？”\n没有答案，就不必拿它定义自己。","fontSize":36,"fontWeight":790,"lineHeight":1.46,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不再证明，就要完全不在乎吗？",
+      "elements": [
+        {"type":"spectrum","x":140,"y":560,"w":800,"leftLabel":"拒绝一切评价","rightLabel":"被评价牵着走","markers":[{"at":0.5,"label":"把评价当信息"}]},
+        {"type":"text","x":118,"y":385,"w":844,"text":"两个极端，都没有真正拿回主动权","fontSize":37,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"rect","x":190,"y":760,"w":700,"h":258,"radius":38,"fill":"#D9C9A5","opacity":0.36,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":238,"y":806,"w":604,"text":"更成熟的位置是：","fontSize":33,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"text","x":238,"y":878,"w":604,"text":"允许评价影响我的行动，\n但不让它决定我的价值。","fontSize":41,"fontWeight":820,"lineHeight":1.48,"color":"#252724","align":"center"},
+        {"type":"text","x":130,"y":1090,"w":820,"text":"我们仍会在意认可。\n改变的不是感受，而是回应感受的方式。","fontSize":37,"fontWeight":710,"lineHeight":1.48,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
