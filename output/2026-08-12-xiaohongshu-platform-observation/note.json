@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "topic": "小红书的四个具体平台特征",
+    "publishTitle": "小红书到底有什么特点？我先看懂这4点",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "section": "勤学慢思",
+      "kicker": "从零学习做小红书 · 平台篇",
+      "title": "小红书到底\n有什么特点？",
+      "subtitle": "先看懂用户怎样逛、搜、读、聊",
+      "footer": "不是背名词，而是看清具体使用场景",
+      "elements": [
+        {"type":"path","d":"M 175 870 C 300 690, 420 690, 540 870 C 660 1050, 780 1050, 905 870","stroke":"#879B82","strokeWidth":4,"fill":"none","opacity":0.58},
+        {"type":"circle","cx":190,"cy":860,"r":76,"fill":"#879B82","opacity":0.28},
+        {"type":"circle","cx":425,"cy":730,"r":76,"fill":"#D9C9A5","opacity":0.48},
+        {"type":"circle","cx":655,"cy":1000,"r":76,"fill":"#718395","opacity":0.23},
+        {"type":"circle","cx":890,"cy":860,"r":76,"fill":"#B97855","opacity":0.23},
+        {"type":"text","x":130,"y":833,"w":120,"text":"逛","fontSize":42,"fontWeight":750,"align":"center"},
+        {"type":"text","x":365,"y":703,"w":120,"text":"搜","fontSize":42,"fontWeight":750,"align":"center"},
+        {"type":"text","x":595,"y":973,"w":120,"text":"读","fontSize":42,"fontWeight":750,"align":"center"},
+        {"type":"text","x":830,"y":833,"w":120,"text":"聊","fontSize":42,"fontWeight":750,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇",
+      "kicker": "先看用户在做什么",
+      "title": "小红书，不只是一个“发内容”的地方",
+      "subtitle": "一个普通用户打开平台后，最容易观察到的是这四种动作。",
+      "elements": [
+        {"type":"circle","cx":250,"cy":650,"r":110,"fill":"#879B82","opacity":0.25,"stroke":"#879B82","strokeWidth":2},
+        {"type":"circle","cx":830,"cy":650,"r":110,"fill":"#D9C9A5","opacity":0.43,"stroke":"#B97855","strokeWidth":2},
+        {"type":"circle","cx":250,"cy":980,"r":110,"fill":"#718395","opacity":0.20,"stroke":"#718395","strokeWidth":2},
+        {"type":"circle","cx":830,"cy":980,"r":110,"fill":"#B97855","opacity":0.20,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":180,"y":595,"w":140,"text":"逛","fontSize":48,"fontWeight":750,"align":"center","color":"#879B82"},
+        {"type":"text","x":145,"y":675,"w":210,"text":"在信息流里\n发现感兴趣的内容","fontSize":30,"fontWeight":600,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":760,"y":595,"w":140,"text":"搜","fontSize":48,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"text","x":725,"y":675,"w":210,"text":"带着问题\n比较不同答案","fontSize":30,"fontWeight":600,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":180,"y":925,"w":140,"text":"读","fontSize":48,"fontWeight":750,"align":"center","color":"#718395"},
+        {"type":"text","x":145,"y":1005,"w":210,"text":"翻图片、读正文\n判断有没有讲清楚","fontSize":30,"fontWeight":600,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":760,"y":925,"w":140,"text":"聊","fontSize":48,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"text","x":725,"y":1005,"w":210,"text":"在评论里追问\n补充或提出反例","fontSize":30,"fontWeight":600,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":400,"y":740,"w":280,"h":170,"radius":34,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":430,"y":774,"w":220,"text":"一篇笔记\n要经历4次判断","fontSize":35,"fontWeight":750,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":155,"y":1200,"w":770,"text":"先看清这些场景，再讨论自己该怎样创作。","fontSize":36,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 01",
+      "kicker": "既会逛，也会搜",
+      "title": "用户可能没目标\n也可能正带着问题",
+      "titleSize": 51,
+      "subtitle": "两种打开方式，会让同一篇笔记面对不同的比较。",
+      "elements": [
+        {"type":"rect","x":105,"y":535,"w":400,"h":510,"radius":30,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":2},
+        {"type":"rect","x":575,"y":535,"w":400,"h":510,"radius":30,"fill":"#D9C9A5","opacity":0.30,"stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":165,"y":580,"w":280,"text":"随手逛信息流","fill":"#879B82"},
+        {"type":"text","x":155,"y":685,"w":300,"text":"原本没有明确目标","fontSize":33,"fontWeight":650,"align":"center"},
+        {"type":"arrow","x1":305,"y1":765,"x2":305,"y2":850,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":145,"y":885,"w":320,"text":"先问：\n这件事与我有关吗？\n值得点开吗？","fontSize":34,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"pill","x":635,"y":580,"w":280,"text":"带着问题搜索","fill":"#B97855"},
+        {"type":"text","x":625,"y":685,"w":300,"text":"例如：新手怎么找选题","fontSize":33,"fontWeight":650,"align":"center"},
+        {"type":"arrow","x1":775,"y1":765,"x2":775,"y2":850,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":615,"y":885,"w":320,"text":"再问：\n哪一篇更贴近我？\n哪一篇回答得具体？","fontSize":34,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"rect","x":160,"y":1110,"w":760,"h":125,"radius":26,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":200,"y":1140,"w":680,"text":"所以标题既要一眼看懂，也要说出一个真实问题。","fontSize":35,"fontWeight":750,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 02",
+      "kicker": "封面和标题先接受筛选",
+      "title": "点开之前，读者只能先看“入口”",
+      "subtitle": "入口不是负责喊得响，而是帮助人快速认出：这篇是不是写给我的。",
+      "elements": [
+        {"type":"rect","x":120,"y":535,"w":840,"h":210,"radius":26,"fill":"#B97855","opacity":0.12,"stroke":"#B97855","strokeWidth":2},
+        {"type":"pill","x":155,"y":575,"w":170,"text":"看不懂","fill":"#B97855"},
+        {"type":"text","x":355,"y":565,"w":555,"text":"“终于明白了！”","fontSize":40,"fontWeight":750},
+        {"type":"text","x":355,"y":640,"w":555,"text":"不知道讲什么、适合谁、能得到什么","fontSize":31,"fontWeight":600,"color":"#6F625A"},
+        {"type":"arrow","x1":540,"y1":780,"x2":540,"y2":875,"stroke":"#879B82","strokeWidth":5},
+        {"type":"rect","x":120,"y":910,"w":840,"h":245,"radius":26,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":2},
+        {"type":"pill","x":155,"y":950,"w":170,"text":"能判断","fill":"#879B82"},
+        {"type":"text","x":355,"y":935,"w":560,"text":"“有方向却没选题？\n先找一个具体问题”","fontSize":37,"fontWeight":750,"lineHeight":1.45},
+        {"type":"text","x":355,"y":1065,"w":555,"text":"问题明确，也说清了读者能得到什么","fontSize":31,"fontWeight":600,"color":"#526253"},
+        {"type":"text","x":150,"y":1215,"w":780,"text":"封面让人认出问题，标题把内容承诺说完整。","fontSize":35,"fontWeight":750,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 03",
+      "kicker": "图文是分层阅读",
+      "title": "一篇笔记，不是一张写满字的海报",
+      "subtitle": "用户点开后会继续翻页；每一屏都要回答“为什么还值得往下看”。",
+      "elements": [
+        {"type":"steps","x":145,"y":535,"w":790,"gap":155,"items":[
+          {"title":"封面＋标题","body":"提出一个明确问题"},
+          {"title":"第一屏","body":"确认：这篇真的在回答它"},
+          {"title":"中间页面","body":"用原因、步骤或例子推进理解"},
+          {"title":"结尾","body":"收束结论，补充条件或边界"}
+        ]},
+        {"type":"rect","x":155,"y":1150,"w":770,"h":120,"radius":25,"fill":"#D9C9A5","opacity":0.34,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":195,"y":1180,"w":690,"text":"发布正文负责总结或补充，不必再抄一遍图片。","fontSize":34,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇 · 04",
+      "kicker": "具体经验比空话更容易判断",
+      "title": "“AI能提效”，到底具体在哪里？",
+      "subtitle": "结论只有落到场景、过程和条件里，读者才知道自己能不能用。",
+      "elements": [
+        {"type":"rect","x":120,"y":535,"w":840,"h":155,"radius":26,"fill":"#B97855","opacity":0.12,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":165,"y":575,"w":750,"text":"空泛结论：AI可以提高自媒体创作效率。","fontSize":37,"fontWeight":750,"align":"center"},
+        {"type":"text","x":130,"y":755,"w":180,"text":"具体到","fontSize":34,"fontWeight":750,"align":"center","color":"#879B82"},
+        {"type":"arrow","x1":310,"y1":780,"x2":390,"y2":780,"stroke":"#879B82","strokeWidth":4},
+        {"type":"pill","x":420,"y":745,"w":500,"text":"哪一步：找角度、列提纲、润色","fill":"#879B82"},
+        {"type":"text","x":130,"y":895,"w":180,"text":"具体到","fontSize":34,"fontWeight":750,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":310,"y1":920,"x2":390,"y2":920,"stroke":"#718395","strokeWidth":4},
+        {"type":"pill","x":420,"y":885,"w":500,"text":"什么问题：套话多、缺少个人判断","fill":"#718395"},
+        {"type":"text","x":130,"y":1035,"w":180,"text":"具体到","fontSize":34,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"arrow","x1":310,"y1":1060,"x2":390,"y2":1060,"stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":420,"y":1025,"w":500,"text":"什么条件：先有材料，再让AI加工","fill":"#B97855"},
+        {"type":"rect","x":155,"y":1175,"w":770,"h":105,"radius":24,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":200,"y":1200,"w":680,"text":"具体，不等于暴露隐私；是把结论的来路说清。","fontSize":33,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇",
+      "kicker": "评论让问题继续展开",
+      "title": "评论区不只有态度，还有新问题",
+      "subtitle": "一篇笔记发出去以后，读者会把被省略的条件和例外重新提出来。",
+      "elements": [
+        {"type":"card","x":105,"y":535,"w":410,"h":245,"title":"“没案例怎么办？”","body":"追问：方法成立需要什么条件？","accent":"#879B82","titleSize":34,"bodySize":29},
+        {"type":"card","x":565,"y":535,"w":410,"h":245,"title":"“能演示一次吗？”","body":"提醒：步骤还不够具体。","accent":"#718395","titleSize":34,"bodySize":29},
+        {"type":"card","x":105,"y":835,"w":410,"h":245,"title":"“直接生成也能用”","body":"反例：原来的判断可能说得太满。","accent":"#B97855","titleSize":34,"bodySize":29},
+        {"type":"card","x":565,"y":835,"w":410,"h":245,"title":"“视频也适用吗？”","body":"追问：方法的使用边界在哪里？","accent":"#D9C9A5","titleSize":34,"bodySize":29},
+        {"type":"text","x":145,"y":1165,"w":790,"text":"一条评论不能代表所有人，\n却能指出没说清的地方和下一篇问题","fontSize":35,"fontWeight":750,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "section": "学习篇",
+      "kicker": "做一次真正的平台观察",
+      "title": "选一个问题，去看这4个位置",
+      "subtitle": "例如：小红书新手怎么找选题。每个位置，只回答一个具体问题",
+      "elements": [
+        {"type":"rect","x":105,"y":520,"w":870,"h":650,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":105,"y1":682,"x2":975,"y2":682,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":105,"y1":844,"x2":975,"y2":844,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":105,"y1":1006,"x2":975,"y2":1006,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":350,"y1":520,"x2":350,"y2":1170,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":135,"y":570,"w":185,"text":"信息流","fontSize":35,"fontWeight":750,"align":"center","color":"#879B82"},
+        {"type":"text","x":390,"y":555,"w":535,"text":"不点开时，能看懂这篇\n讲什么、适合谁吗？","fontSize":31,"fontWeight":650,"lineHeight":1.45},
+        {"type":"text","x":135,"y":732,"w":185,"text":"搜索结果","fontSize":35,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"text","x":390,"y":717,"w":535,"text":"同一个问题下，不同标题\n分别承诺什么答案？","fontSize":31,"fontWeight":650,"lineHeight":1.45},
+        {"type":"text","x":135,"y":894,"w":185,"text":"笔记内页","fontSize":35,"fontWeight":750,"align":"center","color":"#718395"},
+        {"type":"text","x":390,"y":879,"w":535,"text":"每一页是否都在推进\n标题提出的问题？","fontSize":31,"fontWeight":650,"lineHeight":1.45},
+        {"type":"text","x":135,"y":1056,"w":185,"text":"评论区","fontSize":35,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"text","x":390,"y":1041,"w":535,"text":"读者还在追问哪些\n条件、步骤和例外？","fontSize":31,"fontWeight":650,"lineHeight":1.45},
+        {"type":"text","x":135,"y":1215,"w":810,"text":"先写观察，不急着总结“爆款公式”。","fontSize":36,"fontWeight":750,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "section": "思考篇",
+      "kicker": "理解平台，是为了减少表达错位",
+      "title": "看懂平台特点\n就要完全迎合平台吗？",
+      "titleSize": 51,
+      "subtitle": "理解阅读场景，不等于把所有内容都做成相同的标题、封面和句式。",
+      "elements": [
+        {"type":"circle","cx":350,"cy":800,"r":205,"fill":"#879B82","opacity":0.22,"stroke":"#879B82","strokeWidth":2},
+        {"type":"circle","cx":730,"cy":800,"r":205,"fill":"#D9C9A5","opacity":0.38,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":220,"y":700,"w":260,"text":"只顾自己表达","fontSize":36,"fontWeight":750,"align":"center","color":"#718395"},
+        {"type":"text","x":210,"y":790,"w":280,"text":"内容可能有价值\n却让人看不懂\n也不知道与谁有关","fontSize":31,"fontWeight":600,"lineHeight":1.55,"align":"center"},
+        {"type":"text","x":600,"y":700,"w":260,"text":"只模仿表面形式","fontSize":36,"fontWeight":750,"align":"center","color":"#B97855"},
+        {"type":"text","x":590,"y":790,"w":280,"text":"标题越来越相似\n表达越来越套路\n自己的判断也消失","fontSize":31,"fontWeight":600,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":185,"y":1080,"w":710,"h":150,"radius":28,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":230,"y":1115,"w":620,"text":"要找的是适配：\n问题具体、事实真实、表达清楚，\n也保留自己的判断","fontSize":32,"fontWeight":750,"lineHeight":1.38,"align":"center"}
+      ]
+    }
+  ]
+}
