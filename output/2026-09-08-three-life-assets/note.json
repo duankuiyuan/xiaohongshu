@@ -1,0 +1,131 @@
+{
+  "meta": {
+    "topic": "人生最重要的三种资产",
+    "publishTitle": "人生最重要的3种资产，不一定在账户里",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "介绍三种不直接体现在账户里，却能长期积累、持续产生价值的个人资产"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生最重要的\n三种资产",
+      "titleSize": 78,
+      "subtitle": "有些东西不在账户里，\n却决定你这一生能走多远。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"rect","x":92,"y":590,"w":896,"h":540,"fill":"#F8F4EA","stroke":"#B8B2A5","strokeWidth":2,"radius":30},
+        {"type":"text","x":124,"y":628,"w":332,"text":"账户里的","fontSize":30,"fontWeight":700,"color":"#6C706A","align":"center","maxLines":1},
+        {"type":"text","x":524,"y":628,"w":420,"text":"更能带走的","fontSize":32,"fontWeight":820,"color":"#47604A","align":"center","maxLines":1},
+        {"type":"line","x1":120,"y1":698,"x2":960,"y2":698,"stroke":"#B8B2A5","strokeWidth":2},
+        {"type":"line","x1":490,"y1":618,"x2":490,"y2":1084,"stroke":"#B8B2A5","strokeWidth":2},
+        {"type":"text","x":144,"y":754,"w":286,"text":"房子\n\n存款\n\n车\n\n股票","fontSize":34,"fontWeight":560,"lineHeight":1.52,"color":"#767A74","align":"center","maxLines":7},
+        {"type":"text","x":548,"y":744,"w":372,"text":"身体\n\n能力\n\n信任","fontSize":50,"fontWeight":850,"lineHeight":1.5,"color":"#47604A","align":"center","maxLines":5},
+        {"type":"textBox","x":126,"y":1162,"w":828,"minHeight":92,"paddingX":28,"paddingY":18,"text":"资产，不只存在于财务账户里","fontSize":33,"fontWeight":780,"align":"center","fill":"#F3E9DF","fillOpacity":0.94,"stroke":"#B97855","strokeWidth":2,"radius":22}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "真正的资产，会持续给你回报",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"不是“拥有过”，\n而是它还能继续产生价值。","fontSize":32,"fontWeight":650,"lineHeight":1.4,"color":"#383B37","align":"center","maxLines":2},
+        {"type":"labelRow","x":120,"y":410,"w":840,"h":78,"labelW":230,"gap":38,"label":"身体","labelFill":"#879B82","text":"带来更多精力","labelFontSize":30,"fontSize":35,"fontWeight":760},
+        {"type":"labelRow","x":120,"y":516,"w":840,"h":78,"labelW":230,"gap":38,"label":"能力","labelFill":"#718395","text":"带来更多选择","labelFontSize":30,"fontSize":35,"fontWeight":760},
+        {"type":"labelRow","x":120,"y":622,"w":840,"h":78,"labelW":230,"gap":38,"label":"信任","labelFill":"#B97855","text":"带来更多机会","labelFontSize":30,"fontSize":35,"fontWeight":760},
+        {"type":"line","x1":156,"y1":760,"x2":924,"y2":760,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":108,"y":808,"w":864,"text":"判断一件东西能不能成为人生资产，可以看：","fontSize":30,"fontWeight":650,"color":"#383B37","align":"center","maxLines":1},
+        {"type":"textBox","x":156,"y":890,"w":768,"minHeight":90,"paddingX":28,"paddingY":18,"text":"能积累","fontSize":34,"fontWeight":820,"align":"center","fill":"#E8EDE6","fillOpacity":0.95,"stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":156,"y":1004,"w":768,"minHeight":90,"paddingX":28,"paddingY":18,"text":"能复利｜继续产生回报","fontSize":34,"fontWeight":820,"align":"center","fill":"#EEF0F2","fillOpacity":0.95,"stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":156,"y":1118,"w":768,"minHeight":104,"paddingX":28,"paddingY":18,"text":"环境变了，还能带走","fontSize":34,"fontWeight":820,"align":"center","fill":"#F3E9DF","fillOpacity":0.95,"stroke":"#B97855","strokeWidth":2,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "身体，是你最早拥有的本金",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":278,"w":864,"text":"工作、学习、照顾家庭、追求理想……\n最后都需要一样东西：精力。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#383B37","align":"center","maxLines":2},
+        {"type":"text","x":108,"y":410,"w":864,"text":"身体珍贵的地方，不只是不生病。","fontSize":29,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"text","x":108,"y":468,"w":864,"text":"精力","fontSize":58,"fontWeight":880,"color":"#47604A","align":"center","maxLines":1},
+        {"type":"textBox","x":132,"y":562,"w":816,"minHeight":82,"paddingX":30,"paddingY":16,"text":"睡一觉还能恢复","fontSize":32,"fontWeight":760,"align":"center","fill":"#E8EDE6","fillOpacity":0.95,"stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":132,"y":668,"w":816,"minHeight":82,"paddingX":30,"paddingY":16,"text":"忙完一天还有余力","fontSize":32,"fontWeight":760,"align":"center","fill":"#EEF0F2","fillOpacity":0.95,"stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":132,"y":774,"w":816,"minHeight":90,"paddingX":30,"paddingY":16,"text":"遇到困难，还有力气重新开始","fontSize":32,"fontWeight":760,"align":"center","fill":"#F3E9DF","fillOpacity":0.95,"stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"text","x":108,"y":900,"w":864,"text":"管理身体资产，不需要复杂：","fontSize":29,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"labelRow","x":148,"y":968,"w":784,"h":68,"labelW":230,"gap":32,"label":"少长期透支","labelFill":"#879B82","text":"保持基本运动","labelFontSize":28,"fontSize":30,"fontWeight":700},
+        {"type":"textBox","x":284,"y":1064,"w":512,"minHeight":76,"paddingX":24,"paddingY":16,"text":"认真睡觉","fontSize":31,"fontWeight":800,"align":"center","fill":"#D9C9A5","fillOpacity":0.6,"stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":112,"y":1172,"w":856,"minHeight":112,"paddingX":30,"paddingY":20,"text":"身体不是人生的全部，\n却是很多事情能够继续的前提。","fontSize":31,"fontWeight":840,"lineHeight":1.38,"align":"center","fill":"#F3E9DF","fillOpacity":0.92,"stroke":"#B97855","strokeWidth":2,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "能力，是离开平台后还能带走的东西",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":112,"y":276,"w":856,"minHeight":94,"paddingX":30,"paddingY":18,"text":"职位属于组织，能力才真正属于自己。","fontSize":33,"fontWeight":820,"align":"center","fill":"#EEF0F2","fillOpacity":0.95,"stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"text","x":118,"y":414,"w":844,"text":"环境一直会变。离开平台以后，仍然属于你的，是：\n你会什么、能解决什么问题、还能学会什么。","fontSize":30,"fontWeight":630,"lineHeight":1.45,"color":"#383B37","align":"center","maxLines":2},
+        {"type":"rect","x":124,"y":550,"w":832,"h":478,"fill":"#F8F4EA","stroke":"#879B82","strokeWidth":2,"radius":30},
+        {"type":"text","x":156,"y":590,"w":768,"text":"离开平台后，还能带走的","fontSize":31,"fontWeight":780,"color":"#47604A","align":"center","maxLines":1},
+        {"type":"textBox","x":168,"y":680,"w":352,"minHeight":92,"paddingX":22,"paddingY":18,"text":"专业能力","fontSize":31,"fontWeight":800,"align":"center","fill":"#E8EDE6","fillOpacity":0.96,"stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":560,"y":680,"w":352,"minHeight":92,"paddingX":22,"paddingY":18,"text":"学习能力","fontSize":31,"fontWeight":800,"align":"center","fill":"#EEF0F2","fillOpacity":0.96,"stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":168,"y":812,"w":352,"minHeight":92,"paddingX":22,"paddingY":18,"text":"表达能力","fontSize":31,"fontWeight":800,"align":"center","fill":"#F3E9DF","fillOpacity":0.96,"stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":560,"y":812,"w":352,"minHeight":92,"paddingX":22,"paddingY":18,"text":"判断能力","fontSize":31,"fontWeight":800,"align":"center","fill":"#F1E8D2","fillOpacity":0.96,"stroke":"#D0B57D","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":112,"y":1100,"w":856,"minHeight":148,"paddingX":30,"paddingY":22,"text":"最好的职业安全感，不是“这里永远不会变”，\n而是“变了以后，我依然有办法”。","fontSize":30,"fontWeight":840,"lineHeight":1.4,"align":"center","fill":"#F3E9DF","fillOpacity":0.92,"stroke":"#B97855","strokeWidth":2,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "信任，是看不见的长期资产",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":278,"w":864,"text":"为什么一些重要的事情，\n大家总愿意交给同一个人？","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#383B37","align":"center","maxLines":2},
+        {"type":"text","x":108,"y":402,"w":864,"text":"很多时候，背后只有两个字：靠谱。","fontSize":39,"fontWeight":860,"color":"#9A6549","align":"center","maxLines":1},
+        {"type":"textBox","x":132,"y":514,"w":816,"minHeight":70,"paddingX":28,"paddingY":15,"text":"说到做到","fontSize":30,"fontWeight":760,"align":"center","fill":"#E8EDE6","fillOpacity":0.96,"stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"textBox","x":132,"y":604,"w":816,"minHeight":70,"paddingX":28,"paddingY":15,"text":"不轻易透支别人","fontSize":30,"fontWeight":760,"align":"center","fill":"#EEF0F2","fillOpacity":0.96,"stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"textBox","x":132,"y":694,"w":816,"minHeight":70,"paddingX":28,"paddingY":15,"text":"有问题及时沟通","fontSize":30,"fontWeight":760,"align":"center","fill":"#F3E9DF","fillOpacity":0.96,"stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"textBox","x":132,"y":784,"w":816,"minHeight":70,"paddingX":28,"paddingY":15,"text":"长期保持一致","fontSize":30,"fontWeight":760,"align":"center","fill":"#F1E8D2","fillOpacity":0.96,"stroke":"#D0B57D","strokeWidth":2,"radius":20},
+        {"type":"textBox","x":124,"y":906,"w":832,"minHeight":138,"paddingX":30,"paddingY":20,"text":"一次兑现承诺，可能没什么。\n十次、几十次以后，它会变成信任账户。","fontSize":30,"fontWeight":790,"lineHeight":1.4,"align":"center","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":2,"radius":26,"maxLines":2},
+        {"type":"textBox","x":112,"y":1112,"w":856,"minHeight":128,"paddingX":30,"paddingY":20,"text":"真正好的关系，不是认识多少人，\n而是多少人愿意相信你。","fontSize":31,"fontWeight":850,"lineHeight":1.4,"align":"center","fill":"#F3E9DF","fillOpacity":0.92,"stroke":"#B97855","strokeWidth":2,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "资产会复利，也会被透支",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":120,"y":286,"w":390,"h":68,"text":"在积累","fontSize":30,"fontWeight":820,"fill":"#879B82","color":"#F4F0E6"},
+        {"type":"pill","x":570,"y":286,"w":390,"h":68,"text":"在透支","fontSize":30,"fontWeight":820,"fill":"#B97855","color":"#F4F0E6"},
+        {"type":"textBox","x":120,"y":390,"w":390,"minHeight":82,"paddingX":22,"paddingY":16,"text":"规律休息","fontSize":31,"fontWeight":760,"align":"center","fill":"#E8EDE6","fillOpacity":0.96,"stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":570,"y":390,"w":390,"minHeight":82,"paddingX":22,"paddingY":16,"text":"长期熬夜","fontSize":31,"fontWeight":760,"align":"center","fill":"#F3E9DF","fillOpacity":0.96,"stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":120,"y":496,"w":390,"minHeight":82,"paddingX":22,"paddingY":16,"text":"持续学习","fontSize":31,"fontWeight":760,"align":"center","fill":"#E8EDE6","fillOpacity":0.96,"stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":570,"y":496,"w":390,"minHeight":82,"paddingX":22,"paddingY":16,"text":"只吃旧经验","fontSize":31,"fontWeight":760,"align":"center","fill":"#F3E9DF","fillOpacity":0.96,"stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":120,"y":602,"w":390,"minHeight":82,"paddingX":22,"paddingY":16,"text":"守住承诺","fontSize":31,"fontWeight":760,"align":"center","fill":"#E8EDE6","fillOpacity":0.96,"stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":570,"y":602,"w":390,"minHeight":82,"paddingX":22,"paddingY":16,"text":"消耗别人信任","fontSize":30,"fontWeight":760,"align":"center","fill":"#F3E9DF","fillOpacity":0.96,"stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"text","x":108,"y":720,"w":864,"text":"我们每天都在做三笔交易。\n很多人生差距，未必来自一次大决定，\n而是这些资产几年以后已经完全不同。\n偶尔问自己三个问题：","fontSize":28,"fontWeight":700,"lineHeight":1.34,"color":"#383B37","align":"center","maxLines":4},
+        {"type":"textBox","x":120,"y":900,"w":840,"minHeight":90,"paddingX":30,"paddingY":16,"text":"1　我的身体是在恢复，还是长期透支？","fontSize":30,"fontWeight":760,"align":"left","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":120,"y":1010,"w":840,"minHeight":90,"paddingX":30,"paddingY":16,"text":"2　去掉现在的平台，我还剩下什么能力？","fontSize":30,"fontWeight":760,"align":"left","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":120,"y":1120,"w":840,"minHeight":104,"paddingX":30,"paddingY":16,"text":"3　别人和我相处以后，信任是增加了还是减少了？","fontSize":29,"fontWeight":760,"align":"left","fill":"#EEF0F2","fillOpacity":0.94,"stroke":"#718395","strokeWidth":2,"radius":22}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的安全感，是还有\n重新积累的能力",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"钱会有起伏，职位会发生变化，\n生活也不会永远按照计划进行。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"color":"#383B37","align":"center","maxLines":2},
+        {"type":"text","x":108,"y":478,"w":864,"text":"即使环境发生变化，\n依然属于你的，是：","fontSize":30,"fontWeight":650,"lineHeight":1.42,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"textBox","x":156,"y":602,"w":768,"minHeight":94,"paddingX":30,"paddingY":18,"text":"还有支撑生活的身体","fontSize":34,"fontWeight":820,"align":"center","fill":"#E8EDE6","fillOpacity":0.95,"stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":156,"y":724,"w":768,"minHeight":94,"paddingX":30,"paddingY":18,"text":"还有解决问题的能力","fontSize":34,"fontWeight":820,"align":"center","fill":"#EEF0F2","fillOpacity":0.95,"stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":156,"y":846,"w":768,"minHeight":94,"paddingX":30,"paddingY":18,"text":"还有值得别人相信的信用","fontSize":34,"fontWeight":820,"align":"center","fill":"#F3E9DF","fillOpacity":0.95,"stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"line","x1":250,"y1":1000,"x2":830,"y2":1000,"stroke":"#718395","strokeWidth":2,"opacity":0.5},
+        {"type":"textBox","x":112,"y":1052,"w":856,"minHeight":180,"paddingX":34,"paddingY":24,"text":"拥有多少当然重要，\n但更重要的是——\n你还有没有再次拥有的能力。","fontSize":34,"fontWeight":860,"lineHeight":1.42,"align":"center","fill":"#F4F0E6","fillOpacity":0.88,"stroke":"#718395","strokeWidth":2,"radius":28,"maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
