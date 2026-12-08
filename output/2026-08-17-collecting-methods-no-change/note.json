@@ -1,0 +1,136 @@
+{
+  "meta": {
+    "topic": "收藏很多方法却没有改变",
+    "publishTitle": "收藏了那么多方法，为什么生活还是老样子？",
+    "nickname": "勤学慢思"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "收藏那么多方法\n生活怎么没变？",
+      "titleSize": 68,
+      "subtitle": "问题可能不在自律",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"rect","x":118,"y":572,"w":344,"h":402,"radius":42,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":4},
+        {"type":"pill","x":172,"y":615,"w":236,"text":"收藏夹","fill":"#718395","fontSize":31},
+        {"type":"text","x":150,"y":700,"w":280,"text":"+99","fontSize":104,"fontWeight":900,"color":"#718395","align":"center"},
+        {"type":"text","x":165,"y":840,"w":250,"text":"方法越来越多","fontSize":34,"fontWeight":760,"align":"center"},
+        {"type":"arrow","x1":486,"y1":772,"x2":602,"y2":772,"stroke":"#B97855","strokeWidth":8},
+        {"type":"line","x1":544,"y1":716,"x2":544,"y2":828,"stroke":"#B97855","strokeWidth":8},
+        {"type":"rect","x":618,"y":572,"w":344,"h":402,"radius":42,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4},
+        {"type":"pill","x":672,"y":615,"w":236,"text":"生活改变","fill":"#B97855","fontSize":31},
+        {"type":"text","x":650,"y":700,"w":280,"text":"0","fontSize":104,"fontWeight":900,"color":"#B97855","align":"center"},
+        {"type":"text","x":665,"y":840,"w":250,"text":"仍停在原地","fontSize":34,"fontWeight":760,"align":"center"},
+        {"type":"rect","x":146,"y":1055,"w":788,"h":144,"radius":32,"fill":"#F8F5ED","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":195,"y":1090,"w":690,"text":"收藏保存了入口\n却没有自动完成改变","fontSize":38,"fontWeight":800,"lineHeight":1.38,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "点下收藏，只完成了“保存”",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":214,"cy":490,"r":104,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":139,"y":448,"w":150,"text":"看见\n好方法","fontSize":36,"fontWeight":800,"lineHeight":1.3,"align":"center"},
+        {"type":"arrow","x1":328,"y1":490,"x2":445,"y2":490,"stroke":"#879B82","strokeWidth":6},
+        {"type":"circle","cx":550,"cy":490,"r":104,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":475,"y":448,"w":150,"text":"觉得\n很有用","fontSize":36,"fontWeight":800,"lineHeight":1.3,"align":"center"},
+        {"type":"arrow","x1":664,"y1":490,"x2":781,"y2":490,"stroke":"#879B82","strokeWidth":6},
+        {"type":"circle","cx":886,"cy":490,"r":104,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":811,"y":448,"w":150,"text":"先放进\n收藏夹","fontSize":36,"fontWeight":800,"lineHeight":1.3,"align":"center"},
+        {"type":"path","d":"M 886 604 C 886 710, 755 746, 660 746","stroke":"#B97855","strokeWidth":6,"fill":"none"},
+        {"type":"arrow","x1":660,"y1":746,"x2":425,"y2":746,"stroke":"#B97855","strokeWidth":6},
+        {"type":"rect","x":160,"y":674,"w":300,"h":146,"radius":30,"fill":"#F8F5ED","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":195,"y":711,"w":230,"text":"“以后再试”","fontSize":39,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"line","x1":310,"y1":820,"x2":310,"y2":932,"stroke":"#718395","strokeWidth":5},
+        {"type":"rect","x":124,"y":932,"w":832,"h":198,"radius":36,"fill":"#D9C9A5","opacity":0.35,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":180,"y":970,"w":720,"text":"收藏完成的是“以后再看”的决定\n不是“现在开始改变”的行动","fontSize":40,"fontWeight":820,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "“我知道”其实有三种程度",
+      "titleSize": 52,
+      "elements": [
+        {"type":"rect","x":116,"y":852,"w":276,"h":254,"radius":34,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"pill","x":168,"y":890,"w":172,"text":"接触","fill":"#718395","fontSize":31},
+        {"type":"text","x":148,"y":970,"w":212,"text":"看过、听过\n再次见到能认出","fontSize":30,"fontWeight":700,"lineHeight":1.45,"align":"center"},
+        {"type":"rect","x":402,"y":602,"w":276,"h":504,"radius":34,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":454,"y":640,"w":172,"text":"理解","fill":"#879B82","fontSize":31},
+        {"type":"text","x":434,"y":730,"w":212,"text":"能用自己的话\n说清三个问题","fontSize":33,"fontWeight":780,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":438,"y":860,"w":204,"text":"解决什么？\n为何有效？\n条件是什么？","fontSize":31,"fontWeight":680,"lineHeight":1.55,"color":"#4F6750","align":"center"},
+        {"type":"rect","x":688,"y":330,"w":276,"h":776,"radius":34,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"pill","x":740,"y":368,"w":172,"text":"使用","fill":"#B97855","fontSize":31},
+        {"type":"text","x":720,"y":464,"w":212,"text":"放进一次\n具体情境中尝试","fontSize":34,"fontWeight":800,"lineHeight":1.42,"align":"center"},
+        {"type":"line","x1":748,"y1":624,"x2":904,"y2":624,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"text","x":720,"y":676,"w":212,"text":"有时间\n有任务\n有反馈","fontSize":36,"fontWeight":820,"lineHeight":1.58,"color":"#9A5C3F","align":"center"},
+        {"type":"rect","x":136,"y":1160,"w":808,"h":90,"radius":26,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":170,"y":1185,"w":740,"text":"熟悉一个方法，不等于能把它用进生活","fontSize":34,"fontWeight":800,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "知识常卡在这三个地方",
+      "titleSize": 52,
+      "elements": [
+        {"type":"line","x1":200,"y1":390,"x2":200,"y2":1000,"stroke":"#D9C9A5","strokeWidth":8},
+        {"type":"circle","cx":200,"cy":420,"r":38,"fill":"#718395"},
+        {"type":"text","x":181,"y":395,"w":38,"text":"1","fontSize":32,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"rect","x":270,"y":318,"w":686,"h":204,"radius":34,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":318,"y":352,"w":590,"text":"没有对应真实问题","fontSize":39,"fontWeight":850},
+        {"type":"text","x":318,"y":420,"w":590,"text":"只觉得“时间管理很好”\n却没分清是容易分心，还是精力不足","fontSize":31,"fontWeight":650,"lineHeight":1.45},
+        {"type":"circle","cx":200,"cy":696,"r":38,"fill":"#879B82"},
+        {"type":"text","x":181,"y":671,"w":38,"text":"2","fontSize":32,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"rect","x":270,"y":594,"w":686,"h":204,"radius":34,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":318,"y":628,"w":590,"text":"没有判断适用条件","fontSize":39,"fontWeight":850},
+        {"type":"text","x":318,"y":696,"w":590,"text":"照搬别人的早起计划\n却忽略作息、通勤和时间自主程度","fontSize":31,"fontWeight":650,"lineHeight":1.45},
+        {"type":"circle","cx":200,"cy":972,"r":38,"fill":"#B97855"},
+        {"type":"text","x":181,"y":947,"w":38,"text":"3","fontSize":32,"fontWeight":900,"color":"#F4F0E6","align":"center"},
+        {"type":"rect","x":270,"y":870,"w":686,"h":204,"radius":34,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":318,"y":904,"w":590,"text":"没有变成下一次行动","fontSize":39,"fontWeight":850},
+        {"type":"text","x":318,"y":972,"w":590,"text":"“以后试试”没有时间、地点和动作\n很容易永远留在收藏夹里","fontSize":31,"fontWeight":650,"lineHeight":1.45},
+        {"type":"text","x":144,"y":1148,"w":792,"text":"先找到断点，再判断自己是否真的“不自律”","fontSize":36,"fontWeight":820,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不用清空收藏夹，先做“三问一试”",
+      "titleSize": 48,
+      "elements": [
+        {"type":"steps","x":116,"y":310,"w":848,"direction":"horizontal","items":["解决什么？","需要什么条件？","何时在哪里用？","先试一次"],"color":"#879B82"},
+        {"type":"rect","x":128,"y":510,"w":824,"h":116,"radius":30,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":174,"y":544,"w":732,"text":"不要只写：以后用番茄工作法提高效率","fontSize":34,"fontWeight":760,"color":"#9A5C3F","align":"center"},
+        {"type":"arrow","x1":540,"y1":646,"x2":540,"y2":728,"stroke":"#879B82","strokeWidth":6},
+        {"type":"rect","x":128,"y":744,"w":824,"h":300,"radius":38,"fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3},
+        {"type":"pill","x":364,"y":778,"w":352,"text":"改成一次具体尝试","fill":"#879B82","fontSize":30},
+        {"type":"text","x":190,"y":864,"w":700,"text":"明天下午写报告时\n关闭消息提醒，专注25分钟","fontSize":41,"fontWeight":850,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":192,"y":970,"w":696,"text":"结束后记录：更专注了，还是被计时打断？","fontSize":31,"fontWeight":680,"align":"center"},
+        {"type":"rect","x":168,"y":1110,"w":744,"h":122,"radius":28,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":210,"y":1140,"w":660,"text":"使用知识，不是照搬答案\n而是让方法接受一次真实反馈","fontSize":34,"fontWeight":800,"lineHeight":1.4,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "收藏本身，真的没有用吗？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"circle","cx":284,"cy":530,"r":158,"fill":"#EEF0F2","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":174,"y":454,"w":220,"text":"把收藏\n当作索引","fontSize":42,"fontWeight":850,"lineHeight":1.4,"color":"#718395","align":"center"},
+        {"type":"text","x":174,"y":600,"w":220,"text":"以后需要时检索","fontSize":29,"fontWeight":650,"align":"center"},
+        {"type":"circle","cx":796,"cy":530,"r":158,"fill":"#F3E9DF","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":686,"y":454,"w":220,"text":"把收藏\n当作进步","fontSize":42,"fontWeight":850,"lineHeight":1.4,"color":"#B97855","align":"center"},
+        {"type":"text","x":686,"y":600,"w":220,"text":"用完成感代替行动","fontSize":29,"fontWeight":650,"align":"center"},
+        {"type":"text","x":448,"y":490,"w":184,"text":"≠","fontSize":80,"fontWeight":900,"color":"#879B82","align":"center"},
+        {"type":"rect","x":132,"y":790,"w":816,"h":206,"radius":36,"fill":"#F8F5ED","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":188,"y":828,"w":704,"text":"不是每条知识都需要立刻转化\n思考也包括判断：什么与当下有关，\n什么暂时可以放下","fontSize":36,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"pill","x":212,"y":1082,"w":656,"text":"选一条真正需要的，试一步，再看反馈","fill":"#718395","fontSize":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
