@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "topic": "普通人成长过程中，警惕5个幸福小偷",
+    "publishTitle": "普通人成长过程中，警惕这5个“幸福小偷”",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v3",
+    "coverPromise": "呈现成长过程中5种可能妨碍人感受已有生活的倾向，以及它们分别带走的满足感、当下、自我、轻松感和注意力；不承诺幸福公式或解决方法"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "普通人成长过程中\n警惕这5个“幸福小偷”",
+      "titleSize": 58,
+      "subtitle": "幸福没有突然消失，它只是被一点一点拿走了",
+      "subtitleSize": 29,
+      "elements": [
+        {"type":"rect","x":280,"y":500,"w":520,"h":650,"fill":"#D9C9A5","opacity":0.16,"stroke":"#879B82","strokeWidth":3,"radius":42},
+        {"type":"text","x":330,"y":530,"w":420,"text":"生活里原本能感受到的","fontSize":29,"fontWeight":720,"color":"#5E625D","align":"center"},
+
+        {"type":"pill","x":70,"y":620,"w":220,"h":70,"text":"比较心","fill":"#879B82","fontSize":30,"fontWeight":780},
+        {"type":"arrow","x1":358,"y1":655,"x2":302,"y2":655,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":350,"y":620,"w":350,"minHeight":70,"paddingX":28,"paddingY":15,"text":"「满足感」","fontSize":32,"fontWeight":790,"align":"center","fill":"#879B82","fillOpacity":0.17,"stroke":"#879B82","strokeWidth":2,"radius":20},
+
+        {"type":"textBox","x":380,"y":722,"w":350,"minHeight":70,"paddingX":28,"paddingY":15,"text":"「当下」","fontSize":32,"fontWeight":790,"align":"center","fill":"#718395","fillOpacity":0.15,"stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"arrow","x1":722,"y1":757,"x2":778,"y2":757,"stroke":"#B97855","strokeWidth":5},
+        {"type":"pill","x":790,"y":722,"w":220,"h":70,"text":"反刍思维","fill":"#718395","fontSize":29,"fontWeight":780},
+
+        {"type":"pill","x":70,"y":824,"w":220,"h":70,"text":"讨好倾向","fill":"#B97855","fontSize":29,"fontWeight":780},
+        {"type":"arrow","x1":358,"y1":859,"x2":302,"y2":859,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":350,"y":824,"w":350,"minHeight":70,"paddingX":28,"paddingY":15,"text":"「自我」","fontSize":32,"fontWeight":790,"align":"center","fill":"#B97855","fillOpacity":0.14,"stroke":"#B97855","strokeWidth":2,"radius":20},
+
+        {"type":"textBox","x":380,"y":926,"w":350,"minHeight":70,"paddingX":28,"paddingY":15,"text":"「轻松感」","fontSize":32,"fontWeight":790,"align":"center","fill":"#879B82","fillOpacity":0.17,"stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"arrow","x1":722,"y1":961,"x2":778,"y2":961,"stroke":"#B97855","strokeWidth":5},
+        {"type":"pill","x":790,"y":926,"w":220,"h":70,"text":"完美主义","fill":"#879B82","fontSize":29,"fontWeight":780},
+
+        {"type":"pill","x":70,"y":1028,"w":220,"h":70,"text":"信息过载","fill":"#718395","fontSize":29,"fontWeight":780},
+        {"type":"arrow","x1":358,"y1":1063,"x2":302,"y2":1063,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":350,"y":1028,"w":350,"minHeight":70,"paddingX":28,"paddingY":15,"text":"「注意力」","fontSize":32,"fontWeight":790,"align":"center","fill":"#718395","fillOpacity":0.15,"stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"pill","x":395,"y":1118,"w":290,"h":62,"text":"正在被一点点带走","fill":"#B97855","fontSize":27,"fontWeight":760}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "幸福为什么会被“偷走”？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":126,"y":286,"w":828,"minHeight":126,"paddingX":42,"paddingY":23,"text":"幸福不只取决于你拥有什么，\n还取决于你如何感受自己拥有的一切。","fontSize":39,"fontWeight":790,"lineHeight":1.43,"align":"center","fill":"#D9C9A5","fillOpacity":0.32,"stroke":"#879B82","strokeWidth":2,"radius":28},
+
+        {"type":"text","x":140,"y":465,"w":800,"text":"你拥有什么","fontSize":40,"fontWeight":790,"align":"center"},
+        {"type":"circle","cx":300,"cy":585,"r":72,"fill":"#879B82","opacity":0.16,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":585,"r":72,"fill":"#D9C9A5","opacity":0.32,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":780,"cy":585,"r":72,"fill":"#718395","opacity":0.14,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":228,"y":563,"w":144,"text":"工作","fontSize":35,"fontWeight":770,"align":"center"},
+        {"type":"text","x":468,"y":563,"w":144,"text":"收入","fontSize":35,"fontWeight":770,"align":"center"},
+        {"type":"text","x":708,"y":563,"w":144,"text":"关系","fontSize":35,"fontWeight":770,"align":"center"},
+
+        {"type":"path","d":"M 142 688 L 938 688 L 700 900 L 380 900 Z","fill":"#718395","opacity":0.10,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":160,"y":735,"w":760,"text":"注意力  ·  思维方式  ·  评价方式","fontSize":37,"fontWeight":780,"align":"center"},
+        {"type":"text","x":270,"y":806,"w":540,"text":"正在怎样解释生活","fontSize":33,"fontWeight":700,"color":"#5F7182","align":"center"},
+        {"type":"arrow","x1":540,"y1":902,"x2":540,"y2":954,"stroke":"#B97855","strokeWidth":5},
+
+        {"type":"textBox","x":140,"y":968,"w":800,"minHeight":88,"paddingX":36,"paddingY":19,"text":"你如何感受自己拥有的一切","fontSize":39,"fontWeight":790,"align":"center","fill":"#879B82","fillOpacity":0.12,"stroke":"#879B82","strokeWidth":3,"radius":26},
+
+        {"type":"text","x":520,"y":1092,"w":430,"text":"5个“幸福小偷”会一点点夺走","fontSize":31,"fontWeight":770,"color":"#B97855","align":"right"},
+        {"type":"rect","x":100,"y":1160,"w":790,"h":94,"fill":"#D9C9A5","opacity":0.26,"stroke":"#879B82","strokeWidth":3,"radius":20},
+        {"type":"line","x1":258,"y1":1160,"x2":258,"y2":1254,"stroke":"#879B82","strokeWidth":2,"opacity":0.58},
+        {"type":"line","x1":416,"y1":1160,"x2":416,"y2":1254,"stroke":"#879B82","strokeWidth":2,"opacity":0.58},
+        {"type":"line","x1":574,"y1":1160,"x2":574,"y2":1254,"stroke":"#879B82","strokeWidth":2,"opacity":0.58},
+        {"type":"line","x1":732,"y1":1160,"x2":732,"y2":1254,"stroke":"#879B82","strokeWidth":2,"opacity":0.58},
+        {"type":"text","x":100,"y":1185,"w":158,"text":"满足感","fontSize":31,"fontWeight":760,"align":"center"},
+        {"type":"text","x":258,"y":1185,"w":158,"text":"当下","fontSize":31,"fontWeight":760,"align":"center"},
+        {"type":"text","x":416,"y":1185,"w":158,"text":"自我","fontSize":31,"fontWeight":760,"align":"center"},
+        {"type":"text","x":574,"y":1185,"w":158,"text":"轻松","fontSize":31,"fontWeight":760,"align":"center"},
+        {"type":"text","x":732,"y":1185,"w":158,"text":"注意力","fontSize":31,"fontWeight":760,"align":"center"},
+        {"type":"arrow","x1":890,"y1":1207,"x2":980,"y2":1207,"stroke":"#B97855","strokeWidth":6}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "比较心偷走「满足感」",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":142,"y":286,"w":796,"minHeight":116,"paddingX":40,"paddingY":22,"text":"生活没有发生变化\n只是参照对象变了","fontSize":39,"fontWeight":770,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.31,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"card","x":100,"y":478,"w":400,"h":344,"title":"参照之前","titleSize":37,"body":"今天过得还不错\n生活照常进行\n已有的也值得满足","bodySize":31,"accent":"#879B82"},
+        {"type":"card","x":580,"y":478,"w":400,"h":344,"title":"参照之后","titleSize":37,"body":"别人升职、远行\n或拥有更多\n同样的生活突然显得“不够”","bodySize":30,"accent":"#718395"},
+        {"type":"arrow","x1":500,"y1":650,"x2":570,"y2":650,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":134,"y":900,"w":812,"minHeight":130,"paddingX":40,"paddingY":23,"text":"比较没有拿走已经拥有的东西\n却可能拿走对它们的满足感","fontSize":37,"fontWeight":750,"lineHeight":1.43,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":150,"y":1088,"w":780,"minHeight":126,"paddingX":40,"paddingY":23,"text":"很多时候，不是生活变差了\n只是参照物变了","fontSize":39,"fontWeight":780,"lineHeight":1.43,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "反刍思维偷走「当下」",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":138,"y":286,"w":804,"minHeight":116,"paddingX":40,"paddingY":22,"text":"事情已经过去\n大脑却一次次重新回到那里","fontSize":39,"fontWeight":770,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"circle","cx":390,"cy":710,"r":235,"fill":"#718395","opacity":0.12,"stroke":"#718395","strokeWidth":4},
+        {"type":"path","d":"M 245 585 C 170 715, 230 875, 380 925 C 520 972, 655 865, 625 715 C 604 610, 532 525, 420 495","stroke":"#718395","strokeWidth":5,"fill":"none"},
+        {"type":"arrow","x1":452,"y1":503,"x2":420,"y2":495,"stroke":"#718395","strokeWidth":5},
+        {"type":"text","x":245,"y":590,"w":290,"text":"我为什么那么说？\n他是不是有意见？\n如果换个选择呢？","fontSize":33,"fontWeight":680,"lineHeight":1.62,"align":"center"},
+        {"type":"pill","x":704,"y":660,"w":220,"h":84,"text":"今天","fill":"#879B82","fontSize":38,"fontWeight":790},
+        {"type":"arrow","x1":700,"y1":702,"x2":635,"y2":702,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":680,"y":780,"w":270,"text":"意识却一次次\n回到昨天","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#5F7182","align":"center"},
+        {"type":"textBox","x":132,"y":1055,"w":816,"minHeight":156,"paddingX":42,"paddingY":25,"text":"真正的思考带来新的理解\n反刍让旧情绪不断循环","fontSize":39,"fontWeight":780,"lineHeight":1.44,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "讨好倾向偷走「自我」",
+      "titleSize": 50,
+      "elements": [
+        {"type":"textBox","x":130,"y":286,"w":820,"minHeight":118,"paddingX":40,"paddingY":22,"text":"问题不是对别人好\n而是自己的感受长期被排在后面","fontSize":38,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"card","x":100,"y":486,"w":406,"h":388,"title":"越来越熟悉","titleSize":37,"body":"别人想要什么\n别人会不会不高兴\n怎样让关系继续舒服","bodySize":31,"accent":"#879B82"},
+        {"type":"card","x":574,"y":486,"w":406,"h":388,"title":"越来越模糊","titleSize":37,"body":"我想要什么\n我愿不愿意\n我的感受是什么","bodySize":31,"accent":"#718395"},
+        {"type":"arrow","x1":540,"y1":850,"x2":540,"y2":930,"stroke":"#B97855","strokeWidth":5},
+        {"type":"textBox","x":126,"y":958,"w":828,"minHeight":126,"paddingX":42,"paddingY":23,"text":"照顾别人的感受长期排在前面\n自我可能一点点变得模糊","fontSize":37,"fontWeight":760,"lineHeight":1.43,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":150,"y":1136,"w":780,"minHeight":112,"paddingX":40,"paddingY":22,"text":"别忘了问一句：我想要什么？","fontSize":40,"fontWeight":790,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "完美主义偷走「轻松感」",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":126,"y":286,"w":828,"minHeight":118,"paddingX":40,"paddingY":22,"text":"这里说的，不是所有高标准\n而是让人难以允许自己满意的完美要求","fontSize":36,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.30,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"text","x":142,"y":480,"w":796,"text":"做到 90 分，先看见缺掉的 10 分","fontSize":40,"fontWeight":780,"align":"center"},
+        {"type":"rect","x":160,"y":584,"w":760,"h":92,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"rect","x":160,"y":584,"w":684,"h":92,"fill":"#879B82","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"rect","x":844,"y":584,"w":76,"h":92,"fill":"#B97855","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":172,"y":604,"w":650,"text":"已经完成的 90%","fontSize":33,"fontWeight":760,"color":"#F4F0E6","align":"center"},
+        {"type":"text","x":802,"y":704,"w":160,"text":"只看这里","fontSize":30,"fontWeight":720,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":882,"y1":698,"x2":882,"y2":674,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":142,"y":790,"w":796,"minHeight":162,"paddingX":42,"paddingY":25,"text":"“我可以做得更好”\n慢慢变成\n“我必须足够好，才允许自己满意”","fontSize":36,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"textBox","x":148,"y":1048,"w":784,"minHeight":166,"paddingX":42,"paddingY":25,"text":"优秀可以没有上限\n但幸福需要允许自己说：\n「这样也很好」","fontSize":36,"fontWeight":780,"lineHeight":1.42,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "信息过载偷走「注意力」",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":126,"y":274,"w":828,"text":"每天都在接收别人告诉我们的“应该”","fontSize":37,"fontWeight":720,"color":"#4C504B","align":"center"},
+        {"type":"pill","x":96,"y":382,"w":180,"h":68,"text":"要变漂亮","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":300,"y":382,"w":180,"h":68,"text":"要会赚钱","fill":"#718395","fontSize":29},
+        {"type":"pill","x":504,"y":382,"w":180,"h":68,"text":"必须运动","fill":"#B97855","fontSize":29},
+        {"type":"pill","x":708,"y":382,"w":180,"h":68,"text":"应该读书","fill":"#879B82","fontSize":29},
+        {"type":"pill","x":392,"y":482,"w":296,"h":68,"text":"这个年龄该做什么","fill":"#718395","fontSize":28},
+        {"type":"line","x1":186,"y1":454,"x2":445,"y2":654,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":390,"y1":454,"x2":500,"y2":642,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":594,"y1":454,"x2":568,"y2":642,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":798,"y1":454,"x2":625,"y2":654,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":550,"x2":540,"y2":632,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":304,"y":654,"w":472,"minHeight":128,"paddingX":38,"paddingY":23,"text":"注意力\n被切成很多小块","fontSize":40,"fontWeight":790,"lineHeight":1.42,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":130,"y":870,"w":820,"minHeight":142,"paddingX":42,"paddingY":24,"text":"看了很多人的人生\n却少了感受自己人生的空间","fontSize":38,"fontWeight":760,"lineHeight":1.43,"align":"center","fill":"#718395","fillOpacity":0.10,"stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":148,"y":1072,"w":784,"minHeight":126,"paddingX":40,"paddingY":23,"text":"信息越来越多\n不代表我们离答案越来越近","fontSize":39,"fontWeight":780,"lineHeight":1.43,"align":"center","fill":"#B97855","fillOpacity":0.10,"stroke":"#B97855","strokeWidth":2,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "如果幸福被偷走了\n小偷到底在哪里？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"labelRow","x":110,"y":310,"w":860,"h":84,"labelW":220,"gap":34,"label":"比较心","labelFill":"#879B82","labelFontSize":30,"text":"让已有的满足变得不明显","fontSize":32,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":432,"w":860,"h":84,"labelW":220,"gap":34,"label":"反刍思维","labelFill":"#718395","labelFontSize":29,"text":"让注意力一次次回到过去","fontSize":32,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":554,"w":860,"h":84,"labelW":220,"gap":34,"label":"讨好倾向","labelFill":"#B97855","labelFontSize":29,"text":"让自己的感受逐渐变得模糊","fontSize":32,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":676,"w":860,"h":84,"labelW":220,"gap":34,"label":"完美主义","labelFill":"#879B82","labelFontSize":29,"text":"让允许满意的时刻不断推迟","fontSize":32,"fontWeight":730},
+        {"type":"labelRow","x":110,"y":798,"w":860,"h":84,"labelW":220,"gap":34,"label":"信息过载","labelFill":"#718395","labelFontSize":29,"text":"让注意力很难留给自己的生活","fontSize":32,"fontWeight":730},
+        {"type":"textBox","x":138,"y":970,"w":804,"minHeight":172,"paddingX":42,"paddingY":26,"text":"有时候，我们需要寻找的\n不是更多幸福\n而是看看什么正在偷走它","fontSize":40,"fontWeight":790,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.34,"stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"text","x":132,"y":1205,"w":816,"text":"这是一种观察角度，不是对任何人的心理诊断。","fontSize":29,"fontWeight":590,"color":"#6D706C","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
