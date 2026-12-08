@@ -1,0 +1,366 @@
+{
+  "meta": {
+    "topic": "为什么越来越喜欢独处",
+    "publishTitle": "为什么越来越喜欢独处？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释有些人越来越喜欢独处的一种可能变化，不把它等同于冷漠或必然成熟"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么越来越\n喜欢独处？",
+      "titleSize": 76,
+      "subtitle": "不一定是变冷漠，\n而是开始向内寻找答案。",
+      "subtitleSize": 34,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 90,
+          "y": 540,
+          "w": 900,
+          "h": 760,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "小时候害怕孤单",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 292,
+          "w": 864,
+          "text": "小时候，我们常常害怕一个人：",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "color": "#383B37"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 362,
+          "w": 864,
+          "text": "没有朋友  ·  被忽略  ·  不被喜欢",
+          "fontSize": 38,
+          "fontWeight": 790,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 448,
+          "w": 864,
+          "text": "那时，我们还不太知道自己是谁，\n常从别人的回应里确认：\n我是不是被看见、被接纳。",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 90,
+          "y": 620,
+          "w": 900,
+          "h": 540,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1202,
+          "w": 780,
+          "text": "“别人眼中的我”，曾是认识自己的方式。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "长大后，开始需要独处",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 290,
+          "w": 864,
+          "text": "成年以后，有些问题无法交给别人决定：",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "color": "#383B37"
+        },
+        {
+          "type": "list",
+          "x": 132,
+          "y": 366,
+          "w": 690,
+          "items": [
+            "我要什么？",
+            "什么样的生活适合我？",
+            "什么事情值得坚持？"
+          ],
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "rowGap": 20,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 150,
+          "y": 550,
+          "w": 780,
+          "h": 600,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1180,
+          "w": 780,
+          "text": "意见可以听，选择仍要自己做。",
+          "fontSize": 33,
+          "fontWeight": 790,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 1240,
+          "w": 780,
+          "text": "安静，让我们有机会听清自己的回答。",
+          "fontSize": 29,
+          "fontWeight": 600,
+          "color": "#718395",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "热闹，有时候也是一种逃避",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 286,
+          "w": 864,
+          "text": "刷手机、忙工作、赶聚会、等待认可……",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 356,
+          "w": 864,
+          "text": "有时并非真的喜欢热闹，\n只是不想让自己停下来。",
+          "fontSize": 34,
+          "fontWeight": 690,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 70,
+          "y": 488,
+          "w": 940,
+          "h": 650,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 128,
+          "y": 1158,
+          "w": 824,
+          "minHeight": 122,
+          "text": "安静以后，我们才可能听见：\n自己正在想什么，又在回避什么。",
+          "fontSize": 31,
+          "fontWeight": 740,
+          "lineHeight": 1.4,
+          "fill": "#EEF0F2",
+          "fillOpacity": 0.78,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "独处，让人慢慢成为自己",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 288,
+          "w": 864,
+          "text": "独处时，我们可以慢慢整理：",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "color": "#383B37"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 352,
+          "w": 864,
+          "text": "过去的经历  ·  现在的选择  ·  未来的方向",
+          "fontSize": 31,
+          "fontWeight": 780,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 458,
+          "w": 420,
+          "text": "也开始分清：\n哪些是真正喜欢的，\n哪些只是为了\n不让别人失望。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 442,
+          "y": 414,
+          "w": 590,
+          "h": 690,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 1148,
+          "w": 816,
+          "minHeight": 116,
+          "text": "外面的声音变小以后，\n我们更容易听清自己的选择。",
+          "fontSize": 32,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.82,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "喜欢独处，是一种成长信号",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 286,
+          "w": 480,
+          "text": "以前，\n害怕一个人。\n\n后来，\n也能安稳地度过\n自己的时间。",
+          "fontSize": 34,
+          "fontWeight": 670,
+          "lineHeight": 1.44,
+          "color": "#383B37",
+          "maxLines": 7
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 688,
+          "w": 420,
+          "text": "变化不在于远离世界，\n而在于不再只靠\n外界评价确认自己。",
+          "fontSize": 31,
+          "fontWeight": 760,
+          "lineHeight": 1.46,
+          "color": "#B97855",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 390,
+          "y": 382,
+          "w": 650,
+          "h": 720,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1138,
+          "w": 840,
+          "minHeight": 132,
+          "text": "这里说的是主动选择的独处，\n不是受伤后的封闭，也不是长期逃避关系。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.82,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 26
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "人生很多重要的答案，\n都是在安静的时候，\n慢慢找到的。",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 400,
+          "w": 864,
+          "text": "愿我们都能拥有，\n与自己相处的能力。",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "lineHeight": 1.46,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 140,
+          "y": 520,
+          "w": 800,
+          "h": 700,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
