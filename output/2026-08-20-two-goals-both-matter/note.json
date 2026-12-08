@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "topic": "两个重要目标发生冲突时，如何阶段性排序",
+    "publishTitle": "停止纠结！你不是贪心，你是两个目标都想救",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"搞钱","learningPage":1},
+      {"coverText":"保住生活","learningPage":1}
+    ]
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你不是贪心\n是两个目标都想救",
+      "titleSize": 72,
+      "subtitle": "写给在“拼命搞钱”和“保住生活”之间反复横跳的你",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"textBox","x":148,"y":510,"w":784,"minHeight":190,"paddingX":42,"paddingY":28,"text":"保住生活\n睡眠 · 健康 · 陪伴","fontSize":40,"fontWeight":880,"lineHeight":1.46,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4,"radius":36},
+        {"type":"path","d":"M 120 744 L 302 716 L 390 770 L 520 720 L 616 778 L 770 724 L 960 754","stroke":"#B97855","strokeWidth":9,"fill":"none"},
+        {"type":"pill","x":354,"y":714,"w":372,"h":74,"text":"同一份时间与精力","fill":"#B97855","fontSize":29},
+        {"type":"textBox","x":148,"y":820,"w":784,"minHeight":190,"paddingX":42,"paddingY":28,"text":"拼命搞钱\n收入 · 机会 · 安全感","fontSize":40,"fontWeight":880,"lineHeight":1.46,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":4,"radius":36},
+        {"type":"textBox","x":190,"y":1060,"w":700,"minHeight":120,"paddingX":40,"paddingY":24,"text":"别急着二选一：先判断，再阶段性偏心","fontSize":34,"fontWeight":860,"lineHeight":1.4,"align":"center","fill":"#D9C9A5","fillOpacity":0.44,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "搞钱和保住生活，可能都是你的真目标",
+      "titleSize": 47,
+      "elements": [
+        {"type":"textBox","x":118,"y":272,"w":844,"minHeight":246,"paddingX":42,"paddingY":28,"text":"“薪资翻倍的 Offer，但新部门加班很凶；\n现在钱少一点，却安稳、离家近。\n我不是没野心，只是舍不得现在的喘息空间。”","fontSize":32,"fontWeight":720,"lineHeight":1.52,"align":"left","fill":"#F8F5ED","stroke":"#D9C9A5","strokeWidth":3,"radius":34},
+        {"type":"textBox","x":116,"y":574,"w":384,"minHeight":250,"paddingX":34,"paddingY":28,"text":"搞钱\n\n经济独立\n带来的安全感","fontSize":35,"fontWeight":850,"lineHeight":1.44,"align":"center","fill":"#EEF0F2","stroke":"#718395","strokeWidth":4,"radius":34},
+        {"type":"textBox","x":580,"y":574,"w":384,"minHeight":250,"paddingX":34,"paddingY":28,"text":"保住生活\n\n身心健康\n带来的掌控感","fontSize":35,"fontWeight":850,"lineHeight":1.44,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":4,"radius":34},
+        {"type":"path","d":"M 500 694 L 540 644 L 580 694 L 540 744 Z","stroke":"#B97855","strokeWidth":5,"fill":"#F3E9DF"},
+        {"type":"text","x":500,"y":668,"w":80,"text":"冲突","fontSize":28,"fontWeight":900,"color":"#9A5C3F","align":"center"},
+        {"type":"textBox","x":124,"y":882,"w":832,"minHeight":170,"paddingX":44,"paddingY":28,"text":"不是上进心输给了懒惰\n而是两个同样重要的目标，正在争夺同一份资源","fontSize":35,"fontWeight":860,"lineHeight":1.48,"align":"center","fill":"#F3E9DF","fillOpacity":0.92,"stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"pill","x":276,"y":1104,"w":528,"h":74,"text":"冲突不等于其中一个是借口","fill":"#879B82","fontSize":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "怎么判断，绊住你的东西\n是不是“真目标”？",
+      "titleSize": 45,
+      "elements": [
+        {"type":"labelRow","x":116,"y":286,"w":848,"h":188,"labelW":252,"gap":34,"label":"01 保护什么","labelFill":"#718395","labelFontSize":29,"text":"能否说清具体价值？\n睡眠、陪伴，或不敢动的救命钱","fontSize":32,"fontWeight":800},
+        {"type":"labelRow","x":116,"y":518,"w":848,"h":188,"labelW":252,"gap":34,"label":"02 损失什么","labelFill":"#879B82","labelFontSize":29,"text":"长期忽略会不会持续阵痛？\n健康亮红灯、关系逐渐疏离","fontSize":32,"fontWeight":800},
+        {"type":"labelRow","x":116,"y":750,"w":848,"h":188,"labelW":252,"gap":34,"label":"03 是否反复","labelFill":"#B97855","labelFontSize":29,"text":"它是否反复出现在人生选择里？\n反复出现，更像底层需求","fontSize":32,"fontWeight":800},
+        {"type":"textBox","x":130,"y":1000,"w":820,"minHeight":170,"paddingX":42,"paddingY":26,"text":"具体价值 ＋ 长期损失 ＋ 反复出现\n三项越清楚，它越值得被当作目标保护","fontSize":34,"fontWeight":880,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "两头都要顾？试试“阶段性偏心”",
+      "titleSize": 49,
+      "elements": [
+        {"type":"textBox","x":126,"y":278,"w":828,"minHeight":168,"paddingX":40,"paddingY":24,"text":"① 写清两个名字\n不写“纠结”，写：我要搞钱，也要保住生活","fontSize":34,"fontWeight":820,"lineHeight":1.48,"align":"left","fill":"#EEF0F2","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":460,"x2":540,"y2":502,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":126,"y":516,"w":828,"minHeight":168,"paddingX":40,"paddingY":24,"text":"② 选本轮主目标\n不是选一辈子，只选未来 1 年重点保护谁","fontSize":34,"fontWeight":820,"lineHeight":1.48,"align":"left","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":698,"x2":540,"y2":740,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"textBox","x":126,"y":754,"w":828,"minHeight":232,"paddingX":40,"paddingY":24,"text":"③ 给另一个目标设“存活底线”\n选搞钱，也不等于放弃生活：\n每周至少 2 天在 12 点前睡；每月留 1 个周末完全放空","fontSize":32,"fontWeight":820,"lineHeight":1.48,"align":"left","fill":"#F3E9DF","stroke":"#B97855","strokeWidth":4,"radius":32},
+        {"type":"textBox","x":142,"y":1042,"w":796,"minHeight":144,"paddingX":42,"paddingY":24,"text":"一个目标负责冲锋，另一个负责兜底\n有底线的偏心，才不叫失控","fontSize":34,"fontWeight":880,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.44,"stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "成长最残酷的真相，叫做“轮岗制”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":126,"y":286,"w":828,"text":"根本没有毫无损失的平衡\n只有看清代价之后的取舍","fontSize":43,"fontWeight":880,"lineHeight":1.48,"color":"#252724","align":"center"},
+        {"type":"line","x1":230,"y1":448,"x2":850,"y2":448,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"textBox","x":124,"y":510,"w":832,"minHeight":188,"paddingX":44,"paddingY":28,"text":"真正的清醒，不是反复问\n“哪个更重要？”","fontSize":37,"fontWeight":820,"lineHeight":1.5,"align":"center","fill":"#EEF0F2","fillOpacity":0.78,"stroke":"#718395","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":722,"x2":540,"y2":782,"stroke":"#B97855","strokeWidth":8},
+        {"type":"textBox","x":124,"y":796,"w":832,"minHeight":244,"paddingX":44,"paddingY":28,"text":"而是问自己：\n“现阶段，我更愿意主动承担\n哪一种损失？”","fontSize":37,"fontWeight":900,"lineHeight":1.46,"align":"center","fill":"#D9C9A5","fillOpacity":0.46,"stroke":"#B97855","strokeWidth":4,"radius":34},
+        {"type":"textBox","x":166,"y":1080,"w":748,"minHeight":132,"paddingX":40,"paddingY":24,"text":"不必放弃任何一个目标\n只是把它暂时寄存在未来的某个时间段","fontSize":33,"fontWeight":820,"lineHeight":1.48,"align":"center","fill":"#E8EDE6","stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
