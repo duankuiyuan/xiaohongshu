@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "topic": "真正的执行力，是先让事情跑起来",
+    "publishTitle": "真正的执行力，是先让事情跑起来",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释如何通过最小可执行版本跑完第一轮，让事情从想法进入运行状态"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "真正的执行力，\n是先让事情跑起来",
+      "titleSize": 72,
+      "subtitle": "别急着做到最好，\n先让第一轮发生。",
+      "subtitleSize": 28,
+      "elements": [
+        {"type":"image","src":"./assets/new-cover-gears.png","x":40,"y":390,"w":1000,"h":1000,"fit":"contain","opacity":0.98}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很多事情，不是做不到\n而是第一步太重",
+      "titleSize": 50,
+      "elements": [
+        {"type":"image","src":"./assets/new-heavy-machine.png","x":70,"y":430,"w":940,"h":940,"fit":"contain","opacity":0.88},
+        {"type":"textBox","x":112,"y":318,"w":856,"minHeight":170,"paddingX":30,"paddingY":18,"text":"读书：1小时＋笔记＋总结\n运动：跑步＋力量＋控制饮食\n项目：调研＋规划＋准备＋完善","fontSize":28,"fontWeight":740,"lineHeight":1.4,"align":"center","fill":"#F4F0E6","fillOpacity":0.9,"stroke":"#879B82","strokeWidth":1.5,"radius":26,"maxLines":3},
+        {"type":"textBox","x":126,"y":1188,"w":828,"minHeight":112,"paddingX":28,"paddingY":16,"text":"很多计划不是输在坚持，\n而是根本没有真正启动。","fontSize":33,"fontWeight":880,"lineHeight":1.36,"align":"center","fill":"#F1E8D2","fillOpacity":0.88,"stroke":"#D0B57D","strokeWidth":1.5,"radius":28,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先找到那个\n“最小可执行版本”",
+      "titleSize": 50,
+      "elements": [
+        {"type":"image","src":"./assets/new-first-node.png","x":40,"y":370,"w":1000,"h":1000,"fit":"contain","opacity":1},
+        {"type":"labelRow","x":112,"y":318,"w":650,"h":68,"labelW":168,"gap":24,"label":"完整版","labelFill":"#718395","text":"读完、笔记、整理、输出","labelFontSize":28,"fontSize":28,"fontWeight":720},
+        {"type":"labelRow","x":112,"y":398,"w":650,"h":68,"labelW":168,"gap":24,"label":"最小版本","labelFill":"#879B82","text":"先读10页，留下一个观点","labelFontSize":28,"fontSize":28,"fontWeight":720},
+        {"type":"textBox","x":112,"y":486,"w":660,"minHeight":156,"paddingX":28,"paddingY":18,"text":"删掉暂时不重要的东西，\n只留下足以让事情跑一轮的部分。\n小，不等于残缺；最小版本，也要能形成闭环。","fontSize":28,"fontWeight":820,"lineHeight":1.36,"align":"left","fill":"#F1E8D2","fillOpacity":0.88,"stroke":"#D0B57D","strokeWidth":1.5,"radius":26,"maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正重要的不是“开始”\n而是先跑完第一轮",
+      "titleSize": 48,
+      "elements": [
+        {"type":"image","src":"./assets/new-first-loop.png","x":45,"y":405,"w":990,"h":990,"fit":"contain","opacity":0.98},
+        {"type":"text","x":112,"y":318,"w":856,"text":"打开书、注册账号、建文件夹，\n都可能只是形式上的开始。","fontSize":29,"fontWeight":720,"lineHeight":1.4,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"textBox","x":112,"y":430,"w":610,"minHeight":124,"paddingX":28,"paddingY":18,"text":"行动 → 结果 → 反馈\n没有第一轮，就没有第二轮优化。","fontSize":31,"fontWeight":860,"lineHeight":1.38,"align":"center","fill":"#F4F0E6","fillOpacity":0.9,"stroke":"#879B82","strokeWidth":1.5,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要在行动之前\n解决所有问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"image","src":"./assets/new-lantern-road.png","x":40,"y":390,"w":1000,"h":1000,"fit":"contain","opacity":0.96},
+        {"type":"text","x":112,"y":318,"w":856,"text":"方向对不对？方法是不是最好？\n要准备到什么程度？","fontSize":29,"fontWeight":720,"lineHeight":1.4,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"textBox","x":112,"y":430,"w":650,"minHeight":126,"paddingX":28,"paddingY":18,"text":"其中很多问题，只有开始以后才有答案。\n先跑一轮，再根据真实问题继续想。","fontSize":30,"fontWeight":850,"lineHeight":1.38,"align":"center","fill":"#E8EDE6","fillOpacity":0.9,"stroke":"#879B82","strokeWidth":1.5,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "执行力，不只是“坚持”",
+      "titleSize": 52,
+      "elements": [
+        {"type":"image","src":"./assets/new-four-stages.png","x":40,"y":405,"w":1000,"h":1000,"fit":"contain","opacity":0.98},
+        {"type":"labelRow","x":112,"y":294,"w":410,"h":68,"labelW":136,"gap":18,"label":"① 缩小","labelFill":"#718395","text":"找到最小版本","labelFontSize":28,"fontSize":28,"fontWeight":720},
+        {"type":"labelRow","x":550,"y":294,"w":410,"h":68,"labelW":136,"gap":18,"label":"② 跑通","labelFill":"#879B82","text":"完成一次闭环","labelFontSize":28,"fontSize":28,"fontWeight":720},
+        {"type":"labelRow","x":112,"y":378,"w":410,"h":68,"labelW":136,"gap":18,"label":"③ 反馈","labelFill":"#B97855","text":"看哪里卡住","labelFontSize":28,"fontSize":28,"fontWeight":720},
+        {"type":"labelRow","x":550,"y":378,"w":410,"h":68,"labelW":136,"gap":18,"label":"④ 迭代","labelFill":"#9A6549","text":"只改真实问题","labelFontSize":28,"fontSize":28,"fontWeight":720},
+        {"type":"textBox","x":112,"y":1160,"w":856,"minHeight":124,"paddingX":28,"paddingY":16,"text":"降低的是第一次运行的复杂度，不是最终标准。\n执行力，是让事情有机会不断变好。","fontSize":30,"fontWeight":860,"lineHeight":1.38,"align":"center","fill":"#F1E8D2","fillOpacity":0.9,"stroke":"#D0B57D","strokeWidth":1.5,"radius":28,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有时候，我们把“准备”\n误认为了“前进”",
+      "titleSize": 49,
+      "elements": [
+        {"type":"image","src":"./assets/new-adjust-gears.png","x":40,"y":390,"w":1000,"h":1000,"fit":"contain","opacity":0.97},
+        {"type":"text","x":112,"y":318,"w":856,"text":"想得更完整、计划得更周密、准备得更充分，\n这些当然都有价值。","fontSize":29,"fontWeight":720,"lineHeight":1.4,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"textBox","x":112,"y":430,"w":610,"minHeight":164,"paddingX":28,"paddingY":18,"text":"一件事情真正发生变化的分界线，\n是它有没有进入现实。\n很多答案，会在事情运转以后暴露出来。","fontSize":29,"fontWeight":830,"lineHeight":1.36,"align":"left","fill":"#E8EDE6","fillOpacity":0.9,"stroke":"#879B82","strokeWidth":1.5,"radius":26,"maxLines":3},
+        {"type":"textBox","x":112,"y":610,"w":610,"minHeight":112,"paddingX":28,"paddingY":16,"text":"先让事情跑起来。\n现实，会告诉你下一步该改什么。","fontSize":32,"fontWeight":880,"lineHeight":1.36,"align":"center","fill":"#F1E8D2","fillOpacity":0.9,"stroke":"#D0B57D","strokeWidth":1.5,"radius":28,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
