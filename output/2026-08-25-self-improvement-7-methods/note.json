@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "topic": "普通人提升自己的七种具体方法",
+    "publishTitle": "普通人提升自己，可以关注这7个方法",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v5",
+    "coverPromise": "向普通读者完整提供七种可以放进日常的自我提升方法。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "普通人提升自己\n可以关注这7个方法",
+      "titleSize": 64,
+      "elements": [
+        {"type":"image","src":"./assets/cover-seven-methods-path.png","x":0,"y":400,"w":1080,"h":810,"fit":"contain"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "从身体和注意力开始",
+      "titleSize": 51,
+      "elements": [
+        {"type":"labelRow","x":110,"y":286,"w":860,"h":84,"labelW":180,"gap":26,"label":"方法一","labelFill":"#879B82","labelFontSize":30,"text":"照顾好睡眠和身体","fontSize":35,"fontWeight":800},
+        {"type":"list","x":150,"y":414,"w":780,"items":["尽量保持相对规律的睡眠","安排适合自己的活动","避免长期依靠透支精力完成事情"],"fontSize":34,"fontWeight":680,"lineHeight":1.4,"rowGap":24,"bulletColor":"#879B82"},
+        {"type":"line","x1":132,"y1":702,"x2":948,"y2":702,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"labelRow","x":110,"y":754,"w":860,"h":84,"labelW":180,"gap":26,"label":"方法二","labelFill":"#718395","labelFontSize":30,"text":"减少分散注意力的信息和事务","fontSize":34,"fontWeight":800},
+        {"type":"list","x":150,"y":882,"w":780,"items":["关掉不必要的提醒","减少无目的的信息浏览","整理反复占用时间、实际价值很少的事务"],"fontSize":34,"fontWeight":680,"lineHeight":1.4,"rowGap":24,"bulletColor":"#718395"},
+        {"type":"textBox","x":136,"y":1172,"w":808,"minHeight":112,"paddingX":38,"paddingY":22,"text":"不是等状态完美再开始，而是少一点持续透支。","fontSize":34,"fontWeight":730,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "让学习落在具体问题上",
+      "titleSize": 50,
+      "elements": [
+        {"type":"labelRow","x":110,"y":286,"w":860,"h":84,"labelW":180,"gap":26,"label":"方法三","labelFill":"#B97855","labelFontSize":30,"text":"围绕当前问题学习","fontSize":35,"fontWeight":800},
+        {"type":"textBox","x":190,"y":414,"w":700,"minHeight":112,"paddingX":38,"paddingY":22,"text":"先写清：我现在要解决什么？","fontSize":38,"fontWeight":780,"align":"center","fill":"#B97855","fillOpacity":0.12,"stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"arrow","x1":540,"y1":554,"x2":540,"y2":622,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":252,"y":642,"w":576,"minHeight":96,"paddingX":34,"paddingY":20,"text":"再选择相关的书、课程和资料","fontSize":35,"fontWeight":730,"align":"center","fill":"#D9C9A5","fillOpacity":0.28,"stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"line","x1":132,"y1":806,"x2":948,"y2":806,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"labelRow","x":110,"y":854,"w":860,"h":84,"labelW":180,"gap":26,"label":"方法四","labelFill":"#879B82","labelFontSize":30,"text":"长期练习一项能力","fontSize":35,"fontWeight":800},
+        {"type":"text","x":138,"y":980,"w":804,"text":"根据工作或生活需要，选一项持续练习","fontSize":34,"fontWeight":700,"align":"center"},
+        {"type":"pill","x":126,"y":1070,"w":190,"h":66,"text":"写作","fill":"#718395","fontSize":30},
+        {"type":"pill","x":338,"y":1070,"w":190,"h":66,"text":"表达","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":550,"y":1070,"w":190,"h":66,"text":"英语","fill":"#B97855","fontSize":30},
+        {"type":"pill","x":762,"y":1070,"w":190,"h":66,"text":"专业技能","fill":"#718395","fontSize":30},
+        {"type":"textBox","x":176,"y":1198,"w":728,"minHeight":104,"paddingX":36,"paddingY":20,"text":"方向可以调整，不必因为短期变化不明显就频繁更换。","fontSize":33,"fontWeight":710,"align":"center","fill":"#879B82","fillOpacity":0.11,"stroke":"#879B82","strokeWidth":2,"radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把学到的东西用出来",
+      "titleSize": 51,
+      "elements": [
+        {"type":"labelRow","x":110,"y":286,"w":860,"h":84,"labelW":180,"gap":26,"label":"方法五","labelFill":"#718395","labelFontSize":30,"text":"写出来、讲出来、做出来","fontSize":35,"fontWeight":800},
+        {"type":"textBox","x":132,"y":420,"w":816,"minHeight":270,"paddingX":48,"paddingY":30,"text":"写成一篇文章\n讲给别人听\n做成一个作品\n用来完成一项现实任务","fontSize":36,"fontWeight":730,"lineHeight":1.55,"align":"left","fill":"#718395","fillOpacity":0.1,"stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":540,"y1":724,"x2":540,"y2":804,"stroke":"#B97855","strokeWidth":5},
+        {"type":"labelRow","x":110,"y":826,"w":860,"h":84,"labelW":180,"gap":26,"label":"方法六","labelFill":"#B97855","labelFontSize":30,"text":"主动获取反馈","fontSize":35,"fontWeight":800},
+        {"type":"textBox","x":150,"y":958,"w":780,"minHeight":202,"paddingX":42,"paddingY":26,"text":"哪里没说明白？\n哪里不能使用？\n哪里需要修改？","fontSize":36,"fontWeight":730,"lineHeight":1.5,"align":"center","fill":"#B97855","fillOpacity":0.1,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"text","x":136,"y":1224,"w":808,"text":"反馈要落在实际内容上，不只停在“好”或“不好”。","fontSize":32,"fontWeight":690,"color":"#4C504B","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "定期看看时间花在哪里",
+      "titleSize": 50,
+      "elements": [
+        {"type":"labelRow","x":110,"y":286,"w":860,"h":84,"labelW":180,"gap":26,"label":"方法七","labelFill":"#879B82","labelFontSize":30,"text":"回看最近做过什么","fontSize":35,"fontWeight":800},
+        {"type":"rect","x":124,"y":410,"w":832,"h":430,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":2,"radius":28},
+        {"type":"text","x":168,"y":442,"w":744,"text":"一页简单的时间回看","fontSize":31,"fontWeight":780,"color":"#5F7182"},
+        {"type":"line","x1":166,"y1":498,"x2":914,"y2":498,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":168,"y":520,"w":744,"text":"01  最近做过什么？","fontSize":32,"fontWeight":780},
+        {"type":"text","x":218,"y":564,"w":694,"text":"先把事情写下来，不急着评价","fontSize":29,"fontWeight":620,"color":"#5E625D"},
+        {"type":"line","x1":166,"y1":614,"x2":914,"y2":614,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":168,"y":636,"w":744,"text":"02  哪些确实有用？","fontSize":32,"fontWeight":780},
+        {"type":"text","x":218,"y":680,"w":694,"text":"看看哪些事情解决了实际问题","fontSize":29,"fontWeight":620,"color":"#5E625D"},
+        {"type":"line","x1":166,"y1":730,"x2":914,"y2":730,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":168,"y":752,"w":744,"text":"03  哪些只是忙碌？","fontSize":32,"fontWeight":780},
+        {"type":"text","x":218,"y":796,"w":694,"text":"找出反复占用时间的事情","fontSize":29,"fontWeight":620,"color":"#5E625D"},
+        {"type":"textBox","x":126,"y":888,"w":382,"minHeight":126,"paddingX":34,"paddingY":22,"text":"继续\n确实有用的事","fontSize":34,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#879B82","fillOpacity":0.13,"stroke":"#879B82","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":572,"y":888,"w":382,"minHeight":126,"paddingX":34,"paddingY":22,"text":"减少\n反复忙碌的事","fontSize":34,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"#B97855","fillOpacity":0.12,"stroke":"#B97855","strokeWidth":2,"radius":28},
+        {"type":"textBox","x":132,"y":1082,"w":816,"minHeight":152,"paddingX":42,"paddingY":24,"text":"不必同时做好七件事\n看看自己目前最需要哪一项，可以先从那里开始。","fontSize":36,"fontWeight":760,"lineHeight":1.45,"align":"center","fill":"#D9C9A5","fillOpacity":0.3,"stroke":"#879B82","strokeWidth":2,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "把普通的日子\n过成有选择的样子",
+      "titleSize": 51,
+      "elements": [
+        {"type":"textBox","x":132,"y":350,"w":816,"minHeight":236,"paddingX":50,"paddingY":34,"text":"提升自己，不是把自己变成另一个人，\n而是把普通的日子，过成有选择的样子。","fontSize":39,"fontWeight":780,"lineHeight":1.5,"align":"center","fill":"#718395","fillOpacity":0.1,"stroke":"#718395","strokeWidth":2,"radius":30},
+        {"type":"pill","x":126,"y":696,"w":246,"h":68,"text":"睡好一点","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":416,"y":696,"w":246,"h":68,"text":"少一些干扰","fill":"#718395","fontSize":30},
+        {"type":"pill","x":706,"y":696,"w":246,"h":68,"text":"带着问题学","fill":"#B97855","fontSize":30},
+        {"type":"pill","x":194,"y":832,"w":280,"h":68,"text":"练一项能力","fill":"#718395","fontSize":30},
+        {"type":"pill","x":606,"y":832,"w":280,"h":68,"text":"把所学用出来","fill":"#879B82","fontSize":30},
+        {"type":"pill","x":194,"y":968,"w":280,"h":68,"text":"听具体反馈","fill":"#B97855","fontSize":30},
+        {"type":"pill","x":606,"y":968,"w":280,"h":68,"text":"回看时间去向","fill":"#718395","fontSize":30},
+        {"type":"text","x":144,"y":1168,"w":792,"text":"这些都发生在普通的一天里。","fontSize":35,"fontWeight":710,"color":"#4C504B","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
