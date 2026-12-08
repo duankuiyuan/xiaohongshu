@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "topic": "用系统思维拆解收入差距",
+    "publishTitle": "月薪3千和3万，差的不是努力",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"认知", "learningPage":1},
+      {"coverText":"技能", "learningPage":2},
+      {"coverText":"资源", "learningPage":3},
+      {"coverText":"行动", "learningPage":4}
+    ]
+  },
+  "pages": [
+    {
+      "kind":"cover",
+      "title":"月薪3千和3万\n差的不是努力",
+      "elements":[
+        {"type":"circle","cx":245,"cy":540,"r":92,"fill":"#879B82","opacity":0.30,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":835,"cy":540,"r":92,"fill":"#718395","opacity":0.26,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":245,"cy":980,"r":92,"fill":"#D9C9A5","opacity":0.55,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":835,"cy":980,"r":92,"fill":"#B97855","opacity":0.24,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":325,"y1":585,"x2":420,"y2":680,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":755,"y1":585,"x2":660,"y2":680,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":325,"y1":935,"x2":420,"y2":840,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":755,"y1":935,"x2":660,"y2":840,"stroke":"#B97855","strokeWidth":5},
+        {"type":"circle","cx":540,"cy":760,"r":150,"fill":"#D9C9A5","opacity":0.62,"stroke":"#252724","strokeWidth":4},
+        {"type":"text","x":160,"y":505,"w":170,"text":"认知","fontSize":46,"fontWeight":800,"align":"center"},
+        {"type":"text","x":750,"y":505,"w":170,"text":"技能","fontSize":46,"fontWeight":800,"align":"center"},
+        {"type":"text","x":160,"y":945,"w":170,"text":"资源","fontSize":46,"fontWeight":800,"align":"center"},
+        {"type":"text","x":750,"y":945,"w":170,"text":"行动","fontSize":46,"fontWeight":800,"align":"center"},
+        {"type":"text","x":430,"y":690,"w":220,"text":"收入\n结果","fontSize":54,"fontWeight":850,"lineHeight":1.35,"align":"center"},
+        {"type":"rect","x":170,"y":1140,"w":740,"h":132,"radius":28,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":215,"y":1175,"w":650,"text":"努力进入不同环节，结果可能不同","fontSize":36,"fontWeight":700,"align":"center"}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"认知：是否看见更有价值的问题、行业和路径",
+      "elements":[
+        {"type":"pill","x":390,"y":344,"w":300,"text":"同样投入时间","fill":"#252724","color":"#F4F0E6","fontSize":30},
+        {"type":"arrow","x1":465,"y1":430,"x2":300,"y2":570,"stroke":"#879B82","strokeWidth":5},
+        {"type":"arrow","x1":615,"y1":430,"x2":780,"y2":570,"stroke":"#B97855","strokeWidth":5},
+        {"type":"rect","x":100,"y":570,"w":390,"h":280,"radius":28,"fill":"#879B82","opacity":0.13,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":590,"y":570,"w":390,"h":280,"radius":28,"fill":"#D9C9A5","opacity":0.40,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":140,"y":620,"w":310,"text":"提高重复任务的速度","fontSize":38,"fontWeight":800,"align":"center"},
+        {"type":"text","x":140,"y":710,"w":310,"text":"产出更多同类结果\n但价值空间未必改变","fontSize":31,"fontWeight":600,"lineHeight":1.5,"color":"#4E5C4B","align":"center"},
+        {"type":"text","x":630,"y":620,"w":310,"text":"转向更重要的问题","fontSize":38,"fontWeight":800,"align":"center"},
+        {"type":"text","x":630,"y":710,"w":310,"text":"解决对象发生变化\n价值空间可能更大","fontSize":31,"fontWeight":600,"lineHeight":1.5,"color":"#8B583E","align":"center"},
+        {"type":"rect","x":120,"y":950,"w":840,"h":230,"radius":30,"fill":"#F7F3EA","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":175,"y":995,"w":730,"text":"认知不是懂更多道理\n而是判断：什么问题值得长期解决","fontSize":38,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":180,"y":1110,"w":720,"text":"自检：你是在提高速度，还是提高问题的价值？","fontSize":30,"fontWeight":650,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"技能：能否稳定解决问题，并产出可证明的结果",
+      "elements":[
+        {"type":"steps","x":150,"y":350,"w":780,"gap":185,"items":[
+          {"title":"知道方法","body":"听过、看懂，知道大致步骤。"},
+          {"title":"能独立完成","body":"离开示范，也能把问题做完。"},
+          {"title":"能稳定交付","body":"换一次条件，结果仍然可靠。"},
+          {"title":"能留下证明","body":"作品、案例、数据或可信反馈。"}
+        ]},
+        {"type":"rect","x":140,"y":1080,"w":800,"h":155,"radius":28,"fill":"#879B82","opacity":0.14,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":190,"y":1115,"w":700,"text":"议价能力来自别人能看见、能验证的结果","fontSize":36,"fontWeight":750,"lineHeight":1.4,"align":"center"}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"资源：是否有人、信息、平台或工具放大成果",
+      "elements":[
+        {"type":"rect","x":330,"y":344,"w":420,"h":120,"radius":26,"fill":"#252724"},
+        {"type":"text","x":385,"y":378,"w":310,"text":"一份已经做好的成果","fontSize":34,"fontWeight":750,"color":"#F4F0E6","align":"center"},
+        {"type":"arrow","x1":540,"y1":470,"x2":540,"y2":560,"stroke":"#B97855","strokeWidth":5},
+        {"type":"circle","cx":540,"cy":700,"r":128,"fill":"#D9C9A5","opacity":0.60,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":420,"y":640,"w":240,"text":"资源\n杠杆","fontSize":48,"fontWeight":850,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":430,"y1":640,"x2":300,"y2":570,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":650,"y1":640,"x2":780,"y2":570,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":430,"y1":770,"x2":300,"y2":900,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":650,"y1":770,"x2":780,"y2":900,"stroke":"#718395","strokeWidth":4},
+        {"type":"card","x":90,"y":500,"w":290,"h":180,"title":"人","body":"合作与推荐","accent":"#879B82"},
+        {"type":"card","x":700,"y":500,"w":290,"h":180,"title":"信息","body":"更早看见机会","accent":"#718395"},
+        {"type":"card","x":90,"y":860,"w":290,"h":180,"title":"平台","body":"让成果被看见","accent":"#879B82"},
+        {"type":"card","x":700,"y":860,"w":290,"h":180,"title":"工具","body":"提高产出效率","accent":"#B97855"},
+        {"type":"text","x":150,"y":1135,"w":780,"text":"如果你已经能做，下一步是：\n让谁看见？在哪里被看见？","fontSize":36,"fontWeight":750,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"行动：是否真正尝试、交付、反馈和调整",
+      "elements":[
+        {"type":"text","x":150,"y":344,"w":780,"text":"不是一直忙，而是让结果暴露问题","fontSize":38,"fontWeight":750,"color":"#718395","align":"center"},
+        {"type":"circle","cx":270,"cy":580,"r":100,"fill":"#879B82","opacity":0.24,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":810,"cy":580,"r":100,"fill":"#718395","opacity":0.22,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":810,"cy":880,"r":100,"fill":"#D9C9A5","opacity":0.55,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":270,"cy":880,"r":100,"fill":"#B97855","opacity":0.20,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":380,"y1":580,"x2":700,"y2":580,"stroke":"#718395","strokeWidth":5},
+        {"type":"arrow","x1":810,"y1":690,"x2":810,"y2":770,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":700,"y1":880,"x2":380,"y2":880,"stroke":"#B97855","strokeWidth":5},
+        {"type":"arrow","x1":270,"y1":770,"x2":270,"y2":690,"stroke":"#879B82","strokeWidth":5},
+        {"type":"circle","cx":540,"cy":730,"r":110,"fill":"#F7F3EA","stroke":"#252724","strokeWidth":3},
+        {"type":"text","x":190,"y":545,"w":160,"text":"尝试","fontSize":42,"fontWeight":800,"align":"center"},
+        {"type":"text","x":730,"y":545,"w":160,"text":"交付","fontSize":42,"fontWeight":800,"align":"center"},
+        {"type":"text","x":730,"y":845,"w":160,"text":"反馈","fontSize":42,"fontWeight":800,"align":"center"},
+        {"type":"text","x":190,"y":845,"w":160,"text":"调整","fontSize":42,"fontWeight":800,"align":"center"},
+        {"type":"text","x":440,"y":680,"w":200,"text":"行动\n闭环","fontSize":44,"fontWeight":850,"lineHeight":1.35,"align":"center"},
+        {"type":"rect","x":140,"y":1050,"w":800,"h":170,"radius":28,"fill":"#F7F3EA","stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":195,"y":1090,"w":690,"text":"每轮行动都应留下：\n一个结果，或一个更具体的问题","fontSize":35,"fontWeight":750,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind":"thinking",
+      "title":"收入差距，能全部归因于个人吗？",
+      "elements":[
+        {"type":"circle","cx":385,"cy":500,"r":220,"fill":"#879B82","opacity":0.24,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":695,"cy":500,"r":220,"fill":"#718395","opacity":0.20,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":185,"y":360,"w":280,"text":"个人可调整","fontSize":40,"fontWeight":850,"align":"center"},
+        {"type":"text","x":190,"y":450,"w":260,"text":"认知\n技能\n资源积累\n行动","fontSize":34,"fontWeight":650,"lineHeight":1.55,"align":"center"},
+        {"type":"text","x":615,"y":360,"w":280,"text":"外部条件","fontSize":40,"fontWeight":850,"align":"center"},
+        {"type":"text","x":630,"y":450,"w":260,"text":"行业与城市\n家庭基础\n机会与运气","fontSize":34,"fontWeight":650,"lineHeight":1.55,"align":"center"},
+        {"type":"rect","x":350,"y":690,"w":380,"h":125,"radius":26,"fill":"#F7F3EA","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":390,"y":725,"w":300,"text":"先分清可控与不可控","fontSize":34,"fontWeight":800,"align":"center"},
+        {"type":"rect","x":120,"y":900,"w":840,"h":250,"radius":32,"fill":"#F7F3EA","stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":175,"y":945,"w":730,"text":"系统思维不是把责任都推给个人\n而是在现实条件中找到可以移动的一步","fontSize":36,"fontWeight":750,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":175,"y":1055,"w":730,"text":"你觉得自己目前最缺哪一环？\n认知｜技能｜资源｜行动","fontSize":30,"fontWeight":700,"lineHeight":1.5,"color":"#718395","align":"center"}
+      ]
+    }
+  ]
+}
