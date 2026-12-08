@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "topic": "学习的本质",
+    "publishTitle": "勤思慢学看学习的本质",
+    "nickname": "勤学慢思",
+    "coverLearningMap": [
+      {"coverText":"真正学会","learningPage":1},
+      {"coverText":"独立","learningPage":2},
+      {"coverText":"迁移","learningPage":2},
+      {"coverText":"修正","learningPage":2}
+    ]
+  },
+  "pages": [
+    {
+      "kind":"cover",
+      "title":"判断真学习的\n3个变化",
+      "titleSize":76,
+      "subtitle":"真正学会，不只看当场表现",
+      "subtitleSize":34,
+      "elements":[
+        {"type":"labelRow","x":132,"y":550,"w":816,"h":106,"labelW":210,"gap":40,"label":"独立","labelFill":"#879B82","text":"离开提示，也能自己重新完成","labelFontSize":32,"fontSize":35,"fontWeight":780},
+        {"type":"arrow","x1":540,"y1":672,"x2":540,"y2":716,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":132,"y":732,"w":816,"h":106,"labelW":210,"gap":40,"label":"迁移","labelFill":"#718395","text":"换个情境，仍能认出其中关系","labelFontSize":32,"fontSize":35,"fontWeight":780},
+        {"type":"arrow","x1":540,"y1":854,"x2":540,"y2":898,"stroke":"#D9C9A5","strokeWidth":7},
+        {"type":"labelRow","x":132,"y":914,"w":816,"h":106,"labelW":210,"gap":40,"label":"修正","labelFill":"#B97855","text":"结果不对，知道下一步改什么","labelFontSize":32,"fontSize":35,"fontWeight":780},
+        {"type":"textBox","x":132,"y":1082,"w":816,"minHeight":142,"paddingX":42,"paddingY":26,"text":"不是知识经过了你\n而是以后处理问题的方式发生了变化","fontSize":36,"fontWeight":860,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.4,"stroke":"#B97855","strokeWidth":3,"radius":32}
+      ]
+    },
+    {
+      "kind":"learning",
+      "title":"当场会了，不等于真正学会",
+      "titleSize":52,
+      "elements":[
+        {"type":"comparison","x":100,"y":278,"w":880,"h":520,"left":{"title":"当场表现很顺","items":["答案还在眼前","例子刚刚练过","提示一步步给出"]},"right":{"title":"学习真正留下","items":["隔段时间仍能想起","没有提示也能完成","条件变化仍会判断"]}},
+        {"type":"textBox","x":132,"y":856,"w":816,"minHeight":132,"paddingX":42,"paddingY":24,"text":"表现告诉我们：此刻做得怎么样","fontSize":37,"fontWeight":840,"lineHeight":1.42,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":132,"y":1038,"w":816,"minHeight":146,"paddingX":42,"paddingY":26,"text":"学习还要看：以后能不能继续调用","fontSize":38,"fontWeight":880,"lineHeight":1.42,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"独立、迁移、修正：学习留下的三种变化",
+      "titleSize":44,
+      "elements":[
+        {"type":"labelRow","x":116,"y":278,"w":848,"h":128,"labelW":220,"gap":40,"label":"独立","labelFill":"#879B82","text":"没有答案和模板，也能自己重建主要步骤","labelFontSize":32,"fontSize":34,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":474,"w":848,"h":128,"labelW":220,"gap":40,"label":"迁移","labelFill":"#718395","text":"条件变了，能判断何时用、怎样调整","labelFontSize":32,"fontSize":34,"fontWeight":780},
+        {"type":"labelRow","x":116,"y":670,"w":848,"h":128,"labelW":220,"gap":40,"label":"修正","labelFill":"#B97855","text":"结果有偏差，能根据反馈修改理解和行动","labelFontSize":32,"fontSize":34,"fontWeight":780},
+        {"type":"textBox","x":132,"y":886,"w":816,"minHeight":174,"paddingX":42,"paddingY":28,"text":"真正学会，不是把方法原样搬走\n而是能在变化中继续使用","fontSize":37,"fontWeight":860,"lineHeight":1.48,"align":"center","fill":"#D9C9A5","fillOpacity":0.4,"stroke":"#B97855","strokeWidth":3,"radius":32},
+        {"type":"pill","x":210,"y":1122,"w":660,"h":72,"text":"拿掉提示 · 换个情境 · 根据结果再调整","fill":"#879B82","fontSize":29,"fontWeight":800}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"learning",
+      "title":"换个情境，才看得出理解能否被带走",
+      "titleSize":46,
+      "elements":[
+        {"type":"textBox","x":124,"y":278,"w":832,"minHeight":132,"paddingX":42,"paddingY":24,"text":"假设：学到一套复盘模板\n目标 · 行动 · 结果 · 原因 · 下一步","fontSize":35,"fontWeight":820,"lineHeight":1.44,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"labelRow","x":116,"y":474,"w":848,"h":116,"labelW":238,"gap":40,"label":"没有模板","labelFill":"#879B82","text":"自己分清目标、行动和实际结果","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":642,"w":848,"h":116,"labelW":238,"gap":40,"label":"原因变复杂","labelFill":"#718395","text":"检查估时、资源、协作与外部依赖","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"labelRow","x":116,"y":810,"w":848,"h":116,"labelW":238,"gap":40,"label":"出现新结果","labelFill":"#B97855","text":"决定下一次具体改变哪一个安排","labelFontSize":30,"fontSize":34,"fontWeight":760},
+        {"type":"textBox","x":132,"y":1008,"w":816,"minHeight":166,"paddingX":42,"paddingY":28,"text":"复盘不再只是被填完的表格\n而是处理新问题的一种方式","fontSize":37,"fontWeight":860,"lineHeight":1.46,"align":"center","fill":"#E8EDE6","fillOpacity":0.92,"stroke":"#879B82","strokeWidth":3,"radius":32}
+      ],
+      "footer":"勤学慢思"
+    },
+    {
+      "kind":"thinking",
+      "title":"没有立刻用上，也算真正学会吗？",
+      "titleSize":50,
+      "elements":[
+        {"type":"comparison","x":100,"y":274,"w":880,"h":506,"left":{"title":"还没遇到使用场景","items":["理解可能已经形成","以后遇到线索时被调用","仍可通过延迟和迁移检验"]},"right":{"title":"只留下熟悉感","items":["依赖原来的提示","换个问题就认不出","说不清什么时候适用"]}},
+        {"type":"textBox","x":132,"y":838,"w":816,"minHeight":132,"paddingX":42,"paddingY":24,"text":"学习不必立刻变成效率、成绩或收入","fontSize":37,"fontWeight":850,"lineHeight":1.42,"align":"center","fill":"#EEF0F2","fillOpacity":0.92,"stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":132,"y":1018,"w":816,"minHeight":148,"paddingX":42,"paddingY":26,"text":"但也不能只用当下的顺畅\n证明自己已经学会","fontSize":37,"fontWeight":870,"lineHeight":1.44,"align":"center","fill":"#D9C9A5","fillOpacity":0.42,"stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"pill","x":184,"y":1216,"w":712,"h":64,"text":"慢一点检验，看看学习真正留下了什么","fill":"#879B82","fontSize":29,"fontWeight":800}
+      ],
+      "footer":"勤学慢思"
+    }
+  ]
+}
