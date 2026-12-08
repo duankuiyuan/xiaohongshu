@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "topic": "世界万紫千红，花期各有不同",
+    "publishTitle": "世界万紫千红，花期各有不同",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "每个生命都有自己的生长方式，而世界的美好，恰恰来自这些不同。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "世界万紫千红，\n花期各有不同",
+      "titleSize": 72,
+      "subtitle": "没有一朵花，\n需要按照另一朵花的时间开放。",
+      "subtitleSize": 31,
+      "subtitleY": 420,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-01.png",
+          "x": 100,
+          "y": 520,
+          "w": 980,
+          "h": 735,
+          "fit": "contain",
+          "opacity": 0.92
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们总觉得自己慢了一点？",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 282,
+          "w": 820,
+          "text": "因为我们习惯用别人的时间表，\n衡量自己的成长。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#879B82",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 410,
+          "w": 360,
+          "text": "别人升职了，\n找到了方向，\n拥有了想要的生活。\n\n我们开始怀疑：\n是不是自己走得太慢？",
+          "fontSize": 30,
+          "fontWeight": 590,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 7
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02.png",
+          "x": 392,
+          "y": 392,
+          "w": 660,
+          "h": 495,
+          "fit": "contain",
+          "opacity": 0.86
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 918,
+          "w": 820,
+          "text": "我们看到的是别人的花朵，\n却没有看到它经历过的：\n土壤、阳光、雨水、等待。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1148,
+          "w": 864,
+          "minHeight": 94,
+          "paddingX": 36,
+          "paddingY": 20,
+          "text": "你看到的是结果，却忽略了过程。",
+          "fontSize": 31,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.42,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "看不见的成长，也是真正的成长",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 282,
+          "w": 760,
+          "text": "花开之前，\n根已经在地下延伸。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#879B82",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 402,
+          "w": 350,
+          "text": "很长时间，\n没有花，没有果实，\n甚至看不到变化。",
+          "fontSize": 30,
+          "fontWeight": 590,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03.png",
+          "x": 360,
+          "y": 250,
+          "w": 700,
+          "h": 525,
+          "fit": "contain",
+          "opacity": 0.87
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 615,
+          "w": 350,
+          "text": "但它没有停止：\n扎根、积累，\n寻找属于自己的力量。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "lineHeight": 1.48,
+          "color": "#718395",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 856,
+          "w": 700,
+          "text": "很多重要的改变，\n发生在别人看不到的地方。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1092,
+          "w": 864,
+          "minHeight": 96,
+          "paddingX": 36,
+          "paddingY": 20,
+          "text": "慢，不等于没有发生。",
+          "fontSize": 32,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.18,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.48,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不同的花，需要不同的养分",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 282,
+          "w": 790,
+          "text": "成长不是复制别人，\n而是找到适合自己的方式。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#879B82",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 410,
+          "w": 390,
+          "text": "玫瑰需要阳光，\n兰花需要阴凉，\n仙人掌需要干旱。\n\n不同生命，\n有不同的生长条件。",
+          "fontSize": 30,
+          "fontWeight": 580,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "maxLines": 7
+        },
+        {
+          "type": "text",
+          "x": 560,
+          "y": 410,
+          "w": 410,
+          "text": "人也是如此：\n有人适合快速突破，\n有人适合长期积累；\n有人通过经历成长，\n有人通过学习改变。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.46,
+          "color": "#718395",
+          "maxLines": 5
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 655,
+          "w": 864,
+          "minHeight": 94,
+          "paddingX": 36,
+          "paddingY": 20,
+          "text": "适合自己的路，才是真正的成长。",
+          "fontSize": 31,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.34,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.42,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04.png",
+          "x": 150,
+          "y": 722,
+          "w": 780,
+          "h": 585,
+          "fit": "contain",
+          "opacity": 0.78
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要因为不同，\n否定自己的价值",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 335,
+          "w": 740,
+          "text": "晚开的花，\n依然拥有自己的颜色。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#879B82",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 462,
+          "w": 390,
+          "text": "我们常常认为：\n早一点成功，\n就代表更优秀；\n慢一点，\n就代表落后。\n\n但自然不是这样。",
+          "fontSize": 30,
+          "fontWeight": 590,
+          "lineHeight": 1.45,
+          "color": "#383B37",
+          "maxLines": 8
+        },
+        {
+          "type": "text",
+          "x": 570,
+          "y": 462,
+          "w": 390,
+          "text": "春天有春天的花。\n秋天有秋天的果。\n每个季节，\n都有属于它的美。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05.png",
+          "x": 190,
+          "y": 635,
+          "w": 700,
+          "h": 525,
+          "fit": "contain",
+          "opacity": 0.84
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1128,
+          "w": 864,
+          "minHeight": 138,
+          "paddingX": 36,
+          "paddingY": 20,
+          "text": "重要的不是：什么时候超过别人。\n而是：有没有成为更完整的自己。\n不同的时间，也可以拥有不同的精彩。",
+          "fontSize": 29,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.18,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.48,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "世界从来没有标准花期",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 282,
+          "w": 720,
+          "text": "生命不是比赛，\n没有统一的终点。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#879B82",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 410,
+          "w": 820,
+          "text": "如果所有花都在同一天开放，\n那么世界只会有一种颜色。\n\n有早开的花，也有晚开的花；\n有高大的树，也有低矮的小草。\n才有今天的万紫千红。",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "maxLines": 7
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06.png",
+          "x": 190,
+          "y": 640,
+          "w": 700,
+          "h": 525,
+          "fit": "contain",
+          "opacity": 0.76
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1164,
+          "w": 864,
+          "minHeight": 102,
+          "paddingX": 36,
+          "paddingY": 20,
+          "text": "不同，不是缺陷。\n不同，本身就是价值。",
+          "fontSize": 31,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.3,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.42,
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "世界的丰富多彩，\n正因为有那么多的不同。",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/illustration-07.png",
+          "x": 350,
+          "y": 505,
+          "w": 700,
+          "h": 525,
+          "fit": "contain",
+          "opacity": 0.38
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 350,
+          "w": 820,
+          "text": "世界从来不是因为相同而美丽。",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 470,
+          "w": 510,
+          "text": "山有山的高度，\n花有花的颜色，\n树有树的年轮。\n\n每个生命，\n都在自己的时间里成长。",
+          "fontSize": 34,
+          "fontWeight": 620,
+          "lineHeight": 1.55,
+          "color": "#383B37",
+          "maxLines": 7
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1088,
+          "w": 864,
+          "minHeight": 126,
+          "paddingX": 36,
+          "paddingY": 24,
+          "text": "正因为不同，\n世界才有了万紫千红。",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.14,
+          "stroke": "#718395",
+          "strokeOpacity": 0.46,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
