@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "topic": "你走过的路，每一步都算数",
+    "publishTitle": "你走过的路，每一步都算数",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "很多经历留下的影响不会在当时立刻显现，有些路的意义要走很远以后才看得见"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你走过的路，每一步都算数",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/illustration-01-cover.png","x":0,"y":0,"w":1080,"h":1440,"fit":"contain","opacity":0.96},
+        {"type":"rect","x":60,"y":174,"w":650,"h":330,"fill":"#F4F0E6","radius":64,"opacity":0.38},
+        {"type":"rect","x":78,"y":190,"w":600,"h":300,"fill":"#F4F0E6","radius":52,"opacity":0.58},
+        {"type":"text","x":94,"y":206,"w":700,"text":"你走过的路，\n每一步都算数","fontSize":74,"fontWeight":790,"lineHeight":1.24,"color":"#252724","maxLines":2},
+        {"type":"text","x":98,"y":426,"w":540,"text":"有些路的意义，\n要走很远以后才看得见。","fontSize":31,"fontWeight":560,"lineHeight":1.48,"color":"#555A54","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总觉得，只有走对才算数",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/illustration-02-fork.png","x":0,"y":150,"w":1080,"h":1180,"fit":"contain","opacity":0.94},
+        {"type":"rect","x":64,"y":145,"w":760,"h":550,"fill":"#F4F0E6","radius":90,"opacity":0.24},
+        {"type":"rect","x":78,"y":160,"w":690,"h":510,"fill":"#F4F0E6","radius":76,"opacity":0.40},
+        {"type":"rect","x":94,"y":180,"w":620,"h":470,"fill":"#F4F0E6","radius":58,"opacity":0.58},
+        {"type":"text","x":108,"y":168,"w":760,"text":"我们总觉得，只有走对才算数","fontSize":49,"fontWeight":770,"lineHeight":1.3,"color":"#252724","maxLines":1},
+        {"type":"text","x":112,"y":304,"w":520,"text":"得到想要的结果，\n才叫值得。","fontSize":38,"fontWeight":680,"lineHeight":1.48,"color":"#383B37","maxLines":2},
+        {"type":"text","x":112,"y":494,"w":520,"text":"没有结果的努力，\n好像都成了浪费。","fontSize":40,"fontWeight":780,"lineHeight":1.48,"color":"#B97855","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "可人生很少一次就走对",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/illustration-03-three-roads.png","x":0,"y":210,"w":1080,"h":1110,"fit":"contain","opacity":0.94},
+        {"type":"rect","x":62,"y":150,"w":680,"h":650,"fill":"#F4F0E6","radius":100,"opacity":0.22},
+        {"type":"rect","x":78,"y":166,"w":620,"h":610,"fill":"#F4F0E6","radius":84,"opacity":0.38},
+        {"type":"rect","x":94,"y":184,"w":570,"h":570,"fill":"#F4F0E6","radius":66,"opacity":0.55},
+        {"type":"text","x":108,"y":168,"w":760,"text":"可人生很少一次就走对","fontSize":52,"fontWeight":770,"lineHeight":1.3,"color":"#252724","maxLines":1},
+        {"type":"text","x":110,"y":310,"w":530,"text":"有些工作，\n做过才知道不适合。","fontSize":34,"fontWeight":650,"lineHeight":1.48,"color":"#383B37","maxLines":2},
+        {"type":"text","x":110,"y":478,"w":530,"text":"有些关系，\n经历过才知道什么是边界。","fontSize":34,"fontWeight":650,"lineHeight":1.48,"color":"#718395","maxLines":2},
+        {"type":"text","x":110,"y":650,"w":570,"text":"有些选择，错过以后\n才知道自己真正想要什么。","fontSize":35,"fontWeight":760,"lineHeight":1.48,"color":"#B97855","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "经历留下的，不只有结果",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/illustration-04-four-things.png","x":40,"y":220,"w":1000,"h":1080,"fit":"contain","opacity":0.88},
+        {"type":"rect","x":74,"y":148,"w":720,"h":260,"fill":"#F4F0E6","radius":72,"opacity":0.40},
+        {"type":"rect","x":92,"y":164,"w":660,"h":224,"fill":"#F4F0E6","radius":58,"opacity":0.58},
+        {"type":"text","x":108,"y":168,"w":760,"text":"经历留下的，不只有结果","fontSize":52,"fontWeight":770,"lineHeight":1.3,"color":"#252724","maxLines":1},
+        {"type":"text","x":112,"y":290,"w":380,"text":"它还留下：","fontSize":32,"fontWeight":560,"color":"#555A54","maxLines":1},
+        {"type":"text","x":105,"y":492,"w":270,"text":"判断","fontSize":40,"fontWeight":790,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":700,"y":498,"w":250,"text":"能力","fontSize":40,"fontWeight":790,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":125,"y":842,"w":250,"text":"边界","fontSize":40,"fontWeight":790,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":708,"y":842,"w":250,"text":"眼光","fontSize":40,"fontWeight":790,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"rect","x":154,"y":1110,"w":772,"h":128,"fill":"#F4F0E6","radius":52,"opacity":0.78},
+        {"type":"text","x":165,"y":1143,"w":750,"text":"这些东西，常常不会立刻被看见。","fontSize":35,"fontWeight":700,"color":"#383B37","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些路，会在以后重新出现",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/illustration-05-past-into-future.png","x":0,"y":170,"w":1080,"h":1190,"fit":"contain","opacity":0.94},
+        {"type":"rect","x":62,"y":148,"w":690,"h":590,"fill":"#F4F0E6","radius":96,"opacity":0.24},
+        {"type":"rect","x":80,"y":164,"w":635,"h":550,"fill":"#F4F0E6","radius":80,"opacity":0.40},
+        {"type":"rect","x":96,"y":182,"w":580,"h":510,"fill":"#F4F0E6","radius":64,"opacity":0.56},
+        {"type":"text","x":108,"y":168,"w":780,"text":"有些路，会在以后重新出现","fontSize":51,"fontWeight":770,"lineHeight":1.3,"color":"#252724","maxLines":1},
+        {"type":"text","x":110,"y":314,"w":520,"text":"曾经学过的东西，\n会在新的问题里派上用场。","fontSize":34,"fontWeight":650,"lineHeight":1.5,"color":"#383B37","maxLines":2},
+        {"type":"text","x":110,"y":524,"w":540,"text":"曾经经历过的事，\n会让你做出不一样的选择。","fontSize":36,"fontWeight":770,"lineHeight":1.5,"color":"#B97855","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "所以，不必急着否定过去的自己",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/illustration-06-two-times.png","x":0,"y":170,"w":1080,"h":1190,"fit":"contain","opacity":0.94},
+        {"type":"rect","x":62,"y":148,"w":720,"h":560,"fill":"#F4F0E6","radius":96,"opacity":0.24},
+        {"type":"rect","x":80,"y":164,"w":665,"h":520,"fill":"#F4F0E6","radius":80,"opacity":0.40},
+        {"type":"rect","x":96,"y":182,"w":610,"h":480,"fill":"#F4F0E6","radius":64,"opacity":0.56},
+        {"type":"text","x":108,"y":168,"w":820,"text":"所以，不必急着否定过去的自己","fontSize":47,"fontWeight":770,"lineHeight":1.3,"color":"#252724","maxLines":1},
+        {"type":"text","x":110,"y":312,"w":560,"text":"那时的你，\n只是用当时拥有的认知，\n做了当时能做的选择。","fontSize":34,"fontWeight":650,"lineHeight":1.48,"color":"#383B37","maxLines":3},
+        {"type":"rect","x":500,"y":920,"w":500,"h":220,"fill":"#F4F0E6","radius":74,"opacity":0.38},
+        {"type":"rect","x":520,"y":940,"w":460,"h":180,"fill":"#F4F0E6","radius":60,"opacity":0.58},
+        {"type":"text","x":542,"y":972,"w":410,"text":"后来懂得更多，\n本身就是那段路\n留下的东西。","fontSize":35,"fontWeight":780,"lineHeight":1.44,"color":"#B97855","align":"center","maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有些意义，只能后来才知道",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/illustration-07-long-road.png","x":0,"y":170,"w":1080,"h":1190,"fit":"contain","opacity":0.94},
+        {"type":"rect","x":62,"y":148,"w":690,"h":680,"fill":"#F4F0E6","radius":104,"opacity":0.24},
+        {"type":"rect","x":80,"y":166,"w":635,"h":635,"fill":"#F4F0E6","radius":86,"opacity":0.40},
+        {"type":"rect","x":96,"y":184,"w":580,"h":590,"fill":"#F4F0E6","radius":68,"opacity":0.56},
+        {"type":"text","x":108,"y":168,"w":790,"text":"有些意义，只能后来才知道","fontSize":50,"fontWeight":770,"lineHeight":1.3,"color":"#252724","maxLines":1},
+        {"type":"text","x":110,"y":314,"w":530,"text":"人生不是每一步，\n都要立刻证明自己的价值。","fontSize":34,"fontWeight":650,"lineHeight":1.5,"color":"#383B37","maxLines":2},
+        {"type":"text","x":110,"y":522,"w":530,"text":"有些路，\n只是让你成为后来那个\n更知道往哪里走的人。","fontSize":36,"fontWeight":760,"lineHeight":1.48,"color":"#718395","maxLines":3},
+        {"type":"rect","x":120,"y":1038,"w":560,"h":185,"fill":"#F4F0E6","radius":68,"opacity":0.44},
+        {"type":"rect","x":140,"y":1056,"w":520,"h":150,"fill":"#F4F0E6","radius":54,"opacity":0.60},
+        {"type":"text","x":160,"y":1084,"w":480,"text":"你走过的路，\n没有消失。","fontSize":46,"fontWeight":800,"lineHeight":1.36,"color":"#B97855","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
