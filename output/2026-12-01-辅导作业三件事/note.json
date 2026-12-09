@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "topic": "辅导作业时家长容易替孩子做的三件事",
+    "publishTitle": "辅导作业时，家长最容易替孩子做的三件事",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让读者看见家长在辅导作业时容易替孩子完成的三个关键过程，以及孩子因此可能少练的三种学习能力"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "辅导作业时，家长最容易\n替孩子做的三件事",
+      "titleSize": 62,
+      "elements": [
+        {"type":"rect","x":140,"y":350,"w":800,"h":126,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":180,"y":368,"w":720,"text":"家长容易替孩子完成","fontSize":36,"fontWeight":880,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":280,"y1":417,"x2":800,"y2":417,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":180,"y":430,"w":720,"text":"本该自己经历的学习过程","fontSize":30,"fontWeight":590,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":477,"x2":540,"y2":515,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":200,"y1":515,"x2":880,"y2":515,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":200,"y1":515,"x2":200,"y2":555,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":515,"x2":540,"y2":555,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":880,"y1":515,"x2":880,"y2":555,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":60,"y":555,"w":280,"h":154,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":82,"y":575,"w":236,"text":"替孩子理解题目","fontSize":31,"fontWeight":880,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":105,"y1":620,"x2":295,"y2":620,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":82,"y":638,"w":236,"text":"孩子还没弄明白\n家长就先解释","fontSize":28,"fontWeight":570,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":400,"y":555,"w":280,"h":154,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":422,"y":575,"w":236,"text":"替孩子寻找解法","fontSize":31,"fontWeight":880,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":620,"x2":635,"y2":620,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":422,"y":638,"w":236,"text":"孩子稍微卡住\n家长就给出下一步","fontSize":28,"fontWeight":570,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":740,"y":555,"w":280,"h":154,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":762,"y":575,"w":236,"text":"替孩子检查纠错","fontSize":31,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":785,"y1":620,"x2":975,"y2":620,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":762,"y":638,"w":236,"text":"发现错误后\n直接告诉孩子改法","fontSize":28,"fontWeight":570,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":200,"y1":710,"x2":200,"y2":758,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":710,"x2":540,"y2":758,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":880,"y1":710,"x2":880,"y2":758,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":70,"y":770,"w":260,"text":"孩子少练了","fontSize":28,"fontWeight":680,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":120,"y1":812,"x2":280,"y2":812,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":65,"y":830,"w":270,"text":"审题与\n信息提取","fontSize":33,"fontWeight":880,"lineHeight":1.32,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"text","x":410,"y":770,"w":260,"text":"孩子少练了","fontSize":28,"fontWeight":680,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":460,"y1":812,"x2":620,"y2":812,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":405,"y":830,"w":270,"text":"分析与\n方法选择","fontSize":33,"fontWeight":880,"lineHeight":1.32,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"text","x":750,"y":770,"w":260,"text":"孩子少练了","fontSize":28,"fontWeight":680,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":800,"y1":812,"x2":960,"y2":812,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":745,"y":830,"w":270,"text":"自查与\n错误分析","fontSize":33,"fontWeight":880,"lineHeight":1.32,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"line","x1":200,"y1":925,"x2":200,"y2":972,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":925,"x2":540,"y2":972,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":880,"y1":925,"x2":880,"y2":972,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":200,"y1":972,"x2":880,"y2":972,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":972,"x2":540,"y2":1015,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"text","x":120,"y":1030,"w":840,"text":"真正有效的辅导","fontSize":40,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":280,"y1":1086,"x2":800,"y2":1086,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":110,"y":1110,"w":860,"text":"不是替孩子完成学习过程，\n而是把理解、思考、检查的机会还给孩子","fontSize":34,"fontWeight":820,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "替孩子理解题目",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":92,"text":"01","fontSize":28,"fontWeight":780,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":220,"w":900,"text":"孩子还没读懂，家长就开始解释。","fontSize":35,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":286,"w":900,"text":"家长抢先完成","fontSize":29,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"relationRow","x":95,"y":336,"w":890,"fontSize":31,"fontWeight":850,"items":[{"text":"解释句意","w":210,"color":"#A46546"},{"text":"圈出条件","w":210,"color":"#5F7182"},{"text":"标出问题","w":210,"color":"#647B62"}],"arrows":[{"w":130,"paddingX":18,"stroke":"#B97855","strokeWidth":3},{"w":130,"paddingX":18,"stroke":"#718395","strokeWidth":3}]},
+        {"type":"arrow","x1":540,"y1":390,"x2":540,"y2":432,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":90,"y":446,"w":900,"text":"孩子少练的，是审题本身","fontSize":37,"fontWeight":890,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"text","x":55,"y":540,"w":300,"text":"提取信息","fontSize":34,"fontWeight":880,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":55,"y":595,"w":300,"text":"题目要解决什么？","fontSize":28,"fontWeight":560,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"line","x1":370,"y1":532,"x2":370,"y2":650,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":390,"y":540,"w":300,"text":"区分信息","fontSize":34,"fontWeight":880,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":390,"y":586,"w":300,"text":"哪些是已知，\n哪些是未知？","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"line","x1":710,"y1":532,"x2":710,"y2":650,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":725,"y":540,"w":300,"text":"理解关系","fontSize":34,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":725,"y":586,"w":300,"text":"这些信息之间\n有什么关系？","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"line","x1":100,"y1":700,"x2":980,"y2":700,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":742,"w":900,"text":"先别急着解释，可以这样问","fontSize":35,"fontWeight":870,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"text","x":95,"y":830,"w":70,"text":"01","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":175,"y":820,"w":790,"text":"这道题让你求什么？","fontSize":33,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"line","x1":95,"y1":880,"x2":985,"y2":880,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":95,"y":920,"w":70,"text":"02","fontSize":28,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":175,"y":910,"w":790,"text":"题目告诉了我们哪些信息？","fontSize":33,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"line","x1":95,"y1":970,"x2":985,"y2":970,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":95,"y":1010,"w":70,"text":"03","fontSize":28,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"text","x":175,"y":1000,"w":790,"text":"这些信息之间有什么关系？","fontSize":33,"fontWeight":760,"color":"#252724","maxLines":1},
+
+        {"type":"line","x1":150,"y1":1100,"x2":930,"y2":1100,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1140,"w":880,"text":"先让孩子用自己的话说清楚题意。","fontSize":34,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":1210,"w":880,"text":"确实有不理解的概念，再提供必要解释。","fontSize":30,"fontWeight":600,"color":"#4F544E","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "替孩子寻找解法",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":92,"text":"02","fontSize":28,"fontWeight":780,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":220,"w":900,"text":"孩子稍微卡住，家长就告诉他怎么做。","fontSize":35,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":430,"y1":300,"x2":430,"y2":940,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":55,"y":315,"w":340,"text":"家长给出完整解法","fontSize":32,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":80,"y":395,"w":290,"text":"告诉公式","fontSize":34,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"arrow","x1":225,"y1":445,"x2":225,"y2":495,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":510,"w":290,"text":"代入条件","fontSize":34,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"arrow","x1":225,"y1":560,"x2":225,"y2":610,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":625,"w":290,"text":"给出步骤","fontSize":34,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"arrow","x1":225,"y1":675,"x2":225,"y2":725,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":740,"w":290,"text":"孩子继续计算","fontSize":32,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":75,"y":825,"w":300,"text":"当前题目很快完成，\n寻找方法却被跳过。","fontSize":28,"fontWeight":570,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"text","x":475,"y":315,"w":550,"text":"孩子自己寻找解法","fontSize":32,"fontWeight":880,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":520,"y":375,"w":470,"text":"分析已知条件","fontSize":33,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":420,"w":470,"text":"题目已经给出了哪些条件？","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"arrow","x1":492,"y1":438,"x2":492,"y2":480,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":520,"y":495,"w":470,"text":"联系已有知识","fontSize":33,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":540,"w":470,"text":"哪些知识可能用得上？","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"arrow","x1":492,"y1":558,"x2":492,"y2":600,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":520,"y":615,"w":470,"text":"尝试第一步","fontSize":33,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":660,"w":470,"text":"可以从哪一步开始尝试？","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"arrow","x1":492,"y1":678,"x2":492,"y2":720,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":520,"y":735,"w":470,"text":"说明选择理由","fontSize":33,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":780,"w":470,"text":"为什么选择这个方法？","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+
+        {"type":"line","x1":100,"y1":960,"x2":980,"y2":960,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":80,"y":1000,"w":920,"text":"知道一道题怎么做，不等于具备独立寻找解法的能力。","fontSize":32,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":150,"y1":1080,"x2":930,"y2":1080,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1120,"w":880,"text":"孩子确实没有思路时","fontSize":33,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":1180,"w":880,"text":"给一个适当提示，但尽量不直接给出完整解法。","fontSize":31,"fontWeight":620,"color":"#4F544E","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "替孩子检查和纠正错误",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":92,"text":"03","fontSize":28,"fontWeight":780,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":220,"w":900,"text":"孩子刚做完，家长就开始检查。","fontSize":35,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"text","x":85,"y":292,"w":910,"text":"家长直接接手","fontSize":30,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"relationRow","x":90,"y":345,"w":900,"fontSize":29,"fontWeight":840,"items":[{"text":"家长检查","w":150,"color":"#A46546"},{"text":"指出错误","w":150,"color":"#A46546"},{"text":"告诉改法","w":150,"color":"#A46546"},{"text":"孩子照着订正","w":180,"color":"#253B58"}],"arrows":[{"w":90,"paddingX":14,"stroke":"#B97855","strokeWidth":3},{"w":90,"paddingX":14,"stroke":"#B97855","strokeWidth":3},{"w":90,"paddingX":14,"stroke":"#B97855","strokeWidth":3}]},
+
+        {"type":"line","x1":120,"y1":425,"x2":960,"y2":425,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":85,"y":462,"w":910,"text":"孩子完整经历","fontSize":30,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"relationRow","x":75,"y":515,"w":930,"fontSize":28,"fontWeight":840,"items":[{"text":"发现错误","w":126,"color":"#647B62"},{"text":"定位错误","w":126,"color":"#5F7182"},{"text":"分析原因","w":126,"color":"#A46546"},{"text":"完成修改","w":126,"color":"#5F7182"},{"text":"验证结果","w":126,"color":"#647B62"}],"arrows":[{"w":75,"paddingX":10,"stroke":"#879B82","strokeWidth":3},{"w":75,"paddingX":10,"stroke":"#718395","strokeWidth":3},{"w":75,"paddingX":10,"stroke":"#B97855","strokeWidth":3},{"w":75,"paddingX":10,"stroke":"#718395","strokeWidth":3}]},
+        {"type":"text","x":90,"y":615,"w":900,"text":"检查和纠错本身，也是孩子需要练习的能力。","fontSize":34,"fontWeight":870,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":100,"y1":690,"x2":980,"y2":690,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":732,"w":900,"text":"把检查的机会先留给孩子","fontSize":35,"fontWeight":880,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"text","x":75,"y":825,"w":60,"text":"01","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":145,"y":810,"w":350,"text":"哪些地方\n最容易出错？","fontSize":30,"fontWeight":760,"lineHeight":1.4,"color":"#252724","maxLines":2},
+        {"type":"line","x1":540,"y1":800,"x2":540,"y2":1140,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":585,"y":825,"w":60,"text":"02","fontSize":28,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":655,"y":810,"w":350,"text":"能不能重新检查\n自己的计算过程？","fontSize":30,"fontWeight":760,"lineHeight":1.4,"color":"#252724","maxLines":2},
+
+        {"type":"line","x1":80,"y1":955,"x2":1000,"y2":955,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":75,"y":1010,"w":60,"text":"03","fontSize":28,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"text","x":145,"y":990,"w":350,"text":"答案不对时，最早\n可能错在哪一步？","fontSize":30,"fontWeight":760,"lineHeight":1.4,"color":"#252724","maxLines":2},
+        {"type":"text","x":585,"y":1010,"w":60,"text":"04","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":655,"y":990,"w":350,"text":"修改之后，怎么确认\n这次是正确的？","fontSize":30,"fontWeight":760,"lineHeight":1.4,"color":"#252724","maxLines":2},
+
+        {"type":"line","x1":140,"y1":1170,"x2":940,"y2":1170,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1210,"w":880,"text":"孩子完成自查后，家长再进行必要的复核和指导。","fontSize":32,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "把思考的机会还给孩子",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":90,"y":220,"w":900,"text":"辅导作业，不只是帮助孩子更快地完成。\n更重要的是，让孩子逐渐具备独立学习的能力。","fontSize":32,"fontWeight":700,"lineHeight":1.45,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"relationRow","x":50,"y":340,"w":980,"fontSize":34,"fontWeight":890,"items":[{"text":"理解问题","w":220,"color":"#647B62"},{"text":"寻找方法","w":220,"color":"#5F7182"},{"text":"验证结果","w":220,"color":"#A46546"}],"arrows":[{"w":160,"paddingX":24,"stroke":"#879B82","strokeWidth":4},{"w":160,"paddingX":24,"stroke":"#718395","strokeWidth":4}]},
+        {"type":"line","x1":80,"y1":430,"x2":1000,"y2":430,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":55,"y":458,"w":300,"text":"审题能力","fontSize":29,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":390,"y":458,"w":300,"text":"分析能力","fontSize":29,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":725,"y":458,"w":300,"text":"自我检查能力","fontSize":29,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"line","x1":110,"y1":535,"x2":970,"y2":535,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":572,"w":900,"text":"家长可以提供的支持","fontSize":34,"fontWeight":870,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":55,"y":642,"w":235,"text":"解释知识","fontSize":30,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":300,"y1":625,"x2":300,"y2":690,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":305,"y":642,"w":235,"text":"提供提示","fontSize":30,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":550,"y1":625,"x2":550,"y2":690,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":555,"y":642,"w":235,"text":"示范方法","fontSize":30,"fontWeight":800,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":800,"y1":625,"x2":800,"y2":690,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":805,"y":642,"w":235,"text":"适当支持","fontSize":30,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"line","x1":110,"y1":730,"x2":970,"y2":730,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":768,"w":900,"text":"随着孩子能力发展，辅导的责任逐步交接","fontSize":33,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"relationRow","x":150,"y":838,"w":780,"fontSize":31,"fontWeight":840,"items":[{"text":"家长提示较多","w":250,"color":"#A46546"},{"text":"家长提示较少","w":250,"color":"#647B62"}],"arrows":[{"w":280,"paddingX":40,"stroke":"#718395","strokeWidth":4}]},
+        {"type":"relationRow","x":150,"y":930,"w":780,"fontSize":31,"fontWeight":840,"items":[{"text":"孩子承担较少","w":250,"color":"#5F7182"},{"text":"孩子承担较多","w":250,"color":"#253B58"}],"arrows":[{"w":280,"paddingX":40,"stroke":"#879B82","strokeWidth":4}]},
+
+        {"type":"line","x1":120,"y1":1030,"x2":960,"y2":1030,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1070,"w":900,"text":"真正有效的辅导，不是家长越来越熟练地\n替孩子解决问题，而是孩子越来越有能力\n独立解决问题。","fontSize":32,"fontWeight":850,"lineHeight":1.45,"color":"#253B58","align":"center","maxLines":3},
+        {"type":"line","x1":180,"y1":1240,"x2":900,"y2":1240,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":80,"y":1270,"w":920,"text":"家长可以陪伴孩子成长，但不能代替孩子成长。","fontSize":31,"fontWeight":830,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
