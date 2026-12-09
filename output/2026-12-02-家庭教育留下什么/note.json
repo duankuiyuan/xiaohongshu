@@ -1,0 +1,245 @@
+{
+  "meta": {
+    "topic": "好的家庭教育，究竟应该给孩子留下什么？",
+    "publishTitle": "好的家庭教育，究竟应该给孩子留下什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明家庭教育应该帮助孩子逐渐形成哪些面对人生的能力"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "好的家庭教育，究竟应该给孩子留下什么？",
+      "titleSize": 66,
+      "subtitle": "不是替孩子安排好人生，\n而是让孩子拥有面对人生的能力。",
+      "subtitleY": 330,
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"arrow","x1":540,"y1":446,"x2":540,"y2":492,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":90,"y":505,"w":900,"text":"三种核心能力","fontSize":34,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":558,"x2":985,"y2":558,"stroke":"#D9C9A5","strokeWidth":2.5},
+
+        {"type":"text","x":70,"y":590,"w":290,"text":"01","fontSize":28,"fontWeight":850,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":70,"y":628,"w":290,"text":"心里有底","fontSize":39,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":687,"w":310,"text":"接纳自己 · 面对不完美","fontSize":28,"fontWeight":750,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":65,"y":738,"w":300,"text":"敢于尝试，不因\n一次失败否定自己。","fontSize":28,"fontWeight":540,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"line","x1":370,"y1":590,"x2":370,"y2":820,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":395,"y":590,"w":290,"text":"02","fontSize":28,"fontWeight":850,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":395,"y":628,"w":290,"text":"脑中有尺","fontSize":39,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":385,"y":687,"w":310,"text":"独立思考 · 判断与选择","fontSize":28,"fontWeight":750,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":400,"y":738,"w":280,"text":"能够分析问题，\n逐渐形成自己的判断。","fontSize":28,"fontWeight":540,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"line","x1":710,"y1":590,"x2":710,"y2":820,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":720,"y":590,"w":290,"text":"03","fontSize":28,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":720,"y":628,"w":290,"text":"手上有办法","fontSize":39,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":710,"y":687,"w":310,"text":"解决问题 · 自我调整","fontSize":28,"fontWeight":750,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":725,"y":738,"w":280,"text":"能够采取行动，\n遇到困难懂得调整。","fontSize":28,"fontWeight":540,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"line","x1":215,"y1":826,"x2":215,"y2":894,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":826,"x2":540,"y2":894,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":865,"y1":826,"x2":865,"y2":894,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":215,"y1":894,"x2":865,"y2":894,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":894,"x2":540,"y2":958,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":155,"y":975,"w":770,"h":152,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":190,"y":1002,"w":700,"text":"逐渐拥有面对人生的能力","fontSize":41,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":190,"y":1063,"w":700,"text":"能判断 · 能行动 · 懂调整 · 会求助","fontSize":29,"fontWeight":650,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":170,"y1":1195,"x2":910,"y2":1195,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":90,"y":1230,"w":900,"text":"父母能陪伴一程，但无法替孩子走完一生","fontSize":29,"fontWeight":650,"color":"#4F544E","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "家庭教育的真正价值",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":178,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":850,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":75,"y":220,"w":930,"text":"父母总希望孩子少走弯路。\n安排学习、规划成长、解决困难、替他拿主意，\n这些付出当然有价值。","fontSize":30,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":3},
+
+        {"type":"text","x":90,"y":365,"w":900,"text":"父母能做很多","fontSize":35,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":75,"y":432,"w":210,"text":"安排学习","fontSize":31,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":300,"y1":425,"x2":300,"y2":475,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":305,"y":432,"w":210,"text":"规划成长","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":530,"y1":425,"x2":530,"y2":475,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":535,"y":432,"w":210,"text":"解决困难","fontSize":31,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":760,"y1":425,"x2":760,"y2":475,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":765,"y":432,"w":240,"text":"替他拿主意","fontSize":31,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"line","x1":120,"y1":515,"x2":385,"y2":515,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":395,"y":493,"w":290,"text":"但支持有边界","fontSize":32,"fontWeight":920,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":695,"y1":515,"x2":960,"y2":515,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":90,"y":560,"w":900,"text":"父母不可能永远替孩子做决定，\n也不可能提前解决他人生中的所有困难。","fontSize":33,"fontWeight":760,"lineHeight":1.45,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":690,"x2":540,"y2":748,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"text","x":90,"y":770,"w":900,"text":"孩子终究要独自面对","fontSize":35,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":75,"y":838,"w":210,"text":"学习","fontSize":32,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":300,"y1":830,"x2":300,"y2":885,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":305,"y":838,"w":210,"text":"工作","fontSize":32,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":530,"y1":830,"x2":530,"y2":885,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":535,"y":838,"w":210,"text":"人际关系","fontSize":32,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":760,"y1":830,"x2":760,"y2":885,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":765,"y":838,"w":240,"text":"生活","fontSize":32,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"text","x":90,"y":930,"w":900,"text":"那时，他能依靠什么？","fontSize":43,"fontWeight":920,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":150,"y1":1005,"x2":930,"y2":1005,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":90,"y":1040,"w":900,"text":"家庭教育真正重要的，\n不是父母为孩子安排了多少，\n而是孩子在成长过程中逐渐获得了什么。","fontSize":38,"fontWeight":920,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":3},
+        {"type":"text","x":100,"y":1235,"w":880,"text":"能力来自一次次体验、选择和实践。","fontSize":29,"fontWeight":650,"color":"#5F7182","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "心里有底：不因一次失败否定自己",
+      "titleSize": 43,
+      "elements": [
+        {"type":"text","x":178,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":850,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"rect","x":320,"y":270,"w":440,"h":78,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":350,"y":288,"w":380,"text":"一次考试没有考好","fontSize":34,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":348,"x2":540,"y2":390,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":390,"x2":810,"y2":390,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":390,"x2":270,"y2":425,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":810,"y1":390,"x2":810,"y2":425,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":70,"y":440,"w":400,"text":"一种可能反应","fontSize":33,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":85,"y":497,"w":370,"text":"害怕责备\n解释、掩饰成绩\n不敢主动面对问题","fontSize":29,"fontWeight":590,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":3},
+        {"type":"line","x1":540,"y1":425,"x2":540,"y2":625,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":610,"y":440,"w":400,"text":"另一种可能反应","fontSize":33,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":625,"y":497,"w":370,"text":"虽然失落\n愿意看看错在哪里\n思考下一次怎样调整","fontSize":29,"fontWeight":590,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":3},
+
+        {"type":"line","x1":100,"y1":660,"x2":980,"y2":660,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":90,"y":700,"w":420,"text":"01  成绩不理想","fontSize":30,"fontWeight":900,"color":"#647B62","maxLines":1},
+        {"type":"text","x":90,"y":748,"w":420,"text":"不代表自己没有价值。","fontSize":29,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"text","x":570,"y":700,"w":420,"text":"02  做错事情","fontSize":30,"fontWeight":900,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":570,"y":748,"w":420,"text":"需要负责，但仍值得尊重。","fontSize":29,"fontWeight":570,"color":"#4F544E","maxLines":1},
+
+        {"type":"line","x1":90,"y1":810,"x2":990,"y2":810,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":850,"w":420,"text":"03  暂时做不好","fontSize":30,"fontWeight":900,"color":"#A46546","maxLines":1},
+        {"type":"text","x":90,"y":898,"w":420,"text":"不代表永远做不好。","fontSize":29,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"text","x":570,"y":850,"w":420,"text":"04  遇到困难","fontSize":30,"fontWeight":900,"color":"#647B62","maxLines":1},
+        {"type":"text","x":570,"y":898,"w":420,"text":"可以求助，不必隐藏问题。","fontSize":29,"fontWeight":570,"color":"#4F544E","maxLines":1},
+
+        {"type":"line","x1":150,"y1":1000,"x2":930,"y2":1000,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1040,"w":920,"text":"认真对待问题  ≠  因为问题否定整个人","fontSize":36,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":1120,"w":880,"text":"当孩子不必把精力花在担心责备和证明自己上，\n才更有机会把注意力放回问题本身。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"color":"#4F544E","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "脑中有尺：不只是听从别人，而是拥有自己的判断",
+      "titleSize": 42,
+      "elements": [
+        {"type":"text","x":178,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":850,"letterSpacing":2,"color":"#879B82","maxLines":1},
+
+        {"type":"text","x":55,"y":290,"w":300,"text":"认识自己","fontSize":35,"fontWeight":920,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":70,"y":335,"w":270,"text":"了解自己的兴趣、\n能力和局限，\n也接受自己有些事情\n暂时不擅长。","fontSize":28,"fontWeight":570,"lineHeight":1.25,"color":"#4F544E","align":"center","maxLines":4},
+        {"type":"line","x1":370,"y1":285,"x2":370,"y2":475,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":390,"y":290,"w":300,"text":"理解不同观点","fontSize":35,"fontWeight":920,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":405,"y":335,"w":270,"text":"了解对方为什么\n这样想，\n不只看身份、声音，\n或多数人的选择。","fontSize":28,"fontWeight":570,"lineHeight":1.25,"color":"#4F544E","align":"center","maxLines":4},
+        {"type":"line","x1":710,"y1":285,"x2":710,"y2":475,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":725,"y":290,"w":300,"text":"学会权衡选择","fontSize":35,"fontWeight":920,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":740,"y":335,"w":270,"text":"考虑不同选择的\n可能结果，\n结合自己的情况，\n不只找标准答案。","fontSize":28,"fontWeight":570,"lineHeight":1.25,"color":"#4F544E","align":"center","maxLines":4},
+
+        {"type":"line","x1":205,"y1":475,"x2":205,"y2":530,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":475,"x2":540,"y2":530,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":875,"y1":475,"x2":875,"y2":530,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":205,"y1":530,"x2":875,"y2":530,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":530,"x2":540,"y2":582,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":250,"y":600,"w":580,"h":88,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":285,"y":620,"w":510,"text":"尝试形成自己的判断","fontSize":37,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"text","x":80,"y":745,"w":920,"text":"例如：想参加课外活动，又担心影响学习","fontSize":32,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":120,"y1":800,"x2":960,"y2":800,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":835,"w":420,"text":"01  为什么想参加？","fontSize":29,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":570,"y":835,"w":420,"text":"02  需要投入多少时间？","fontSize":29,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":90,"y":915,"w":420,"text":"03  现有安排能否调整？","fontSize":29,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"text","x":570,"y":915,"w":420,"text":"04  冲突时怎样取舍？","fontSize":29,"fontWeight":850,"color":"#647B62","maxLines":1},
+
+        {"type":"line","x1":150,"y1":1010,"x2":930,"y2":1010,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":1050,"w":900,"text":"独立思考不是凡事和父母唱反调，\n而是即使没人告诉自己答案，\n也能够尝试分析和判断。","fontSize":36,"fontWeight":900,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "手上有办法：遇到问题，知道怎样解决",
+      "titleSize": 43,
+      "elements": [
+        {"type":"text","x":178,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":850,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":275,"w":900,"text":"解决问题，不是马上找到答案，而是逐渐形成处理问题的思路。","fontSize":30,"fontWeight":700,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"relationRow","x":60,"y":355,"w":960,"fontSize":28,"fontWeight":900,"lineHeight":1.32,"items":[{"text":"发现\n问题","w":128,"color":"#647B62"},{"text":"分析\n原因","w":128,"color":"#5F7182"},{"text":"寻找\n办法","w":128,"color":"#A46546"},{"text":"尝试\n行动","w":128,"color":"#647B62"},{"text":"检查\n调整","w":128,"color":"#5F7182"}],"arrows":[{"w":80,"paddingX":10,"stroke":"#879B82","strokeWidth":3},{"w":80,"paddingX":10,"stroke":"#718395","strokeWidth":3},{"w":80,"paddingX":10,"stroke":"#B97855","strokeWidth":3},{"w":80,"paddingX":10,"stroke":"#879B82","strokeWidth":3}]},
+
+        {"type":"line","x1":110,"y1":485,"x2":970,"y2":485,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":525,"w":440,"text":"作业遇到难题","fontSize":31,"fontWeight":900,"color":"#647B62","maxLines":1},
+        {"type":"text","x":80,"y":572,"w":440,"text":"找到自己真正卡住的地方。","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"text","x":560,"y":525,"w":440,"text":"学习计划没完成","fontSize":31,"fontWeight":900,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":560,"y":572,"w":440,"text":"分析原因，再作出调整。","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"line","x1":80,"y1":630,"x2":1000,"y2":630,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":670,"w":440,"text":"和同学发生矛盾","fontSize":31,"fontWeight":900,"color":"#A46546","maxLines":1},
+        {"type":"text","x":80,"y":717,"w":440,"text":"尝试沟通，而不只是抱怨。","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+        {"type":"text","x":560,"y":670,"w":440,"text":"努力后没有达到预期","fontSize":31,"fontWeight":900,"color":"#647B62","maxLines":1},
+        {"type":"text","x":560,"y":717,"w":440,"text":"重新寻找可行的方法。","fontSize":28,"fontWeight":570,"color":"#4F544E","maxLines":1},
+
+        {"type":"line","x1":120,"y1":795,"x2":960,"y2":795,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":825,"w":900,"text":"例如：一道数学题做错了","fontSize":32,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"relationRow","x":60,"y":900,"w":960,"fontSize":28,"fontWeight":850,"lineHeight":1.34,"items":[{"text":"具体错在\n哪里","w":180,"color":"#647B62"},{"text":"知识点还是\n解题过程","w":180,"color":"#5F7182"},{"text":"重新做从\n哪里开始","w":180,"color":"#A46546"},{"text":"怎样验证\n已经掌握","w":180,"color":"#647B62"}],"arrows":[{"w":80,"paddingX":10,"stroke":"#879B82","strokeWidth":3},{"w":80,"paddingX":10,"stroke":"#718395","strokeWidth":3},{"w":80,"paddingX":10,"stroke":"#B97855","strokeWidth":3}]},
+
+        {"type":"line","x1":150,"y1":1045,"x2":930,"y2":1045,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":80,"y":1080,"w":920,"text":"真正的独立，不是所有问题都能自己解决，\n而是知道怎样寻找解决路径，\n也知道什么时候需要寻求帮助。","fontSize":35,"fontWeight":900,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "父母应该怎样做？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":178,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":850,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":220,"w":900,"text":"改变未必来自复杂方法，\n而是日常生活中一些习以为常的做法。","fontSize":30,"fontWeight":680,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"text","x":190,"y":320,"w":250,"text":"以前","fontSize":29,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":670,"y":320,"w":250,"text":"现在","fontSize":29,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+
+        {"type":"text","x":65,"y":382,"w":150,"text":"01 选择","fontSize":28,"fontWeight":900,"color":"#647B62","maxLines":1},
+        {"type":"relationRow","x":190,"y":372,"w":820,"fontSize":31,"fontWeight":900,"lineHeight":1.32,"items":[{"text":"直接告诉孩子\n应该怎么做","w":285,"color":"#5F7182"},{"text":"让孩子参与选择，\n表达理由并承担结果","w":335,"color":"#253B58"}],"arrows":[{"w":200,"paddingX":24,"stroke":"#B97855","strokeWidth":4}]},
+        {"type":"line","x1":75,"y1":515,"x2":1005,"y2":515,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":65,"y":555,"w":150,"text":"02 解题","fontSize":28,"fontWeight":900,"color":"#5F7182","maxLines":1},
+        {"type":"relationRow","x":190,"y":545,"w":820,"fontSize":31,"fontWeight":900,"lineHeight":1.32,"items":[{"text":"遇到困难，\n马上给答案和方法","w":285,"color":"#5F7182"},{"text":"先了解困难和尝试，\n再提供提示与支持","w":335,"color":"#253B58"}],"arrows":[{"w":200,"paddingX":24,"stroke":"#718395","strokeWidth":4}]},
+        {"type":"line","x1":75,"y1":688,"x2":1005,"y2":688,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":65,"y":728,"w":150,"text":"03 过程","fontSize":28,"fontWeight":900,"color":"#A46546","maxLines":1},
+        {"type":"relationRow","x":190,"y":718,"w":820,"fontSize":31,"fontWeight":900,"lineHeight":1.32,"items":[{"text":"只关注成绩和\n任务是否完成","w":285,"color":"#5F7182"},{"text":"一起分析原因，\n总结经验并思考改进","w":335,"color":"#253B58"}],"arrows":[{"w":200,"paddingX":24,"stroke":"#879B82","strokeWidth":4}]},
+
+        {"type":"line","x1":120,"y1":875,"x2":960,"y2":875,"stroke":"#B97855","strokeWidth":3},
+        {"type":"relationRow","x":120,"y":920,"w":840,"fontSize":30,"fontWeight":900,"lineHeight":1.36,"items":[{"text":"年幼时\n更多示范和引导","w":300,"color":"#647B62"},{"text":"能力增长后\n逐渐增加自主空间","w":340,"color":"#253B58"}],"arrows":[{"w":200,"paddingX":28,"stroke":"#B97855","strokeWidth":4}]},
+        {"type":"text","x":95,"y":1035,"w":890,"text":"孩子的年龄、认知水平和实际能力不同，\n父母提供的支持也应该有所不同。","fontSize":29,"fontWeight":620,"lineHeight":1.45,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"line","x1":150,"y1":1140,"x2":930,"y2":1140,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":80,"y":1175,"w":920,"text":"父母不是退出孩子的成长，\n而是从替孩子完成，转向帮助孩子学会完成。","fontSize":35,"fontWeight":900,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "教育的最终意义",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":90,"y":225,"w":900,"text":"孩子终究会长大。\n他会遇到父母没有经历过的事，\n也会面对父母无法替他做出的选择。","fontSize":33,"fontWeight":720,"lineHeight":1.5,"color":"#4F544E","align":"center","maxLines":3},
+        {"type":"line","x1":140,"y1":410,"x2":940,"y2":410,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"relationRow","x":160,"y":465,"w":760,"fontSize":35,"fontWeight":920,"lineHeight":1.35,"items":[{"text":"减少替代","w":240,"color":"#5F7182"},{"text":"增加支持","w":240,"color":"#253B58"}],"arrows":[{"w":280,"paddingX":40,"stroke":"#B97855","strokeWidth":4}]},
+        {"type":"relationRow","x":160,"y":585,"w":760,"fontSize":35,"fontWeight":920,"lineHeight":1.35,"items":[{"text":"减少控制","w":240,"color":"#5F7182"},{"text":"增加引导","w":240,"color":"#253B58"}],"arrows":[{"w":280,"paddingX":40,"stroke":"#879B82","strokeWidth":4}]},
+
+        {"type":"text","x":95,"y":720,"w":890,"text":"独立不等于不再需要父母。\n无论孩子多大，家庭都可以是他获得\n支持、理解和力量的地方。","fontSize":31,"fontWeight":650,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":3},
+        {"type":"line","x1":150,"y1":885,"x2":930,"y2":885,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":930,"w":920,"text":"好的家庭教育，\n不是让孩子一辈子走在\n父母铺好的路上，\n而是让他有能力走自己的路。","fontSize":42,"fontWeight":920,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":4},
+        {"type":"text","x":110,"y":1200,"w":860,"text":"父母无法替孩子经历人生，\n但可以帮助他积累面对人生的能力。","fontSize":30,"fontWeight":650,"lineHeight":1.45,"color":"#5F7182","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
