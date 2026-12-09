@@ -1,0 +1,379 @@
+{
+  "meta": {
+    "topic": "学习不是去寻找答案",
+    "publishTitle": "学习，不是去寻找答案",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "呈现从问题产生、澄清、寻找与理解答案，到检验和形成新认识的完整学习过程",
+    "visualRules": "无底色信息框；无曲线；无圆形框；学习篇序号紧跟栏目标识；标题与解释分层"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学习，不是去寻找答案",
+      "titleSize": 72,
+      "elements": [
+        {"type":"rect","x":154,"y":282,"w":772,"h":76,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":172,"y":300,"w":736,"text":"问题不是开端，答案不是终点","fontSize":34,"fontWeight":680,"color":"#252724","align":"center","lineHeight":1.2},
+
+        {"type":"text","x":56,"y":425,"w":134,"text":"问题的\n产生","fontSize":28,"fontWeight":720,"color":"#879B82","align":"center","lineHeight":1.28},
+        {"type":"line","x1":180,"y1":466,"x2":214,"y2":466,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"rect","x":220,"y":398,"w":600,"h":122,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":244,"y":414,"w":552,"text":"问题从哪里来？","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":244,"y1":462,"x2":796,"y2":462,"stroke":"#879B82","strokeWidth":1.8},
+        {"type":"text","x":244,"y":478,"w":552,"text":"观察 / 已有认知 / 发现差异","fontSize":28,"fontWeight":520,"color":"#4F5750","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":520,"y1":522,"x2":520,"y2":548,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":56,"y":579,"w":134,"text":"问题的\n澄清","fontSize":28,"fontWeight":720,"color":"#879B82","align":"center","lineHeight":1.28},
+        {"type":"line","x1":180,"y1":620,"x2":214,"y2":620,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"rect","x":220,"y":552,"w":600,"h":122,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":244,"y":568,"w":552,"text":"先理解问题","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":244,"y1":616,"x2":796,"y2":616,"stroke":"#879B82","strokeWidth":1.8},
+        {"type":"text","x":244,"y":632,"w":552,"text":"我真正困惑的是什么？","fontSize":28,"fontWeight":520,"color":"#4F5750","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":520,"y1":676,"x2":520,"y2":702,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":56,"y":733,"w":134,"text":"答案的\n获取","fontSize":28,"fontWeight":720,"color":"#718395","align":"center","lineHeight":1.28},
+        {"type":"line","x1":180,"y1":774,"x2":214,"y2":774,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"rect","x":220,"y":706,"w":600,"h":122,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":244,"y":722,"w":552,"text":"再寻找答案","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":244,"y1":770,"x2":796,"y2":770,"stroke":"#718395","strokeWidth":1.8},
+        {"type":"text","x":244,"y":786,"w":552,"text":"获取信息 / 补充知识","fontSize":28,"fontWeight":520,"color":"#4F5750","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":520,"y1":830,"x2":520,"y2":856,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":56,"y":887,"w":134,"text":"答案的\n理解","fontSize":28,"fontWeight":720,"color":"#718395","align":"center","lineHeight":1.28},
+        {"type":"line","x1":180,"y1":928,"x2":214,"y2":928,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"rect","x":220,"y":860,"w":600,"h":122,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":244,"y":876,"w":552,"text":"继续理解答案","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":244,"y1":924,"x2":796,"y2":924,"stroke":"#718395","strokeWidth":1.8},
+        {"type":"text","x":244,"y":940,"w":552,"text":"为什么成立？在什么条件下成立？","fontSize":28,"fontWeight":520,"color":"#4F5750","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":520,"y1":984,"x2":520,"y2":1010,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":56,"y":1041,"w":134,"text":"能力的\n形成","fontSize":28,"fontWeight":720,"color":"#B97855","align":"center","lineHeight":1.28},
+        {"type":"line","x1":180,"y1":1082,"x2":214,"y2":1082,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"rect","x":220,"y":1014,"w":600,"h":122,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":244,"y":1030,"w":552,"text":"最后检验自己","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":244,"y1":1078,"x2":796,"y2":1078,"stroke":"#B97855","strokeWidth":1.8},
+        {"type":"text","x":244,"y":1094,"w":552,"text":"能否独立解释？能否迁移运用？","fontSize":28,"fontWeight":520,"color":"#4F5750","align":"center","lineHeight":1.2},
+
+        {"type":"path","d":"M 820 1075 L 952 1075 L 952 459","stroke":"#B97855","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":952,"y1":459,"x2":828,"y2":459,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":820,"y":698,"w":184,"text":"形成新的认识\n发现新的问题","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center","lineHeight":1.35},
+
+        {"type":"line","x1":96,"y1":1190,"x2":984,"y2":1190,"stroke":"#252724","strokeWidth":1.6,"opacity":0.42},
+        {"type":"text","x":96,"y":1218,"w":888,"text":"真正的学习","fontSize":38,"fontWeight":780,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":96,"y":1274,"w":888,"text":"是不断理解问题、探索答案和拓展认知的过程","fontSize":30,"fontWeight":560,"color":"#4F5750","align":"center","lineHeight":1.3}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们是不是太急于寻找答案了？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","lineHeight":1.1},
+        {"type":"text","x":62,"y":276,"w":180,"text":"遇到不懂\n或不会做","fontSize":30,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"arrow","x1":244,"y1":319,"x2":286,"y2":319,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":292,"y":276,"w":180,"text":"马上查解释\n或看解析","fontSize":30,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"arrow","x1":474,"y1":319,"x2":516,"y2":319,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":522,"y":276,"w":180,"text":"找到正确答案\n看懂说明","fontSize":30,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"arrow","x1":704,"y1":319,"x2":746,"y2":319,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":752,"y":276,"w":260,"text":"觉得这次学习\n已经结束","fontSize":30,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"text","x":84,"y":398,"w":912,"text":"这些做法没有错。只是直接跳到答案时，我们可能略过——","fontSize":32,"fontWeight":560,"color":"#60685F","align":"center","lineHeight":1.3},
+        {"type":"line","x1":84,"y1":466,"x2":996,"y2":466,"stroke":"#879B82","strokeWidth":2},
+
+        {"type":"rect","x":90,"y":520,"w":52,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":90,"y":528,"w":52,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":174,"y":514,"w":770,"text":"问题是怎么产生的？","fontSize":35,"fontWeight":720,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":174,"y":566,"w":770,"text":"从观察、经验与已有认知中，看见问题的来处","fontSize":29,"fontWeight":450,"color":"#60685F","lineHeight":1.25},
+        {"type":"line","x1":174,"y1":625,"x2":950,"y2":625,"stroke":"#D9C9A5","strokeWidth":1.8},
+
+        {"type":"rect","x":90,"y":662,"w":52,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":90,"y":670,"w":52,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":174,"y":656,"w":770,"text":"原来的认识哪里不足？","fontSize":35,"fontWeight":720,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":174,"y":708,"w":770,"text":"哪些地方无法充分解释新信息","fontSize":29,"fontWeight":450,"color":"#60685F","lineHeight":1.25},
+        {"type":"line","x1":174,"y1":767,"x2":950,"y2":767,"stroke":"#D9C9A5","strokeWidth":1.8},
+
+        {"type":"rect","x":90,"y":804,"w":52,"h":52,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":90,"y":812,"w":52,"text":"03","fontSize":28,"fontWeight":760,"color":"#718395","align":"center","lineHeight":1.1},
+        {"type":"text","x":174,"y":798,"w":770,"text":"答案背后的原理是什么？","fontSize":35,"fontWeight":720,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":174,"y":850,"w":770,"text":"为什么成立，中间经历了什么","fontSize":29,"fontWeight":450,"color":"#60685F","lineHeight":1.25},
+        {"type":"line","x1":174,"y1":909,"x2":950,"y2":909,"stroke":"#D9C9A5","strokeWidth":1.8},
+
+        {"type":"rect","x":90,"y":946,"w":52,"h":52,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":90,"y":954,"w":52,"text":"04","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","lineHeight":1.1},
+        {"type":"text","x":174,"y":940,"w":770,"text":"换一种情况还能不能运用？","fontSize":35,"fontWeight":720,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":174,"y":992,"w":770,"text":"条件变化后，原来的方法是否仍然适合","fontSize":29,"fontWeight":450,"color":"#60685F","lineHeight":1.25},
+
+        {"type":"line","x1":84,"y1":1092,"x2":996,"y2":1092,"stroke":"#B97855","strokeWidth":2.2},
+        {"type":"text","x":92,"y":1140,"w":896,"text":"我们习惯于寻找答案，却很少停下来思考：\n问题从哪里来，答案又意味着什么？","fontSize":36,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.45}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "问题不是凭空产生的",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","lineHeight":1.1},
+        {"type":"line","x1":160,"y1":308,"x2":160,"y2":1040,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":132,"y":282,"w":56,"h":56,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":9},
+        {"type":"text","x":132,"y":292,"w":56,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":230,"y":274,"w":760,"text":"接触与观察","fontSize":38,"fontWeight":760,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":230,"y":330,"w":760,"text":"接触新的知识、现象或信息，开始认识一个事物。","fontSize":30,"fontWeight":450,"color":"#60685F","lineHeight":1.4},
+        {"type":"arrow","x1":160,"y1":346,"x2":160,"y2":468,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":132,"y":478,"w":56,"h":56,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":9},
+        {"type":"text","x":132,"y":488,"w":56,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":230,"y":470,"w":760,"text":"调动已有认知","fontSize":38,"fontWeight":760,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":230,"y":526,"w":760,"text":"结合过去学过的知识、经验和理解，\n对新信息作出认识和判断。","fontSize":30,"fontWeight":450,"color":"#60685F","lineHeight":1.4},
+        {"type":"arrow","x1":160,"y1":542,"x2":160,"y2":674,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":132,"y":684,"w":56,"h":56,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":9},
+        {"type":"text","x":132,"y":694,"w":56,"text":"03","fontSize":28,"fontWeight":760,"color":"#718395","align":"center","lineHeight":1.1},
+        {"type":"text","x":230,"y":676,"w":760,"text":"发现差异与困惑","fontSize":38,"fontWeight":760,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":230,"y":732,"w":760,"text":"新信息无法被原有认识充分解释，\n或者出现了尚未理解的地方。","fontSize":30,"fontWeight":450,"color":"#60685F","lineHeight":1.4},
+        {"type":"arrow","x1":160,"y1":748,"x2":160,"y2":880,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":132,"y":890,"w":56,"h":56,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":9},
+        {"type":"text","x":132,"y":900,"w":56,"text":"04","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","lineHeight":1.1},
+        {"type":"text","x":230,"y":882,"w":760,"text":"形成问题","fontSize":38,"fontWeight":760,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":230,"y":938,"w":760,"text":"把观察到的现象和内心的困惑，\n转化为需要进一步研究的问题。","fontSize":30,"fontWeight":450,"color":"#60685F","lineHeight":1.4},
+
+        {"type":"line","x1":96,"y1":1114,"x2":984,"y2":1114,"stroke":"#B97855","strokeWidth":2.2},
+        {"type":"text","x":104,"y":1160,"w":872,"text":"问题往往是观察、经验和已有认知相互作用之后，\n产生的进一步思考。","fontSize":36,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.45}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "寻找答案之前，先弄清楚问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"03","fontSize":28,"fontWeight":760,"color":"#879B82","lineHeight":1.1},
+        {"type":"textBox","x":250,"y":270,"w":580,"minHeight":86,"text":"模糊的困惑","fontSize":38,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"path","d":"M 250 356 L 410 900","stroke":"#879B82","strokeWidth":2.5,"fill":"none"},
+        {"type":"path","d":"M 830 356 L 670 900","stroke":"#879B82","strokeWidth":2.5,"fill":"none"},
+
+        {"type":"text","x":282,"y":402,"w":516,"text":"我原来是怎样理解这件事的？","fontSize":32,"fontWeight":650,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":282,"y1":464,"x2":798,"y2":464,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":318,"y":522,"w":444,"text":"是什么让我产生了疑问？","fontSize":32,"fontWeight":650,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":318,"y1":584,"x2":762,"y2":584,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":348,"y":632,"w":384,"text":"不理解的是概念、原理，\n还是知识之间的联系？","fontSize":30,"fontWeight":650,"color":"#252724","align":"center","lineHeight":1.3},
+        {"type":"line","x1":354,"y1":724,"x2":726,"y2":724,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":390,"y":764,"w":300,"text":"缺少必要信息，\n还是解决问题的方法？","fontSize":29,"fontWeight":650,"color":"#252724","align":"center","lineHeight":1.3},
+        {"type":"line","x1":394,"y1":858,"x2":686,"y2":858,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"textBox","x":340,"y":914,"w":400,"minHeight":90,"text":"真正需要解决的问题","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":112,"y":1056,"w":856,"text":"经过梳理，我们可能会发现：\n最初提出的问题，并不是自己真正需要解决的问题。","fontSize":31,"fontWeight":480,"color":"#60685F","align":"center","lineHeight":1.45},
+        {"type":"line","x1":120,"y1":1184,"x2":960,"y2":1184,"stroke":"#B97855","strokeWidth":2.2},
+        {"type":"text","x":120,"y":1224,"w":840,"text":"先理解问题，才能更有方向地寻找答案。","fontSize":39,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.25}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "找到答案之后，继续追问为什么",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"04","fontSize":28,"fontWeight":760,"color":"#879B82","lineHeight":1.1},
+        {"type":"textBox","x":350,"y":270,"w":380,"minHeight":86,"text":"答案告诉我们结果","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":18},
+        {"type":"line","x1":540,"y1":356,"x2":540,"y2":418,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":210,"y1":418,"x2":870,"y2":418,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":210,"y1":418,"x2":210,"y2":482,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":418,"x2":540,"y2":482,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":870,"y1":418,"x2":870,"y2":482,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":184,"y":490,"w":52,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":184,"y":498,"w":52,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":60,"y":568,"w":300,"text":"为什么是这个答案？","fontSize":32,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"text","x":60,"y":642,"w":300,"text":"理解背后的原理、依据\n以及推导过程","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.4},
+
+        {"type":"line","x1":374,"y1":520,"x2":374,"y2":804,"stroke":"#D9C9A5","strokeWidth":1.8},
+        {"type":"rect","x":514,"y":490,"w":52,"h":52,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":514,"y":498,"w":52,"text":"02","fontSize":28,"fontWeight":760,"color":"#718395","align":"center","lineHeight":1.1},
+        {"type":"text","x":390,"y":568,"w":300,"text":"中间经历了什么？","fontSize":32,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"text","x":390,"y":642,"w":300,"text":"看清从已知到结论\n经过的思考和判断","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.4},
+
+        {"type":"line","x1":706,"y1":520,"x2":706,"y2":804,"stroke":"#D9C9A5","strokeWidth":1.8},
+        {"type":"rect","x":844,"y":490,"w":52,"h":52,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":844,"y":498,"w":52,"text":"03","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","lineHeight":1.1},
+        {"type":"text","x":720,"y":568,"w":300,"text":"各部分有什么联系？","fontSize":32,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"text","x":720,"y":642,"w":300,"text":"理解知识之间的逻辑\n而不是孤立记住结论","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.4},
+
+        {"type":"line","x1":210,"y1":806,"x2":210,"y2":874,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":540,"y1":806,"x2":540,"y2":874,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":870,"y1":806,"x2":870,"y2":874,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":210,"y1":874,"x2":870,"y2":874,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":874,"x2":540,"y2":946,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":180,"y":972,"w":720,"text":"能够解释答案的形成过程","fontSize":40,"fontWeight":780,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":180,"y":1034,"w":720,"text":"才算真正开始理解它","fontSize":32,"fontWeight":560,"color":"#718395","align":"center","lineHeight":1.2},
+        {"type":"line","x1":112,"y1":1124,"x2":968,"y2":1124,"stroke":"#B97855","strokeWidth":2.2},
+        {"type":"text","x":116,"y":1170,"w":848,"text":"找到答案之后，不要急着结束学习。\n继续追问为什么，才能看见答案怎样产生。","fontSize":35,"fontWeight":690,"color":"#252724","align":"center","lineHeight":1.45}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "理解答案，还要知道它在什么条件下成立",
+      "titleSize": 44,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"05","fontSize":28,"fontWeight":760,"color":"#879B82","lineHeight":1.1},
+        {"type":"text","x":170,"y":244,"w":260,"text":"适用范围","fontSize":30,"fontWeight":720,"color":"#718395","lineHeight":1.2},
+        {"type":"rect","x":154,"y":286,"w":772,"h":648,"fill":"none","stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"10 8","radius":16},
+        {"type":"text","x":210,"y":326,"w":660,"text":"这个结论依赖哪些条件？","fontSize":35,"fontWeight":720,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":540,"y1":390,"x2":540,"y2":470,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":350,"y1":490,"x2":730,"y2":490,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":270,"y":516,"w":540,"text":"结论 / 方法","fontSize":50,"fontWeight":780,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":215,"y":586,"w":650,"text":"不只知道它是什么，还要知道为什么成立","fontSize":29,"fontWeight":460,"color":"#60685F","align":"center","lineHeight":1.3},
+        {"type":"line","x1":350,"y1":642,"x2":730,"y2":642,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":540,"y1":642,"x2":540,"y2":700,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":330,"y1":700,"x2":750,"y2":700,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"arrow","x1":330,"y1":700,"x2":330,"y2":748,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":750,"y1":700,"x2":750,"y2":748,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":166,"y":766,"w":328,"text":"适合解决什么问题？","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":184,"y":826,"w":292,"text":"看清方法能够处理的\n对象与情境","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.35},
+        {"type":"text","x":604,"y":766,"w":292,"text":"有哪些适用边界？","fontSize":33,"fontWeight":720,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":604,"y":826,"w":292,"text":"知道什么时候需要\n调整或停止使用","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.35},
+
+        {"type":"text","x":150,"y":982,"w":250,"text":"条件发生变化","fontSize":34,"fontWeight":720,"color":"#B97855","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":420,"y1":1004,"x2":548,"y2":1004,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":568,"y":982,"w":360,"text":"结论可能不再成立","fontSize":34,"fontWeight":720,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":112,"y1":1080,"x2":968,"y2":1080,"stroke":"#B97855","strokeWidth":2.2},
+        {"type":"text","x":112,"y":1124,"w":856,"text":"理解一个知识，不仅要知道它是什么，\n还要知道它为什么成立、在什么情况下成立。","fontSize":35,"fontWeight":690,"color":"#252724","align":"center","lineHeight":1.4},
+        {"type":"text","x":112,"y":1250,"w":856,"text":"只有弄清这些，才能避免把知识变成机械记忆。","fontSize":31,"fontWeight":500,"color":"#718395","align":"center","lineHeight":1.3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "检验自己是不是真的掌握了",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"06","fontSize":28,"fontWeight":760,"color":"#879B82","lineHeight":1.1},
+        {"type":"text","x":104,"y":270,"w":872,"text":"看懂答案、理解原理，不等于已经能够独立运用","fontSize":36,"fontWeight":680,"color":"#252724","align":"center","lineHeight":1.25},
+        {"type":"textBox","x":320,"y":344,"w":440,"minHeight":84,"text":"离开现成答案和原有情境","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":16},
+        {"type":"line","x1":540,"y1":428,"x2":540,"y2":478,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":210,"y1":478,"x2":870,"y2":478,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":210,"y1":478,"x2":210,"y2":526,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":478,"x2":540,"y2":526,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":870,"y1":478,"x2":870,"y2":526,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":184,"y":536,"w":52,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":184,"y":544,"w":52,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":74,"y":612,"w":272,"text":"独立解释","fontSize":36,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":64,"y":674,"w":292,"text":"不看资料，用自己的话\n讲清原理和逻辑","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.4},
+
+        {"type":"rect","x":514,"y":536,"w":52,"h":52,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":514,"y":544,"w":52,"text":"02","fontSize":28,"fontWeight":760,"color":"#718395","align":"center","lineHeight":1.1},
+        {"type":"text","x":404,"y":612,"w":272,"text":"独立重建","fontSize":36,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":394,"y":674,"w":292,"text":"不依赖现成步骤\n重新推导、分析或组织","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.4},
+
+        {"type":"rect","x":844,"y":536,"w":52,"h":52,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":844,"y":544,"w":52,"text":"03","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","lineHeight":1.1},
+        {"type":"text","x":734,"y":612,"w":272,"text":"迁移运用","fontSize":36,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":724,"y":674,"w":292,"text":"面对新问题或变化条件\n判断能否调用所学","fontSize":28,"fontWeight":450,"color":"#60685F","align":"center","lineHeight":1.4},
+
+        {"type":"line","x1":210,"y1":806,"x2":210,"y2":864,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":540,"y1":806,"x2":540,"y2":864,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":870,"y1":806,"x2":870,"y2":864,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":210,"y1":864,"x2":870,"y2":864,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":864,"x2":540,"y2":916,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":112,"y":944,"w":856,"text":"如果离开原来的答案和情境，就不知道如何思考，\n说明自己可能还停留在理解表面。","fontSize":34,"fontWeight":560,"color":"#60685F","align":"center","lineHeight":1.45},
+        {"type":"line","x1":112,"y1":1078,"x2":968,"y2":1078,"stroke":"#B97855","strokeWidth":2.2},
+        {"type":"text","x":112,"y":1124,"w":856,"text":"学习的目的，不只是记住一个答案，\n而是逐渐掌握产生答案的知识和方法。","fontSize":39,"fontWeight":740,"color":"#252724","align":"center","lineHeight":1.45}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "让学习形成一个不断深入的过程",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"07","fontSize":28,"fontWeight":760,"color":"#879B82","lineHeight":1.1},
+        {"type":"line","x1":540,"y1":292,"x2":540,"y2":1112,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"rect","x":518,"y":270,"w":44,"h":44,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":518,"y":277,"w":44,"text":"1","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":88,"y":260,"w":382,"text":"观察与认识","fontSize":33,"fontWeight":760,"color":"#252724","align":"right","lineHeight":1.2},
+        {"type":"text","x":88,"y":306,"w":382,"text":"接触新知识，积累经验，\n形成已有认知","fontSize":28,"fontWeight":450,"color":"#60685F","align":"right","lineHeight":1.35},
+        {"type":"arrow","x1":540,"y1":316,"x2":540,"y2":420,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":518,"y":430,"w":44,"h":44,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":518,"y":437,"w":44,"text":"2","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","lineHeight":1.1},
+        {"type":"text","x":610,"y":420,"w":330,"text":"发现与提出问题","fontSize":33,"fontWeight":760,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":610,"y":466,"w":330,"text":"在观察和比较中，\n发现差异与困惑","fontSize":28,"fontWeight":450,"color":"#60685F","lineHeight":1.35},
+        {"type":"arrow","x1":540,"y1":476,"x2":540,"y2":580,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":518,"y":590,"w":44,"h":44,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":518,"y":597,"w":44,"text":"3","fontSize":28,"fontWeight":760,"color":"#718395","align":"center","lineHeight":1.1},
+        {"type":"text","x":88,"y":580,"w":382,"text":"分析与理解问题","fontSize":33,"fontWeight":760,"color":"#252724","align":"right","lineHeight":1.2},
+        {"type":"text","x":88,"y":626,"w":382,"text":"弄清问题产生的原因，\n明确真正需要解决的地方","fontSize":28,"fontWeight":450,"color":"#60685F","align":"right","lineHeight":1.35},
+        {"type":"arrow","x1":540,"y1":636,"x2":540,"y2":740,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":518,"y":750,"w":44,"h":44,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":518,"y":757,"w":44,"text":"4","fontSize":28,"fontWeight":760,"color":"#718395","align":"center","lineHeight":1.1},
+        {"type":"text","x":610,"y":740,"w":330,"text":"寻找与理解答案","fontSize":33,"fontWeight":760,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":610,"y":786,"w":330,"text":"获取信息，理解原理，\n建立知识之间的联系","fontSize":28,"fontWeight":450,"color":"#60685F","lineHeight":1.35},
+        {"type":"arrow","x1":540,"y1":796,"x2":540,"y2":900,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":518,"y":910,"w":44,"h":44,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":518,"y":917,"w":44,"text":"5","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","lineHeight":1.1},
+        {"type":"text","x":88,"y":900,"w":382,"text":"验证与迁移运用","fontSize":33,"fontWeight":760,"color":"#252724","align":"right","lineHeight":1.2},
+        {"type":"text","x":88,"y":946,"w":382,"text":"独立思考，在新的情境中\n检验自己的理解","fontSize":28,"fontWeight":450,"color":"#60685F","align":"right","lineHeight":1.35},
+        {"type":"arrow","x1":540,"y1":956,"x2":540,"y2":1060,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":518,"y":1070,"w":44,"h":44,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":8},
+        {"type":"text","x":518,"y":1077,"w":44,"text":"6","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","lineHeight":1.1},
+        {"type":"text","x":610,"y":1060,"w":330,"text":"形成新的认识","fontSize":33,"fontWeight":760,"color":"#252724","lineHeight":1.2},
+        {"type":"text","x":610,"y":1106,"w":330,"text":"原有认知得到补充和修正\n观察也有了新的基础","fontSize":28,"fontWeight":450,"color":"#60685F","lineHeight":1.35},
+
+        {"type":"path","d":"M 562 1092 L 1000 1092 L 1000 292","stroke":"#B97855","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":1000,"y1":292,"x2":570,"y2":292,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":800,"y":640,"w":180,"text":"新的认识\n发现更多问题","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center","lineHeight":1.35},
+        {"type":"line","x1":112,"y1":1214,"x2":968,"y2":1214,"stroke":"#B97855","strokeWidth":2.2},
+        {"type":"text","x":112,"y":1250,"w":856,"text":"这就是一个不断深入的学习过程。","fontSize":39,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.25}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "问题不是开端，答案不是终点",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":80,"y":238,"w":920,"text":"容易停留在表面的学习路径","fontSize":30,"fontWeight":700,"color":"#718395","align":"center","lineHeight":1.2},
+        {"type":"text","x":96,"y":328,"w":220,"text":"问题","fontSize":40,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":304,"y1":352,"x2":392,"y2":352,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":398,"y":328,"w":220,"text":"答案","fontSize":40,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"arrow","x1":606,"y1":352,"x2":694,"y2":352,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":700,"y":328,"w":284,"text":"记住结论","fontSize":40,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":96,"y1":424,"x2":984,"y2":424,"stroke":"#718395","strokeWidth":1.8},
+
+        {"type":"text","x":80,"y":468,"w":920,"text":"答案之外，还需要看见","fontSize":30,"fontWeight":700,"color":"#B97855","align":"center","lineHeight":1.2},
+        {"type":"text","x":58,"y":526,"w":180,"text":"问题产生的\n背景","fontSize":29,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.3},
+        {"type":"arrow","x1":242,"y1":566,"x2":296,"y2":566,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"text","x":300,"y":526,"w":180,"text":"原有认知的\n不足","fontSize":29,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.3},
+        {"type":"arrow","x1":484,"y1":566,"x2":538,"y2":566,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"text","x":542,"y":526,"w":200,"text":"答案的原理\n与知识联系","fontSize":29,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.3},
+        {"type":"arrow","x1":746,"y1":566,"x2":800,"y2":566,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"text","x":804,"y":526,"w":218,"text":"适用条件与\n独立运用","fontSize":29,"fontWeight":700,"color":"#252724","align":"center","lineHeight":1.3},
+        {"type":"line","x1":96,"y1":650,"x2":984,"y2":650,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":104,"y":704,"w":372,"text":"勤学","fontSize":44,"fontWeight":780,"color":"#879B82","align":"center","lineHeight":1.2},
+        {"type":"text","x":104,"y":770,"w":372,"text":"不断接触新知识\n积累新经验","fontSize":32,"fontWeight":520,"color":"#252724","align":"center","lineHeight":1.4},
+        {"type":"line","x1":540,"y1":692,"x2":540,"y2":874,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":604,"y":704,"w":372,"text":"慢思","fontSize":44,"fontWeight":780,"color":"#718395","align":"center","lineHeight":1.2},
+        {"type":"text","x":604,"y":770,"w":372,"text":"学会观察、分析\n理解和判断","fontSize":32,"fontWeight":520,"color":"#252724","align":"center","lineHeight":1.4},
+        {"type":"arrow","x1":290,"y1":866,"x2":500,"y2":920,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":790,"y1":866,"x2":580,"y2":920,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":360,"y":914,"w":360,"text":"认识逐渐深入","fontSize":38,"fontWeight":760,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"line","x1":96,"y1":976,"x2":984,"y2":976,"stroke":"#B97855","strokeWidth":2.2},
+
+        {"type":"text","x":92,"y":1014,"w":896,"text":"学习不是被动等待问题出现，也不是不断收集现成答案。","fontSize":32,"fontWeight":540,"color":"#60685F","align":"center","lineHeight":1.35},
+        {"type":"text","x":92,"y":1070,"w":896,"text":"而是在认识世界的过程中发现问题、理解问题，\n再通过思考和实践，让自己的认知逐渐深入。","fontSize":32,"fontWeight":540,"color":"#60685F","align":"center","lineHeight":1.4},
+        {"type":"text","x":92,"y":1176,"w":896,"text":"问题不是开端，答案不是终点。","fontSize":42,"fontWeight":780,"color":"#252724","align":"center","lineHeight":1.2},
+        {"type":"text","x":92,"y":1244,"w":896,"text":"学习，是一个不断看见、不断理解、\n不断拓展认知边界的过程。","fontSize":32,"fontWeight":650,"color":"#B97855","align":"center","lineHeight":1.35}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
