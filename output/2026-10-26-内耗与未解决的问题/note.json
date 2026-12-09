@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "topic": "内耗与未解决的问题",
+    "publishTitle": "有些内耗，不是你想得太多",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "反复内耗有时不只是想得太多，也可能与问题没有得到处理有关。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "有些内耗，不是你想得太多",
+      "titleSize": 70,
+      "elements": [
+        {"type":"line","x1":48,"y1":276,"x2":218,"y2":276,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":48,"y":296,"w":984,"text":"有时，让人疲惫的不是思考本身，而是问题没有得到处理","fontSize":30,"fontWeight":560,"color":"#718395","align":"center"},
+
+        {"type":"arrow","x1":430,"y1":535,"x2":645,"y2":535,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":820,"y1":610,"x2":690,"y2":760,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":370,"y1":835,"x2":255,"y2":610,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":90,"y":460,"w":340,"h":150,"text":"问题没有\n得到处理","fontSize":38,"fontWeight":780,"lineHeight":1.3,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":75},
+        {"type":"textBox","x":650,"y":460,"w":340,"h":150,"text":"思绪反复\n回到这里","fontSize":38,"fontWeight":780,"lineHeight":1.3,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":75},
+        {"type":"textBox","x":370,"y":760,"w":340,"h":150,"text":"没有新的理解\n也没有下一步","fontSize":36,"fontWeight":760,"lineHeight":1.32,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 6","radius":75},
+        {"type":"text","x":470,"y":488,"w":140,"text":"可能","fontSize":28,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"text","x":742,"y":680,"w":190,"text":"继续推演","fontSize":28,"fontWeight":600,"color":"#718395","align":"center"},
+        {"type":"text","x":168,"y":710,"w":170,"text":"又回到原处","fontSize":28,"fontWeight":600,"color":"#879B82","align":"center"},
+
+        {"type":"arrow","x1":540,"y1":915,"x2":540,"y2":1000,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":350,"y":1022,"w":380,"text":"重新看清问题","fontSize":40,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":510,"y1":1095,"x2":285,"y2":1165,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":570,"y1":1095,"x2":795,"y2":1165,"stroke":"#718395","strokeWidth":4,"strokeDasharray":"8 6"},
+        {"type":"text","x":95,"y":1190,"w":380,"text":"能处理的部分\n采取行动","fontSize":34,"fontWeight":700,"lineHeight":1.38,"color":"#252724","align":"center"},
+        {"type":"text","x":605,"y":1190,"w":380,"text":"暂时没有答案\n允许问题先保留","fontSize":34,"fontWeight":700,"lineHeight":1.38,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "放不下的背后，可能还有未解决的问题",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":176,"y":66,"w":80,"text":"01","fontSize":28,"fontWeight":650,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":48,"y":232,"w":984,"text":"事情已经结束，不等于问题已经解决","fontSize":40,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":460,"x2":540,"y2":540,"stroke":"#718395","strokeWidth":4,"strokeDasharray":"8 6"},
+        {"type":"arrow","x1":540,"y1":680,"x2":540,"y2":760,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":260,"y":340,"w":560,"h":120,"text":"事情已经结束","fontSize":40,"fontWeight":780,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":60},
+        {"type":"textBox","x":260,"y":540,"w":560,"h":140,"text":"问题本身\n可能仍未发生变化","fontSize":38,"fontWeight":760,"lineHeight":1.3,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":70},
+        {"type":"textBox","x":260,"y":760,"w":560,"h":140,"text":"相同的困扰\n可能再次出现","fontSize":40,"fontWeight":780,"lineHeight":1.3,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":70},
+        {"type":"text","x":620,"y":482,"w":330,"text":"即使情绪暂时平复","fontSize":29,"fontWeight":560,"color":"#718395"},
+        {"type":"text","x":105,"y":970,"w":870,"text":"转移注意、劝自己想开，能够让情绪暂时平复，\n却不一定改变问题本身。","fontSize":32,"fontWeight":520,"lineHeight":1.5,"color":"#565A55","align":"center"},
+        {"type":"line","x1":150,"y1":1138,"x2":930,"y2":1138,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":100,"y":1178,"w":880,"text":"也可能是那件事情背后，\n仍然存在着需要面对的问题。","fontSize":39,"fontWeight":820,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不要把所有内耗都归结为自己",
+      "titleSize": 53,
+      "elements": [
+        {"type":"text","x":176,"y":66,"w":80,"text":"02","fontSize":28,"fontWeight":650,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":232,"w":920,"text":"一陷入内耗，我们很容易先问：","fontSize":32,"fontWeight":560,"color":"#718395","align":"center"},
+        {"type":"text","x":75,"y":306,"w":930,"text":"太敏感？　想得太复杂？　应该学会不在乎？","fontSize":35,"fontWeight":760,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":470,"y1":560,"x2":280,"y2":685,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":610,"y1":560,"x2":800,"y2":685,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":410,"y":455,"w":260,"h":110,"text":"持续困扰","fontSize":38,"fontWeight":800,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":55},
+        {"type":"textBox","x":70,"y":690,"w":410,"h":180,"text":"只看自己怎么想\n\n可能忽略真正\n需要处理的事情","fontSize":34,"fontWeight":700,"lineHeight":1.32,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":42},
+        {"type":"textBox","x":600,"y":690,"w":410,"h":180,"text":"也看看正在面对什么\n\n矛盾 · 选择 · 需求","fontSize":34,"fontWeight":700,"lineHeight":1.42,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":42},
+        {"type":"arrow","x1":275,"y1":875,"x2":420,"y2":1025,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":805,"y1":875,"x2":660,"y2":1025,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":80,"y":930,"w":390,"text":"有些需要调整认知","fontSize":30,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":610,"y":930,"w":390,"text":"有些提醒现实仍值得关注","fontSize":30,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"line","x1":240,"y1":1100,"x2":840,"y2":1100,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":100,"y":1145,"w":880,"text":"理解内耗，不能只看自己怎么想，\n也要看看自己正在面对什么。","fontSize":39,"fontWeight":820,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "思考有没有让问题变得更清楚？",
+      "titleSize": 53,
+      "elements": [
+        {"type":"text","x":176,"y":66,"w":80,"text":"03","fontSize":28,"fontWeight":650,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":232,"w":940,"text":"判断的重点，不是想了多久，而是有没有获得新的理解","fontSize":32,"fontWeight":560,"color":"#718395","align":"center"},
+        {"type":"line","x1":540,"y1":340,"x2":540,"y2":980,"stroke":"#D9C9A5","strokeWidth":2,"strokeDasharray":"8 8"},
+        {"type":"text","x":70,"y":340,"w":400,"text":"思考在向前","fontSize":38,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":610,"y":340,"w":400,"text":"思绪在原地打转","fontSize":38,"fontWeight":820,"color":"#B97855","align":"center"},
+
+        {"type":"line","x1":190,"y1":485,"x2":190,"y2":870,"stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":190,"cy":490,"r":15,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":190,"cy":620,"r":15,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":190,"cy":750,"r":15,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":190,"cy":880,"r":15,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":245,"y":462,"w":250,"text":"看见更多事实","fontSize":34,"fontWeight":700},
+        {"type":"text","x":245,"y":592,"w":250,"text":"理解不同原因","fontSize":34,"fontWeight":700},
+        {"type":"text","x":245,"y":722,"w":250,"text":"找到可能选择","fontSize":34,"fontWeight":700},
+        {"type":"text","x":245,"y":852,"w":250,"text":"下一步更清楚","fontSize":34,"fontWeight":760,"color":"#879B82"},
+
+        {"type":"arrow","x1":800,"y1":555,"x2":800,"y2":645,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":800,"y1":755,"x2":800,"y2":845,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":965,"y1":900,"x2":965,"y2":500,"stroke":"#718395","strokeWidth":4,"strokeDasharray":"8 6"},
+        {"type":"textBox","x":650,"y":450,"w":300,"h":105,"text":"原来的担忧","fontSize":34,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":52},
+        {"type":"textBox","x":650,"y":650,"w":300,"h":105,"text":"相似的猜测","fontSize":34,"fontWeight":760,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":52},
+        {"type":"textBox","x":650,"y":850,"w":300,"h":105,"text":"又回到原处","fontSize":34,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":52},
+        {"type":"text","x":675,"y":1000,"w":250,"text":"没有新增认识，也没有下一步","fontSize":29,"fontWeight":560,"color":"#718395","align":"center"},
+
+        {"type":"line","x1":120,"y1":1080,"x2":960,"y2":1080,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":90,"y":1125,"w":900,"text":"想了这么久，我对这件事情的理解，\n有没有比之前更清楚？","fontSize":41,"fontWeight":840,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "面对内耗，试着厘清三个问题",
+      "titleSize": 53,
+      "elements": [
+        {"type":"text","x":176,"y":66,"w":80,"text":"04","fontSize":28,"fontWeight":650,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":232,"w":940,"text":"先不急着寻找答案，重新梳理问题","fontSize":32,"fontWeight":560,"color":"#718395","align":"center"},
+        {"type":"line","x1":118,"y1":330,"x2":118,"y2":965,"stroke":"#D9C9A5","strokeWidth":4},
+
+        {"type":"numberedRow","x":88,"y":318,"w":904,"number":"1","text":"我究竟在为什么感到困扰？","diameter":60,"gap":28,"numberFontSize":29,"fontSize":37,"fontWeight":800,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":176,"y":400,"w":810,"text":"把客观发生的事情、情绪感受和对未来的担忧分别看待。","fontSize":30,"fontWeight":520,"lineHeight":1.45,"color":"#565A55"},
+        {"type":"text","x":176,"y":475,"w":810,"text":"事实　｜　感受　｜　担忧","fontSize":29,"fontWeight":680,"color":"#718395"},
+        {"type":"text","x":176,"y":520,"w":810,"text":"未证实的猜测 ≠ 已发生的事实","fontSize":29,"fontWeight":680,"color":"#718395"},
+
+        {"type":"numberedRow","x":88,"y":590,"w":904,"number":"2","text":"哪些部分是我能够影响的？","diameter":60,"gap":28,"numberFontSize":29,"fontSize":37,"fontWeight":800,"accent":"#718395","fill":"none"},
+        {"type":"text","x":176,"y":672,"w":810,"text":"看看是否存在可以沟通、调整或重新选择的空间，\n同时承认有些因素并不受自己控制。","fontSize":30,"fontWeight":520,"lineHeight":1.45,"color":"#565A55"},
+        {"type":"text","x":176,"y":790,"w":810,"text":"可影响：沟通 · 调整 · 选择　｜　不可控制：承认边界","fontSize":29,"fontWeight":680,"color":"#718395"},
+
+        {"type":"numberedRow","x":88,"y":885,"w":904,"number":"3","text":"眼下最合适的下一步是什么？","diameter":60,"gap":28,"numberFontSize":29,"fontSize":37,"fontWeight":800,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":176,"y":967,"w":810,"text":"能够处理的部分，尝试采取具体行动；\n暂时没有答案的部分，允许问题先保留。","fontSize":30,"fontWeight":520,"lineHeight":1.45,"color":"#565A55"},
+        {"type":"text","x":176,"y":1075,"w":810,"text":"能处理：行动　｜　暂时无答案：允许先保留","fontSize":29,"fontWeight":680,"color":"#718395"},
+        {"type":"text","x":176,"y":1120,"w":810,"text":"不靠反复推演消除所有不确定性","fontSize":29,"fontWeight":680,"color":"#718395"},
+
+        {"type":"line","x1":150,"y1":1180,"x2":930,"y2":1180,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":100,"y":1215,"w":880,"text":"减少内耗，不一定是停止思考，\n而是让思考重新回到问题本身。","fontSize":37,"fontWeight":820,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不是想清楚一切，才能开始改变",
+      "titleSize": 53,
+      "elements": [
+        {"type":"text","x":176,"y":66,"w":80,"text":"05","fontSize":28,"fontWeight":650,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":232,"w":940,"text":"有些答案，只有开始处理之后，才会逐渐变清楚","fontSize":32,"fontWeight":560,"color":"#718395","align":"center"},
+
+        {"type":"arrow","x1":375,"y1":475,"x2":705,"y2":475,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":830,"y1":545,"x2":675,"y2":690,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":405,"y1":690,"x2":250,"y2":545,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":55,"y":405,"w":320,"h":140,"text":"先看清\n目前能确定的部分","fontSize":33,"fontWeight":760,"lineHeight":1.32,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":70},
+        {"type":"textBox","x":705,"y":405,"w":305,"h":140,"text":"采取眼前\n可行的一步","fontSize":34,"fontWeight":760,"lineHeight":1.32,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":70},
+        {"type":"textBox","x":390,"y":690,"w":300,"h":140,"text":"行动带来\n新的信息","fontSize":35,"fontWeight":780,"lineHeight":1.32,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":70},
+        {"type":"text","x":130,"y":860,"w":820,"text":"表达需求　·　明确取舍　·　改善眼前可行的一件事","fontSize":31,"fontWeight":700,"color":"#718395","align":"center"},
+
+        {"type":"line","x1":120,"y1":945,"x2":960,"y2":945,"stroke":"#D9C9A5","strokeWidth":3,"strokeDasharray":"8 8"},
+        {"type":"text","x":120,"y":985,"w":840,"text":"现实暂时无法改变时","fontSize":34,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":300,"y1":1095,"x2":450,"y2":1095,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":630,"y1":1095,"x2":780,"y2":1095,"stroke":"#718395","strokeWidth":4,"strokeDasharray":"8 6"},
+        {"type":"text","x":80,"y":1068,"w":220,"text":"承认边界","fontSize":31,"fontWeight":740,"align":"center"},
+        {"type":"text","x":430,"y":1068,"w":220,"text":"减少反复推演","fontSize":31,"fontWeight":740,"align":"center"},
+        {"type":"text","x":780,"y":1068,"w":220,"text":"允许暂时放下","fontSize":31,"fontWeight":740,"align":"center"},
+
+        {"type":"line","x1":150,"y1":1175,"x2":930,"y2":1175,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":90,"y":1210,"w":900,"text":"更重要的，是知道什么时候该思考、什么时候该行动，\n以及什么时候需要暂时放下。","fontSize":36,"fontWeight":820,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "不是所有困扰，都只能靠自己想开",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":80,"y":232,"w":920,"text":"稳定情绪，不等于必须默默消化所有问题","fontSize":39,"fontWeight":820,"color":"#252724","align":"center"},
+        {"type":"line","x1":180,"y1":310,"x2":900,"y2":310,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"arrow","x1":455,"y1":495,"x2":285,"y2":610,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":625,"y1":495,"x2":795,"y2":610,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":320,"y":385,"w":440,"h":115,"text":"认真看待自己的感受","fontSize":37,"fontWeight":780,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":58},
+
+        {"type":"text","x":80,"y":615,"w":390,"text":"需要接纳的部分","fontSize":37,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"text","x":610,"y":615,"w":390,"text":"值得表达和争取的部分","fontSize":37,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"line","x1":275,"y1":690,"x2":275,"y2":850,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":805,"y1":690,"x2":805,"y2":850,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":95,"y":715,"w":360,"text":"调整自己的想法\n理解现实\n承认暂时无法改变的部分","fontSize":32,"fontWeight":600,"lineHeight":1.65,"color":"#565A55","align":"center"},
+        {"type":"text","x":625,"y":715,"w":360,"text":"说清真实需求\n作出选择\n尝试改变不合理的处境","fontSize":32,"fontWeight":600,"lineHeight":1.65,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":275,"y1":890,"x2":455,"y2":975,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":805,"y1":890,"x2":625,"y2":975,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":120,"y":1000,"w":840,"text":"成长不只是改变自己看待问题的方式，\n也包括逐渐学会如何面对现实中的问题。","fontSize":38,"fontWeight":820,"lineHeight":1.48,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":170,"y1":1155,"x2":910,"y2":1155,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":100,"y":1190,"w":880,"text":"再次陷入内耗时，不必急着认定是自己想得太多。\n也许，需要重新看清眼前的问题。","fontSize":34,"fontWeight":680,"lineHeight":1.48,"color":"#718395","align":"center"}
+      ]
+    }
+  ]
+}
