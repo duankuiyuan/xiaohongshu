@@ -1,0 +1,881 @@
+{
+  "meta": {
+    "topic": "认知是如何形成的？",
+    "publishTitle": "认知是如何形成的？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "从经历、规律、解释与强化，理解认知如何形成，以及为何需要允许现实修改已有理解。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "认知是如何形成的？",
+      "titleSize": 80,
+      "titleAlign": "center",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-illustration.png",
+          "x": 80,
+          "y": 252,
+          "w": 920,
+          "h": 820,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1080,
+          "w": 936,
+          "text": "我们不是先理解世界，\n再开始生活。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1200,
+          "w": 936,
+          "text": "而是在一次次经历中，\n慢慢形成了\n一套理解世界的方式。",
+          "fontSize": 36,
+          "fontWeight": 550,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "经历，是认知的原材料",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 230,
+          "w": 936,
+          "text": "我们每天都在经历事情：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 308,
+          "w": 936,
+          "text": "成功、失败、被肯定、被拒绝，\n观察别人，也亲自解决问题。",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 468,
+          "w": 936,
+          "text": "但一次经历，通常还不足以形成认知。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 564,
+          "w": 936,
+          "text": "真正重要的是：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 660,
+          "w": 936,
+          "text": "当相似的事情反复发生，",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 728,
+          "x2": 540,
+          "y2": 780,
+          "stroke": "#829885",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 810,
+          "w": 936,
+          "text": "我们会开始从经历里寻找规律。",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 930,
+          "x2": 1008,
+          "y2": 930,
+          "stroke": "#A6AEA3",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 982,
+          "w": 936,
+          "text": "所以经历本身不是认知。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1082,
+          "w": 936,
+          "text": "认知，是我们对经历的\n解释和总结。",
+          "fontSize": 46,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们会把很多经历，\n压缩成一种“规律”",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 292,
+          "w": 936,
+          "text": "假如一个人反复经历：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 190,
+          "y": 382,
+          "w": 250,
+          "text": "犯错",
+          "fontSize": 49,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 463,
+          "y1": 411,
+          "x2": 610,
+          "y2": 411,
+          "stroke": "#829885",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 640,
+          "y": 382,
+          "w": 250,
+          "text": "被批评",
+          "fontSize": 49,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 500,
+          "w": 936,
+          "text": "慢慢地，他记住的可能不再只是\n某一次具体的批评。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 646,
+          "w": 936,
+          "text": "而是形成一个更普遍的判断：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 710,
+          "x2": 540,
+          "y2": 758,
+          "stroke": "#829885",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 798,
+          "w": 936,
+          "text": "“犯错是危险的。”",
+          "fontSize": 52,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 920,
+          "w": 936,
+          "text": "大量复杂的经历，\n被压缩成一个简单的认识。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1070,
+          "w": 936,
+          "text": "这也是认知形成很重要的一步：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1158,
+          "w": 936,
+          "text": "我们不可能每次都从头理解世界，\n所以大脑会从过去中提取规律。",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "认知形成以后，\n会反过来解释世界",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 292,
+          "w": 936,
+          "text": "这一步最容易被忽略。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 365,
+          "w": 936,
+          "text": "最开始是：",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#555B55"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 411,
+          "w": 936,
+          "text": "经历 → 形成认知",
+          "fontSize": 42,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 480,
+          "w": 936,
+          "text": "但后来会变成：",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#555B55"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 528,
+          "w": 936,
+          "text": "已有认知 → 解释新的经历",
+          "fontSize": 42,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#566F82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 607,
+          "w": 936,
+          "text": "同一句：",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#555B55"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 659,
+          "w": 936,
+          "text": "“你再想一想。”",
+          "fontSize": 48,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 540 728 L 540 746 M 290 746 L 790 746",
+          "stroke": "#566F82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 290,
+          "y1": 746,
+          "x2": 290,
+          "y2": 778,
+          "stroke": "#566F82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 790,
+          "y1": 746,
+          "x2": 790,
+          "y2": 778,
+          "stroke": "#566F82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 806,
+          "w": 436,
+          "text": "有人听见的是提醒，",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 554,
+          "y": 806,
+          "w": 454,
+          "text": "有人听见的却是否定。",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 912,
+          "w": 936,
+          "text": "变化的不一定是这句话。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 988,
+          "w": 936,
+          "text": "而是我们带着什么样的过去\n去理解这句话。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1120,
+          "w": 936,
+          "text": "所以很多时候，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1190,
+          "w": 936,
+          "text": "我们看到的不只有正在发生的事情，\n还有过去留下来的解释方式。",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "久而久之，认知会形成闭环",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 226,
+          "w": 936,
+          "text": "一旦相信：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 281,
+          "w": 936,
+          "text": "“事情就是这样的。”",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 354,
+          "w": 936,
+          "text": "我们就更容易注意到符合这个判断的信息，\n也更容易用已有判断解释新的事情。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 472,
+          "w": 936,
+          "text": "于是：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 156,
+          "y": 536,
+          "w": 660,
+          "text": "过去的经历",
+          "fontSize": 39,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 486,
+          "y1": 588,
+          "x2": 486,
+          "y2": 614,
+          "stroke": "#829885",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 156,
+          "y": 640,
+          "w": 660,
+          "text": "形成认知",
+          "fontSize": 39,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 486,
+          "y1": 692,
+          "x2": 486,
+          "y2": 718,
+          "stroke": "#829885",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 156,
+          "y": 744,
+          "w": 660,
+          "text": "认知解释新的经历",
+          "fontSize": 39,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 486,
+          "y1": 796,
+          "x2": 486,
+          "y2": 822,
+          "stroke": "#829885",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 156,
+          "y": 848,
+          "w": 660,
+          "text": "新的经历再次强化认知",
+          "fontSize": 39,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 758 868 L 906 868 Q 930 868 930 844 L 930 684 Q 930 660 906 660 L 794 660",
+          "stroke": "#829885",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 794,
+          "y1": 660,
+          "x2": 740,
+          "y2": 660,
+          "stroke": "#829885",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 935,
+          "w": 936,
+          "text": "这也是为什么：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 992,
+          "w": 936,
+          "text": "经历越来越多，\n不代表认知一定越来越宽。",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "lineHeight": 1.35,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1115,
+          "w": 936,
+          "text": "如果所有新经历\n都只是被旧认知重新解释了一遍，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1235,
+          "w": 936,
+          "text": "增加的可能只是确信，\n而不是理解。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "真正困难的，\n是让认知被现实修改",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 292,
+          "w": 936,
+          "text": "认知并不是问题。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 365,
+          "w": 936,
+          "text": "没有认知，\n我们几乎无法快速判断这个世界。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 492,
+          "w": 936,
+          "text": "真正值得警惕的是：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 552,
+          "w": 936,
+          "text": "把自己的认知，当成世界本身。",
+          "fontSize": 43,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 636,
+          "x2": 1008,
+          "y2": 636,
+          "stroke": "#A6AEA3",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 677,
+          "w": 936,
+          "text": "一个更成熟的认知状态不是：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 735,
+          "w": 936,
+          "text": "“我终于知道答案了。”",
+          "fontSize": 42,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 809,
+          "w": 936,
+          "text": "而是：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 866,
+          "w": 936,
+          "text": "“根据目前知道的东西，\n我暂时这样理解。”",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526F5D"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1018,
+          "w": 936,
+          "text": "新的经历出现时，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1080,
+          "w": 936,
+          "text": "不是急着把它塞进旧答案里，\n而是允许自己重新问一句：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1225,
+          "w": 936,
+          "text": "是不是原来的理解，需要改了？",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526F5D"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "你看到的世界里，\n也有过去的自己",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 292,
+          "w": 936,
+          "text": "我们很容易以为，\n自己只是如实地看见了世界。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 448,
+          "w": 936,
+          "text": "但我们看见什么、相信什么、\n警惕什么、如何理解一件事，\n里面都可能藏着过去留下来的痕迹。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 669,
+          "w": 936,
+          "text": "所以认知真正有意思的地方在于：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 745,
+          "w": 936,
+          "text": "它一边帮我们理解世界，\n一边也可能限制我们重新理解世界。",
+          "fontSize": 42,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#566F82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 921,
+          "w": 936,
+          "text": "成长也许不只是\n知道越来越多。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1054,
+          "w": 936,
+          "text": "而是在某些时刻，\n愿意停下来问自己：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1193,
+          "w": 936,
+          "text": "这是世界本来的样子，\n还是我已经习惯这样理解它？",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        }
+      ]
+    }
+  ]
+}

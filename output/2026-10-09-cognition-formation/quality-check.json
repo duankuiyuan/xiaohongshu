@@ -1,0 +1,52 @@
+{
+  "dimensions": "1080x1440",
+  "pages": 7,
+  "bodyCheck": "Verbatim after whitespace and diagram arrow normalization",
+  "visualReview": "All seven full-size pages and contact sheet inspected; no clipping, overlap or added illustration on interiors.",
+  "coverSelection": "A: larger central illustration with both text groups below; B considered as thumbnail comparison.",
+  "originalHasAlpha": true,
+  "audit": [
+    {
+      "page": 1,
+      "verbatimBody": true,
+      "illustrations": 1,
+      "filledBlocks": 0
+    },
+    {
+      "page": 2,
+      "verbatimBody": true,
+      "illustrations": 0,
+      "filledBlocks": 0
+    },
+    {
+      "page": 3,
+      "verbatimBody": true,
+      "illustrations": 0,
+      "filledBlocks": 0
+    },
+    {
+      "page": 4,
+      "verbatimBody": true,
+      "illustrations": 0,
+      "filledBlocks": 0
+    },
+    {
+      "page": 5,
+      "verbatimBody": true,
+      "illustrations": 0,
+      "filledBlocks": 0
+    },
+    {
+      "page": 6,
+      "verbatimBody": true,
+      "illustrations": 0,
+      "filledBlocks": 0
+    },
+    {
+      "page": 7,
+      "verbatimBody": true,
+      "illustrations": 0,
+      "filledBlocks": 0
+    }
+  ]
+}
