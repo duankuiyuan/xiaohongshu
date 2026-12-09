@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "topic": "真正的职场成长，需要经历哪几个阶段？",
+    "publishTitle": "真正的职场成长，需要经历哪几个阶段？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "讲清职场成长从执行任务、独立解决问题到系统思考的三个阶段，以及每个阶段解决问题的层次"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "真正的职场成长，\n需要经历哪几个阶段？",
+      "titleSize": 70,
+      "subtitle": "从执行任务，到独立解决问题，再到系统思考。",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"line","x1":130,"y1":454,"x2":950,"y2":454,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"arrow","x1":110,"y1":575,"x2":110,"y2":695,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":110,"y1":785,"x2":110,"y2":905,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":185,"y":485,"w":840,"h":170,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28},
+        {"type":"numberedRow","x":76,"y":500,"w":610,"number":"01","text":"执行任务","diameter":68,"gap":80,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":225,"y":552,"w":430,"text":"把事情做对","fontSize":31,"fontWeight":740,"color":"#B97855"},
+        {"type":"text","x":225,"y":604,"w":540,"text":"理解要求 · 掌握方法 · 高效执行","fontSize":28,"fontWeight":520,"color":"#555A54"},
+        {"type":"textBox","x":800,"y":507,"w":190,"minHeight":64,"text":"关注：任务","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":32},
+
+        {"type":"rect","x":185,"y":695,"w":840,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"numberedRow","x":76,"y":710,"w":610,"number":"02","text":"独立解决问题","diameter":68,"gap":80,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":225,"y":762,"w":430,"text":"把问题解决","fontSize":31,"fontWeight":740,"color":"#879B82"},
+        {"type":"text","x":225,"y":814,"w":540,"text":"发现问题 · 分析原因 · 推动解决","fontSize":28,"fontWeight":520,"color":"#555A54"},
+        {"type":"textBox","x":800,"y":717,"w":190,"minHeight":64,"text":"关注：问题","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":32},
+
+        {"type":"rect","x":185,"y":905,"w":840,"h":170,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":28},
+        {"type":"numberedRow","x":76,"y":920,"w":610,"number":"03","text":"系统思考","diameter":68,"gap":80,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":225,"y":972,"w":430,"text":"让事情变得更好","fontSize":31,"fontWeight":740,"color":"#718395"},
+        {"type":"text","x":225,"y":1024,"w":540,"text":"看见联系 · 识别瓶颈 · 优化机制","fontSize":28,"fontWeight":520,"color":"#555A54"},
+        {"type":"textBox","x":800,"y":927,"w":190,"minHeight":64,"text":"关注：系统","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":32},
+
+        {"type":"line","x1":130,"y1":1125,"x2":950,"y2":1125,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":150,"y":1150,"w":780,"text":"关注范围逐渐扩大","fontSize":28,"fontWeight":650,"color":"#555A54","align":"center"},
+        {"type":"arrow","x1":390,"y1":1238,"x2":440,"y2":1238,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":630,"y1":1238,"x2":680,"y2":1238,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":210,"y":1200,"w":180,"minHeight":76,"text":"任务","fontSize":32,"fontWeight":740,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":38},
+        {"type":"textBox","x":450,"y":1200,"w":180,"minHeight":76,"text":"问题","fontSize":32,"fontWeight":740,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":38},
+        {"type":"textBox","x":690,"y":1200,"w":180,"minHeight":76,"text":"系统","fontSize":32,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":38},
+        {"type":"text","x":120,"y":1306,"w":840,"text":"从完成任务，到解决问题，再到改善系统。","fontSize":30,"fontWeight":600,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么工作多年，\n不一定意味着真正成长？",
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":90,"y":302,"w":900,"text":"工作时间越长，经验就一定越丰富吗？其实不一定。","fontSize":35,"fontWeight":650,"align":"center"},
+        {"type":"textBox","x":70,"y":420,"w":370,"minHeight":132,"text":"工作年限增加\n做事越来越熟练","fontSize":33,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"arrow","x1":450,"y1":500,"x2":630,"y2":500,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"text","x":470,"y":446,"w":140,"text":"不会自动","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":640,"y":420,"w":370,"minHeight":132,"text":"思考方式改变\n理解问题与系统","fontSize":33,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":28},
+        {"type":"text","x":110,"y":615,"w":860,"text":"有些人工作多年，依然习惯等待安排、完成任务、处理眼前的问题。\n虽然做事越来越熟练，但工作方式始终没有太大变化。","fontSize":31,"fontWeight":500,"lineHeight":1.5,"align":"center","color":"#454944"},
+        {"type":"text","x":140,"y":770,"w":800,"text":"真正的成长，是不断改变自己的思考方式：","fontSize":33,"fontWeight":650,"align":"center"},
+        {"type":"arrow","x1":320,"y1":925,"x2":430,"y2":925,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":650,"y1":925,"x2":760,"y2":925,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":70,"y":855,"w":250,"minHeight":132,"text":"关注任务\n如何完成","fontSize":31,"fontWeight":720,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":70},
+        {"type":"textBox","x":430,"y":855,"w":220,"minHeight":132,"text":"关注问题\n如何解决","fontSize":31,"fontWeight":720,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":70},
+        {"type":"textBox","x":760,"y":855,"w":250,"minHeight":132,"text":"关注系统\n如何改善","fontSize":31,"fontWeight":720,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":70},
+        {"type":"text","x":100,"y":1090,"w":880,"text":"工作经验决定你做过什么，\n思考能力决定你能走多远。","fontSize":42,"fontWeight":780,"lineHeight":1.45,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一阶段：执行任务",
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":230,"w":920,"text":"从不知道怎么做，到能够把事情做好。\n这个阶段，需要建立一套可靠的任务执行闭环。","fontSize":34,"fontWeight":600,"lineHeight":1.45,"align":"center"},
+        {"type":"arrow","x1":138,"y1":418,"x2":138,"y2":470,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":138,"y1":553,"x2":138,"y2":605,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":138,"y1":688,"x2":138,"y2":740,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":138,"y1":823,"x2":138,"y2":875,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":950,"y1":955,"x2":950,"y2":500,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"text","x":885,"y":690,"w":115,"text":"反馈\n改进","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#B97855","align":"center"},
+        {"type":"numberedRow","x":110,"y":350,"w":790,"number":"1","text":"理解要求：弄清工作目标和交付标准","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":700,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":110,"y":485,"w":790,"number":"2","text":"掌握方法：熟悉流程，掌握必要技能","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":700,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":110,"y":620,"w":790,"number":"3","text":"高效执行：安排时间，拆解并落实任务","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":700,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":110,"y":755,"w":790,"number":"4","text":"保证质量：关注细节，减少错误，按时交付","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":700,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":110,"y":890,"w":790,"number":"5","text":"总结复盘：从反馈中发现不足，不断改进","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":700,"accent":"#B97855","fill":"none"},
+        {"type":"line","x1":150,"y1":1075,"x2":930,"y2":1075,"stroke":"#879B82","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":110,"y":1125,"w":860,"text":"这个阶段的成长，是从需要别人指导，\n到能够独立完成工作。","fontSize":38,"fontWeight":760,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二阶段：独立解决问题",
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":230,"w":920,"text":"从完成别人交代的任务，到主动发现和解决问题。","fontSize":34,"fontWeight":620,"align":"center"},
+        {"type":"arrow","x1":212,"y1":500,"x2":238,"y2":500,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":408,"y1":500,"x2":434,"y2":500,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":604,"y1":500,"x2":630,"y2":500,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":800,"y1":500,"x2":826,"y2":500,"stroke":"#718395","strokeWidth":4},
+        {"type":"path","d":"M 916 600 C 916 700, 132 700, 132 620","stroke":"#B97855","strokeWidth":2.5,"fill":"none","strokeDasharray":"8 7","opacity":0.8},
+        {"type":"arrow","x1":132,"y1":625,"x2":132,"y2":585,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":360,"y":690,"w":360,"text":"未解决，就继续检查","fontSize":28,"fontWeight":650,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":52,"y":410,"w":160,"minHeight":180,"paddingX":12,"paddingY":14,"text":"发现问题\n识别异常\n和不足","fontSize":28,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":248,"y":410,"w":160,"minHeight":180,"paddingX":12,"paddingY":14,"text":"分析原因\n区分现象\n找到关键","fontSize":28,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":444,"y":410,"w":160,"minHeight":180,"paddingX":12,"paddingY":14,"text":"寻找方案\n比较成本\n和收益","fontSize":28,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":640,"y":410,"w":160,"minHeight":180,"paddingX":12,"paddingY":14,"text":"推动解决\n沟通协调\n让方案落地","fontSize":28,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":836,"y":410,"w":160,"minHeight":180,"paddingX":12,"paddingY":14,"text":"验证结果\n检查效果\n总结经验","fontSize":28,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":120,"y":805,"w":840,"text":"不再只是等待别人告诉你应该做什么","fontSize":34,"fontWeight":560,"color":"#555A54","align":"center"},
+        {"type":"arrow","x1":540,"y1":880,"x2":540,"y2":955,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":110,"y":990,"w":860,"text":"而是能够主动提出判断和解决方案","fontSize":40,"fontWeight":760,"align":"center"},
+        {"type":"line","x1":150,"y1":1100,"x2":930,"y2":1100,"stroke":"#879B82","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":110,"y":1150,"w":860,"text":"这个阶段的成长，是从完成任务，\n到对问题和结果负责。","fontSize":38,"fontWeight":760,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三阶段：系统思考",
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":225,"w":920,"text":"同样的问题解决了一次又一次，却始终没有彻底消失。\n这时，需要从单个问题继续追到产生问题的条件。","fontSize":32,"fontWeight":560,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":330,"y":360,"w":420,"minHeight":112,"text":"现象层\n同样的问题反复发生","fontSize":33,"fontWeight":740,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":30},
+        {"type":"arrow","x1":540,"y1":485,"x2":540,"y2":545,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":70,"y1":560,"x2":1010,"y2":560,"stroke":"#879B82","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":80,"y":578,"w":160,"text":"关系层","fontSize":28,"fontWeight":720,"color":"#879B82"},
+        {"type":"circle","cx":210,"cy":720,"r":110,"fill":"none","stroke":"#879B82","strokeWidth":2.5},
+        {"type":"circle","cx":540,"cy":720,"r":110,"fill":"none","stroke":"#718395","strokeWidth":2.5},
+        {"type":"circle","cx":870,"cy":720,"r":110,"fill":"none","stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":105,"y":660,"w":210,"text":"全局视角\n看见岗位、部门\n之间的联系","fontSize":29,"fontWeight":700,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":435,"y":660,"w":210,"text":"因果分析\n看见不同因素\n相互影响","fontSize":29,"fontWeight":700,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":765,"y":660,"w":210,"text":"识别瓶颈\n找到影响整体的\n关键环节","fontSize":29,"fontWeight":700,"lineHeight":1.38,"align":"center"},
+        {"type":"arrow","x1":540,"y1":850,"x2":540,"y2":920,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":80,"y":950,"w":410,"minHeight":150,"text":"长期思维\n考虑当前决策的后续影响","fontSize":31,"fontWeight":720,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":28},
+        {"type":"textBox","x":590,"y":950,"w":410,"minHeight":150,"text":"优化机制\n改善流程、协作方式和资源配置","fontSize":31,"fontWeight":720,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"text","x":110,"y":1180,"w":860,"text":"这个阶段的成长，是从解决问题，\n到改善系统。","fontSize":40,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "同一件工作，\n三个阶段有什么不同？",
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":100,"y":300,"w":880,"text":"项目总是延期，应该怎么办？","fontSize":39,"fontWeight":760,"align":"center"},
+        {"type":"text","x":70,"y":420,"w":220,"text":"执行任务","fontSize":34,"fontWeight":760,"color":"#B97855"},
+        {"type":"arrow","x1":300,"y1":450,"x2":560,"y2":450,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":590,"y":420,"w":360,"text":"我的任务","fontSize":34,"fontWeight":760},
+        {"type":"text","x":300,"y":500,"w":680,"text":"完成自己负责的工作，保证质量和时间。\n关注：如何把分配给自己的任务做好？","fontSize":30,"fontWeight":520,"lineHeight":1.48,"color":"#454944"},
+        {"type":"line","x1":70,"y1":625,"x2":1010,"y2":625,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.35},
+        {"type":"text","x":70,"y":685,"w":230,"text":"独立解决问题","fontSize":33,"fontWeight":760,"color":"#879B82"},
+        {"type":"arrow","x1":300,"y1":715,"x2":700,"y2":715,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":730,"y":685,"w":280,"text":"当前项目","fontSize":34,"fontWeight":760},
+        {"type":"text","x":300,"y":765,"w":680,"text":"分析延期原因，协调人员、资源与沟通，推动方案落地。\n关注：如何让当前项目顺利完成？","fontSize":30,"fontWeight":520,"lineHeight":1.48,"color":"#454944"},
+        {"type":"line","x1":70,"y1":895,"x2":1010,"y2":895,"stroke":"#718395","strokeWidth":1.5,"opacity":0.35},
+        {"type":"text","x":70,"y":955,"w":220,"text":"系统思考","fontSize":34,"fontWeight":760,"color":"#718395"},
+        {"type":"arrow","x1":300,"y1":985,"x2":740,"y2":985,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":770,"y":955,"w":240,"text":"整个项目机制","fontSize":32,"fontWeight":760,"align":"right"},
+        {"type":"text","x":300,"y":1035,"w":680,"text":"重审需求确认、任务分配、进度管理\n与跨部门协作流程\n关注：如何让整个项目运转得更好？","fontSize":30,"fontWeight":520,"lineHeight":1.48,"color":"#454944"},
+        {"type":"text","x":90,"y":1215,"w":900,"text":"同样面对一个问题，不同的思考方式，\n决定了不同的解决层次。","fontSize":36,"fontWeight":760,"lineHeight":1.45,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的职场成长是什么？",
+      "elements": [
+        {"type":"text","x":90,"y":230,"w":900,"text":"职场成长，不只是越来越熟练，\n也不只是承担越来越多的工作。","fontSize":34,"fontWeight":560,"lineHeight":1.48,"align":"center"},
+        {"type":"arrow","x1":310,"y1":520,"x2":420,"y2":520,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":660,"y1":520,"x2":770,"y2":520,"stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":210,"cy":520,"r":100,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":520,"r":100,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":870,"cy":520,"r":100,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":120,"y":486,"w":180,"text":"任务","fontSize":44,"fontWeight":780,"align":"center"},
+        {"type":"text","x":450,"y":486,"w":180,"text":"问题","fontSize":44,"fontWeight":780,"align":"center"},
+        {"type":"text","x":780,"y":486,"w":180,"text":"系统","fontSize":44,"fontWeight":780,"align":"center"},
+        {"type":"text","x":75,"y":660,"w":270,"text":"把事情做好","fontSize":32,"fontWeight":720,"align":"center","color":"#B97855"},
+        {"type":"text","x":405,"y":660,"w":270,"text":"找到解决办法","fontSize":32,"fontWeight":720,"align":"center","color":"#879B82"},
+        {"type":"text","x":735,"y":660,"w":270,"text":"理解联系，改善条件","fontSize":30,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"line","x1":150,"y1":770,"x2":930,"y2":770,"stroke":"#718395","strokeWidth":2,"opacity":0.4},
+        {"type":"text","x":100,"y":835,"w":880,"text":"从完成任务，到解决问题，再到改善系统。","fontSize":42,"fontWeight":780,"align":"center"},
+        {"type":"text","x":110,"y":935,"w":860,"text":"这不仅是工作方式的变化，\n也是思考能力和认知水平不断提升的过程。","fontSize":33,"fontWeight":560,"lineHeight":1.5,"align":"center","color":"#454944"},
+        {"type":"text","x":100,"y":1090,"w":880,"text":"真正的成长，是不仅能够把事情做好，\n还能够看懂事情为什么这样发生，\n以及怎样才能让它变得更好。","fontSize":38,"fontWeight":760,"lineHeight":1.48,"align":"center"}
+      ]
+    }
+  ]
+}
