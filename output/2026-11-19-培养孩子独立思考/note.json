@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "topic": "培养孩子独立思考",
+    "publishTitle": "如何培养孩子独立思考的能力？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明父母怎样在日常问题、判断、选择和复盘中，把思考的机会还给孩子"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何培养孩子\n独立思考的能力？",
+      "titleSize": 68,
+      "subtitle": "从替孩子寻找答案，到引导孩子形成自己的判断。",
+      "subtitleSize": 28,
+      "elements": [
+        {"type":"line","x1":50,"y1":320,"x2":595,"y2":320,"stroke":"#D3A52E","strokeWidth":8},
+
+        {"type":"line","x1":75,"y1":440,"x2":255,"y2":440,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":255,"y":415,"w":570,"text":"独立思考能力的形成过程","fontSize":32,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":825,"y1":440,"x2":1005,"y2":440,"stroke":"#879B82","strokeWidth":2},
+
+        {"type":"rect","x":45,"y":470,"w":175,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":55,"y":500,"w":155,"text":"面对问题","fontSize":31,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":75,"y1":548,"x2":190,"y2":548,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":57,"y":565,"w":151,"text":"不急于寻找\n现成答案","fontSize":28,"fontWeight":520,"lineHeight":1.28,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":222,"y1":565,"x2":242,"y2":565,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":245,"y":470,"w":175,"h":190,"fill":"none","stroke":"#D3A52E","strokeWidth":2,"radius":0},
+        {"type":"text","x":255,"y":500,"w":155,"text":"提出想法","fontSize":31,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":275,"y1":548,"x2":390,"y2":548,"stroke":"#D3A52E","strokeWidth":2},
+        {"type":"text","x":257,"y":565,"w":151,"text":"形成自己的\n初步观点","fontSize":28,"fontWeight":520,"lineHeight":1.28,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":422,"y1":565,"x2":442,"y2":565,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":445,"y":470,"w":175,"h":190,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":455,"y":500,"w":155,"text":"寻找依据","fontSize":31,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":475,"y1":548,"x2":590,"y2":548,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":457,"y":565,"w":151,"text":"说明判断的\n理由和依据","fontSize":28,"fontWeight":520,"lineHeight":1.28,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":622,"y1":565,"x2":642,"y2":565,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":645,"y":470,"w":175,"h":190,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":655,"y":500,"w":155,"text":"比较选择","fontSize":31,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":675,"y1":548,"x2":790,"y2":548,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":657,"y":565,"w":151,"text":"分析不同的\n可能性","fontSize":28,"fontWeight":520,"lineHeight":1.28,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":822,"y1":565,"x2":842,"y2":565,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":845,"y":470,"w":175,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":855,"y":500,"w":155,"text":"验证修正","fontSize":31,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":875,"y1":548,"x2":990,"y2":548,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":857,"y":555,"w":151,"text":"根据新的\n信息调整\n想法","fontSize":28,"fontWeight":520,"lineHeight":1.18,"color":"#555A54","align":"center","maxLines":3},
+
+        {"type":"line","x1":932,"y1":660,"x2":932,"y2":710,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":932,"y1":710,"x2":875,"y2":710,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":210,"y":675,"w":660,"h":105,"fill":"none","stroke":"#253B58","strokeWidth":2,"radius":0},
+        {"type":"text","x":230,"y":688,"w":620,"text":"形成自己的判断能力","fontSize":32,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":365,"y1":733,"x2":715,"y2":733,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":225,"y":744,"w":630,"text":"能够分析、选择，并为自己的判断负责","fontSize":28,"fontWeight":520,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":65,"y1":825,"x2":230,"y2":825,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":230,"y":800,"w":620,"text":"父母可以这样做：把思考机会还给孩子","fontSize":31,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":850,"y1":825,"x2":1015,"y2":825,"stroke":"#B97855","strokeWidth":2},
+
+        {"type":"rect","x":45,"y":840,"w":182,"h":345,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":45,"y":855,"w":182,"text":"01","fontSize":28,"fontWeight":860,"color":"#647B62","align":"center","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":55,"y":900,"w":162,"text":"先让孩子\n自己想一想","fontSize":30,"fontWeight":820,"lineHeight":1.25,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":75,"y1":1015,"x2":197,"y2":1015,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":57,"y":1035,"w":158,"text":"先别急着\n给出答案，\n留出独立\n思考时间","fontSize":28,"fontWeight":500,"lineHeight":1.15,"color":"#555A54","align":"center","maxLines":4},
+
+        {"type":"rect","x":247,"y":840,"w":182,"h":345,"fill":"none","stroke":"#D3A52E","strokeWidth":2,"radius":0},
+        {"type":"text","x":247,"y":855,"w":182,"text":"02","fontSize":28,"fontWeight":860,"color":"#D3A52E","align":"center","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":257,"y":880,"w":162,"text":"不仅问\n“怎么想”\n还要问\n“为什么”","fontSize":30,"fontWeight":820,"lineHeight":1.1,"color":"#253B58","align":"center","maxLines":4},
+        {"type":"line","x1":277,"y1":1015,"x2":399,"y2":1015,"stroke":"#D3A52E","strokeWidth":2},
+        {"type":"text","x":259,"y":1035,"w":158,"text":"引导孩子\n说出判断的\n理由和依据","fontSize":28,"fontWeight":500,"lineHeight":1.18,"color":"#555A54","align":"center","maxLines":3},
+
+        {"type":"rect","x":449,"y":840,"w":182,"h":345,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":449,"y":855,"w":182,"text":"03","fontSize":28,"fontWeight":860,"color":"#647B62","align":"center","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":459,"y":890,"w":162,"text":"引导孩子\n比较不同的\n可能性","fontSize":30,"fontWeight":820,"lineHeight":1.14,"color":"#253B58","align":"center","maxLines":3},
+        {"type":"line","x1":479,"y1":1015,"x2":601,"y2":1015,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":461,"y":1035,"w":158,"text":"从多个角度\n分析问题，\n不只看一个\n答案","fontSize":28,"fontWeight":500,"lineHeight":1.15,"color":"#555A54","align":"center","maxLines":4},
+
+        {"type":"rect","x":651,"y":840,"w":182,"h":345,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":651,"y":855,"w":182,"text":"04","fontSize":28,"fontWeight":860,"color":"#718395","align":"center","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":661,"y":890,"w":162,"text":"把适当的\n选择权交还\n给孩子","fontSize":30,"fontWeight":820,"lineHeight":1.14,"color":"#253B58","align":"center","maxLines":3},
+        {"type":"line","x1":681,"y1":1015,"x2":803,"y2":1015,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":663,"y":1035,"w":158,"text":"在生活\n小事中练习\n判断和决策","fontSize":28,"fontWeight":500,"lineHeight":1.18,"color":"#555A54","align":"center","maxLines":3},
+
+        {"type":"rect","x":853,"y":840,"w":182,"h":345,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":853,"y":855,"w":182,"text":"05","fontSize":28,"fontWeight":860,"color":"#B97855","align":"center","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":863,"y":875,"w":162,"text":"允许孩子\n犯错，\n也教会他\n修正","fontSize":30,"fontWeight":820,"lineHeight":1.1,"color":"#253B58","align":"center","maxLines":4},
+        {"type":"line","x1":883,"y1":1015,"x2":1005,"y2":1015,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":865,"y":1035,"w":158,"text":"通过复盘\n结果，学习\n调整和改进","fontSize":28,"fontWeight":500,"lineHeight":1.18,"color":"#555A54","align":"center","maxLines":3},
+
+        {"type":"line","x1":95,"y1":1205,"x2":985,"y2":1205,"stroke":"#253B58","strokeWidth":2},
+        {"type":"text","x":85,"y":1235,"w":260,"text":"父母的角色","fontSize":31,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":365,"y1":1225,"x2":365,"y2":1290,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":390,"y":1235,"w":610,"text":"引导 · 支持 · 守住边界 · 适时放手","fontSize":31,"fontWeight":800,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":1310,"x2":985,"y2":1310,"stroke":"#D9C9A5","strokeWidth":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不要急着替孩子寻找答案",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":62,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":235,"w":940,"text":"孩子遇到问题，第一反应常常是问父母怎么办","fontSize":32,"fontWeight":690,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"text","x":55,"y":315,"w":400,"text":"做题遇到困难","fontSize":31,"fontWeight":740,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":625,"y":315,"w":400,"text":"不知道怎么选择","fontSize":31,"fontWeight":740,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":255,"y1":365,"x2":540,"y2":410,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":825,"y1":365,"x2":540,"y2":410,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":250,"y":425,"w":580,"minHeight":88,"paddingX":20,"paddingY":12,"text":"父母马上讲解，或直接替孩子决定","fontSize":32,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"arrow","x1":540,"y1":513,"x2":540,"y2":565,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":130,"y":585,"w":820,"text":"时间久了，孩子容易形成：\n遇到问题，先等别人告诉自己答案","fontSize":32,"fontWeight":700,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"line","x1":80,"y1":710,"x2":1000,"y2":710,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":80,"y":745,"w":920,"text":"父母可以换一种回应方式","fontSize":34,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":150,"y1":825,"x2":210,"y2":825,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":240,"y":805,"w":720,"text":"你觉得这件事应该从哪里开始？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":150,"y1":900,"x2":210,"y2":900,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":240,"y":880,"w":720,"text":"你目前已经知道哪些信息？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":150,"y1":975,"x2":210,"y2":975,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":240,"y":955,"w":720,"text":"你尝试过什么办法？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+
+        {"type":"text","x":100,"y":1045,"w":880,"text":"不是拒绝帮助，而是先让孩子尝试，\n再根据他的需要提供支持。","fontSize":31,"fontWeight":620,"lineHeight":1.42,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":150,"y1":1165,"x2":930,"y2":1165,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1205,"w":900,"text":"不要急着填补孩子思考中的空白，\n先给他独立思考的时间。","fontSize":37,"fontWeight":840,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不仅要问孩子怎么想，还要问为什么",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":62,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"textBox","x":170,"y":255,"w":740,"minHeight":92,"paddingX":22,"paddingY":14,"text":"“我觉得这个同学不讲道理。”","fontSize":36,"fontWeight":820,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"arrow","x1":540,"y1":347,"x2":540,"y2":405,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":100,"y":420,"w":880,"text":"父母不必马上评价谁对谁错，可以继续了解","fontSize":31,"fontWeight":680,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"line","x1":140,"y1":520,"x2":210,"y2":520,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":240,"y":500,"w":700,"text":"发生了什么事情？","fontSize":32,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"line","x1":140,"y1":600,"x2":210,"y2":600,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":240,"y":580,"w":700,"text":"是什么让你产生了这样的判断？","fontSize":32,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"line","x1":140,"y1":680,"x2":210,"y2":680,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":240,"y":660,"w":700,"text":"有没有其他还没有了解到的情况？","fontSize":32,"fontWeight":720,"color":"#252724","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":730,"x2":540,"y2":790,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":70,"y":815,"w":270,"text":"表达观点","fontSize":33,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":345,"y1":835,"x2":470,"y2":835,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":405,"y":815,"w":270,"text":"事实与理由","fontSize":33,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":680,"y1":835,"x2":805,"y2":835,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":740,"y":795,"w":270,"text":"更有依据的\n判断","fontSize":32,"fontWeight":820,"lineHeight":1.32,"color":"#A46546","align":"center","maxLines":2},
+
+        {"type":"line","x1":110,"y1":940,"x2":970,"y2":940,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":90,"y":980,"w":900,"text":"一个观点需要有相应的事实和理由，\n不能仅凭自己的感受就认定它是正确的。","fontSize":32,"fontWeight":630,"lineHeight":1.42,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":150,"y1":1110,"x2":930,"y2":1110,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":95,"y":1160,"w":890,"text":"从表达自己的想法，到能够解释想法的依据，\n是独立思考的重要一步。","fontSize":36,"fontWeight":840,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "引导孩子比较不同的可能性",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":62,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":90,"y":235,"w":900,"text":"如果只能看到一种选择，\n孩子容易把眼前的答案当成唯一答案。","fontSize":32,"fontWeight":650,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"textBox","x":270,"y":345,"w":540,"minHeight":86,"paddingX":20,"paddingY":12,"text":"孩子想参加一个兴趣班","fontSize":35,"fontWeight":820,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"line","x1":540,"y1":431,"x2":540,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":155,"y1":485,"x2":925,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":155,"y1":485,"x2":155,"y2":535,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":410,"y1":485,"x2":410,"y2":535,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":670,"y1":485,"x2":670,"y2":535,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":925,"y1":485,"x2":925,"y2":535,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":45,"y":550,"w":220,"text":"为什么想选？","fontSize":29,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":300,"y":535,"w":220,"text":"还有别的\n感兴趣课程吗？","fontSize":28,"fontWeight":760,"lineHeight":1.32,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"text","x":560,"y":535,"w":220,"text":"各有什么\n优点和不足？","fontSize":28,"fontWeight":760,"lineHeight":1.32,"color":"#A46546","align":"center","maxLines":2},
+        {"type":"text","x":815,"y":535,"w":220,"text":"哪种更符合\n目前的需要？","fontSize":28,"fontWeight":760,"lineHeight":1.32,"color":"#647B62","align":"center","maxLines":2},
+
+        {"type":"line","x1":155,"y1":670,"x2":155,"y2":720,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":410,"y1":670,"x2":410,"y2":720,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":670,"y1":670,"x2":670,"y2":720,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":925,"y1":670,"x2":925,"y2":720,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":155,"y1":720,"x2":925,"y2":720,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":720,"x2":540,"y2":785,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":160,"y":805,"w":760,"text":"把不同选择放在一起比较","fontSize":36,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":110,"y1":890,"x2":970,"y2":890,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":90,"y":930,"w":900,"text":"比较不是为了反复纠结，\n而是帮助孩子学会从不同角度看待问题。","fontSize":32,"fontWeight":630,"lineHeight":1.42,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":95,"y":1050,"w":890,"text":"当孩子习惯考虑其他可能性，\n就不容易被最初的想法限制。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#8D5F47","align":"center","maxLines":2},
+        {"type":"line","x1":150,"y1":1165,"x2":930,"y2":1165,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1205,"w":900,"text":"独立思考，不只是形成自己的观点，\n还要能够看见不同的观点和可能性。","fontSize":36,"fontWeight":840,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把适当的选择权交还给孩子",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":62,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":235,"w":920,"text":"父母需要承担教育责任，也要守住","fontSize":31,"fontWeight":670,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"text","x":140,"y":300,"w":300,"text":"安全边界","fontSize":34,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":290,"x2":540,"y2":355,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":640,"y":300,"w":300,"text":"规则边界","fontSize":34,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":170,"y1":370,"x2":910,"y2":370,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":405,"w":880,"text":"在合理范围内，给孩子真实的选择机会","fontSize":35,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":540,"y1":490,"x2":540,"y2":760,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":90,"y1":625,"x2":990,"y2":625,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":70,"y":520,"w":430,"text":"周末活动\n让孩子参与安排","fontSize":31,"fontWeight":720,"lineHeight":1.4,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"text","x":580,"y":520,"w":430,"text":"阅读书籍\n选择感兴趣的内容","fontSize":31,"fontWeight":720,"lineHeight":1.4,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"text","x":70,"y":665,"w":430,"text":"完成作业\n尝试安排先后顺序","fontSize":31,"fontWeight":720,"lineHeight":1.4,"color":"#A46546","align":"center","maxLines":2},
+        {"type":"text","x":580,"y":665,"w":430,"text":"使用零花钱\n思考如何分配","fontSize":31,"fontWeight":720,"lineHeight":1.4,"color":"#647B62","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":790,"x2":540,"y2":845,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":45,"y":875,"w":300,"text":"为什么这样选？","fontSize":29,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":365,"y1":865,"x2":365,"y2":930,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":390,"y":875,"w":300,"text":"要考虑哪些因素？","fontSize":29,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":715,"y1":865,"x2":715,"y2":930,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":735,"y":860,"w":300,"text":"可能带来\n什么结果？","fontSize":29,"fontWeight":760,"lineHeight":1.32,"color":"#A46546","align":"center","maxLines":2},
+
+        {"type":"line","x1":110,"y1":975,"x2":970,"y2":975,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":90,"y":1015,"w":900,"text":"如果生活中的大小事情都由父母安排，\n孩子就很少有机会练习判断和决策。","fontSize":31,"fontWeight":620,"lineHeight":1.42,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":150,"y1":1145,"x2":930,"y2":1145,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1190,"w":900,"text":"判断能力不是听别人讲出来的，\n而是在一次次真实的选择中逐渐形成的。","fontSize":36,"fontWeight":840,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "允许孩子犯错，也教会他修正判断",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":62,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"textBox","x":350,"y":245,"w":380,"minHeight":78,"paddingX":20,"paddingY":10,"text":"风险可控的事情","fontSize":33,"fontWeight":820,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"arrow","x1":540,"y1":323,"x2":540,"y2":375,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":100,"y":395,"w":880,"text":"允许孩子尝试，也允许结果不完全符合预期","fontSize":33,"fontWeight":750,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":455,"x2":540,"y2":495,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":170,"y":510,"w":740,"text":"原来预想的结果是什么？","fontSize":32,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":565,"x2":540,"y2":610,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":170,"y":625,"w":740,"text":"实际发生了什么？","fontSize":32,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":680,"x2":540,"y2":725,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":170,"y":740,"w":740,"text":"哪个判断出现了偏差？","fontSize":32,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":795,"x2":540,"y2":840,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":170,"y":855,"w":740,"text":"如果重新选择，可以调整什么？","fontSize":32,"fontWeight":800,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":100,"y1":930,"x2":980,"y2":930,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":90,"y":970,"w":900,"text":"父母也可以展示自己的思考过程：","fontSize":30,"fontWeight":680,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"textBox","x":125,"y":1025,"w":830,"minHeight":118,"paddingX":24,"paddingY":14,"text":"“我刚开始以为这样安排比较合适，\n后来发现时间不够，所以我准备换一种方式。”","fontSize":30,"fontWeight":680,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"line","x1":150,"y1":1175,"x2":930,"y2":1175,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":80,"y":1210,"w":920,"text":"真正的独立思考，不是永远坚持自己的答案，\n而是有能力发现问题、检验判断，并及时修正。","fontSize":35,"fontWeight":840,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "培养独立思考，\n父母首先要学会放下自己的答案",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":80,"y":275,"w":920,"text":"父母希望孩子少走弯路，\n于是容易替孩子分析、选择，甚至安排好每一步。","fontSize":31,"fontWeight":620,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":110,"y1":390,"x2":970,"y2":390,"stroke":"#718395","strokeWidth":2},
+
+        {"type":"text","x":90,"y":430,"w":900,"text":"教育当然需要","fontSize":31,"fontWeight":720,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"text","x":150,"y":500,"w":300,"text":"引导与支持","fontSize":36,"fontWeight":840,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":485,"x2":540,"y2":555,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":630,"y":500,"w":300,"text":"规则与边界","fontSize":36,"fontWeight":840,"color":"#5F7182","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":580,"x2":540,"y2":635,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":120,"y":655,"w":840,"text":"引导不等于替代　｜　保护不意味着包办","fontSize":34,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":190,"y1":735,"x2":890,"y2":735,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":75,"y":775,"w":300,"text":"适当时引导","fontSize":30,"fontWeight":740,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":390,"y1":765,"x2":390,"y2":830,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":390,"y":775,"w":300,"text":"必要时支持","fontSize":30,"fontWeight":740,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":705,"y1":765,"x2":705,"y2":830,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":705,"y":775,"w":300,"text":"能够时放手","fontSize":30,"fontWeight":740,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":850,"x2":540,"y2":910,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":930,"w":900,"text":"让孩子自己分析 · 判断 · 选择 · 负责","fontSize":37,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":150,"y1":1010,"x2":930,"y2":1010,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":85,"y":1050,"w":910,"text":"教育不是把自己的答案交给孩子，\n而是帮助孩子获得寻找答案的能力。","fontSize":38,"fontWeight":850,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":200,"y1":1180,"x2":880,"y2":1180,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":1220,"w":900,"text":"当孩子不再只是等待答案，而能自己分析、判断、选择，\n并为自己的选择负责，独立思考才真正发挥作用。","fontSize":30,"fontWeight":620,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
