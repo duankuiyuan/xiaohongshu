@@ -1,0 +1,158 @@
+{
+  "meta": {
+    "topic": "为什么经验越多，也可能越固执",
+    "publishTitle": "为什么经验越多，也可能越固执？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释经验为什么既能帮助判断，也可能限制重新判断。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么经验越多，也可能越固执？",
+      "titleSize": 72,
+      "elements": [
+        {"type":"circle","cx":170,"cy":450,"r":68,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":105,"y":424,"w":130,"text":"经验","fontSize":42,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":242,"y1":450,"x2":372,"y2":450,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":386,"y":388,"w":270,"minHeight":124,"paddingX":22,"paddingY":18,"text":"熟悉的方法","fontSize":38,"fontWeight":740,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":62},
+        {"type":"arrow","x1":670,"y1":450,"x2":754,"y2":450,"stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":866,"cy":450,"r":82,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":790,"y":404,"w":152,"text":"更快\n找到答案","fontSize":34,"fontWeight":740,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"text","x":392,"y":546,"w":258,"text":"遇到相似的问题","fontSize":28,"fontWeight":560,"color":"#6C706A","align":"center"},
+        {"type":"arrow","x1":521,"y1":596,"x2":521,"y2":728,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":346,"y":742,"w":350,"minHeight":114,"paddingX":24,"paddingY":16,"text":"直接调用旧答案？","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":70,"y":914,"w":270,"minHeight":112,"paddingX":20,"paddingY":16,"text":"条件已经变化","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7","radius":28},
+        {"type":"arrow","x1":352,"y1":970,"x2":438,"y2":970,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":521,"cy":970,"r":58,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":465,"y":947,"w":112,"text":"先停\n一下","fontSize":29,"fontWeight":700,"lineHeight":1.25,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":586,"y1":970,"x2":684,"y2":970,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":700,"y":914,"w":300,"minHeight":112,"paddingX":22,"paddingY":16,"text":"重新审视条件","fontSize":32,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 850 912 C 880 760, 770 660, 650 570","stroke":"#718395","strokeWidth":3,"fill":"none","strokeDasharray":"8 7"},
+        {"type":"line","x1":120,"y1":1100,"x2":960,"y2":1100,"stroke":"#252724","strokeWidth":1,"opacity":0.2},
+        {"type":"text","x":110,"y":1140,"w":860,"text":"问题不在于经验太多，\n而在于我们是否还愿意重新审视经验。","fontSize":37,"fontWeight":760,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "经验让我们更快找到答案，也更容易沿用旧答案",
+      "titleSize": 50,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":78,"y":292,"w":924,"text":"过去的经历帮助我们识别规律、判断情况，\n不必每次遇到问题都从头开始。","fontSize":32,"fontWeight":560,"lineHeight":1.48,"color":"#4F544F","align":"center"},
+        {"type":"circle","cx":540,"cy":560,"r":84,"fill":"none","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":460,"y":533,"w":160,"text":"经验","fontSize":42,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"line","x1":470,"y1":510,"x2":315,"y2":448,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":610,"y1":510,"x2":765,"y2":448,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"text","x":78,"y":398,"w":360,"text":"识别规律","fontSize":34,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":642,"y":398,"w":360,"text":"反复奏效","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":258,"y1":485,"x2":258,"y2":650,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":822,"y1":485,"x2":822,"y2":650,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":88,"y":670,"w":340,"minHeight":122,"paddingX":20,"paddingY":18,"text":"更快找到\n可能有效的方案","fontSize":32,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":652,"y":670,"w":340,"minHeight":122,"paddingX":20,"paddingY":18,"text":"遇到相似问题时\n默认沿用过去答案","fontSize":31,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7","radius":28},
+        {"type":"text","x":100,"y":860,"w":880,"text":"这能提高效率，却也可能让我们忽略：\n看起来相似的问题，条件并不一定相同。","fontSize":32,"fontWeight":520,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":160,"y1":1018,"x2":920,"y2":1018,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":105,"y":1070,"w":870,"text":"经验可以帮助我们更快地思考，\n但不一定能保证我们想得更全面。","fontSize":38,"fontWeight":780,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "过去成功的方法，不一定适用于现在",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":82,"y":230,"w":916,"text":"一个方法曾经有效，只能说明它在当时的条件下发挥了作用。","fontSize":31,"fontWeight":560,"lineHeight":1.48,"color":"#4F544F","align":"center"},
+        {"type":"textBox","x":64,"y":350,"w":250,"minHeight":108,"paddingX":18,"paddingY":16,"text":"当时的条件","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":326,"y1":404,"x2":400,"y2":404,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":414,"y":350,"w":250,"minHeight":108,"paddingX":18,"paddingY":16,"text":"熟悉的方法","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":676,"y1":404,"x2":750,"y2":404,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":764,"y":350,"w":250,"minHeight":108,"paddingX":18,"paddingY":16,"text":"有效结果","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":64,"y":550,"w":250,"minHeight":108,"paddingX":18,"paddingY":16,"text":"现在的条件","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7","radius":28},
+        {"type":"arrow","x1":326,"y1":604,"x2":400,"y2":604,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":414,"y":550,"w":250,"minHeight":108,"paddingX":18,"paddingY":16,"text":"同一方法","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":676,"y1":604,"x2":750,"y2":604,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":764,"y":550,"w":250,"minHeight":108,"paddingX":18,"paddingY":16,"text":"未必适用","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7","radius":28},
+        {"type":"text","x":90,"y":730,"w":900,"text":"环境、限制条件和目标发生变化后，\n如果只记住过去的成功，就容易把一种方法当成通用答案。","fontSize":31,"fontWeight":520,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":120,"y1":885,"x2":960,"y2":885,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"4 8","opacity":0.75},
+        {"type":"text","x":96,"y":920,"w":888,"text":"“定势效应”研究展示了类似现象：\n熟悉的解决方式可能让人忽略其他可行、甚至更直接的方案。\n这里用它说明熟悉解法的影响，不把它扩大为对所有人的结论。","fontSize":28,"fontWeight":480,"lineHeight":1.45,"color":"#555A54","align":"center"},
+        {"type":"text","x":105,"y":1150,"w":870,"text":"真正值得警惕的，不是相信经验，\n而是忘记了经验成立的条件。","fontSize":37,"fontWeight":780,"lineHeight":1.5,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":1280,"w":840,"text":"资料：Luchins（1942）问题解决研究","fontSize":28,"fontWeight":500,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "有时，我们维护的不只是答案",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":230,"w":920,"text":"一个判断形成后，有时会与我们的能力感、过去的成功，\n以及对自己的认识联系在一起。","fontSize":31,"fontWeight":550,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"circle","cx":540,"cy":555,"r":92,"fill":"none","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":450,"y":510,"w":180,"text":"原来的\n判断","fontSize":38,"fontWeight":780,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":210,"cy":500,"r":70,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":145,"y":478,"w":130,"text":"能力感","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":375,"r":70,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":475,"y":336,"w":130,"text":"过去的\n成功","fontSize":29,"fontWeight":700,"lineHeight":1.3,"color":"#252724","align":"center"},
+        {"type":"circle","cx":870,"cy":500,"r":70,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":800,"y":461,"w":140,"text":"对自己的\n认识","fontSize":28,"fontWeight":700,"lineHeight":1.3,"color":"#252724","align":"center"},
+        {"type":"line","x1":280,"y1":512,"x2":446,"y2":540,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":445,"x2":540,"y2":463,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":800,"y1":512,"x2":634,"y2":540,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":372,"y":725,"w":336,"minHeight":104,"paddingX":20,"paddingY":14,"text":"面对不同意见","fontSize":32,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"line","x1":540,"y1":650,"x2":540,"y2":718,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":478,"y1":836,"x2":300,"y2":915,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":602,"y1":836,"x2":780,"y2":915,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"text","x":70,"y":928,"w":400,"text":"哪种解释\n更合理？","fontSize":36,"fontWeight":760,"lineHeight":1.35,"color":"#879B82","align":"center"},
+        {"type":"text","x":610,"y":928,"w":400,"text":"怎样证明\n自己是对的？","fontSize":36,"fontWeight":760,"lineHeight":1.35,"color":"#B97855","align":"center"},
+        {"type":"text","x":110,"y":1080,"w":860,"text":"过去做对过很多次，\n并不意味着这一次也一定正确。","fontSize":31,"fontWeight":560,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"text","x":92,"y":1185,"w":896,"text":"当我们急着证明自己没错时，就可能失去\n发现自己哪里需要修正的机会。","fontSize":36,"fontWeight":780,"lineHeight":1.48,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "如何避免被自己的经验困住？",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":230,"w":920,"text":"不需要否定过去的经验。真正需要改变的，\n是使用经验的方式。","fontSize":32,"fontWeight":600,"lineHeight":1.48,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":119,"y1":382,"x2":119,"y2":995,"stroke":"#879B82","strokeWidth":2,"strokeDasharray":"6 8","opacity":0.6},
+        {"type":"numberedRow","x":88,"y":350,"w":904,"number":"01","text":"先看条件，而不是直接套用方法","diameter":62,"gap":28,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":178,"y":430,"w":790,"text":"先问自己：这次的情况与过去真的相同吗？\n哪些条件发生了变化？","fontSize":30,"fontWeight":480,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"numberedRow","x":88,"y":600,"w":904,"number":"02","text":"主动寻找不同的解释","diameter":62,"gap":28,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":178,"y":680,"w":790,"text":"不要只寻找支持自己判断的信息，也看看有没有证据说明，\n原来的理解可能并不完整。","fontSize":29,"fontWeight":480,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"numberedRow","x":88,"y":850,"w":904,"number":"03","text":"根据结果修正判断","diameter":62,"gap":28,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":178,"y":930,"w":790,"text":"如果新方法有更充分的依据，就允许自己调整原来的做法。\n改变判断，不代表过去的经验毫无价值。","fontSize":29,"fontWeight":480,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"line","x1":155,"y1":1085,"x2":925,"y2":1085,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":92,"y":1135,"w":896,"text":"经验的价值，不只在于帮助我们做出判断，\n也在于帮助我们知道，什么时候应该重新判断。","fontSize":36,"fontWeight":780,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的成熟，是始终保有修正自己的能力",
+      "titleSize": 50,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":80,"y":230,"w":920,"text":"经验丰富可以带来判断力，也可能让人错过新的可能。\n区别不只在经历多少，也在是否愿意根据新信息调整自己。","fontSize":31,"fontWeight":560,"lineHeight":1.48,"color":"#4F544F","align":"center"},
+        {"type":"circle","cx":540,"cy":500,"r":68,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":474,"y":476,"w":132,"text":"积累经验","fontSize":28,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"circle","cx":800,"cy":700,"r":68,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":734,"y":676,"w":132,"text":"形成判断","fontSize":28,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":900,"r":72,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"text","x":470,"y":856,"w":140,"text":"接收\n新信息","fontSize":28,"fontWeight":720,"lineHeight":1.3,"color":"#252724","align":"center"},
+        {"type":"circle","cx":280,"cy":700,"r":68,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":214,"y":676,"w":132,"text":"修正判断","fontSize":28,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":598,"y1":542,"x2":744,"y2":654,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":758,"y1":754,"x2":598,"y2":862,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"arrow","x1":482,"y1":862,"x2":336,"y2":754,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":322,"y1":646,"x2":482,"y2":538,"stroke":"#718395","strokeWidth":3},
+        {"type":"path","d":"M 505 968 C 490 1010, 455 1030, 420 1040","stroke":"#B97855","strokeWidth":3,"fill":"none","strokeDasharray":"8 7"},
+        {"type":"text","x":98,"y":1018,"w":884,"text":"过去的成功值得珍惜，但不应该成为拒绝改变的理由。\n修正判断，也不等于否定过去的自己。","fontSize":31,"fontWeight":560,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"text","x":92,"y":1138,"w":896,"text":"成长不是让自己永远正确，而是让自己有能力\n在发现错误时，重新认识问题。","fontSize":36,"fontWeight":780,"lineHeight":1.5,"color":"#252724","align":"center"},
+        {"type":"text","x":112,"y":1265,"w":856,"text":"积累经验，也保有好奇；相信自己的判断，也允许新的事实改变它。","fontSize":29,"fontWeight":600,"lineHeight":1.45,"color":"#718395","align":"center"}
+      ]
+    }
+  ]
+}
