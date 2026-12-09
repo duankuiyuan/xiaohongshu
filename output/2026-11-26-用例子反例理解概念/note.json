@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "topic": "用例子和反例理解新概念",
+    "publishTitle": "学一个新概念，怎样用例子和反例真正理解？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "用正例、反例和对照建立概念的判断标准，并通过自行举例检验能否判断、解释和迁移"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学一个新概念\n怎样用例子和反例真正理解？",
+      "titleSize": 68,
+      "elements": [
+        {"type":"line","x1":120,"y1":350,"x2":960,"y2":350,"stroke":"#718395","strokeWidth":2,"opacity":0.72},
+        {"type":"text","x":180,"y":382,"w":720,"text":"学习困境","fontSize":28,"fontWeight":700,"color":"#718395","align":"center","letterSpacing":4},
+        {"type":"text","x":100,"y":420,"w":880,"text":"记住定义，却不会判断","fontSize":43,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":478,"w":840,"text":"换一个情境，就不知道是否符合这个概念","fontSize":29,"fontWeight":400,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":540,"y1":535,"x2":540,"y2":575,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":180,"y":592,"w":720,"text":"核心任务","fontSize":28,"fontWeight":700,"color":"#718395","align":"center","letterSpacing":4},
+        {"type":"text","x":80,"y":632,"w":920,"text":"找出概念的关键特征与适用边界","fontSize":38,"fontWeight":760,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":540,"y1":692,"x2":540,"y2":726,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":295,"y1":726,"x2":785,"y2":726,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":295,"y1":726,"x2":295,"y2":772,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":785,"y1":726,"x2":785,"y2":772,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":100,"y":785,"w":390,"h":160,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":125,"y":803,"w":340,"text":"正例","fontSize":40,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":145,"y1":850,"x2":445,"y2":850,"stroke":"#879B82","strokeWidth":2,"opacity":0.6},
+        {"type":"text","x":120,"y":866,"w":350,"text":"不同情境中的例子","fontSize":28,"fontWeight":400,"color":"#565A55","align":"center"},
+        {"type":"text","x":120,"y":904,"w":350,"text":"提炼共同特征","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":590,"y":785,"w":390,"h":160,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":615,"y":803,"w":340,"text":"反例","fontSize":40,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":635,"y1":850,"x2":935,"y2":850,"stroke":"#B97855","strokeWidth":2,"opacity":0.6},
+        {"type":"text","x":610,"y":866,"w":350,"text":"看似相近的情境","fontSize":28,"fontWeight":400,"color":"#565A55","align":"center"},
+        {"type":"text","x":610,"y":904,"w":350,"text":"识别缺少的关键条件","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":295,"y1":945,"x2":295,"y2":990,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":785,"y1":945,"x2":785,"y2":990,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":295,"y1":990,"x2":785,"y2":990,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":990,"x2":540,"y2":1028,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":160,"y":1042,"w":760,"text":"对照比较","fontSize":41,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"text","x":100,"y":1098,"w":880,"text":"相同点是什么？不同点在哪里？\n找到决定概念归属的关键条件","fontSize":29,"fontWeight":500,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":1172,"x2":540,"y2":1208,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":100,"y":1224,"w":880,"text":"自己创造新例子＋反例","fontSize":37,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":100,"y":1276,"w":880,"text":"并说明理由，检验能否独立判断","fontSize":29,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"text","x":140,"y":1308,"w":800,"text":"从记住定义，到判断 · 解释 · 迁移","fontSize":28,"fontWeight":700,"color":"#718395","align":"center","letterSpacing":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么记住定义，不代表真正理解？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"arrow","x1":350,"y1":345,"x2":385,"y2":345,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":685,"y1":345,"x2":720,"y2":345,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":60,"y":250,"w":290,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":80,"y":278,"w":250,"text":"看完定义","fontSize":34,"fontWeight":750,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":329,"x2":310,"y2":329,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":85,"y":352,"w":240,"text":"觉得自己懂了","fontSize":29,"fontWeight":400,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":395,"y":250,"w":290,"h":190,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":415,"y":278,"w":250,"text":"看到书上例子","fontSize":34,"fontWeight":750,"color":"#252724","align":"center"},
+        {"type":"line","x1":435,"y1":329,"x2":645,"y2":329,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":420,"y":352,"w":240,"text":"觉得很简单","fontSize":29,"fontWeight":400,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":730,"y":250,"w":290,"h":190,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":750,"y":278,"w":250,"text":"换一个情境","fontSize":34,"fontWeight":750,"color":"#252724","align":"center"},
+        {"type":"line","x1":770,"y1":329,"x2":980,"y2":329,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":750,"y":348,"w":250,"text":"却不知道它是否\n属于这个概念","fontSize":28,"fontWeight":400,"lineHeight":1.35,"color":"#565A55","align":"center"},
+
+        {"type":"arrow","x1":540,"y1":462,"x2":540,"y2":512,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":180,"y":535,"w":720,"text":"问题可能出在","fontSize":28,"fontWeight":700,"color":"#718395","align":"center","letterSpacing":3},
+        {"type":"text","x":80,"y":600,"w":390,"text":"记住概念的描述","fontSize":38,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":480,"y":580,"w":120,"text":"≠","fontSize":72,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":610,"y":600,"w":390,"text":"掌握判断条件","fontSize":38,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":100,"y":661,"w":350,"text":"能复述、能认出","fontSize":29,"fontWeight":400,"color":"#565A55","align":"center"},
+        {"type":"text","x":630,"y":661,"w":350,"text":"能判断新的情境","fontSize":29,"fontWeight":400,"color":"#565A55","align":"center"},
+        {"type":"line","x1":105,"y1":714,"x2":445,"y2":714,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"line","x1":635,"y1":714,"x2":975,"y2":714,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":742,"x2":540,"y2":790,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":100,"y":815,"w":880,"h":210,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":140,"y":844,"w":800,"text":"理解一个概念","fontSize":31,"fontWeight":720,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":155,"y1":894,"x2":925,"y2":894,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":130,"y":931,"w":320,"text":"知道它是什么","fontSize":35,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":480,"y":930,"w":120,"text":"＋","fontSize":44,"fontWeight":650,"color":"#879B82","align":"center"},
+        {"type":"text","x":630,"y":917,"w":320,"text":"知道什么时候是\n什么时候不是","fontSize":31,"fontWeight":720,"lineHeight":1.35,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":540,"y1":1048,"x2":540,"y2":1095,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":150,"y":1118,"w":250,"text":"正例","fontSize":39,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":475,"y":1116,"w":130,"text":"＋","fontSize":44,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"text","x":680,"y":1118,"w":250,"text":"反例","fontSize":39,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":120,"y":1190,"w":840,"text":"帮助我们发现共同特征\n也看清概念边界","fontSize":35,"fontWeight":700,"lineHeight":1.38,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：先找出概念的关键特征",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"rect","x":70,"y":235,"w":120,"h":64,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":70,"y":250,"w":120,"text":"核心","fontSize":28,"fontWeight":750,"color":"#718395","align":"center"},
+        {"type":"text","x":220,"y":245,"w":790,"text":"这个概念最核心的特征是什么？","fontSize":34,"fontWeight":650,"color":"#252724"},
+
+        {"type":"rect","x":70,"y":345,"w":120,"h":64,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":70,"y":360,"w":120,"text":"必须","fontSize":28,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"text","x":220,"y":355,"w":790,"text":"哪些条件必须具备？","fontSize":34,"fontWeight":650,"color":"#252724"},
+
+        {"type":"rect","x":70,"y":455,"w":120,"h":64,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":70,"y":470,"w":120,"text":"常见","fontSize":28,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"text","x":220,"y":452,"w":790,"text":"哪些只是常见表现，并不是必要条件？","fontSize":33,"fontWeight":650,"color":"#252724"},
+
+        {"type":"line","x1":90,"y1":555,"x2":990,"y2":555,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":100,"y":590,"w":880,"text":"以「主动回忆」为例","fontSize":30,"fontWeight":700,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"rect","x":90,"y":640,"w":900,"h":180,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":120,"y":696,"w":220,"text":"主动回忆","fontSize":35,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":365,"y1":670,"x2":365,"y2":790,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":400,"y":674,"w":545,"text":"不看现成答案或学习材料\n主动从记忆中提取已经学过的信息","fontSize":31,"fontWeight":650,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"text","x":80,"y":866,"w":390,"text":"关键不在","fontSize":28,"fontWeight":700,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"text","x":80,"y":910,"w":390,"text":"复习了多少遍","fontSize":38,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":480,"y":885,"w":120,"text":"≠","fontSize":72,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":610,"y":866,"w":390,"text":"关键在于","fontSize":28,"fontWeight":700,"color":"#879B82","align":"center","letterSpacing":2},
+        {"type":"text","x":610,"y":900,"w":390,"text":"有没有主动从\n记忆中提取","fontSize":36,"fontWeight":760,"lineHeight":1.32,"color":"#252724","align":"center"},
+        {"type":"line","x1":115,"y1":1018,"x2":445,"y2":1018,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"line","x1":635,"y1":1018,"x2":965,"y2":1018,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":90,"y":1070,"w":900,"h":160,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":130,"y":1092,"w":820,"text":"判断标准","fontSize":28,"fontWeight":720,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":160,"y1":1137,"x2":920,"y2":1137,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":125,"y":1154,"w":830,"text":"先找到关键特征，才能知道\n应该用什么标准判断一个例子","fontSize":32,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：寻找不同形式的正例",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":120,"y":226,"w":840,"text":"表现形式不同，也可以属于同一个概念","fontSize":31,"fontWeight":600,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":205,"y1":540,"x2":205,"y2":590,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":540,"x2":540,"y2":590,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":875,"y1":540,"x2":875,"y2":590,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":205,"y1":590,"x2":875,"y2":590,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":590,"x2":540,"y2":650,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"rect","x":55,"y":290,"w":300,"h":250,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":75,"y":320,"w":260,"text":"合上书本复述","fontSize":33,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"line","x1":95,"y1":370,"x2":315,"y2":370,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":82,"y":398,"w":246,"text":"学完一节课\n凭记忆复述知识","fontSize":29,"fontWeight":500,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":390,"y":290,"w":300,"h":250,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":410,"y":320,"w":260,"text":"使用记忆卡片","fontSize":33,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"line","x1":430,"y1":370,"x2":650,"y2":370,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":417,"y":387,"w":246,"text":"先看问题\n自己回忆答案\n再翻到背面核对","fontSize":28,"fontWeight":500,"lineHeight":1.36,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":725,"y":290,"w":300,"h":250,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":745,"y":320,"w":260,"text":"白纸画框架","fontSize":33,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":765,"y1":370,"x2":985,"y2":370,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":752,"y":398,"w":246,"text":"学完知识点\n凭记忆画出框架","fontSize":29,"fontWeight":500,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":100,"y":680,"w":880,"h":180,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":140,"y":706,"w":800,"text":"共同特征","fontSize":31,"fontWeight":750,"color":"#879B82","align":"center","letterSpacing":3},
+        {"type":"line","x1":170,"y1":752,"x2":910,"y2":752,"stroke":"#879B82","strokeWidth":2,"opacity":0.58},
+        {"type":"text","x":130,"y":776,"w":820,"text":"不依赖眼前的答案\n主动从记忆中提取知识","fontSize":36,"fontWeight":760,"lineHeight":1.36,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":882,"x2":540,"y2":930,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":180,"y":950,"w":720,"text":"正例的作用","fontSize":29,"fontWeight":700,"color":"#718395","align":"center","letterSpacing":3},
+        {"type":"text","x":120,"y":1000,"w":840,"text":"从不同形式中\n发现稳定的共同特征","fontSize":43,"fontWeight":760,"lineHeight":1.34,"color":"#252724","align":"center"},
+        {"type":"line","x1":160,"y1":1145,"x2":920,"y2":1145,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":120,"y":1182,"w":840,"text":"不要只记住某一个具体场景","fontSize":32,"fontWeight":650,"color":"#565A55","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：主动寻找相近的反例",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":100,"y":226,"w":880,"text":"它们看起来都像在复习","fontSize":32,"fontWeight":650,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":640,"y1":375,"x2":680,"y2":375,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":640,"y1":575,"x2":680,"y2":575,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":640,"y1":775,"x2":680,"y2":775,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":680,"y1":375,"x2":680,"y2":775,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":680,"y1":625,"x2":710,"y2":625,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":70,"y":300,"w":570,"h":150,"fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":22},
+        {"type":"text","x":100,"y":325,"w":510,"text":"反复翻看课本上的知识点","fontSize":33,"fontWeight":750,"color":"#252724"},
+        {"type":"line","x1":110,"y1":371,"x2":600,"y2":371,"stroke":"#718395","strokeWidth":2,"opacity":0.48},
+        {"type":"text","x":100,"y":390,"w":510,"text":"重新接触眼前已有的信息","fontSize":28,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"rect","x":70,"y":500,"w":570,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":2.3,"radius":22},
+        {"type":"text","x":100,"y":525,"w":510,"text":"看着老师整理好的答案","fontSize":33,"fontWeight":750,"color":"#252724"},
+        {"type":"line","x1":110,"y1":571,"x2":600,"y2":571,"stroke":"#879B82","strokeWidth":2,"opacity":0.48},
+        {"type":"text","x":100,"y":590,"w":510,"text":"熟悉答案，不等于主动提取","fontSize":28,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"rect","x":70,"y":700,"w":570,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":2.3,"radius":22},
+        {"type":"text","x":100,"y":725,"w":510,"text":"对着笔记逐字逐句抄写","fontSize":33,"fontWeight":750,"color":"#252724"},
+        {"type":"line","x1":110,"y1":771,"x2":600,"y2":771,"stroke":"#B97855","strokeWidth":2,"opacity":0.48},
+        {"type":"text","x":100,"y":790,"w":510,"text":"信息一直呈现在眼前","fontSize":28,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"rect","x":720,"y":460,"w":300,"h":330,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"text","x":745,"y":500,"w":250,"text":"共同缺少","fontSize":32,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":760,"y1":557,"x2":980,"y2":557,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":748,"y":590,"w":244,"text":"不需要主动从\n记忆中提取信息","fontSize":34,"fontWeight":740,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":748,"y":700,"w":244,"text":"因此不属于\n主动回忆","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":90,"y":930,"w":900,"h":200,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":130,"y":958,"w":820,"text":"需要注意","fontSize":30,"fontWeight":750,"color":"#B97855","align":"center","letterSpacing":2},
+        {"type":"line","x1":160,"y1":1007,"x2":920,"y2":1007,"stroke":"#B97855","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":125,"y":1036,"w":830,"text":"反例不代表这些行为没有价值\n只是说明它们不属于当前学习的概念","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":1182,"w":840,"text":"反例帮助我们看清概念边界","fontSize":37,"fontWeight":760,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：把正例和反例放在一起比较",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"line","x1":540,"y1":400,"x2":540,"y2":438,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":290,"y1":438,"x2":790,"y2":438,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":290,"y1":438,"x2":290,"y2":475,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":790,"y1":438,"x2":790,"y2":475,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":100,"y":240,"w":880,"h":160,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":140,"y":268,"w":800,"text":"相同点","fontSize":31,"fontWeight":750,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":160,"y1":316,"x2":920,"y2":316,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":130,"y":340,"w":820,"text":"它们都是为了复习已经学过的知识","fontSize":35,"fontWeight":720,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":80,"y":485,"w":420,"h":340,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":110,"y":520,"w":360,"text":"正例","fontSize":41,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":130,"y1":580,"x2":450,"y2":580,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":115,"y":610,"w":350,"text":"需要自己回忆","fontSize":30,"fontWeight":600,"color":"#565A55","align":"center"},
+        {"type":"text","x":110,"y":675,"w":360,"text":"主动从记忆中\n提取已有知识","fontSize":37,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":580,"y":485,"w":420,"h":340,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"text","x":610,"y":520,"w":360,"text":"反例","fontSize":41,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":630,"y1":580,"x2":950,"y2":580,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":615,"y":610,"w":350,"text":"主要重新接触","fontSize":30,"fontWeight":600,"color":"#565A55","align":"center"},
+        {"type":"text","x":610,"y":675,"w":360,"text":"眼前已有的\n信息","fontSize":37,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":290,"y1":825,"x2":290,"y2":870,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":790,"y1":825,"x2":790,"y2":870,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":290,"y1":870,"x2":790,"y2":870,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":870,"x2":540,"y2":925,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":100,"y":945,"w":880,"h":190,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":140,"y":972,"w":800,"text":"决定条件","fontSize":31,"fontWeight":750,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":160,"y1":1022,"x2":920,"y2":1022,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":130,"y":1048,"w":820,"text":"是否需要脱离现成材料\n主动从记忆中提取信息","fontSize":35,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center"},
+        {"type":"text","x":110,"y":1190,"w":860,"text":"不是记住哪些行为属于主动回忆\n而是找到判断它的依据","fontSize":33,"fontWeight":700,"lineHeight":1.42,"color":"#565A55","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第五步：自己创造例子，检验理解",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"06","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"arrow","x1":111,"y1":320,"x2":111,"y2":365,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":111,"y1":470,"x2":111,"y2":515,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":70,"y":230,"w":82,"h":82,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":70,"y":249,"w":82,"text":"01","fontSize":31,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":185,"y":244,"w":795,"text":"举出一个符合概念的例子","fontSize":35,"fontWeight":700,"color":"#252724"},
+
+        {"type":"rect","x":70,"y":380,"w":82,"h":82,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":70,"y":399,"w":82,"text":"02","fontSize":31,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"text","x":185,"y":383,"w":795,"text":"举出一个看起来相似\n但不符合概念的反例","fontSize":33,"fontWeight":700,"lineHeight":1.36,"color":"#252724"},
+
+        {"type":"rect","x":70,"y":530,"w":82,"h":82,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":70,"y":549,"w":82,"text":"03","fontSize":31,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":185,"y":544,"w":795,"text":"解释两者的区别，以及判断依据","fontSize":35,"fontWeight":700,"color":"#252724"},
+
+        {"type":"line","x1":90,"y1":650,"x2":990,"y2":650,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"rect","x":90,"y":690,"w":900,"h":220,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":130,"y":718,"w":820,"text":"换一个新情境","fontSize":31,"fontWeight":750,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":160,"y1":770,"x2":920,"y2":770,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":125,"y":803,"w":830,"text":"学完一篇课文后，合上书本\n尝试写出文章的主要内容","fontSize":35,"fontWeight":720,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":948,"w":840,"text":"这算不算主动回忆？","fontSize":43,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":1012,"w":840,"text":"用关键特征判断，并说清理由","fontSize":30,"fontWeight":600,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":540,"y1":1068,"x2":540,"y2":1110,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":100,"y":1130,"w":880,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":140,"y":1152,"w":800,"text":"检验理解","fontSize":28,"fontWeight":720,"color":"#879B82","align":"center","letterSpacing":2},
+        {"type":"line","x1":165,"y1":1198,"x2":915,"y2":1198,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":130,"y":1216,"w":820,"text":"能够独立判断、解释和迁移\n比单纯记住定义更能说明理解","fontSize":32,"fontWeight":740,"lineHeight":1.36,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的理解，往往发生在\n不断比较和辨别的过程中",
+      "titleSize": 46,
+      "elements": [
+        {"type":"line","x1":285,"y1":532,"x2":285,"y2":602,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":795,"y1":532,"x2":795,"y2":602,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":285,"y1":602,"x2":795,"y2":602,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":602,"x2":540,"y2":664,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":70,"y":282,"w":430,"h":250,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":105,"y":314,"w":360,"text":"例子","fontSize":42,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":130,"y1":377,"x2":440,"y2":377,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":105,"y":408,"w":360,"text":"让我们看见概念\n在不同情境中的表现","fontSize":31,"fontWeight":650,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":580,"y":282,"w":430,"h":250,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"text","x":615,"y":314,"w":360,"text":"反例","fontSize":42,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":640,"y1":377,"x2":950,"y2":377,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":615,"y":408,"w":360,"text":"让我们看清它与\n相似事物之间的区别","fontSize":31,"fontWeight":650,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":150,"y":682,"w":780,"h":140,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":190,"y":702,"w":700,"text":"两者结合","fontSize":28,"fontWeight":720,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":225,"y1":747,"x2":855,"y2":747,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":185,"y":768,"w":710,"text":"逐渐建立清晰的概念边界","fontSize":37,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":840,"x2":540,"y2":888,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":90,"y":912,"w":900,"h":110,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":130,"y":939,"w":820,"text":"它在什么情况下成立？","fontSize":37,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"rect","x":90,"y":1062,"w":900,"h":110,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":130,"y":1089,"w":820,"text":"它在什么情况下不成立？","fontSize":37,"fontWeight":760,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":160,"y1":1206,"x2":920,"y2":1206,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":120,"y":1234,"w":840,"text":"当你能回答这两个问题\n知识才逐渐成为能够理解和运用的东西","fontSize":31,"fontWeight":680,"lineHeight":1.4,"color":"#565A55","align":"center"}
+      ]
+    }
+  ]
+}
