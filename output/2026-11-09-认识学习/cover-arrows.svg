@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1440" viewBox="0 0 1080 1440">
+  <defs>
+    <marker id="stage-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="18" markerHeight="18" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#6F92AA"/>
+    </marker>
+    <marker id="loop-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="21" markerHeight="21" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#6F92AA"/>
+    </marker>
+  </defs>
+
+  <g fill="none" stroke="#6F92AA" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#stage-arrow)">
+    <path d="M 140 932 C 140 885, 165 850, 220 850"/>
+    <path d="M 310 792 C 310 745, 335 710, 400 710"/>
+    <path d="M 490 652 C 490 605, 515 570, 580 570"/>
+    <path d="M 670 512 C 670 465, 695 432, 750 432"/>
+  </g>
+
+  <path d="M 1016 492 C 1080 690, 1010 972, 800 1090 C 600 1200, 310 1195, 166 1052"
+        fill="none" stroke="#6F92AA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"
+        marker-end="url(#loop-arrow)"/>
+</svg>
