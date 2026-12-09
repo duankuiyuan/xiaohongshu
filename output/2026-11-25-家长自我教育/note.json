@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "topic": "家长通过自我教育辅助孩子成长",
+    "publishTitle": "家长如何通过自我教育，辅助孩子成长？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明家长如何通过理解孩子、理解教育、认识自己以及持续观察和调整，提高教育判断力，为孩子提供更适合的支持"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "家长如何通过自我教育，\n辅助孩子成长？",
+      "titleSize": 64,
+      "subtitle": "育人先育己，家长的成长也是孩子成长的一部分。",
+      "subtitleSize": 30,
+      "subtitleY": 328,
+      "elements": [
+        {"type":"rect","x":48,"y":68,"w":68,"h":68,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":10},
+        {"type":"text","x":54,"y":77,"w":56,"text":"勤学\n慢思","fontSize":28,"fontWeight":820,"lineHeight":0.92,"color":"#B97855","align":"center","maxLines":2},
+        {"type":"line","x1":70,"y1":380,"x2":1010,"y2":380,"stroke":"#718395","strokeWidth":2,"opacity":0.72},
+
+        {"type":"rect","x":300,"y":410,"w":480,"h":110,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":330,"y":425,"w":420,"text":"家长自我教育","fontSize":38,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":330,"y":472,"w":420,"text":"持续学习 · 观察 · 反思","fontSize":28,"fontWeight":560,"color":"#718395","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":520,"x2":540,"y2":555,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":280,"y":560,"w":520,"text":"建立三种理解","fontSize":37,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"rect","x":70,"y":615,"w":940,"h":270,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"line","x1":340,"y1":615,"x2":340,"y2":885,"stroke":"#718395","strokeWidth":1.5,"opacity":0.7},
+        {"type":"line","x1":70,"y1":705,"x2":1010,"y2":705,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"line","x1":70,"y1":795,"x2":1010,"y2":795,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":95,"y":640,"w":220,"text":"理解孩子","fontSize":32,"fontWeight":830,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":380,"y":640,"w":590,"text":"看见行为背后的不同原因","fontSize":30,"fontWeight":560,"color":"#4E534D","maxLines":1},
+        {"type":"text","x":95,"y":730,"w":220,"text":"理解教育","fontSize":32,"fontWeight":830,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":380,"y":730,"w":590,"text":"认识成长规律与引导方式","fontSize":30,"fontWeight":560,"color":"#4E534D","maxLines":1},
+        {"type":"text","x":95,"y":820,"w":220,"text":"认识自己","fontSize":32,"fontWeight":830,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":380,"y":820,"w":590,"text":"觉察情绪、期待与局限","fontSize":30,"fontWeight":560,"color":"#4E534D","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":885,"x2":540,"y2":918,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":285,"y":925,"w":510,"h":84,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":315,"y":946,"w":450,"text":"提高教育判断力","fontSize":38,"fontWeight":860,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":1009,"x2":540,"y2":1040,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":55,"y":1050,"w":190,"h":74,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":70,"y":1070,"w":160,"text":"观察问题","fontSize":29,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":250,"y1":1087,"x2":300,"y2":1087,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":305,"y":1050,"w":190,"h":74,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"text","x":320,"y":1070,"w":160,"text":"理解原因","fontSize":29,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":500,"y1":1087,"x2":550,"y2":1087,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":555,"y":1050,"w":190,"h":74,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"text","x":570,"y":1070,"w":160,"text":"调整方式","fontSize":29,"fontWeight":800,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":750,"y1":1087,"x2":800,"y2":1087,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":805,"y":1050,"w":220,"h":74,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":820,"y":1070,"w":190,"text":"观察变化","fontSize":29,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":1124,"x2":540,"y2":1155,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":250,"y":1165,"w":580,"h":125,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":290,"y":1182,"w":500,"text":"辅助孩子成长","fontSize":42,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":290,"y":1235,"w":500,"text":"提供更适合孩子的支持","fontSize":29,"fontWeight":560,"color":"#647B62","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "教育孩子，为什么家长也需要学习？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":66,"w":110,"text":"导入","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"面对孩子的问题，我们常常先想到：他应该怎样改变。","fontSize":31,"fontWeight":650,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"textBox","x":70,"y":300,"w":360,"minHeight":84,"text":"孩子不愿意学习","fontSize":31,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":450,"y1":342,"x2":610,"y2":342,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":630,"y":300,"w":380,"minHeight":84,"text":"希望他主动一些","fontSize":31,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+
+        {"type":"textBox","x":70,"y":420,"w":360,"minHeight":84,"text":"遇到困难就退缩","fontSize":31,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":450,"y1":462,"x2":610,"y2":462,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":630,"y":420,"w":380,"minHeight":84,"text":"希望他更加独立","fontSize":31,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+
+        {"type":"textBox","x":70,"y":540,"w":360,"minHeight":84,"text":"孩子犯了错误","fontSize":31,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":450,"y1":582,"x2":610,"y2":582,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":630,"y":540,"w":380,"minHeight":84,"text":"希望他反思并承担责任","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+
+        {"type":"line","x1":120,"y1":675,"x2":960,"y2":675,"stroke":"#B97855","strokeWidth":2,"opacity":0.7},
+        {"type":"text","x":90,"y":710,"w":900,"text":"真正面对这些问题时，\n我们却未必知道应该怎样处理。","fontSize":37,"fontWeight":830,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"rect","x":95,"y":850,"w":890,"h":230,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"text","x":130,"y":875,"w":820,"text":"家长的理解和教育方式，也可能存在局限","fontSize":34,"fontWeight":840,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":180,"y1":928,"x2":900,"y2":928,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":130,"y":962,"w":820,"text":"用自己的经验判断孩子　｜　沿用过去熟悉的方式\n把自己的期待当成孩子成长的目标","fontSize":29,"fontWeight":560,"lineHeight":1.5,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"text","x":90,"y":1135,"w":900,"text":"家长也需要通过自我教育，不断更新认知，\n逐渐具备更好的教育判断力。","fontSize":38,"fontWeight":850,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"text","x":150,"y":1260,"w":780,"text":"这不是要求家长成为完美的教育者。","fontSize":30,"fontWeight":620,"color":"#A46546","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学习理解孩子",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":66,"w":70,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"孩子的行为表现，往往只是我们观察到的表面。","fontSize":32,"fontWeight":650,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"textBox","x":255,"y":290,"w":570,"minHeight":82,"text":"同一种表现：写作业拖拖拉拉","fontSize":34,"fontWeight":850,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":540,"y1":372,"x2":540,"y2":410,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":170,"y1":410,"x2":910,"y2":410,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":170,"y1":410,"x2":170,"y2":445,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":415,"y1":410,"x2":415,"y2":445,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":665,"y1":410,"x2":665,"y2":445,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":910,"y1":410,"x2":910,"y2":445,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":55,"y":445,"w":230,"h":180,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"text","x":75,"y":470,"w":190,"text":"知识没掌握","fontSize":30,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":520,"x2":245,"y2":520,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":75,"y":545,"w":190,"text":"遇到不会的题\n就停下来","fontSize":28,"fontWeight":540,"lineHeight":1.4,"align":"center","maxLines":2},
+
+        {"type":"rect","x":300,"y":445,"w":230,"h":180,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"text","x":320,"y":470,"w":190,"text":"任务安排不当","fontSize":30,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":340,"y1":520,"x2":490,"y2":520,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":320,"y":545,"w":190,"text":"不知道应该\n从哪里开始","fontSize":28,"fontWeight":540,"lineHeight":1.4,"align":"center","maxLines":2},
+
+        {"type":"rect","x":550,"y":445,"w":230,"h":180,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"text","x":570,"y":470,"w":190,"text":"注意力受干扰","fontSize":30,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":590,"y1":520,"x2":740,"y2":520,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":570,"y":545,"w":190,"text":"容易被外界\n打断","fontSize":28,"fontWeight":540,"lineHeight":1.4,"align":"center","maxLines":2},
+
+        {"type":"rect","x":795,"y":445,"w":230,"h":180,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"text","x":815,"y":470,"w":190,"text":"学习信心不足","fontSize":30,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":835,"y1":520,"x2":985,"y2":520,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":815,"y":545,"w":190,"text":"长期受到批评\n缺乏信心","fontSize":28,"fontWeight":540,"lineHeight":1.4,"align":"center","maxLines":2},
+
+        {"type":"text","x":90,"y":680,"w":900,"text":"同样的表现，背后的原因可能完全不同。\n不要急着评价，先尝试理解。","fontSize":34,"fontWeight":800,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":785,"x2":960,"y2":785,"stroke":"#718395","strokeWidth":2,"opacity":0.6},
+
+        {"type":"text","x":100,"y":820,"w":170,"text":"观察情境","fontSize":31,"fontWeight":830,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":300,"y":820,"w":680,"text":"孩子在什么情况下容易出现这种表现？","fontSize":30,"fontWeight":560,"maxLines":1},
+        {"type":"line","x1":100,"y1":875,"x2":980,"y2":875,"stroke":"#879B82","strokeWidth":1.4,"opacity":0.45},
+        {"type":"text","x":100,"y":905,"w":170,"text":"了解想法","fontSize":31,"fontWeight":830,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":300,"y":905,"w":680,"text":"听听孩子自己是怎么想的。","fontSize":30,"fontWeight":560,"maxLines":1},
+        {"type":"line","x1":100,"y1":960,"x2":980,"y2":960,"stroke":"#718395","strokeWidth":1.4,"opacity":0.45},
+        {"type":"text","x":100,"y":990,"w":170,"text":"判断困难","fontSize":31,"fontWeight":830,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":300,"y":990,"w":680,"text":"判断目前的能力和实际困难。","fontSize":30,"fontWeight":560,"maxLines":1},
+        {"type":"line","x1":100,"y1":1045,"x2":980,"y2":1045,"stroke":"#B97855","strokeWidth":1.4,"opacity":0.45},
+        {"type":"text","x":100,"y":1075,"w":170,"text":"结合发展","fontSize":31,"fontWeight":830,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":300,"y":1075,"w":680,"text":"结合年龄和发展特点理解他的行为。","fontSize":30,"fontWeight":560,"maxLines":1},
+
+        {"type":"line","x1":150,"y1":1160,"x2":930,"y2":1160,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":90,"y":1205,"w":900,"text":"理解孩子，是找到合适教育方式的前提。","fontSize":39,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学习理解教育",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":66,"w":70,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"教育不是简单告诉孩子应该怎么做，\n也不是替孩子解决所有问题。","fontSize":32,"fontWeight":650,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"textBox","x":270,"y":330,"w":540,"minHeight":82,"text":"孩子遇到一道不会做的题目","fontSize":34,"fontWeight":850,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":90,"y":440,"w":900,"text":"可以直接告诉答案，也可以陪他分析每一步。\n如果希望孩子逐渐学会独立解决问题，更需要判断：","fontSize":30,"fontWeight":580,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"rect","x":70,"y":555,"w":440,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"text","x":105,"y":580,"w":370,"text":"什么时候给孩子提示？","fontSize":31,"fontWeight":830,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":140,"y1":630,"x2":440,"y2":630,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":105,"y":652,"w":370,"text":"帮助不能替代孩子思考","fontSize":28,"fontWeight":540,"align":"center","maxLines":1},
+
+        {"type":"rect","x":570,"y":555,"w":440,"h":150,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"text","x":605,"y":580,"w":370,"text":"什么时候让孩子自己尝试？","fontSize":30,"fontWeight":830,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":640,"y1":630,"x2":940,"y2":630,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":605,"y":652,"w":370,"text":"让能力在尝试中形成","fontSize":28,"fontWeight":540,"align":"center","maxLines":1},
+
+        {"type":"rect","x":70,"y":745,"w":440,"h":150,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"text","x":105,"y":770,"w":370,"text":"怎样帮助孩子发现问题？","fontSize":31,"fontWeight":830,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":140,"y1":820,"x2":440,"y2":820,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":105,"y":842,"w":370,"text":"让孩子看见自己的卡点","fontSize":28,"fontWeight":540,"align":"center","maxLines":1},
+
+        {"type":"rect","x":570,"y":745,"w":440,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"text","x":605,"y":770,"w":370,"text":"怎样逐渐交还主动权？","fontSize":31,"fontWeight":830,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":640,"y1":820,"x2":940,"y2":820,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":605,"y":842,"w":370,"text":"从陪伴走向独立解决","fontSize":28,"fontWeight":540,"align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":910,"x2":540,"y2":955,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":145,"y":965,"w":790,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":185,"y":990,"w":710,"text":"帮助程度，需要结合孩子的\n年龄、能力和具体情境","fontSize":36,"fontWeight":850,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"line","x1":150,"y1":1165,"x2":930,"y2":1165,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":85,"y":1200,"w":910,"text":"理解教育，不是寻找一套适用于所有孩子的方法，\n而是学会根据孩子的实际情况作出判断。","fontSize":34,"fontWeight":840,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学习认识自己",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":66,"w":70,"text":"03","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"家庭教育也会受到家长自身经历、情绪、期待和认知的影响。","fontSize":30,"fontWeight":650,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":282,"w":280,"text":"孩子的情况","fontSize":29,"fontWeight":820,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":400,"y":282,"w":280,"text":"家长的反应","fontSize":29,"fontWeight":820,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":740,"y":282,"w":280,"text":"需要观察的自己","fontSize":29,"fontWeight":820,"color":"#B97855","align":"center","maxLines":1},
+
+        {"type":"textBox","x":60,"y":330,"w":280,"minHeight":120,"text":"考试成绩\n不理想","fontSize":30,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":350,"y1":390,"x2":390,"y2":390,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":400,"y":330,"w":280,"minHeight":120,"text":"比孩子更焦虑，\n担心影响未来","fontSize":29,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":690,"y1":390,"x2":730,"y2":390,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":740,"y":330,"w":280,"minHeight":120,"text":"是在处理\n当前问题，还是\n过度担心未来？","fontSize":28,"fontWeight":680,"lineHeight":1.26,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+
+        {"type":"textBox","x":60,"y":490,"w":280,"minHeight":120,"text":"没有按自己的\n安排学习","fontSize":29,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":350,"y1":550,"x2":390,"y2":550,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":400,"y":490,"w":280,"minHeight":120,"text":"感到失控，\n不断催促和干预","fontSize":29,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":690,"y1":550,"x2":730,"y2":550,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":740,"y":490,"w":280,"minHeight":120,"text":"是在帮助孩子，\n还是希望他按我的想法行动？","fontSize":28,"fontWeight":680,"lineHeight":1.3,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+
+        {"type":"textBox","x":60,"y":650,"w":280,"minHeight":120,"text":"孩子提出\n不同意见","fontSize":30,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":350,"y1":710,"x2":390,"y2":710,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":400,"y":650,"w":280,"minHeight":120,"text":"习惯性地认为\n孩子不听话","fontSize":29,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":690,"y1":710,"x2":730,"y2":710,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":740,"y":650,"w":280,"minHeight":120,"text":"是否认真考虑过\n孩子自己的想法？","fontSize":28,"fontWeight":680,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+
+        {"type":"text","x":90,"y":820,"w":900,"text":"这些反应不一定意味着家长不爱孩子，\n而是说明家长的情绪和认知也会参与教育过程。","fontSize":31,"fontWeight":740,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":930,"x2":960,"y2":930,"stroke":"#718395","strokeWidth":2,"opacity":0.6},
+
+        {"type":"textBox","x":70,"y":970,"w":440,"minHeight":100,"text":"我的期待，是否符合孩子的实际情况？","fontSize":28,"fontWeight":680,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":570,"y":970,"w":440,"minHeight":100,"text":"现在的焦虑，来自当前问题还是未来担心？","fontSize":28,"fontWeight":680,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":70,"y":1100,"w":440,"minHeight":100,"text":"我习惯的教育方式，真的适合孩子吗？","fontSize":28,"fontWeight":680,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":570,"y":1100,"w":440,"minHeight":100,"text":"我是在帮助孩子，还是要求他照我的想法行动？","fontSize":28,"fontWeight":680,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+
+        {"type":"text","x":75,"y":1260,"w":930,"text":"认识自己，才能减少个人情绪和认知局限对孩子成长的影响。","fontSize":33,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把学习转化为实际的教育调整",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":164,"y":66,"w":70,"text":"04","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"学习教育知识，不是为了记住理论，而是为了更好地解决真实问题。","fontSize":30,"fontWeight":650,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"rect","x":55,"y":290,"w":190,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":70,"y":312,"w":160,"text":"观察问题","fontSize":30,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":250,"y1":329,"x2":300,"y2":329,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":305,"y":290,"w":190,"h":78,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"text","x":320,"y":312,"w":160,"text":"理解原因","fontSize":30,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":500,"y1":329,"x2":550,"y2":329,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":555,"y":290,"w":190,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"text","x":570,"y":312,"w":160,"text":"调整方式","fontSize":30,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":750,"y1":329,"x2":800,"y2":329,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":805,"y":290,"w":220,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":820,"y":312,"w":190,"text":"观察变化","fontSize":30,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"line","x1":120,"y1":420,"x2":960,"y2":420,"stroke":"#B97855","strokeWidth":2,"opacity":0.7},
+        {"type":"textBox","x":230,"y":455,"w":620,"minHeight":82,"text":"例：孩子总要催促，才开始写作业","fontSize":33,"fontWeight":840,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+
+        {"type":"textBox","x":70,"y":585,"w":340,"minHeight":120,"text":"不知道从哪里开始","fontSize":30,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":430,"y1":645,"x2":500,"y2":645,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":520,"y":585,"w":490,"minHeight":120,"text":"先和孩子一起梳理任务","fontSize":31,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+
+        {"type":"textBox","x":70,"y":745,"w":340,"minHeight":120,"text":"不会安排时间","fontSize":30,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":430,"y1":805,"x2":500,"y2":805,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":520,"y":745,"w":490,"minHeight":120,"text":"帮助他建立简单的计划","fontSize":31,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+
+        {"type":"textBox","x":70,"y":905,"w":340,"minHeight":120,"text":"已经具备相应能力","fontSize":30,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":430,"y1":965,"x2":500,"y2":965,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":520,"y":905,"w":490,"minHeight":120,"text":"逐渐减少提醒，让他承担安排任务的责任","fontSize":29,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+
+        {"type":"arrow","x1":540,"y1":1035,"x2":540,"y2":1070,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":150,"y":1080,"w":780,"h":115,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":190,"y":1102,"w":700,"text":"如果没有改善，不急着说孩子不配合，\n重新检查自己的判断和方法是否合适。","fontSize":30,"fontWeight":720,"lineHeight":1.4,"color":"#A46546","align":"center","maxLines":2},
+
+        {"type":"text","x":75,"y":1240,"w":930,"text":"教育不是找到一个方法就一劳永逸，\n而是在真实问题中不断学习、尝试和调整。","fontSize":34,"fontWeight":850,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "接受差异，保持持续学习",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":66,"w":70,"text":"05","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"家庭教育没有一套适用于所有孩子的标准答案。","fontSize":33,"fontWeight":720,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":285,"w":900,"text":"同样的教育方式，对不同孩子可能产生不同效果","fontSize":31,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"rect","x":70,"y":345,"w":940,"h":270,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"line","x1":540,"y1":345,"x2":540,"y2":615,"stroke":"#718395","strokeWidth":1.5,"opacity":0.65},
+        {"type":"line","x1":70,"y1":480,"x2":1010,"y2":480,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":100,"y":390,"w":410,"text":"有的孩子需要\n更多鼓励","fontSize":34,"fontWeight":820,"lineHeight":1.35,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"text","x":570,"y":390,"w":410,"text":"有的孩子需要\n更清晰的规则","fontSize":34,"fontWeight":820,"lineHeight":1.35,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"text","x":100,"y":520,"w":410,"text":"有的孩子可以较早\n独立完成任务","fontSize":32,"fontWeight":760,"lineHeight":1.35,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"text","x":570,"y":520,"w":410,"text":"有的孩子需要更长时间\n陪伴和指导","fontSize":32,"fontWeight":760,"lineHeight":1.35,"color":"#647B62","align":"center","maxLines":2},
+
+        {"type":"text","x":90,"y":670,"w":900,"text":"家长需要认识到：","fontSize":34,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"rect","x":90,"y":725,"w":900,"h":360,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"line","x1":90,"y1":815,"x2":990,"y2":815,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.5},
+        {"type":"line","x1":90,"y1":905,"x2":990,"y2":905,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.5},
+        {"type":"line","x1":90,"y1":995,"x2":990,"y2":995,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":125,"y":750,"w":830,"text":"孩子的成长有自己的节奏","fontSize":31,"fontWeight":720,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":125,"y":840,"w":830,"text":"孩子的能力发展存在个体差异","fontSize":31,"fontWeight":720,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":125,"y":930,"w":830,"text":"教育方法需要根据实际情况调整","fontSize":31,"fontWeight":720,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":125,"y":1020,"w":830,"text":"必要时，与老师或专业人士共同寻找办法","fontSize":31,"fontWeight":720,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"text","x":85,"y":1135,"w":910,"text":"一种方法没有效果，不等于孩子有问题；\n别人家的方法有效，也不等于自己的孩子可以照搬。","fontSize":31,"fontWeight":720,"lineHeight":1.4,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":150,"y1":1235,"x2":930,"y2":1235,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":80,"y":1260,"w":920,"text":"学习的意义，是拥有更多理解和判断的依据，\n而不是获得一套要求孩子的标准。","fontSize":33,"fontWeight":850,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "家长的自我教育，最终是为了\n更好地辅助孩子成长。",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":70,"y":275,"w":940,"text":"三种理解，让家长逐渐看见教育中的不同影响","fontSize":31,"fontWeight":720,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"rect","x":70,"y":335,"w":940,"h":330,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"line","x1":330,"y1":335,"x2":330,"y2":665,"stroke":"#718395","strokeWidth":1.5,"opacity":0.65},
+        {"type":"line","x1":70,"y1":445,"x2":1010,"y2":445,"stroke":"#718395","strokeWidth":1.5,"opacity":0.5},
+        {"type":"line","x1":70,"y1":555,"x2":1010,"y2":555,"stroke":"#718395","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":95,"y":372,"w":210,"text":"理解孩子","fontSize":32,"fontWeight":840,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":370,"y":372,"w":590,"text":"不再只盯着孩子的行为表现","fontSize":30,"fontWeight":580,"maxLines":1},
+        {"type":"text","x":95,"y":482,"w":210,"text":"理解教育","fontSize":32,"fontWeight":840,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":370,"y":482,"w":590,"text":"不只想着让孩子服从自己的安排","fontSize":30,"fontWeight":580,"maxLines":1},
+        {"type":"text","x":95,"y":592,"w":210,"text":"认识自己","fontSize":32,"fontWeight":840,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":370,"y":575,"w":590,"text":"看见自己的情绪、期待和教育方式\n对孩子的影响","fontSize":29,"fontWeight":580,"lineHeight":1.4,"maxLines":2},
+
+        {"type":"text","x":85,"y":720,"w":910,"text":"我们不可能提前知道孩子会遇到什么问题，\n也不可能掌握解决所有问题的方法。","fontSize":32,"fontWeight":700,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"text","x":95,"y":835,"w":890,"text":"但我们可以继续做四件事","fontSize":33,"fontWeight":840,"color":"#718395","align":"center","maxLines":1},
+
+        {"type":"rect","x":55,"y":895,"w":190,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":70,"y":917,"w":160,"text":"学习知识","fontSize":30,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":250,"y1":934,"x2":300,"y2":934,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":305,"y":895,"w":190,"h":78,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"text","x":320,"y":917,"w":160,"text":"观察变化","fontSize":30,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":500,"y1":934,"x2":550,"y2":934,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":555,"y":895,"w":190,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"text","x":570,"y":917,"w":160,"text":"反思判断","fontSize":30,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":750,"y1":934,"x2":800,"y2":934,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":805,"y":895,"w":220,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":820,"y":917,"w":190,"text":"调整方式","fontSize":30,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"text","x":90,"y":1025,"w":900,"text":"教育孩子，不是家长单方面塑造孩子的过程。","fontSize":33,"fontWeight":760,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"rect","x":120,"y":1090,"w":840,"h":170,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28},
+        {"type":"text","x":160,"y":1115,"w":760,"text":"家长在成长，孩子也在成长。\n家长不断提高理解力和判断力，\n才能为孩子提供更适合他的支持。","fontSize":34,"fontWeight":850,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":3},
+        {"type":"text","x":150,"y":1300,"w":780,"text":"这就是育人先育己的意义。","fontSize":34,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
