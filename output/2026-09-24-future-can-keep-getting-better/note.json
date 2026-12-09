@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "topic": "未来会随着人的成长慢慢变好",
+    "publishTitle": "未来一定是可以越来越好的",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "未来值得期待，不是因为生活会自动变顺，而是因为人会在经历、学习和选择中慢慢发生变化"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "未来一定是可以越来越好的",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/cover-illustration.png","x":130,"y":410,"w":820,"h":890,"fit":"contain"},
+        {"type":"text","x":72,"y":150,"w":900,"text":"未来一定是可以","fontSize":76,"fontWeight":820,"lineHeight":1.15,"color":"#252724","maxLines":1},
+        {"type":"text","x":452,"y":246,"w":520,"text":"越来越好的","fontSize":76,"fontWeight":820,"lineHeight":1.15,"color":"#252724","maxLines":1},
+        {"type":"line","x1":72,"y1":352,"x2":166,"y2":352,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":72,"y":374,"w":570,"text":"不是因为生活会越来越顺，\n而是因为你也会慢慢成为不一样的人。","fontSize":31,"fontWeight":560,"lineHeight":1.5,"color":"#555A54"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "01｜你会越来越了解自己",
+      "elements": [
+        {"type":"text","x":76,"y":236,"w":928,"text":"很多时候，我们不是选错了，\n而是当时的自己，根本没有足够的信息\n做出更好的选择。","fontSize":34,"fontWeight":560,"lineHeight":1.48,"color":"#252724"},
+        {"type":"line","x1":540,"y1":405,"x2":540,"y2":452,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":72,"y":464,"w":280,"minHeight":92,"paddingX":18,"paddingY":18,"text":"经历过一些工作","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":400,"y":464,"w":280,"minHeight":92,"paddingX":18,"paddingY":18,"text":"相处过一些人","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":728,"y":464,"w":280,"minHeight":92,"paddingX":18,"paddingY":18,"text":"试过一些生活方式","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"line","x1":212,"y1":556,"x2":212,"y2":610,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":556,"x2":540,"y2":610,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":868,"y1":556,"x2":868,"y2":610,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":212,"y1":610,"x2":868,"y2":610,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":610,"x2":540,"y2":674,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":340,"y":680,"w":400,"text":"你才慢慢知道","fontSize":40,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"line","x1":540,"y1":744,"x2":540,"y2":792,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":278,"y1":792,"x2":802,"y2":792,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":278,"y1":792,"x2":278,"y2":842,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":802,"y1":792,"x2":802,"y2":842,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":92,"y":854,"w":372,"minHeight":112,"paddingX":24,"paddingY":20,"text":"什么适合自己","fontSize":36,"fontWeight":740,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":616,"y":854,"w":372,"minHeight":112,"paddingX":24,"paddingY":20,"text":"什么只是看起来很好","fontSize":34,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":108,"y":1055,"w":864,"text":"人生走过的路，\n也在一点点帮你认识自己。","fontSize":43,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"line","x1":364,"y1":1196,"x2":716,"y2":1196,"stroke":"#B97855","strokeWidth":4}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "02｜你会越来越知道怎么办",
+      "elements": [
+        {"type":"text","x":80,"y":236,"w":920,"text":"很多事情第一次发生时，\n真正让人害怕的，是：","fontSize":34,"fontWeight":560,"lineHeight":1.48,"align":"center"},
+        {"type":"text","x":164,"y":360,"w":752,"text":"我不知道该怎么办。","fontSize":48,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"line","x1":540,"y1":438,"x2":540,"y2":486,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":180,"y":500,"w":720,"text":"可经历会慢慢留下东西。","fontSize":38,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":540,"y1":564,"x2":540,"y2":620,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":90,"y":642,"w":386,"minHeight":120,"paddingX":22,"paddingY":18,"text":"什么要先解决","fontSize":34,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":604,"y":642,"w":386,"minHeight":120,"paddingX":22,"paddingY":18,"text":"什么可以暂时放下","fontSize":33,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":90,"y":800,"w":386,"minHeight":120,"paddingX":22,"paddingY":18,"text":"什么时候坚持","fontSize":34,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":604,"y":800,"w":386,"minHeight":120,"paddingX":22,"paddingY":18,"text":"什么时候及时止损","fontSize":33,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"line","x1":283,"y1":762,"x2":283,"y2":800,"stroke":"#879B82","strokeWidth":2,"strokeDasharray":"8 6"},
+        {"type":"line","x1":797,"y1":762,"x2":797,"y2":800,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 6"},
+        {"type":"text","x":86,"y":1016,"w":908,"text":"成长不是从此没有难题，\n而是很多曾经让你手足无措的事，\n你已经知道该怎么面对。","fontSize":39,"fontWeight":780,"lineHeight":1.46,"align":"center","color":"#252724"},
+        {"type":"line","x1":376,"y1":1230,"x2":704,"y2":1230,"stroke":"#B97855","strokeWidth":4}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "03｜你会慢慢积累选择的余地",
+      "elements": [
+        {"type":"text","x":80,"y":236,"w":920,"text":"能力、经验、判断、储蓄、作品……","fontSize":40,"fontWeight":760,"align":"center","color":"#252724"},
+        {"type":"text","x":100,"y":314,"w":880,"text":"这些东西在短时间里，常常看不出有什么改变。","fontSize":33,"fontWeight":520,"align":"center","color":"#555A54"},
+        {"type":"line","x1":128,"y1":434,"x2":952,"y2":434,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":128,"cy":434,"r":10,"fill":"#879B82"},
+        {"type":"circle","cx":334,"cy":434,"r":10,"fill":"#718395"},
+        {"type":"circle","cx":540,"cy":434,"r":10,"fill":"#B97855"},
+        {"type":"circle","cx":746,"cy":434,"r":10,"fill":"#718395"},
+        {"type":"circle","cx":952,"cy":434,"r":10,"fill":"#879B82"},
+        {"type":"text","x":74,"y":468,"w":108,"text":"能力","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"text","x":280,"y":468,"w":108,"text":"经验","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"text","x":486,"y":468,"w":108,"text":"判断","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"text","x":692,"y":468,"w":108,"text":"储蓄","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"text","x":898,"y":468,"w":108,"text":"作品","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":540,"y1":520,"x2":540,"y2":596,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":224,"y":610,"w":632,"minHeight":138,"paddingX":34,"paddingY":20,"text":"它们会慢慢扩大\n你可以选择的范围","fontSize":40,"fontWeight":790,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":4,"radius":34},
+        {"type":"line","x1":540,"y1":748,"x2":540,"y2":796,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":284,"y1":796,"x2":796,"y2":796,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":284,"y1":796,"x2":284,"y2":842,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":796,"y1":796,"x2":796,"y2":842,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":82,"y":858,"w":404,"text":"曾经不敢离开的地方，\n以后可能有底气离开。","fontSize":32,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":594,"y":858,"w":404,"text":"曾经只能接受的答案，\n以后可能还有别的答案。","fontSize":32,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":100,"y":1010,"w":880,"text":"所谓生活越来越好，\n有时候不是拥有得越来越多，而是——","fontSize":33,"fontWeight":560,"lineHeight":1.46,"align":"center","color":"#555A54"},
+        {"type":"text","x":84,"y":1146,"w":912,"text":"不想要的东西，终于可以不选。","fontSize":44,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"line","x1":344,"y1":1228,"x2":736,"y2":1228,"stroke":"#879B82","strokeWidth":4}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "04｜好的未来，是今天一点点长出来的",
+      "elements": [
+        {"type":"text","x":76,"y":236,"w":928,"text":"我们总觉得改变人生，需要某个巨大的机会。\n但更多时候，真正改变未来的，\n是那些当下看起来并不起眼的积累。","fontSize":33,"fontWeight":560,"lineHeight":1.46,"align":"center"},
+        {"type":"text","x":110,"y":474,"w":860,"text":"它们很少立刻改变生活，却在悄悄改变：","fontSize":34,"fontWeight":680,"align":"center","color":"#555A54"},
+        {"type":"line","x1":470,"y1":584,"x2":610,"y2":584,"stroke":"#B97855","strokeWidth":4},
+        {"type":"circle","cx":470,"cy":584,"r":9,"fill":"#B97855"},
+        {"type":"arrow","x1":610,"y1":584,"x2":674,"y2":584,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":82,"y":620,"w":380,"text":"今天多懂一点自己","fontSize":31,"fontWeight":690},
+        {"type":"text","x":82,"y":708,"w":380,"text":"多解决一个问题","fontSize":31,"fontWeight":690},
+        {"type":"text","x":82,"y":796,"w":380,"text":"多掌握一种能力","fontSize":31,"fontWeight":690},
+        {"type":"text","x":82,"y":884,"w":380,"text":"多留下一点资源","fontSize":31,"fontWeight":690},
+        {"type":"circle","cx":54,"cy":640,"r":8,"fill":"#879B82"},
+        {"type":"circle","cx":54,"cy":728,"r":8,"fill":"#718395"},
+        {"type":"circle","cx":54,"cy":816,"r":8,"fill":"#B97855"},
+        {"type":"circle","cx":54,"cy":904,"r":8,"fill":"#879B82"},
+        {"type":"line","x1":470,"y1":640,"x2":610,"y2":640,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":470,"y1":728,"x2":610,"y2":728,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":470,"y1":816,"x2":610,"y2":816,"stroke":"#B97855","strokeWidth":2},
+        {"type":"line","x1":470,"y1":904,"x2":610,"y2":904,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":610,"y1":640,"x2":610,"y2":904,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":610,"y1":772,"x2":680,"y2":772,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":690,"y":652,"w":318,"minHeight":240,"paddingX":26,"paddingY":26,"text":"未来的你\n能做到什么，\n又拥有多少选择","fontSize":36,"fontWeight":780,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":4,"radius":34},
+        {"type":"text","x":96,"y":1020,"w":888,"text":"未来并不是突然变好的。","fontSize":35,"fontWeight":650,"align":"center"},
+        {"type":"text","x":94,"y":1090,"w":892,"text":"它常常只是今天做过的很多小事，\n在更远的地方慢慢有了结果。","fontSize":39,"fontWeight":800,"lineHeight":1.45,"align":"center","color":"#252724"},
+        {"type":"line","x1":354,"y1":1238,"x2":726,"y2":1238,"stroke":"#B97855","strokeWidth":4}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "未来最大的变量，其实是你自己",
+      "elements": [
+        {"type":"text","x":82,"y":232,"w":916,"text":"我们常常会用今天的处境，\n去推测几年后的人生。","fontSize":34,"fontWeight":580,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":72,"y":370,"w":280,"minHeight":104,"paddingX":20,"paddingY":18,"text":"今天的处境","fontSize":34,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":368,"y1":422,"x2":466,"y2":422,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":426,"y":372,"w":228,"text":"直接推测","fontSize":29,"fontWeight":680,"align":"center","color":"#B97855"},
+        {"type":"arrow","x1":614,"y1":422,"x2":712,"y2":422,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":728,"y":370,"w":280,"minHeight":104,"paddingX":20,"paddingY":18,"text":"几年后的人生","fontSize":33,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":102,"y":520,"w":876,"text":"现在没有的，觉得以后也很难拥有；\n现在解决不了的，觉得以后也不会解决。","fontSize":31,"fontWeight":560,"lineHeight":1.5,"align":"center","color":"#555A54"},
+        {"type":"line","x1":540,"y1":638,"x2":540,"y2":688,"stroke":"#B97855","strokeWidth":4,"strokeDasharray":"8 6"},
+        {"type":"text","x":124,"y":700,"w":832,"text":"这样的判断，忽略了一个很重要的变量：","fontSize":32,"fontWeight":650,"align":"center"},
+        {"type":"text","x":96,"y":770,"w":888,"text":"未来的你，并不是今天的你。","fontSize":45,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"line","x1":198,"y1":884,"x2":882,"y2":884,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":198,"cy":884,"r":9,"fill":"#879B82"},
+        {"type":"circle","cx":540,"cy":884,"r":9,"fill":"#718395"},
+        {"type":"circle","cx":882,"cy":884,"r":9,"fill":"#B97855"},
+        {"type":"text","x":74,"y":918,"w":248,"text":"经历\n改变判断","fontSize":30,"fontWeight":700,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":416,"y":918,"w":248,"text":"学习\n增加能力","fontSize":30,"fontWeight":700,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":758,"y":918,"w":248,"text":"一次次选择\n改变可能","fontSize":30,"fontWeight":700,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":82,"y":1038,"w":916,"text":"所以有些今天看起来无解的问题，\n未必需要今天的你给出答案。","fontSize":32,"fontWeight":620,"lineHeight":1.48,"align":"center"},
+        {"type":"text","x":82,"y":1154,"w":916,"text":"未来值得期待，\n不是因为一切都会自动变好，\n而是因为你还有很长的时间，\n去成为一个能够把生活慢慢变好的人。","fontSize":34,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
