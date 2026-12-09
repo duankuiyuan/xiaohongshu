@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "topic": "职场价值被看见",
+    "publishTitle": "职场中，如何让价值被看见？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "展示真实贡献如何从自己知道，经过对齐目标、创造结果、留下证据、主动沟通与沉淀经验，变成别人能够理解"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "职场中，如何让价值被看见？",
+      "titleSize": 70,
+      "elements": [
+        {"type":"text","x":86,"y":280,"w":270,"text":"自己知道","fontSize":31,"fontWeight":720,"align":"center","color":"#B97855"},
+        {"type":"arrow","x1":220,"y1":338,"x2":220,"y2":386,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"numberedRow","x":192,"y":393,"w":800,"number":"1","text":"对齐目标","diameter":56,"gap":62,"numberFontSize":28,"fontSize":38,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":310,"y":441,"w":650,"text":"先弄清楚要解决的问题和完成标准","fontSize":28,"fontWeight":470,"color":"#5A605B"},
+        {"type":"arrow","x1":220,"y1":456,"x2":220,"y2":511,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"numberedRow","x":192,"y":518,"w":800,"number":"2","text":"创造结果","diameter":56,"gap":62,"numberFontSize":28,"fontSize":38,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":310,"y":566,"w":650,"text":"从工作量转向问题、措施和变化","fontSize":28,"fontWeight":470,"color":"#5A605B"},
+        {"type":"arrow","x1":220,"y1":581,"x2":220,"y2":636,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"numberedRow","x":192,"y":643,"w":800,"number":"3","text":"留下证据","diameter":56,"gap":62,"numberFontSize":28,"fontSize":38,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":310,"y":691,"w":650,"text":"让成果、数据和反馈有迹可循","fontSize":28,"fontWeight":470,"color":"#5A605B"},
+        {"type":"arrow","x1":220,"y1":706,"x2":220,"y2":761,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"numberedRow","x":192,"y":768,"w":800,"number":"4","text":"主动沟通","diameter":56,"gap":62,"numberFontSize":28,"fontSize":38,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":310,"y":816,"w":650,"text":"及时传递目标、进展、结果和下一步","fontSize":28,"fontWeight":470,"color":"#5A605B"},
+        {"type":"arrow","x1":220,"y1":831,"x2":220,"y2":886,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"numberedRow","x":192,"y":893,"w":800,"number":"5","text":"沉淀经验","diameter":56,"gap":62,"numberFontSize":28,"fontSize":38,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":310,"y":941,"w":650,"text":"把一次贡献变成可以复用的方法","fontSize":28,"fontWeight":470,"color":"#5A605B"},
+
+        {"type":"arrow","x1":248,"y1":1021,"x2":310,"y2":1021,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":338,"y":1003,"w":560,"text":"别人也能理解","fontSize":36,"fontWeight":780,"color":"#B97855"},
+        {"type":"line","x1":110,"y1":1086,"x2":970,"y2":1086,"stroke":"#252724","strokeWidth":1.5,"opacity":0.18},
+        {"type":"text","x":90,"y":1120,"w":900,"text":"做了很多事，不等于贡献被看见。","fontSize":32,"fontWeight":680,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "对齐目标，而不是埋头做事",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":224,"w":940,"text":"先理解目标，再开始行动","fontSize":39,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":292,"w":920,"text":"完成任务，不一定意味着创造了价值。","fontSize":32,"fontWeight":540,"align":"center","color":"#555B56"},
+        {"type":"text","x":80,"y":372,"w":920,"text":"开始工作前，先弄清楚三个问题","fontSize":30,"fontWeight":700,"align":"center","color":"#718395"},
+
+        {"type":"textBox","x":48,"y":442,"w":304,"h":144,"text":"这项工作\n要解决什么问题？","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":388,"y":442,"w":304,"h":144,"text":"最重要的目标\n是什么？","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":728,"y":442,"w":304,"h":144,"text":"做到什么程度\n才算真正完成？","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26},
+
+        {"type":"path","d":"M 200 586 C 200 645, 430 620, 480 690","stroke":"#879B82","strokeWidth":2.5,"fill":"none"},
+        {"type":"line","x1":540,"y1":586,"x2":540,"y2":690,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"path","d":"M 880 586 C 880 645, 650 620, 600 690","stroke":"#B97855","strokeWidth":2.5,"fill":"none"},
+        {"type":"textBox","x":250,"y":690,"w":580,"h":92,"text":"把精力用在真正重要的地方","fontSize":33,"fontWeight":760,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.5,"radius":34},
+
+        {"type":"line","x1":70,"y1":866,"x2":1010,"y2":866,"stroke":"#252724","strokeWidth":1,"opacity":0.18},
+        {"type":"text","x":70,"y":914,"w":390,"text":"做了多少事情","fontSize":32,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"arrow","x1":472,"y1":938,"x2":600,"y2":938,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":620,"y":914,"w":390,"text":"是否推动目标实现","fontSize":32,"fontWeight":760,"align":"center","color":"#B97855"},
+        {"type":"text","x":110,"y":1018,"w":860,"text":"不要只关注前者，还要关注后者。","fontSize":31,"fontWeight":520,"align":"center","color":"#555B56"},
+        {"type":"line","x1":260,"y1":1112,"x2":820,"y2":1112,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1160,"w":920,"text":"理解目标，才能把精力用在\n真正重要的地方。","fontSize":38,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从完成任务，转向创造结果",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":224,"w":940,"text":"不只展示工作量，更要说明实际贡献","fontSize":37,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"textBox","x":150,"y":302,"w":780,"h":82,"text":"同一项流程优化，可以有两种表达","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":30},
+
+        {"type":"text","x":60,"y":432,"w":420,"text":"只说工作量","fontSize":31,"fontWeight":740,"align":"center","color":"#879B82"},
+        {"type":"text","x":600,"y":432,"w":420,"text":"说明实际贡献","fontSize":31,"fontWeight":740,"align":"center","color":"#B97855"},
+        {"type":"line","x1":540,"y1":420,"x2":540,"y2":876,"stroke":"#252724","strokeWidth":1.5,"opacity":0.18},
+
+        {"type":"list","x":92,"y":506,"w":350,"items":["完成了多少任务","处理了多少需求","开了多少次会议","修改了多少环节"],"fontSize":31,"lineHeight":1.4,"rowGap":32,"bulletColor":"#879B82"},
+        {"type":"text","x":72,"y":790,"w":390,"text":"只能说明：\n做了多少事","fontSize":31,"fontWeight":680,"lineHeight":1.45,"align":"center","color":"#555B56"},
+
+        {"type":"textBox","x":620,"y":500,"w":380,"h":94,"text":"原来的流程\n有什么问题？","fontSize":28,"fontWeight":670,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.3,"radius":24},
+        {"type":"arrow","x1":810,"y1":600,"x2":810,"y2":630,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":620,"y":636,"w":380,"h":94,"text":"自己采取了\n什么措施？","fontSize":28,"fontWeight":670,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"arrow","x1":810,"y1":736,"x2":810,"y2":766,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":620,"y":772,"w":380,"h":94,"text":"优化后发生了\n什么变化？","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+
+        {"type":"line","x1":70,"y1":926,"x2":1010,"y2":926,"stroke":"#252724","strokeWidth":1,"opacity":0.18},
+        {"type":"text","x":90,"y":970,"w":900,"text":"工作量说明做了多少事；\n实际结果更能体现工作的价值。","fontSize":33,"fontWeight":600,"lineHeight":1.45,"align":"center","color":"#4F554F"},
+        {"type":"line","x1":250,"y1":1118,"x2":830,"y2":1118,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1162,"w":920,"text":"从描述自己做了什么，\n转向说明自己带来了什么。","fontSize":38,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "留下证据，而不是只靠印象",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":224,"w":940,"text":"让自己的贡献有迹可循","fontSize":39,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":294,"w":920,"text":"别等到绩效、晋升或争取机会时，\n才开始回忆自己做过什么。","fontSize":30,"fontWeight":520,"lineHeight":1.45,"align":"center","color":"#555B56"},
+
+        {"type":"textBox","x":400,"y":410,"w":280,"h":84,"text":"贡献","fontSize":34,"fontWeight":780,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.5,"radius":34},
+        {"type":"path","d":"M 540 494 C 540 535, 200 520, 200 565","stroke":"#879B82","strokeWidth":2.5,"fill":"none"},
+        {"type":"line","x1":540,"y1":494,"x2":540,"y2":565,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"path","d":"M 540 494 C 540 535, 880 520, 880 565","stroke":"#B97855","strokeWidth":2.5,"fill":"none"},
+
+        {"type":"textBox","x":48,"y":565,"w":304,"h":152,"text":"记录成果\n项目交付 · 问题解决\n流程优化","fontSize":28,"fontWeight":670,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":388,"y":565,"w":304,"h":152,"text":"保存数据\n效率提升 · 成本变化\n质量改善","fontSize":28,"fontWeight":670,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":728,"y":565,"w":304,"h":152,"text":"留下反馈\n客户评价 · 团队认可\n协作反馈","fontSize":28,"fontWeight":670,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26},
+
+        {"type":"text","x":70,"y":772,"w":940,"text":"价值不一定都能用数字衡量","fontSize":32,"fontWeight":740,"align":"center","color":"#718395"},
+        {"type":"rect","x":60,"y":836,"w":960,"h":210,"fill":"none","stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 7","radius":28},
+        {"type":"text","x":90,"y":868,"w":900,"text":"数字之外，也要记录这些能力","fontSize":29,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"text","x":74,"y":950,"w":292,"text":"解决复杂问题","fontSize":29,"fontWeight":680,"align":"center","color":"#252724"},
+        {"type":"line","x1":382,"y1":944,"x2":382,"y2":1004,"stroke":"#718395","strokeWidth":1.5,"opacity":0.35},
+        {"type":"text","x":394,"y":950,"w":292,"text":"提前识别风险","fontSize":29,"fontWeight":680,"align":"center","color":"#252724"},
+        {"type":"line","x1":698,"y1":944,"x2":698,"y2":1004,"stroke":"#718395","strokeWidth":1.5,"opacity":0.35},
+        {"type":"text","x":710,"y":950,"w":292,"text":"协调资源","fontSize":29,"fontWeight":680,"align":"center","color":"#252724"},
+
+        {"type":"line","x1":250,"y1":1126,"x2":830,"y2":1126,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1170,"w":920,"text":"不要只让贡献存在于记忆中，\n要让它有事实支撑。","fontSize":38,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "主动沟通，而不是等待别人发现",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":220,"w":940,"text":"让重要的工作被及时理解","fontSize":38,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":284,"w":920,"text":"别人不能自动了解你的工作过程。\n关键工作没有被传递，就很难被准确理解。","fontSize":29,"fontWeight":520,"lineHeight":1.45,"align":"center","color":"#555B56"},
+
+        {"type":"textBox","x":48,"y":408,"w":304,"h":154,"text":"事前\n明确目标、工作计划\n和预期结果","fontSize":28,"fontWeight":670,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"arrow","x1":360,"y1":485,"x2":380,"y2":485,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":388,"y":408,"w":304,"h":154,"text":"事中\n同步进展、重要问题\n和解决方案","fontSize":28,"fontWeight":670,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"arrow","x1":700,"y1":485,"x2":720,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":728,"y":408,"w":304,"h":154,"text":"事后\n总结成果、实际贡献\n和后续计划","fontSize":28,"fontWeight":670,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26},
+
+        {"type":"line","x1":70,"y1":628,"x2":1010,"y2":628,"stroke":"#252724","strokeWidth":1,"opacity":0.18},
+        {"type":"text","x":80,"y":666,"w":920,"text":"一次汇报，可以沿着这条线讲清楚","fontSize":30,"fontWeight":720,"align":"center","color":"#718395"},
+
+        {"type":"textBox","x":48,"y":738,"w":214,"h":92,"text":"目标是什么","fontSize":28,"fontWeight":690,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.3,"radius":24},
+        {"type":"arrow","x1":268,"y1":784,"x2":290,"y2":784,"stroke":"#879B82","strokeWidth":2.7},
+        {"type":"textBox","x":296,"y":738,"w":214,"h":92,"text":"做了什么","fontSize":28,"fontWeight":690,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"arrow","x1":516,"y1":784,"x2":538,"y2":784,"stroke":"#718395","strokeWidth":2.7},
+        {"type":"textBox","x":544,"y":738,"w":240,"h":92,"text":"取得什么结果","fontSize":28,"fontWeight":690,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"arrow","x1":790,"y1":784,"x2":812,"y2":784,"stroke":"#B97855","strokeWidth":2.7},
+        {"type":"textBox","x":818,"y":738,"w":214,"h":92,"text":"下一步怎么做","fontSize":28,"fontWeight":690,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.3,"radius":24},
+
+        {"type":"text","x":100,"y":912,"w":880,"text":"主动沟通不是邀功，而是减少信息差。","fontSize":33,"fontWeight":680,"align":"center","color":"#555B56"},
+        {"type":"line","x1":250,"y1":1042,"x2":830,"y2":1042,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1094,"w":920,"text":"不要只埋头做事，\n也要让重要的工作被看见。","fontSize":39,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "沉淀经验，而不是重复劳动",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":224,"w":940,"text":"让一次贡献，变成持续的价值","fontSize":38,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":288,"w":920,"text":"相似问题每次都从头解决，\n过去的经验就没有得到充分利用。","fontSize":29,"fontWeight":520,"lineHeight":1.45,"align":"center","color":"#555B56"},
+
+        {"type":"textBox","x":340,"y":400,"w":400,"h":90,"text":"解决一次问题","fontSize":33,"fontWeight":760,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.5,"radius":32},
+        {"type":"arrow","x1":540,"y1":496,"x2":540,"y2":552,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":590,"r":31,"fill":"none","stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":390,"y":642,"w":300,"text":"把经验沉淀下来","fontSize":30,"fontWeight":720,"align":"center","color":"#718395"},
+
+        {"type":"line","x1":540,"y1":621,"x2":540,"y2":700,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":180,"y1":700,"x2":900,"y2":700,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":180,"y1":700,"x2":180,"y2":738,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":420,"y1":700,"x2":420,"y2":738,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":660,"y1":700,"x2":660,"y2":738,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":900,"y1":700,"x2":900,"y2":738,"stroke":"#B97855","strokeWidth":2.5},
+
+        {"type":"circle","cx":180,"cy":760,"r":20,"fill":"none","stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":70,"y":808,"w":220,"text":"整理成文档","fontSize":29,"fontWeight":680,"align":"center","color":"#252724"},
+        {"type":"circle","cx":420,"cy":760,"r":20,"fill":"none","stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":300,"y":808,"w":240,"text":"转化为标准流程","fontSize":29,"fontWeight":680,"align":"center","color":"#252724"},
+        {"type":"circle","cx":660,"cy":760,"r":20,"fill":"none","stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":540,"y":808,"w":240,"text":"沉淀为工具和模板","fontSize":29,"fontWeight":680,"align":"center","color":"#252724"},
+        {"type":"circle","cx":900,"cy":760,"r":20,"fill":"none","stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":790,"y":808,"w":220,"text":"分享给团队","fontSize":29,"fontWeight":680,"align":"center","color":"#252724"},
+
+        {"type":"path","d":"M 180 870 C 180 920, 430 900, 480 956","stroke":"#879B82","strokeWidth":2.5,"fill":"none"},
+        {"type":"path","d":"M 420 870 C 420 915, 500 910, 520 956","stroke":"#879B82","strokeWidth":2.5,"fill":"none"},
+        {"type":"path","d":"M 660 870 C 660 915, 580 910, 560 956","stroke":"#B97855","strokeWidth":2.5,"fill":"none"},
+        {"type":"path","d":"M 900 870 C 900 920, 650 900, 600 956","stroke":"#B97855","strokeWidth":2.5,"fill":"none"},
+        {"type":"textBox","x":270,"y":956,"w":540,"h":94,"text":"让更多人解决类似问题","fontSize":33,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":32},
+
+        {"type":"text","x":100,"y":1100,"w":880,"text":"解决一次问题，是创造价值。\n让方法可以复用，是在放大价值。","fontSize":32,"fontWeight":650,"lineHeight":1.48,"align":"center","color":"#4F554F"},
+        {"type":"line","x1":260,"y1":1212,"x2":820,"y2":1212,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1240,"w":920,"text":"从完成一件事，到形成持续创造价值的能力。","fontSize":34,"fontWeight":780,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "让价值被看见，不等于刻意表现自己。",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":70,"y":226,"w":940,"text":"我们不需要：","fontSize":30,"fontWeight":720,"color":"#718395"},
+        {"type":"text","x":70,"y":294,"w":430,"text":"把自己包装得\n无所不能","fontSize":31,"fontWeight":650,"lineHeight":1.42,"align":"center","color":"#555B56"},
+        {"type":"line","x1":540,"y1":286,"x2":540,"y2":382,"stroke":"#718395","strokeWidth":1.5,"opacity":0.4},
+        {"type":"text","x":580,"y":294,"w":430,"text":"制造忙碌来证明\n自己的重要性","fontSize":31,"fontWeight":650,"lineHeight":1.42,"align":"center","color":"#555B56"},
+        {"type":"line","x1":70,"y1":420,"x2":1010,"y2":420,"stroke":"#252724","strokeWidth":1,"opacity":0.18},
+
+        {"type":"text","x":70,"y":458,"w":940,"text":"真正值得关注的是：","fontSize":30,"fontWeight":720,"color":"#718395"},
+        {"type":"numberedRow","x":120,"y":528,"w":840,"number":"1","text":"有没有解决实际问题？","diameter":54,"gap":26,"numberFontSize":28,"fontSize":32,"fontWeight":650,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":120,"y":628,"w":840,"number":"2","text":"有没有创造真实成果？","diameter":54,"gap":26,"numberFontSize":28,"fontSize":32,"fontWeight":650,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":120,"y":728,"w":840,"number":"3","text":"有没有让团队因为自己的工作而变得更好？","diameter":54,"gap":26,"numberFontSize":28,"fontSize":32,"fontWeight":650,"accent":"#B97855","fill":"none"},
+
+        {"type":"line","x1":70,"y1":824,"x2":1010,"y2":824,"stroke":"#252724","strokeWidth":1,"opacity":0.18},
+        {"type":"textBox","x":60,"y":870,"w":440,"h":120,"text":"创造价值\n是工作的基础","fontSize":31,"fontWeight":730,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"textBox","x":580,"y":870,"w":440,"h":120,"text":"让价值被理解\n是职场中的另一种能力","fontSize":31,"fontWeight":730,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28},
+
+        {"type":"rect","x":60,"y":1036,"w":960,"h":106,"fill":"none","stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 7","radius":26},
+        {"type":"text","x":90,"y":1066,"w":900,"text":"组织环境和评价机制，也会影响价值能否得到认可。","fontSize":29,"fontWeight":630,"align":"center","color":"#555B56"},
+        {"type":"text","x":90,"y":1176,"w":900,"text":"至少，我们可以让每一份贡献\n有迹可循、有据可讲。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"align":"center","color":"#4F554F"},
+        {"type":"line","x1":260,"y1":1280,"x2":820,"y2":1280,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1302,"w":920,"text":"不必刻意证明自己有多重要，但要让自己的价值有机会被看见。","fontSize":30,"fontWeight":780,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
