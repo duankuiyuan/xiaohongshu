@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "topic": "主动尝试",
+    "publishTitle": "一定要主动尝试",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "尝试的价值不是保证成功，而是获得想象无法提供的真实信息。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "一定要主动尝试",
+      "subtitle": "别让想象，替你做决定。",
+      "elements": [
+        {"type":"text","x":72,"y":380,"w":408,"text":"想象阶段","fontSize":40,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":72,"y":442,"w":408,"text":"不确定 · 担心 · 猜测","fontSize":29,"fontWeight":500,"color":"#4C504B","align":"center"},
+
+        {"type":"text","x":600,"y":380,"w":408,"text":"尝试阶段","fontSize":40,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"text","x":600,"y":442,"w":408,"text":"行动 · 接触 · 验证","fontSize":29,"fontWeight":500,"color":"#4C504B","align":"center"},
+
+        {"type":"line","x1":120,"y1":520,"x2":470,"y2":520,"stroke":"#D9C9A5","strokeWidth":2,"opacity":0.75},
+        {"type":"line","x1":610,"y1":520,"x2":960,"y2":520,"stroke":"#D9C9A5","strokeWidth":2,"opacity":0.75},
+
+        {"type":"text","x":72,"y":632,"w":408,"text":"反馈阶段","fontSize":40,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"text","x":72,"y":694,"w":408,"text":"发现问题 · 获得信息","fontSize":29,"fontWeight":500,"color":"#4C504B","align":"center"},
+
+        {"type":"text","x":600,"y":632,"w":408,"text":"成长阶段","fontSize":40,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":600,"y":694,"w":408,"text":"积累经验 · 拓展可能","fontSize":29,"fontWeight":500,"color":"#4C504B","align":"center"},
+
+        {"type":"text","x":470,"y":842,"w":140,"text":"↻","fontSize":64,"fontWeight":500,"color":"#B97855","align":"center"},
+        {"type":"text","x":100,"y":938,"w":880,"text":"继续尝试，形成成长循环","fontSize":38,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"text","x":100,"y":1008,"w":880,"text":"用真实经历，替代主观想象","fontSize":31,"fontWeight":600,"color":"#718395","align":"center"},
+        {"type":"path","d":"M 228 1090 C 330 1155, 750 1155, 852 1090","fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"9 8"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不尝试，只能依靠想象判断",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":70,"text":"01","fontSize":28,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":48,"y":226,"w":984,"text":"很多时候，迟迟不行动，是因为脑海里有太多未经验证的假设。","fontSize":32,"fontWeight":500,"lineHeight":1.45,"color":"#4C504B"},
+
+        {"type":"list","x":80,"y":322,"w":430,"items":["担心自己做不好。","怀疑自己不适合。"],"fontSize":32,"fontWeight":650,"lineHeight":1.4,"rowGap":52,"bulletColor":"#718395"},
+        {"type":"list","x":550,"y":322,"w":450,"items":["害怕投入时间却没有结果。","总觉得还需要再准备一段时间。"],"fontSize":32,"fontWeight":650,"lineHeight":1.4,"rowGap":36,"bulletColor":"#718395"},
+
+        {"type":"line","x1":72,"y1":541,"x2":292,"y2":541,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 8","opacity":0.65},
+        {"type":"text","x":302,"y":521,"w":476,"text":"这些判断，未必来自真实经历","fontSize":30,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"line","x1":788,"y1":541,"x2":1008,"y2":541,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 8","opacity":0.65},
+
+        {"type":"text","x":70,"y":620,"w":350,"text":"以为自己不擅长表达","fontSize":32,"fontWeight":700,"color":"#252724"},
+        {"type":"arrow","x1":430,"y1":642,"x2":602,"y2":642,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":630,"y":620,"w":380,"text":"可能只是缺少练习","fontSize":32,"fontWeight":500,"color":"#4C504B"},
+
+        {"type":"text","x":70,"y":748,"w":390,"text":"觉得自己不适合某个领域","fontSize":32,"fontWeight":700,"color":"#252724"},
+        {"type":"arrow","x1":470,"y1":770,"x2":602,"y2":770,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":630,"y":748,"w":380,"text":"可能只是还没真正接触","fontSize":32,"fontWeight":500,"color":"#4C504B"},
+
+        {"type":"text","x":70,"y":884,"w":940,"text":"没有尝试之前，很多结论都只是猜测。","fontSize":38,"fontWeight":800,"color":"#B97855","align":"center"},
+
+        {"type":"circle","cx":225,"cy":1090,"r":94,"fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"10 9"},
+        {"type":"text","x":130,"y":1069,"w":190,"text":"主观想象","fontSize":34,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":335,"y1":1090,"x2":744,"y2":1090,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":470,"y":1028,"w":140,"text":"尝试","fontSize":30,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"circle","cx":855,"cy":1090,"r":94,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":760,"y":1069,"w":190,"text":"真实经历","fontSize":34,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"text","x":90,"y":1235,"w":900,"text":"尝试，就是用真实经历替代主观想象。","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "尝试让你发现真正的问题",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":70,"text":"02","fontSize":28,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":70,"y":226,"w":940,"text":"有些问题，不是想出来的，而是做出来的。","fontSize":34,"fontWeight":750,"color":"#252724","align":"center"},
+
+        {"type":"textBox","x":130,"y":324,"w":820,"minHeight":90,"text":"看教程：觉得自己已经理解","fontSize":34,"fontWeight":700,"fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"9 8","color":"#718395"},
+        {"type":"arrow","x1":540,"y1":430,"x2":540,"y2":500,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":130,"y":512,"w":820,"minHeight":90,"text":"真正动手做一个项目","fontSize":34,"fontWeight":750,"fill":"none","stroke":"#B97855","strokeWidth":3,"color":"#B97855"},
+        {"type":"arrow","x1":540,"y1":618,"x2":540,"y2":684,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"circle","cx":200,"cy":812,"r":104,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":108,"y":767,"w":184,"text":"概念理解\n并不完整","fontSize":30,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":812,"r":104,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":448,"y":767,"w":184,"text":"知识不会\n实际应用","fontSize":30,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":880,"cy":812,"r":104,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":788,"y":767,"w":184,"text":"问题超出\n原有认知","fontSize":30,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":200,"y1":916,"x2":200,"y2":972,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":916,"x2":540,"y2":972,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":880,"y1":916,"x2":880,"y2":972,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":200,"y1":972,"x2":880,"y2":972,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":972,"x2":540,"y2":1028,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":130,"y":1040,"w":820,"minHeight":86,"text":"这时，你才知道真正需要补充什么","fontSize":34,"fontWeight":750,"fill":"none","stroke":"#879B82","strokeWidth":3,"color":"#879B82"},
+        {"type":"text","x":80,"y":1155,"w":920,"text":"尝试不只是检验会不会，更会让隐藏的问题浮现。","fontSize":30,"fontWeight":500,"color":"#4C504B","align":"center"},
+        {"type":"text","x":70,"y":1230,"w":940,"text":"不行动，你只能猜测自己的不足；\n行动之后，才能看见真正的差距。","fontSize":34,"fontWeight":800,"lineHeight":1.4,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "尝试能积累经验，也能建立信心",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":70,"text":"03","fontSize":28,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":70,"y":226,"w":940,"text":"信心不一定是行动的前提，也可以是行动的结果。","fontSize":34,"fontWeight":750,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":240,"y1":434,"x2":480,"y2":434,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":600,"y1":434,"x2":840,"y2":434,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":180,"cy":434,"r":56,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":118,"y":414,"w":124,"text":"第一次","fontSize":28,"fontWeight":750,"color":"#718395","align":"center"},
+        {"type":"circle","cx":540,"cy":434,"r":56,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":478,"y":414,"w":124,"text":"第二次","fontSize":28,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"circle","cx":900,"cy":434,"r":56,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":838,"y":414,"w":124,"text":"第三次","fontSize":28,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"text","x":70,"y":526,"w":220,"text":"紧张、思路混乱","fontSize":30,"fontWeight":600,"color":"#4C504B","align":"center"},
+        {"type":"text","x":410,"y":526,"w":260,"text":"开始知道如何\n整理观点","fontSize":30,"fontWeight":600,"lineHeight":1.35,"color":"#4C504B","align":"center"},
+        {"type":"text","x":770,"y":526,"w":260,"text":"根据听众反应\n调整表达","fontSize":30,"fontWeight":600,"lineHeight":1.35,"color":"#4C504B","align":"center"},
+
+        {"type":"text","x":80,"y":662,"w":920,"text":"每一次尝试，都在积累新的经验。","fontSize":34,"fontWeight":750,"color":"#879B82","align":"center"},
+
+        {"type":"arrow","x1":298,"y1":848,"x2":432,"y2":848,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":648,"y1":848,"x2":782,"y2":848,"stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":190,"cy":848,"r":96,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":96,"y":806,"w":188,"text":"完成任务\n克服困难","fontSize":30,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":848,"r":96,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":446,"y":827,"w":188,"text":"掌握经验","fontSize":32,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"circle","cx":890,"cy":848,"r":96,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":796,"y":827,"w":188,"text":"自我效能感","fontSize":30,"fontWeight":750,"color":"#718395","align":"center"},
+        {"type":"text","x":80,"y":982,"w":920,"text":"班杜拉自我效能理论：掌握经验是重要来源之一。","fontSize":29,"fontWeight":500,"color":"#5A5E58","align":"center"},
+
+        {"type":"text","x":80,"y":1110,"w":920,"text":"你不是因为相信自己能做到，才有了行动；\n也可能是因为一次次做到，才越来越相信自己。","fontSize":36,"fontWeight":800,"lineHeight":1.45,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "尝试让你发现更多可能性",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":70,"text":"04","fontSize":28,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":60,"y":226,"w":960,"text":"熟悉的环境，容易让我们用过去的经验判断未来。","fontSize":32,"fontWeight":500,"color":"#4C504B","align":"center"},
+
+        {"type":"line","x1":478,"y1":574,"x2":286,"y2":677,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":598,"x2":540,"y2":732,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":602,"y1":574,"x2":794,"y2":677,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":510,"r":88,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":452,"y":489,"w":176,"text":"一次尝试","fontSize":34,"fontWeight":800,"color":"#B97855","align":"center"},
+
+        {"type":"circle","cx":190,"cy":780,"r":126,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":72,"y":718,"w":236,"text":"能力\n接触后才知道\n能否掌握","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":858,"r":126,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":422,"y":796,"w":236,"text":"方向\n真正走近后\n才知道是否适合","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":890,"cy":780,"r":126,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":772,"y":718,"w":236,"text":"机会\n主动参与后\n才有机会发现","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+
+        {"type":"text","x":90,"y":1034,"w":900,"text":"一次尝试，可能带来一次新的认识。","fontSize":32,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"text","x":70,"y":1120,"w":280,"text":"写一篇文章","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":348,"y1":1142,"x2":476,"y2":1142,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":500,"y":1120,"w":500,"text":"发现自己喜欢研究和表达","fontSize":30,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":70,"y":1200,"w":280,"text":"学习一项新技能","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":348,"y1":1222,"x2":476,"y2":1222,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":500,"y":1200,"w":500,"text":"发现它能解决工作中的实际问题","fontSize":30,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":70,"y":1296,"w":940,"text":"不接触，就很难知道自己还有哪些可能性。","fontSize":32,"fontWeight":800,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "如何把主动尝试变成一种能力？",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":70,"text":"05","fontSize":28,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":70,"y":226,"w":940,"text":"主动尝试，不是盲目行动。","fontSize":34,"fontWeight":750,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":610,"y1":450,"x2":780,"y2":590,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":820,"y1":735,"x2":610,"y2":860,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":470,"y1":860,"x2":260,"y2":735,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":300,"y1":590,"x2":470,"y2":450,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"circle","cx":540,"cy":390,"r":90,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":450,"y":342,"w":180,"text":"01\n明确目标","fontSize":30,"fontWeight":800,"lineHeight":1.4,"color":"#B97855","align":"center"},
+        {"type":"text","x":370,"y":495,"w":340,"text":"想验证什么？想获得什么？","fontSize":28,"fontWeight":600,"color":"#4C504B","align":"center"},
+
+        {"type":"circle","cx":850,"cy":650,"r":90,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":760,"y":602,"w":180,"text":"02\n降低门槛","fontSize":30,"fontWeight":800,"lineHeight":1.4,"color":"#879B82","align":"center"},
+        {"type":"text","x":745,"y":768,"w":270,"text":"先完成一个\n最小行动","fontSize":28,"fontWeight":600,"lineHeight":1.35,"color":"#4C504B","align":"center"},
+
+        {"type":"circle","cx":540,"cy":920,"r":90,"fill":"none","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":450,"y":872,"w":180,"text":"03\n获取反馈","fontSize":30,"fontWeight":800,"lineHeight":1.4,"color":"#718395","align":"center"},
+        {"type":"text","x":365,"y":1028,"w":350,"text":"观察实际结果，发现自己的不足和方法中的问题","fontSize":28,"fontWeight":600,"lineHeight":1.35,"color":"#4C504B","align":"center"},
+
+        {"type":"circle","cx":230,"cy":650,"r":90,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":140,"y":602,"w":180,"text":"04\n复盘调整","fontSize":30,"fontWeight":800,"lineHeight":1.4,"color":"#879B82","align":"center"},
+        {"type":"text","x":65,"y":768,"w":330,"text":"总结经验，调整方向，\n再进行下一次尝试","fontSize":28,"fontWeight":600,"lineHeight":1.35,"color":"#4C504B","align":"center"},
+
+        {"type":"text","x":430,"y":600,"w":220,"text":"每一步\n都带来\n新信息","fontSize":31,"fontWeight":800,"lineHeight":1.35,"color":"#252724","align":"center"},
+
+        {"type":"text","x":350,"y":1120,"w":380,"text":"按成本与可逆性判断","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"line","x1":540,"y1":1170,"x2":540,"y2":1280,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":70,"y":1182,"w":420,"text":"低成本、可调整","fontSize":30,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"text","x":70,"y":1235,"w":420,"text":"可以尽早行动","fontSize":29,"fontWeight":600,"color":"#4C504B","align":"center"},
+        {"type":"text","x":590,"y":1182,"w":420,"text":"高成本、不可逆","fontSize":30,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"text","x":590,"y":1235,"w":420,"text":"先做小规模验证","fontSize":29,"fontWeight":600,"color":"#4C504B","align":"center"},
+        {"type":"text","x":60,"y":1290,"w":960,"text":"不必一步到位，但要让每一步都带来新的信息。","fontSize":29,"fontWeight":750,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不要让未经验证的想象，\n提前替自己关闭可能性",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":65,"y":286,"w":950,"text":"总是待在熟悉的环境里，很容易用过去的经验解释未来，\n用有限的经历判断自己的能力。","fontSize":31,"fontWeight":500,"lineHeight":1.45,"color":"#4C504B","align":"center"},
+        {"type":"text","x":70,"y":405,"w":940,"text":"但世界远比我们的想象复杂。","fontSize":34,"fontWeight":750,"color":"#718395","align":"center"},
+
+        {"type":"text","x":70,"y":530,"w":130,"text":"事情","fontSize":34,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"text","x":260,"y":530,"w":180,"text":"不尝试","fontSize":34,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":470,"y1":553,"x2":650,"y2":553,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":700,"y":530,"w":310,"text":"不知道结果","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"line","x1":90,"y1":632,"x2":990,"y2":632,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 9","opacity":0.45},
+
+        {"type":"text","x":70,"y":710,"w":130,"text":"能力","fontSize":34,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"text","x":260,"y":710,"w":180,"text":"不实践","fontSize":34,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":470,"y1":733,"x2":650,"y2":733,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":700,"y":710,"w":310,"text":"无法真正掌握","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"line","x1":90,"y1":812,"x2":990,"y2":812,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 9","opacity":0.45},
+
+        {"type":"text","x":70,"y":890,"w":130,"text":"方向","fontSize":34,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"text","x":260,"y":890,"w":180,"text":"不接触","fontSize":34,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":470,"y1":913,"x2":650,"y2":913,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":700,"y":890,"w":310,"text":"很难发现","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+
+        {"type":"text","x":80,"y":1035,"w":920,"text":"主动尝试，不是要求自己每次都成功，\n而是让自己有机会获得新的经验、认识和选择。","fontSize":33,"fontWeight":600,"lineHeight":1.45,"color":"#4C504B","align":"center"},
+        {"type":"text","x":80,"y":1190,"w":920,"text":"比起一直思考自己能不能做到，不如先做一点，\n再让现实告诉你答案。","fontSize":36,"fontWeight":800,"lineHeight":1.45,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
+
