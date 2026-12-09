@@ -1,0 +1,162 @@
+{
+  "meta": {
+    "topic": "人生选择与决定的可逆性",
+    "publishTitle": "做人生选择，先判断能不能重来",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者在做选择前，先根据能否重来判断应该尝试还是先验证"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "做人生选择，\n先判断能不能重来",
+      "titleSize": 68,
+      "subtitle": "选择之前，先判断代价。",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"textBox","x":108,"y":446,"w":864,"minHeight":122,"text":"选错后，能否低成本调整？","fontSize":40,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"line","x1":540,"y1":578,"x2":540,"y2":630,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":630,"x2":810,"y2":630,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":270,"y1":630,"x2":270,"y2":684,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":810,"y1":630,"x2":810,"y2":684,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":72,"y":700,"w":396,"text":"能","fontSize":43,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"text","x":612,"y":700,"w":396,"text":"不能","fontSize":43,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":270,"y1":760,"x2":270,"y2":812,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":810,"y1":760,"x2":810,"y2":812,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":72,"y":824,"w":396,"minHeight":176,"text":"小范围尝试\n用反馈验证","fontSize":37,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":612,"y":824,"w":396,"minHeight":176,"text":"充分评估\n核实风险与退路","fontSize":37,"fontWeight":740,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么有些决定要慢一点？",
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":80,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":72,"y":228,"w":936,"text":"我们常常用同一种方式做决定：","fontSize":32,"fontWeight":520,"color":"#718395","align":"center"},
+        {"type":"text","x":90,"y":340,"w":360,"text":"小事\n反复纠结","fontSize":48,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center"},
+        {"type":"text","x":630,"y":340,"w":360,"text":"大事\n却凭感觉","fontSize":48,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center"},
+        {"type":"line","x1":270,"y1":495,"x2":270,"y2":548,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":810,"y1":495,"x2":810,"y2":548,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":548,"x2":810,"y2":548,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":548,"x2":540,"y2":610,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":104,"y":625,"w":872,"text":"但不同的决定，\n选错之后的代价并不一样。","fontSize":40,"fontWeight":760,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":790,"w":840,"text":"真正需要先想清楚的，\n不只是“哪个选项更好”，","fontSize":32,"fontWeight":520,"lineHeight":1.48,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":540,"y1":925,"x2":540,"y2":977,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":170,"y":990,"w":740,"minHeight":176,"text":"如果选错了，\n我能不能调整？","fontSize":47,"fontWeight":790,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先分清两类决定",
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":80,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":72,"y":228,"w":936,"text":"做出决定之后","fontSize":31,"fontWeight":520,"color":"#718395","align":"center"},
+        {"type":"text","x":65,"y":310,"w":410,"text":"① 可逆的决定","fontSize":40,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":605,"y":310,"w":410,"text":"② 难以逆转的决定","fontSize":40,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"line","x1":160,"y1":407,"x2":920,"y2":407,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"circle","cx":160,"cy":407,"r":11,"fill":"#879B82"},
+        {"type":"circle","cx":920,"cy":407,"r":11,"fill":"#718395"},
+        {"type":"text","x":60,"y":450,"w":430,"text":"做了之后，可以修改或退出。\n即使选得不够好，\n损失也比较可控。","fontSize":30,"fontWeight":500,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":590,"y":450,"w":430,"text":"一旦做出，可能影响长期的\n时间、收入、关系或发展机会，\n恢复原状的成本较高。","fontSize":30,"fontWeight":500,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"line","x1":72,"y1":650,"x2":1008,"y2":650,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":710,"w":900,"text":"可逆与不可逆不是绝对的。","fontSize":41,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":90,"y":815,"w":900,"text":"关键要看两件事：","fontSize":31,"fontWeight":520,"color":"#718395","align":"center"},
+        {"type":"text","x":72,"y":930,"w":430,"text":"能不能撤回？","fontSize":43,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":540,"y1":900,"x2":540,"y2":1085,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":578,"y":905,"w":430,"text":"撤回需要付出\n多大代价？","fontSize":43,"fontWeight":780,"lineHeight":1.42,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "做决定前，先问自己3个问题",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":80,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"numberedRow","x":72,"y":230,"w":936,"number":"01","text":"如果选错了，能撤回吗？","diameter":66,"gap":26,"numberFontSize":28,"fontSize":37,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":164,"y":310,"w":800,"text":"是可以随时调整，\n还是很难回到原来的状态？","fontSize":30,"fontWeight":500,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"line","x1":164,"y1":420,"x2":980,"y2":420,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"numberedRow","x":72,"y":460,"w":936,"number":"02","text":"最坏的结果，我能承受吗？","diameter":66,"gap":26,"numberFontSize":28,"fontSize":37,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":164,"y":540,"w":800,"text":"需要付出多少时间、金钱和机会成本？\n会不会影响自己的基本生活？","fontSize":30,"fontWeight":500,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"line","x1":164,"y1":650,"x2":980,"y2":650,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"numberedRow","x":72,"y":690,"w":936,"number":"03","text":"能不能先小范围尝试？","diameter":66,"gap":26,"numberFontSize":28,"fontSize":37,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":164,"y":770,"w":800,"text":"能否先做一个项目、体验一段时间，\n或通过有限投入验证关键假设？","fontSize":30,"fontWeight":500,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"arrow","x1":540,"y1":925,"x2":540,"y2":1018,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":110,"y":1040,"w":860,"text":"这3个问题，能帮你判断：","fontSize":31,"fontWeight":520,"color":"#718395","align":"center"},
+        {"type":"text","x":90,"y":1115,"w":900,"text":"现在应该行动，还是继续验证。","fontSize":43,"fontWeight":790,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "能重来的决定：先试，再优化",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":80,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":72,"y":228,"w":936,"text":"如果一件事试错成本较低，\n就不必等到所有信息都齐全。","fontSize":32,"fontWeight":560,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"textBox","x":48,"y":365,"w":296,"minHeight":158,"text":"① 限定投入\n少量时间和资源","fontSize":31,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":354,"y1":444,"x2":386,"y2":444,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":392,"y":365,"w":296,"minHeight":158,"text":"② 设定期限\n明确尝试周期","fontSize":31,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":698,"y1":444,"x2":730,"y2":444,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":736,"y":350,"w":296,"minHeight":188,"text":"③ 根据反馈调整\n继续／改变／停止","fontSize":30,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"path","d":"M 884 548 C 860 690, 230 690, 196 548","stroke":"#B97855","strokeWidth":3,"fill":"none","strokeDasharray":"8 7"},
+        {"type":"arrow","x1":196,"y1":590,"x2":196,"y2":540,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":330,"y":595,"w":420,"text":"用结果决定下一步投入","fontSize":29,"fontWeight":620,"color":"#B97855","align":"center"},
+        {"type":"line","x1":72,"y1":730,"x2":1008,"y2":730,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":72,"y":780,"w":936,"text":"例如：想尝试转行","fontSize":32,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":62,"y":860,"w":956,"text":"先做相关项目  →  了解岗位要求\n→  验证能力与兴趣  →  再决定是否投入更多","fontSize":31,"fontWeight":560,"lineHeight":1.55,"color":"#252724","align":"center"},
+        {"type":"line","x1":190,"y1":1030,"x2":890,"y2":1030,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":92,"y":1080,"w":896,"text":"先用小行动获取信息，\n再决定下一步投入多少。","fontSize":42,"fontWeight":790,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "难重来的决定：先验证，再承诺",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":80,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":72,"y":228,"w":936,"text":"如果一个决定影响重大，而且很难撤回，\n就不能只凭一时的感觉。","fontSize":32,"fontWeight":560,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":72,"y":350,"w":936,"text":"做出承诺前，先完成3件事：","fontSize":31,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"textBox","x":48,"y":430,"w":296,"minHeight":190,"text":"① 核实关键事实\n哪些信息会直接\n影响最终判断？","fontSize":29,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"textBox","x":392,"y":430,"w":296,"minHeight":190,"text":"② 评估最坏情况\n若没有按预期发展\n能否承担后果？","fontSize":29,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"textBox","x":736,"y":430,"w":296,"minHeight":190,"text":"③ 准备退路\n是否有备用方案？\n何时重新评估？","fontSize":29,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"line","x1":196,"y1":630,"x2":196,"y2":690,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":630,"x2":540,"y2":690,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":884,"y1":630,"x2":884,"y2":690,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":196,"y1":690,"x2":884,"y2":690,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":690,"x2":540,"y2":750,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":360,"y":765,"w":360,"minHeight":104,"text":"做出承诺","fontSize":41,"fontWeight":790,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"line","x1":160,"y1":940,"x2":920,"y2":940,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":92,"y":990,"w":896,"text":"谨慎，不等于等到百分之百确定。","fontSize":37,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":92,"y":1090,"w":896,"text":"而是尽可能减少那些\n原本可以提前发现的风险。","fontSize":43,"fontWeight":790,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "人生很少给我们标准答案。",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":230,"w":936,"text":"但我们可以决定：","fontSize":32,"fontWeight":520,"color":"#718395","align":"center"},
+        {"type":"text","x":70,"y":330,"w":420,"text":"哪些事，\n可以先试了再说","fontSize":39,"fontWeight":740,"lineHeight":1.45,"color":"#879B82","align":"center"},
+        {"type":"line","x1":540,"y1":315,"x2":540,"y2":500,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":590,"y":330,"w":420,"text":"哪些事，\n需要想清代价再走","fontSize":39,"fontWeight":740,"lineHeight":1.45,"color":"#B97855","align":"center"},
+        {"type":"line","x1":150,"y1":545,"x2":930,"y2":545,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":605,"w":900,"text":"成熟的决策，\n不是保证每次都选对，","fontSize":48,"fontWeight":790,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":48,"y":825,"w":300,"text":"什么时候\n该行动","fontSize":34,"fontWeight":700,"lineHeight":1.4,"color":"#879B82","align":"center"},
+        {"type":"text","x":390,"y":825,"w":300,"text":"什么时候\n该谨慎","fontSize":34,"fontWeight":700,"lineHeight":1.4,"color":"#718395","align":"center"},
+        {"type":"text","x":732,"y":825,"w":300,"text":"选择之后\n如何调整","fontSize":34,"fontWeight":700,"lineHeight":1.4,"color":"#B97855","align":"center"},
+        {"type":"line","x1":198,"y1":955,"x2":882,"y2":955,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":198,"cy":955,"r":10,"fill":"#879B82"},
+        {"type":"circle","cx":540,"cy":955,"r":10,"fill":"#718395"},
+        {"type":"circle","cx":882,"cy":955,"r":10,"fill":"#B97855"},
+        {"type":"text","x":110,"y":1030,"w":860,"text":"不必要求自己预测所有结果。","fontSize":32,"fontWeight":520,"color":"#718395","align":"center"},
+        {"type":"text","x":110,"y":1125,"w":860,"text":"先学会判断，\n再决定如何前进。","fontSize":42,"fontWeight":790,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
