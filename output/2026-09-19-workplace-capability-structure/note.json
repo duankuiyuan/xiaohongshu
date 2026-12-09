@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "topic": "职场能力结构",
+    "publishTitle": "职场中，除了专业能力还要积累什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明职场中除专业能力外，还需要积累哪些能力"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "职场中除了专业能力，\n还要积累哪些能力？",
+      "titleSize": 72,
+      "subtitle": "会做事，只是职业能力的一部分。",
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"line","x1":96,"y1":505,"x2":388,"y2":505,"stroke":"#B97855","strokeWidth":4},
+        {"type":"image","src":"./assets/cover-capabilities-trim.png","x":170,"y":550,"w":740,"h":720,"fit":"contain"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "专业能力，不等于职业能力",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":280,"w":864,"text":"刚工作时，我们最容易看到的差距是：","fontSize":34,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":124,"y":370,"w":260,"text":"不会做","fontSize":40,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":430,"y1":394,"x2":650,"y2":394,"stroke":"#D9C9A5","strokeWidth":5},
+        {"type":"text","x":696,"y":370,"w":260,"text":"会做","fontSize":40,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"text","x":124,"y":452,"w":260,"text":"做得慢","fontSize":40,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":430,"y1":476,"x2":650,"y2":476,"stroke":"#D9C9A5","strokeWidth":5},
+        {"type":"text","x":696,"y":452,"w":260,"text":"做得快","fontSize":40,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"text","x":124,"y":534,"w":260,"text":"做得一般","fontSize":40,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":430,"y1":558,"x2":650,"y2":558,"stroke":"#D9C9A5","strokeWidth":5},
+        {"type":"text","x":696,"y":534,"w":260,"text":"做得专业","fontSize":40,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"text","x":108,"y":650,"w":864,"text":"所以很多人会觉得：","fontSize":32,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":704,"w":864,"text":"专业能力越强，职业发展就会越好。","fontSize":43,"fontWeight":750,"color":"#252724"},
+        {"type":"text","x":108,"y":805,"w":864,"text":"但工作几年后会发现：","fontSize":32,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":858,"w":864,"text":"真正的问题，常常不只是“会不会做”。","fontSize":38,"fontWeight":700,"color":"#252724"},
+        {"type":"line","x1":108,"y1":950,"x2":972,"y2":950,"stroke":"#879B82","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":108,"y":998,"w":864,"text":"专业能力决定你能不能把事做好，","fontSize":39,"fontWeight":750,"color":"#718395"},
+        {"type":"text","x":108,"y":1070,"w":864,"text":"其他能力决定你的专业能力能不能真正产生价值。","fontSize":38,"fontWeight":750,"lineHeight":1.45,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "分析能力：先判断，再行动",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":280,"w":864,"text":"职场里最可惜的努力，不是事情没做好，而是：","fontSize":33,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":348,"w":864,"text":"把错误的问题，解决得很好。","fontSize":44,"fontWeight":760,"color":"#B97855"},
+        {"type":"image","src":"./assets/analysis-trim.png","x":150,"y":430,"w":780,"h":540,"fit":"contain"},
+        {"type":"text","x":108,"y":975,"w":864,"text":"拿到任务后，别只问：“怎么做？”","fontSize":32,"fontWeight":650,"color":"#252724"},
+        {"type":"text","x":144,"y":1030,"w":792,"text":"问题到底是什么？　为什么会发生？","fontSize":30,"fontWeight":600,"color":"#718395"},
+        {"type":"text","x":144,"y":1082,"w":792,"text":"真正的目标是什么？","fontSize":30,"fontWeight":600,"color":"#718395"},
+        {"type":"line","x1":108,"y1":1145,"x2":972,"y2":1145,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":1182,"w":864,"text":"专业能力解决问题，","fontSize":35,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":108,"y":1235,"w":864,"text":"分析能力决定你在解决什么问题。","fontSize":35,"fontWeight":760,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "沟通与协作：\n工作不是一个人的闭环",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"现实中的工作，很少是：","fontSize":32,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":388,"w":864,"text":"你做好  →  事情结束","fontSize":43,"fontWeight":750,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":490,"w":864,"text":"更多时候是：","fontSize":32,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":130,"y":598,"w":160,"text":"你","fontSize":46,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":460,"y":598,"w":160,"text":"别人","fontSize":46,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":790,"y":598,"w":160,"text":"结果","fontSize":46,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":300,"y1":612,"x2":448,"y2":612,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":448,"y1":666,"x2":300,"y2":666,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":632,"y1":640,"x2":780,"y2":640,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":290,"y":556,"w":168,"text":"需要配合","fontSize":28,"fontWeight":600,"color":"#879B82","align":"center"},
+        {"type":"text","x":290,"y":690,"w":168,"text":"依赖结果","fontSize":28,"fontWeight":600,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":765,"w":864,"text":"沟通不是“会说话”，而是：","fontSize":31,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":814,"w":864,"text":"让信息准确流动。","fontSize":42,"fontWeight":760,"color":"#879B82"},
+        {"type":"line","x1":108,"y1":884,"x2":972,"y2":884,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":108,"y":915,"w":864,"text":"协作也不是“关系好”，而是：","fontSize":31,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":964,"w":864,"text":"让不同的人，朝同一个结果行动。","fontSize":41,"fontWeight":760,"color":"#718395"},
+        {"type":"text","x":108,"y":1060,"w":864,"text":"很多事情做不成，不是能力不够，","fontSize":31,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":1115,"w":864,"text":"而是信息断了、责任模糊了、协作卡住了。","fontSize":36,"fontWeight":730,"lineHeight":1.4,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "职业素养：真正稀缺的是可靠",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":280,"w":864,"text":"职场里有一种价值，常常被低估：","fontSize":33,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":338,"w":864,"text":"可靠。","fontSize":64,"fontWeight":780,"color":"#B97855"},
+        {"type":"image","src":"./assets/reliability-trim.png","x":290,"y":430,"w":500,"h":420,"fit":"contain"},
+        {"type":"text","x":96,"y":475,"w":210,"text":"答应的事\n能不能做到","fontSize":29,"fontWeight":650,"lineHeight":1.4,"color":"#718395","align":"center"},
+        {"type":"text","x":96,"y":655,"w":210,"text":"做不到\n能不能提前说","fontSize":29,"fontWeight":650,"lineHeight":1.4,"color":"#879B82","align":"center"},
+        {"type":"text","x":774,"y":475,"w":210,"text":"出了问题\n会不会及时反馈","fontSize":29,"fontWeight":650,"lineHeight":1.4,"color":"#879B82","align":"center"},
+        {"type":"text","x":774,"y":655,"w":210,"text":"重要的事情\n能不能分清优先级","fontSize":29,"fontWeight":650,"lineHeight":1.4,"color":"#718395","align":"center"},
+        {"type":"line","x1":108,"y1":885,"x2":972,"y2":885,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":925,"w":864,"text":"专业能力回答的是：","fontSize":31,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":977,"w":864,"text":"“你能不能做？”","fontSize":41,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":108,"y":1065,"w":864,"text":"职业素养回答的是：","fontSize":31,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":1120,"w":864,"text":"“这件事交给你，我放心吗？”","fontSize":46,"fontWeight":780,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "价值表达：做了，不等于被看见",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":280,"w":864,"text":"很多人以为：","fontSize":32,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":332,"w":864,"text":"只要事情做好，别人自然会知道。","fontSize":41,"fontWeight":750,"color":"#252724"},
+        {"type":"text","x":108,"y":402,"w":864,"text":"但现实不是这样。","fontSize":31,"fontWeight":600,"color":"#B97855"},
+        {"type":"image","src":"./assets/value-expression-trim.png","x":90,"y":465,"w":900,"h":365,"fit":"contain"},
+        {"type":"circle","cx":128,"cy":882,"r":7,"fill":"#879B82"},
+        {"type":"text","x":152,"y":858,"w":350,"text":"我做了什么","fontSize":32,"fontWeight":700,"color":"#252724"},
+        {"type":"circle","cx":568,"cy":882,"r":7,"fill":"#718395"},
+        {"type":"text","x":592,"y":858,"w":360,"text":"解决了什么问题","fontSize":32,"fontWeight":700,"color":"#252724"},
+        {"type":"circle","cx":128,"cy":958,"r":7,"fill":"#718395"},
+        {"type":"text","x":152,"y":934,"w":350,"text":"产生了什么结果","fontSize":32,"fontWeight":700,"color":"#252724"},
+        {"type":"circle","cx":568,"cy":958,"r":7,"fill":"#B97855"},
+        {"type":"text","x":592,"y":934,"w":360,"text":"带来了什么价值","fontSize":32,"fontWeight":700,"color":"#252724"},
+        {"type":"line","x1":108,"y1":1025,"x2":972,"y2":1025,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":1060,"w":864,"text":"这不是邀功，而是：","fontSize":31,"fontWeight":500,"color":"#4C504B"},
+        {"type":"text","x":108,"y":1110,"w":864,"text":"让自己的工作价值，被准确地理解。","fontSize":40,"fontWeight":760,"color":"#B97855"},
+        {"type":"text","x":108,"y":1193,"w":864,"text":"职业成长，不只是创造价值，\n也包括：让价值被正确识别。","fontSize":32,"fontWeight":650,"lineHeight":1.45,"color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学习与适应：\n别被今天的能力困住",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"专业能力不是永久资产。","fontSize":38,"fontWeight":720,"color":"#252724"},
+        {"type":"text","x":108,"y":402,"w":864,"text":"工具会变　岗位会变　行业会变　工作方式也会变","fontSize":28,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"image","src":"./assets/learning-adaptation-trim.png","x":250,"y":470,"w":580,"h":480,"fit":"contain"},
+        {"type":"text","x":108,"y":978,"w":864,"text":"所以真正值得长期积累的，\n不是“我现在会多少”，而是：","fontSize":31,"fontWeight":550,"lineHeight":1.4,"color":"#4C504B"},
+        {"type":"text","x":108,"y":1083,"w":864,"text":"环境变了以后，我还能不能重新学会。","fontSize":38,"fontWeight":770,"color":"#B97855"},
+        {"type":"line","x1":108,"y1":1155,"x2":972,"y2":1155,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":1190,"w":864,"text":"真正稳定的竞争力，\n不是永远会某一种技能，\n而是始终拥有更新自己的能力。","fontSize":31,"fontWeight":650,"lineHeight":1.35,"color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "职业成长，\n是能力结构越来越完整",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"工作越久越会发现：","fontSize":31,"fontWeight":500,"color":"#4C504B"},
+        {"type":"list","x":120,"y":390,"w":360,"items":["会做事","会判断","会沟通","能协作"],"fontSize":31,"fontWeight":700,"lineHeight":1.25,"rowGap":18,"bulletColor":"#879B82"},
+        {"type":"list","x":560,"y":390,"w":390,"items":["值得信任","能表达价值","也能持续学习"],"fontSize":31,"fontWeight":700,"lineHeight":1.25,"rowGap":28,"bulletColor":"#B97855"},
+        {"type":"image","src":"./assets/capability-path-trim.png","x":60,"y":610,"w":960,"h":520,"fit":"contain"},
+        {"type":"text","x":108,"y":1132,"w":864,"text":"真正拉开差距的，往往不是：你会多少，","fontSize":31,"fontWeight":550,"color":"#4C504B"},
+        {"type":"text","x":108,"y":1200,"w":864,"text":"而是：你能不能让自己的能力，\n持续产生价值。","fontSize":38,"fontWeight":780,"lineHeight":1.35,"color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
