@@ -1,0 +1,1723 @@
+{
+  "meta": {
+    "topic": "学习中的逆向思维",
+    "publishTitle": "学习中的逆向思维",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "通过正向推进和三条逆向关系，说明怎样从目标、结果和错误回看学习。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学习中的逆向思维",
+      "titleSize": 104,
+      "titleAccent": "逆向思维",
+      "titleAccentColor": "#395A48",
+      "subtitle": "别只顾着往前学，也要学会从结果往回看。",
+      "subtitleY": 283,
+      "subtitleSize": 42,
+      "subtitleAccent": "往回看",
+      "subtitleAccentColor": "#9B5738",
+      "stampStyle": "outline",
+      "elements": [
+        {
+          "type": "text",
+          "x": 78,
+          "y": 381,
+          "w": 250,
+          "text": "正向学习",
+          "fontSize": 30,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "relationRow",
+          "x": 78,
+          "y": 444,
+          "w": 924,
+          "fontSize": 51,
+          "items": [
+            {
+              "text": "学习与练习",
+              "w": 320,
+              "align": "left",
+              "color": "#516779",
+              "fontWeight": 700
+            },
+            {
+              "text": "学习结果",
+              "w": 310,
+              "align": "left",
+              "color": "#516779",
+              "fontWeight": 700
+            }
+          ],
+          "arrows": [
+            {
+              "w": 294,
+              "stroke": "#516779",
+              "reverse": false,
+              "paddingX": 28,
+              "strokeWidth": 4.2
+            }
+          ],
+          "h": 78
+        },
+        {
+          "type": "line",
+          "x1": 78,
+          "y1": 562,
+          "x2": 1002,
+          "y2": 562,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 78,
+          "y": 609,
+          "w": 260,
+          "text": "逆向检查",
+          "fontSize": 30,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "relationRow",
+          "x": 78,
+          "y": 682,
+          "w": 924,
+          "fontSize": 38,
+          "items": [
+            {
+              "text": "安排学习内容",
+              "w": 320,
+              "align": "left",
+              "fontSize": 43,
+              "fontWeight": 560
+            },
+            {
+              "text": "从目标倒推",
+              "w": 310,
+              "align": "left",
+              "fontSize": 55,
+              "fontWeight": 790,
+              "color": "#395A48"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 294,
+              "stroke": "#395A48",
+              "reverse": true,
+              "paddingX": 28,
+              "strokeWidth": 4.4
+            }
+          ],
+          "h": 74
+        },
+        {
+          "type": "text",
+          "x": 692,
+          "y": 763,
+          "w": 310,
+          "text": "学完要能做什么",
+          "fontSize": 33,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 78,
+          "y1": 825,
+          "x2": 1002,
+          "y2": 825,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "relationRow",
+          "x": 78,
+          "y": 856,
+          "w": 924,
+          "fontSize": 38,
+          "items": [
+            {
+              "text": "检验掌握程度",
+              "w": 320,
+              "align": "left",
+              "fontSize": 43,
+              "fontWeight": 560
+            },
+            {
+              "text": "从结果验证",
+              "w": 310,
+              "align": "left",
+              "fontSize": 55,
+              "fontWeight": 790,
+              "color": "#395A48"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 294,
+              "stroke": "#395A48",
+              "reverse": true,
+              "paddingX": 28,
+              "strokeWidth": 4.4
+            }
+          ],
+          "h": 74
+        },
+        {
+          "type": "text",
+          "x": 692,
+          "y": 937,
+          "w": 310,
+          "text": "离开提示能做到什么",
+          "fontSize": 33,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 78,
+          "y1": 999,
+          "x2": 1002,
+          "y2": 999,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "relationRow",
+          "x": 78,
+          "y": 1030,
+          "w": 924,
+          "fontSize": 38,
+          "items": [
+            {
+              "text": "找到薄弱环节",
+              "w": 320,
+              "align": "left",
+              "fontSize": 43,
+              "fontWeight": 560
+            },
+            {
+              "text": "从错误倒推",
+              "w": 310,
+              "align": "left",
+              "fontSize": 55,
+              "fontWeight": 790,
+              "color": "#395A48"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 294,
+              "stroke": "#395A48",
+              "reverse": true,
+              "paddingX": 28,
+              "strokeWidth": 4.4
+            }
+          ],
+          "h": 74
+        },
+        {
+          "type": "text",
+          "x": 692,
+          "y": 1111,
+          "w": 310,
+          "text": "问题从哪一步开始",
+          "fontSize": 33,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 78,
+          "y1": 1173,
+          "x2": 1002,
+          "y2": 1173,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "01",
+      "title": "为什么学习需要逆向思维？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 225,
+          "w": 350,
+          "text": "正向学习的顺序",
+          "fontSize": 30,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 288,
+          "w": 936,
+          "fontSize": 30,
+          "items": [
+            {
+              "text": "学习新知识",
+              "w": 152,
+              "color": "#516779"
+            },
+            {
+              "text": "理解知识",
+              "w": 152,
+              "color": "#516779"
+            },
+            {
+              "text": "记忆知识",
+              "w": 152,
+              "color": "#516779"
+            },
+            {
+              "text": "做题练习",
+              "w": 152,
+              "color": "#516779"
+            },
+            {
+              "text": "检查效果",
+              "w": 152,
+              "color": "#516779"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 44,
+              "stroke": "#516779",
+              "reverse": false,
+              "paddingX": 8,
+              "strokeWidth": 2.6
+            },
+            {
+              "w": 44,
+              "stroke": "#516779",
+              "reverse": false,
+              "paddingX": 8,
+              "strokeWidth": 2.6
+            },
+            {
+              "w": 44,
+              "stroke": "#516779",
+              "reverse": false,
+              "paddingX": 8,
+              "strokeWidth": 2.6
+            },
+            {
+              "w": 44,
+              "stroke": "#516779",
+              "reverse": false,
+              "paddingX": 8,
+              "strokeWidth": 2.6
+            }
+          ],
+          "h": 60
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 386,
+          "x2": 1008,
+          "y2": 386,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 430,
+          "w": 936,
+          "text": "学了多少？究竟学会了什么？",
+          "fontSize": 47,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 534,
+          "w": 420,
+          "text": "做了什么",
+          "fontSize": 30,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 534,
+          "w": 426,
+          "text": "容易据此作出的判断",
+          "fontSize": 30,
+          "color": "#9B5738",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "line",
+          "x1": 514,
+          "y1": 531,
+          "x2": 514,
+          "y2": 950,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 597,
+          "x2": 1008,
+          "y2": 597,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 613,
+          "w": 417,
+          "text": "看完一章书",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 613,
+          "w": 426,
+          "text": "觉得这部分学完了",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 680,
+          "x2": 1008,
+          "y2": 680,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 696,
+          "w": 417,
+          "text": "听懂老师的讲解",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 696,
+          "w": 426,
+          "text": "觉得自己掌握了",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 763,
+          "x2": 1008,
+          "y2": 763,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 779,
+          "w": 417,
+          "text": "跟着例题做对了",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 779,
+          "w": 426,
+          "text": "觉得自己会做了",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 846,
+          "x2": 1008,
+          "y2": 846,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 862,
+          "w": 417,
+          "text": "做完规定的练习",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 862,
+          "w": 426,
+          "text": "认为达到了学习目标",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 928,
+          "x2": 1008,
+          "y2": 928,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 972,
+          "w": 936,
+          "text": "学习过程顺利，学习结果仍需要检验。",
+          "fontSize": 37,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1120,
+          "w": 420,
+          "text": "正向思维",
+          "fontSize": 43,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 1120,
+          "w": 420,
+          "text": "逆向思维",
+          "fontSize": 43,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1187,
+          "w": 420,
+          "text": "帮助我们推进学习",
+          "fontSize": 35,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 1187,
+          "w": 425,
+          "text": "帮助我们检查方向和效果",
+          "fontSize": 35,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "02",
+      "title": "从学习目标倒推：先明确学会之后要做到什么",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 306,
+          "w": 936,
+          "text": "页数、知识点和题量可以用来安排进度。",
+          "fontSize": 36,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 361,
+          "w": 936,
+          "text": "例如，记住一次函数表达式、看完课本例题。",
+          "fontSize": 32,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 433,
+          "w": 936,
+          "text": "学完一次函数，我应该能做什么？",
+          "fontSize": 46,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 518,
+          "x2": 477,
+          "y2": 518,
+          "stroke": "#A8B0A2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 536,
+          "w": 405,
+          "text": "理解各量的含义",
+          "fontSize": 37,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 596,
+          "w": 405,
+          "text": "读懂表达式中每个量代表什么",
+          "fontSize": 29,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 562,
+          "y1": 518,
+          "x2": 1008,
+          "y2": 518,
+          "stroke": "#A8B0A2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 536,
+          "w": 446,
+          "text": "求出函数表达式",
+          "fontSize": 37,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 596,
+          "w": 446,
+          "text": "根据已知条件确定表达式",
+          "fontSize": 29,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 670,
+          "x2": 477,
+          "y2": 670,
+          "stroke": "#A8B0A2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 688,
+          "w": 405,
+          "text": "结合图像分析性质",
+          "fontSize": 37,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 748,
+          "w": 405,
+          "text": "通过图像判断函数的性质",
+          "fontSize": 29,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 562,
+          "y1": 670,
+          "x2": 1008,
+          "y2": 670,
+          "stroke": "#A8B0A2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 688,
+          "w": 446,
+          "text": "用函数解决实际问题",
+          "fontSize": 37,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 748,
+          "w": 446,
+          "text": "把实际问题转化成函数关系\n并求解",
+          "fontSize": 29,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 848,
+          "x2": 540,
+          "y2": 918,
+          "stroke": "#395A48",
+          "strokeWidth": 3.7
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 942,
+          "w": 936,
+          "text": "据此安排学习与练习",
+          "fontSize": 30,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 1014,
+          "w": 936,
+          "fontSize": 32,
+          "items": [
+            {
+              "text": "理解基本概念",
+              "w": 235
+            },
+            {
+              "text": "掌握表达式与\n图像的关系",
+              "w": 270
+            },
+            {
+              "text": "用不同类型的题\n检验应用能力",
+              "w": 259
+            }
+          ],
+          "arrows": [
+            {
+              "w": 86,
+              "stroke": "#637D66",
+              "reverse": false,
+              "paddingX": 14,
+              "strokeWidth": 3.5
+            },
+            {
+              "w": 86,
+              "stroke": "#637D66",
+              "reverse": false,
+              "paddingX": 14,
+              "strokeWidth": 3.5
+            }
+          ],
+          "fontWeight": 620,
+          "h": 80
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1167,
+          "x2": 1008,
+          "y2": 1167,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1200,
+          "w": 936,
+          "text": "先确定终点，再决定从哪里出发。",
+          "fontSize": 43,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        }
+      ],
+      "displayTitle": "从学习目标倒推：\n先明确学会之后要做到什么"
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "03",
+      "title": "从学习结果倒推：判断自己是否真正学会",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 307,
+          "w": 936,
+          "text": "没有课本、笔记和老师提示，\n我还能做到什么？",
+          "fontSize": 45,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 421,
+          "w": 936,
+          "text": "听懂讲解、看懂例题后，再试着独立运用。",
+          "fontSize": 32,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 466,
+          "w": 440,
+          "text": "实际检验",
+          "fontSize": 30,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 576,
+          "y": 466,
+          "w": 420,
+          "text": "卡住时回看",
+          "fontSize": 30,
+          "color": "#9B5738",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 516,
+          "x2": 1008,
+          "y2": 516,
+          "stroke": "#A8B0A2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 516,
+          "x2": 72,
+          "y2": 1078,
+          "stroke": "#A8B0A2",
+          "strokeWidth": 2.1
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 572,
+          "x2": 83,
+          "y2": 572,
+          "stroke": "#637D66",
+          "strokeWidth": 2.9
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 546,
+          "w": 900,
+          "text": "独立提取",
+          "fontSize": 38,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 607,
+          "w": 448,
+          "text": "能否回忆核心概念、重要原理\n和关键知识点？",
+          "fontSize": 33,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 576,
+          "y": 607,
+          "w": 432,
+          "text": "合上书就想不起来时，\n回看记忆是否稳定。",
+          "fontSize": 31,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 707,
+          "x2": 1008,
+          "y2": 707,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 758,
+          "x2": 83,
+          "y2": 758,
+          "stroke": "#637D66",
+          "strokeWidth": 2.9
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 732,
+          "w": 900,
+          "text": "独立解释和解决问题",
+          "fontSize": 38,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 793,
+          "w": 448,
+          "text": "能否用自己的话讲清关系，\n独立做一道没见过的题？",
+          "fontSize": 33,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 576,
+          "y": 793,
+          "w": 432,
+          "text": "仍要依赖例题和提示时，\n回看独立运用能力。",
+          "fontSize": 31,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 893,
+          "x2": 1008,
+          "y2": 893,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 944,
+          "x2": 83,
+          "y2": 944,
+          "stroke": "#637D66",
+          "strokeWidth": 2.9
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 918,
+          "w": 900,
+          "text": "迁移到新情境",
+          "fontSize": 38,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 979,
+          "w": 448,
+          "text": "条件、问法或背景变化时，\n能否判断哪些知识仍适用？",
+          "fontSize": 33,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 576,
+          "y": 979,
+          "w": 432,
+          "text": "换个问法就卡住时，\n回看理解和应用是否灵活。",
+          "fontSize": 31,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1079,
+          "x2": 1008,
+          "y2": 1079,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.6
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1137,
+          "w": 936,
+          "text": "用实际表现证明自己学会了什么。",
+          "fontSize": 42,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1210,
+          "w": 936,
+          "text": "分清哪些已掌握、哪些暂时熟悉、哪些还需要学。",
+          "fontSize": 33,
+          "color": "#536058",
+          "lineHeight": 1.33
+        }
+      ],
+      "displayTitle": "从学习结果倒推：\n判断自己是否真正学会"
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "04",
+      "title": "从错误倒推：找到真正需要补足的地方",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 305,
+          "w": 936,
+          "text": "一道题做错了，问题从哪一步开始？",
+          "fontSize": 44,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 116,
+          "y1": 378,
+          "x2": 116,
+          "y2": 755,
+          "stroke": "#A8B0A2",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "line",
+          "x1": 116,
+          "y1": 433,
+          "x2": 155,
+          "y2": 433,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 169,
+          "y": 410,
+          "w": 248,
+          "text": "知识理解",
+          "fontSize": 36,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 421,
+          "y": 414,
+          "w": 585,
+          "text": "概念、定义和原理是否理解？有没有混淆？",
+          "fontSize": 29,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 116,
+          "y1": 538,
+          "x2": 155,
+          "y2": 538,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 169,
+          "y": 515,
+          "w": 248,
+          "text": "条件识别",
+          "fontSize": 36,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 421,
+          "y": 519,
+          "w": 585,
+          "text": "有没有遗漏关键信息，或理解错题目要求？",
+          "fontSize": 29,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 116,
+          "y1": 643,
+          "x2": 155,
+          "y2": 643,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 169,
+          "y": 620,
+          "w": 248,
+          "text": "方法选择",
+          "fontSize": 36,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 421,
+          "y": 624,
+          "w": 585,
+          "text": "用了什么方法？为什么适用于这道题？",
+          "fontSize": 29,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 116,
+          "y1": 748,
+          "x2": 155,
+          "y2": 748,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 169,
+          "y": 725,
+          "w": 248,
+          "text": "推理和计算",
+          "fontSize": 36,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 421,
+          "y": 729,
+          "w": 585,
+          "text": "有没有逻辑漏洞、计算错误或步骤遗漏？",
+          "fontSize": 29,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 806,
+          "x2": 1008,
+          "y2": 806,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 838,
+          "w": 936,
+          "text": "一次函数应用题",
+          "fontSize": 30,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 890,
+          "w": 936,
+          "text": "已知表达式，还是解不出实际问题",
+          "fontSize": 41,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 954,
+          "w": 936,
+          "text": "回看各个量的实际意义，能不能区分这两类费用？",
+          "fontSize": 33,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1024,
+          "w": 430,
+          "text": "固定费用",
+          "fontSize": 38,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 559,
+          "y": 1024,
+          "w": 449,
+          "text": "随数量变化的费用",
+          "fontSize": 38,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1082,
+          "x2": 260,
+          "y2": 1082,
+          "stroke": "#516779",
+          "strokeWidth": 2.3
+        },
+        {
+          "type": "line",
+          "x1": 559,
+          "y1": 1082,
+          "x2": 920,
+          "y2": 1082,
+          "stroke": "#516779",
+          "strokeWidth": 2.3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1111,
+          "w": 936,
+          "text": "找到为什么会错，才知道接下来该补什么。",
+          "fontSize": 33,
+          "color": "#536058",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 1194,
+          "w": 936,
+          "fontSize": 34,
+          "items": [
+            {
+              "text": "定位薄弱环节",
+              "w": 250
+            },
+            {
+              "text": "针对性练习",
+              "w": 234
+            },
+            {
+              "text": "用新题验证",
+              "w": 258
+            }
+          ],
+          "arrows": [
+            {
+              "w": 92,
+              "stroke": "#637D66",
+              "reverse": false,
+              "paddingX": 14,
+              "strokeWidth": 3.5
+            },
+            {
+              "w": 102,
+              "stroke": "#637D66",
+              "reverse": false,
+              "paddingX": 14,
+              "strokeWidth": 3.5
+            }
+          ],
+          "color": "#395A48",
+          "fontWeight": 680,
+          "h": 66
+        }
+      ],
+      "displayTitle": "从错误倒推：\n找到真正需要补足的地方"
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "05",
+      "title": "怎样把逆向思维融入日常学习？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 231,
+          "w": 80,
+          "text": "01",
+          "fontSize": 37,
+          "color": "#637D66",
+          "lineHeight": 1.33,
+          "fontWeight": 690
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 225,
+          "w": 665,
+          "text": "确定目标",
+          "fontSize": 44,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 289,
+          "w": 678,
+          "text": "明确要掌握的知识、要具备的能力。",
+          "fontSize": 34,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 396,
+          "w": 80,
+          "text": "02",
+          "fontSize": 37,
+          "color": "#637D66",
+          "lineHeight": 1.33,
+          "fontWeight": 690
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 390,
+          "w": 665,
+          "text": "设置验证方式",
+          "fontSize": 44,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 454,
+          "w": 678,
+          "text": "选好检验动作。例如独立解释、完成练习、\n分析变式问题或解决实际问题。",
+          "fontSize": 34,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 680,
+          "w": 80,
+          "text": "03",
+          "fontSize": 37,
+          "color": "#637D66",
+          "lineHeight": 1.33,
+          "fontWeight": 690
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 674,
+          "w": 665,
+          "text": "检验学习结果",
+          "fontSize": 44,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 738,
+          "w": 678,
+          "text": "合上教材，用主动回忆或独立练习\n检查掌握程度。",
+          "fontSize": 34,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 892,
+          "w": 80,
+          "text": "04",
+          "fontSize": 37,
+          "color": "#637D66",
+          "lineHeight": 1.33,
+          "fontWeight": 690
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 886,
+          "w": 665,
+          "text": "分析问题",
+          "fontSize": 44,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 950,
+          "w": 678,
+          "text": "找出具体的薄弱环节。",
+          "fontSize": 34,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1064,
+          "w": 80,
+          "text": "05",
+          "fontSize": 37,
+          "color": "#637D66",
+          "lineHeight": 1.33,
+          "fontWeight": 690
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 1058,
+          "w": 665,
+          "text": "调整学习",
+          "fontSize": 44,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 1122,
+          "w": 678,
+          "text": "针对问题补充知识、重新理解原理\n或改变练习方式。",
+          "fontSize": 34,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "arrow",
+          "x1": 96,
+          "y1": 290,
+          "x2": 96,
+          "y2": 368,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 455,
+          "x2": 96,
+          "y2": 589,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 589,
+          "x2": 143,
+          "y2": 589,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 163,
+          "y": 568,
+          "w": 600,
+          "text": "学习与练习",
+          "fontSize": 30,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "arrow",
+          "x1": 96,
+          "y1": 590,
+          "x2": 96,
+          "y2": 653,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "arrow",
+          "x1": 96,
+          "y1": 739,
+          "x2": 96,
+          "y2": 864,
+          "stroke": "#9B5738",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 115,
+          "y": 814,
+          "w": 489,
+          "text": "未达预期",
+          "fontSize": 30,
+          "color": "#9B5738",
+          "lineHeight": 1.33,
+          "fontWeight": 700
+        },
+        {
+          "type": "arrow",
+          "x1": 96,
+          "y1": 951,
+          "x2": 96,
+          "y2": 1036,
+          "stroke": "#637D66",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "path",
+          "d": "M 438 1082 L 981 1082 L 981 695",
+          "stroke": "#395A48",
+          "strokeWidth": 3.1,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 981,
+          "y1": 695,
+          "x2": 520,
+          "y2": 695,
+          "stroke": "#395A48",
+          "strokeWidth": 3.1,
+          "manualTextAxisVerified": true
+        },
+        {
+          "type": "text",
+          "x": 809,
+          "y": 866,
+          "w": 142,
+          "text": "再次验证",
+          "fontSize": 32,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 720,
+          "align": "right"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1237,
+          "x2": 1008,
+          "y2": 1237,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1260,
+          "w": 936,
+          "text": "在学习过程中，持续检查和调整方向。",
+          "fontSize": 35,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "思考篇",
+      "soloTitle": true,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 229,
+          "w": 936,
+          "text": "多看一些书，多记一些知识，多做一些练习，\n都能带来积累。也要看看学习方向是否正确、\n哪些知识已经掌握、哪些问题一直没有解决。",
+          "fontSize": 39,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 447,
+          "x2": 1008,
+          "y2": 447,
+          "stroke": "#A5B1B7",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 497,
+          "w": 420,
+          "text": "向前探索",
+          "fontSize": 53,
+          "color": "#516779",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 565,
+          "y": 497,
+          "w": 420,
+          "text": "回头审视",
+          "fontSize": 53,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 594,
+          "w": 410,
+          "text": "接触新知识\n尝试新方法",
+          "fontSize": 40,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "text",
+          "x": 565,
+          "y": 594,
+          "w": 428,
+          "text": "检查已有知识\n发现不足\n修正自己的理解",
+          "fontSize": 40,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        },
+        {
+          "type": "line",
+          "x1": 516,
+          "y1": 489,
+          "x2": 516,
+          "y2": 770,
+          "stroke": "#C5C9BD",
+          "strokeWidth": 1.8
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 856,
+          "x2": 114,
+          "y2": 856,
+          "stroke": "#9B5738",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 135,
+          "y": 829,
+          "w": 872,
+          "text": "勤学，让我们不断积累；",
+          "fontSize": 49,
+          "color": "#252724",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 135,
+          "y": 915,
+          "w": 872,
+          "text": "慢思，让我们知道如何调整。",
+          "fontSize": 49,
+          "color": "#395A48",
+          "lineHeight": 1.33,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1151,
+          "w": 936,
+          "text": "想清下一步做什么、为什么这样做，\n以及做完之后究竟获得了什么。",
+          "fontSize": 39,
+          "color": "#3D463F",
+          "lineHeight": 1.33
+        }
+      ]
+    }
+  ]
+}
