@@ -1,0 +1,3790 @@
+{
+  "meta": {
+    "topic": "检索练习",
+    "publishTitle": "学过就忘？检索练习这样用",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "通过合上资料、主动提取、核对修正和间隔再取，说明怎样在自学、教学和家庭辅导中使用检索练习。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学过就忘？\n检索练习这样用",
+      "titleSize": 88,
+      "titleLines": [
+        {
+          "text": "学过就忘？",
+          "y": 157,
+          "fontSize": 83,
+          "color": "#252724"
+        },
+        {
+          "text": "检索练习这样用",
+          "y": 252,
+          "fontSize": 110,
+          "color": "#28483A"
+        }
+      ],
+      "subtitle": "让学过的知识，真正留在记忆里。",
+      "subtitleY": 389,
+      "subtitleSize": 36,
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 478,
+          "w": 420,
+          "text": "资料在眼前",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 552,
+          "w": 420,
+          "text": "接触知识",
+          "fontSize": 58,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 640,
+          "w": 430,
+          "text": "阅读 · 听讲\n整理笔记",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 616,
+          "y": 478,
+          "w": 365,
+          "text": "合上资料后",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#8D512F"
+        },
+        {
+          "type": "rect",
+          "x": 575,
+          "y": 549,
+          "w": 425,
+          "h": 212,
+          "stroke": "#688478",
+          "strokeWidth": 3,
+          "radius": 20,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 573,
+          "w": 383,
+          "text": "主动提取",
+          "fontSize": 67,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "color": "#28483A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 654,
+          "w": 395,
+          "text": "凭记忆复述、默写、解题",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 411,
+          "y1": 622,
+          "x2": 565,
+          "y2": 622,
+          "stroke": "#688478",
+          "strokeWidth": 3.5
+        },
+        {
+          "type": "arrow",
+          "x1": 788,
+          "y1": 771,
+          "x2": 788,
+          "y2": 837,
+          "stroke": "#688478",
+          "strokeWidth": 3.5
+        },
+        {
+          "type": "relationRow",
+          "x": 535,
+          "y": 848,
+          "w": 474,
+          "items": [
+            {
+              "text": "核对修正",
+              "w": 190,
+              "color": "#28483A"
+            },
+            {
+              "text": "间隔再取",
+              "w": 190,
+              "color": "#28483A"
+            }
+          ],
+          "fontSize": 39,
+          "fontWeight": 720,
+          "lineHeight": 1.3,
+          "arrowStroke": "#688478",
+          "arrowStrokeWidth": 3.5,
+          "arrows": [
+            {
+              "w": 94
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 788,
+          "y1": 918,
+          "x2": 788,
+          "y2": 999,
+          "stroke": "#688478",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "line",
+          "x1": 788,
+          "y1": 999,
+          "x2": 540,
+          "y2": 999,
+          "stroke": "#688478",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 999,
+          "x2": 540,
+          "y2": 1092,
+          "stroke": "#688478",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "line",
+          "x1": 223,
+          "y1": 1092,
+          "x2": 857,
+          "y2": 1092,
+          "stroke": "#688478",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "line",
+          "x1": 223,
+          "y1": 1092,
+          "x2": 223,
+          "y2": 1134,
+          "stroke": "#688478",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 77,
+          "y": 1153,
+          "w": 292,
+          "text": "学习者",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "color": "#28483A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 1213,
+          "w": 312,
+          "text": "合书复述",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 1092,
+          "x2": 540,
+          "y2": 1134,
+          "stroke": "#688478",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 394,
+          "y": 1153,
+          "w": 292,
+          "text": "老师",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "color": "#28483A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 384,
+          "y": 1213,
+          "w": 312,
+          "text": "课堂留出回忆时间",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 857,
+          "y1": 1092,
+          "x2": 857,
+          "y2": 1134,
+          "stroke": "#688478",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 711,
+          "y": 1153,
+          "w": 292,
+          "text": "家长",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "color": "#28483A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 701,
+          "y": 1213,
+          "w": 312,
+          "text": "提问，给一点提示",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么学过的知识，还是容易忘？",
+      "titleSize": 54,
+      "sectionNumber": "01",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 73,
+          "y": 230,
+          "w": 405,
+          "text": "当时的表现",
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 230,
+          "w": 460,
+          "text": "需要时的表现",
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 304,
+          "x2": 1018,
+          "y2": 304,
+          "stroke": "#688478",
+          "strokeWidth": 2.7
+        },
+        {
+          "type": "line",
+          "x1": 514,
+          "y1": 307,
+          "x2": 514,
+          "y2": 920,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 344,
+          "w": 410,
+          "text": "看书时觉得读懂了",
+          "fontSize": 39,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 344,
+          "w": 450,
+          "text": "合上书，说不清\n刚才学了什么",
+          "fontSize": 39,
+          "fontWeight": 620,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 450,
+          "x2": 1018,
+          "y2": 450,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 488,
+          "w": 410,
+          "text": "笔记整理得很完整",
+          "fontSize": 39,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 488,
+          "w": 450,
+          "text": "做题时，不知该用\n哪些知识",
+          "fontSize": 39,
+          "fontWeight": 620,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 594,
+          "x2": 1018,
+          "y2": 594,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 632,
+          "w": 410,
+          "text": "同一个知识点翻看多次",
+          "fontSize": 39,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 632,
+          "w": 450,
+          "text": "隔几天再遇到，\n还是想不起来",
+          "fontSize": 39,
+          "fontWeight": 620,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 738,
+          "x2": 1018,
+          "y2": 738,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 776,
+          "w": 410,
+          "text": "孩子刚背熟",
+          "fontSize": 39,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 776,
+          "w": 450,
+          "text": "过一段时间，又忘了",
+          "fontSize": 39,
+          "fontWeight": 620,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 882,
+          "x2": 1018,
+          "y2": 882,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 970,
+          "w": 900,
+          "text": "一个容易被忽略的原因",
+          "fontSize": 44,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1039,
+          "w": 870,
+          "text": "我们花了不少时间重新接触知识，\n却很少给自己独立回忆的机会。",
+          "fontSize": 40,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 73,
+          "y1": 1184,
+          "x2": 391,
+          "y2": 1184,
+          "stroke": "#688478",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1210,
+          "w": 920,
+          "text": "阅读、听讲和整理笔记之后，也试着合书想一想。",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "什么是检索练习？",
+      "titleSize": 54,
+      "sectionNumber": "02",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "relationRow",
+          "x": 53,
+          "y": 224,
+          "w": 974,
+          "items": [
+            {
+              "text": "先学过",
+              "w": 190,
+              "color": "#45606B"
+            },
+            {
+              "text": "暂时收起资料",
+              "w": 295,
+              "color": "#8D512F"
+            },
+            {
+              "text": "凭记忆提取",
+              "w": 273,
+              "color": "#28483A"
+            }
+          ],
+          "fontSize": 43,
+          "fontWeight": 720,
+          "lineHeight": 1.3,
+          "arrowStroke": "#688478",
+          "arrowStrokeWidth": 3.5
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 303,
+          "w": 928,
+          "text": "检索练习（Retrieval Practice）是在学过之后，\n收起书本、笔记和答案，凭记忆提取所学。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 444,
+          "x2": 1018,
+          "y2": 444,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 474,
+          "w": 914,
+          "text": "可以怎样提取？",
+          "fontSize": 43,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 554,
+          "w": 417,
+          "text": "复述",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 555,
+          "w": 314,
+          "text": "讲出刚学的内容",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 635,
+          "w": 417,
+          "text": "默写",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 636,
+          "w": 314,
+          "text": "写定义与特征",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 716,
+          "w": 417,
+          "text": "画图",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 717,
+          "w": 321,
+          "text": "画出知识间的关系",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 538,
+          "y": 554,
+          "w": 445,
+          "text": "还原",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 634,
+          "y": 555,
+          "w": 344,
+          "text": "独立找回解题思路",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 538,
+          "y": 635,
+          "w": 445,
+          "text": "解释",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 634,
+          "y": 636,
+          "w": 344,
+          "text": "调用所学回应问题",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 818,
+          "x2": 1018,
+          "y2": 818,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 856,
+          "w": 928,
+          "text": "学完一个数学知识点，先问自己",
+          "fontSize": 42,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 942,
+          "w": 440,
+          "text": "它解决什么问题？\n它的适用条件是什么？",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 2.08,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 548,
+          "y": 942,
+          "w": 440,
+          "text": "它的核心原理是什么？\n遇到什么题要用到它？",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 2.08,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么检索练习能够\n帮助我们更好地学习？",
+      "titleSize": 54,
+      "sectionNumber": "03",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 302,
+          "w": 418,
+          "text": "从熟悉到能提取",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 369,
+          "w": 425,
+          "text": "重读时容易觉得熟悉。\n反复独立回忆，有助于\n以后把信息再想起来。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 528,
+          "y1": 302,
+          "x2": 528,
+          "y2": 565,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 564,
+          "y": 302,
+          "w": 438,
+          "text": "发现知识漏洞",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 564,
+          "y": 369,
+          "w": 430,
+          "text": "试着完整说一遍，看看\n哪些漏了，哪些混淆了，\n哪些联系还说不清。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 597,
+          "x2": 1018,
+          "y2": 597,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 632,
+          "w": 936,
+          "text": "再次提取，减缓后续遗忘",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 706,
+          "w": 919,
+          "text": "随着时间过去，学过的内容可能变得难以想起。\n主动回忆、核对和修正，让记忆有机会重新巩固。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "relationRow",
+          "x": 52,
+          "y": 849,
+          "w": 976,
+          "items": [
+            {
+              "text": "刚学完",
+              "w": 181,
+              "color": "#45606B"
+            },
+            {
+              "text": "主动回忆\n核对修正",
+              "w": 260,
+              "color": "#28483A"
+            },
+            {
+              "text": "隔一段时间\n再次提取",
+              "w": 264,
+              "color": "#28483A"
+            }
+          ],
+          "fontSize": 38,
+          "fontWeight": 720,
+          "lineHeight": 1.3,
+          "arrowStroke": "#688478",
+          "arrowStrokeWidth": 3.5
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1042,
+          "w": 936,
+          "text": "让知识经过时间检验",
+          "fontSize": 43,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1114,
+          "w": 914,
+          "text": "当天能说出来，只说明当下还能想起。隔一段时间再试，能检验记忆是否保持，也有助于巩固记忆。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "检索练习不等于理解，\n更不等于真正会用",
+      "titleSize": 54,
+      "sectionNumber": "04",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 73,
+          "y": 302,
+          "w": 936,
+          "text": "同一个例子：一元二次方程的求根公式",
+          "fontSize": 40,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 390,
+          "x2": 1018,
+          "y2": 390,
+          "stroke": "#688478",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "line",
+          "x1": 377,
+          "y1": 410,
+          "x2": 377,
+          "y2": 935,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 701,
+          "y1": 410,
+          "x2": 701,
+          "y2": 935,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 436,
+          "w": 272,
+          "text": "理解知识",
+          "fontSize": 46,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 511,
+          "w": 270,
+          "text": "建立认识",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 571,
+          "w": 272,
+          "text": "知道知识的意思，\n理解原理、条件\n和内在关系。",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 764,
+          "x2": 328,
+          "y2": 764,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 795,
+          "w": 270,
+          "text": "解释公式为什么成立，以及什么条件下适用。",
+          "fontSize": 34,
+          "fontWeight": 640,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 402,
+          "y": 436,
+          "w": 272,
+          "text": "检索知识",
+          "fontSize": 46,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 402,
+          "y": 511,
+          "w": 270,
+          "text": "主动提取",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 402,
+          "y": 571,
+          "w": 272,
+          "text": "合上课本和笔记，从记忆中把已学内容找出来。",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 402,
+          "y1": 764,
+          "x2": 656,
+          "y2": 764,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 402,
+          "y": 795,
+          "w": 270,
+          "text": "独立写出公式，\n说清各项含义。",
+          "fontSize": 34,
+          "fontWeight": 640,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 727,
+          "y": 436,
+          "w": 272,
+          "text": "应用知识",
+          "fontSize": 46,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 727,
+          "y": 511,
+          "w": 270,
+          "text": "解决问题",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 727,
+          "y": 571,
+          "w": 272,
+          "text": "面对新问题，判断该用哪些知识，并合理使用。",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 727,
+          "y1": 764,
+          "x2": 981,
+          "y2": 764,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 727,
+          "y": 795,
+          "w": 270,
+          "text": "判断新题是否适合用公式法，并完成求解。",
+          "fontSize": 34,
+          "fontWeight": 640,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1015,
+          "x2": 62,
+          "y2": 1088,
+          "stroke": "#28483A",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 1017,
+          "w": 932,
+          "text": "从能回忆，到能解释、能运用",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 1104,
+          "w": 900,
+          "text": "先形成基本理解，再练习提取与组织。面对新的题目，还要练习如何选择和使用知识。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "怎样进行一次有效的检索练习？",
+      "titleSize": 54,
+      "sectionNumber": "05",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 258,
+          "x2": 124,
+          "y2": 1127,
+          "stroke": "#688478",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 256,
+          "x2": 172,
+          "y2": 256,
+          "stroke": "#688478",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 233,
+          "w": 52,
+          "text": "01",
+          "fontSize": 29,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 195,
+          "y": 228,
+          "w": 816,
+          "text": "先理解学习内容",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 196,
+          "y": 291,
+          "w": 800,
+          "text": "通过阅读、听讲、思考和练习，先形成基本认识。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 425,
+          "x2": 172,
+          "y2": 425,
+          "stroke": "#688478",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 402,
+          "w": 52,
+          "text": "02",
+          "fontSize": 29,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 195,
+          "y": 397,
+          "w": 816,
+          "text": "暂时离开资料",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 196,
+          "y": 460,
+          "w": 800,
+          "text": "合上课本，收起笔记，暂时不看答案。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 594,
+          "x2": 172,
+          "y2": 594,
+          "stroke": "#688478",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 571,
+          "w": 52,
+          "text": "03",
+          "fontSize": 29,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 195,
+          "y": 566,
+          "w": 816,
+          "text": "主动提取",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 196,
+          "y": 629,
+          "w": 800,
+          "text": "复述、默写、画图、解释或独立做题，尽量还原完整内容。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 766,
+          "x2": 172,
+          "y2": 766,
+          "stroke": "#688478",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 743,
+          "w": 52,
+          "text": "04",
+          "fontSize": 29,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 195,
+          "y": 738,
+          "w": 816,
+          "text": "对照检查，及时修正",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 196,
+          "y": 801,
+          "w": 800,
+          "text": "查错记和遗漏，也查能否解释原因、说清联系。\n找到问题后，针对薄弱处补学。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 1093,
+          "x2": 172,
+          "y2": 1093,
+          "stroke": "#688478",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 1070,
+          "w": 52,
+          "text": "05",
+          "fontSize": 29,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 195,
+          "y": 1065,
+          "w": 816,
+          "text": "隔一段时间，再次提取",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 196,
+          "y": 1128,
+          "w": 800,
+          "text": "合书再回忆一次，看看哪些仍能准确提取。\n还有遗漏，就继续补薄弱处。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 197,
+          "y1": 935,
+          "x2": 996,
+          "y2": 935,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 201,
+          "y": 961,
+          "w": 780,
+          "text": "检查重点   错记 · 遗漏 · 原因 · 联系",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.38,
+          "color": "#8D512F"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不同类型的知识，\n应该怎样进行检索？",
+      "titleSize": 54,
+      "sectionNumber": "06",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 300,
+          "w": 217,
+          "text": "知识类型",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 300,
+          "w": 250,
+          "text": "例子",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 572,
+          "y": 300,
+          "w": 430,
+          "text": "提取任务",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 357,
+          "x2": 1018,
+          "y2": 357,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 382,
+          "w": 215,
+          "text": "事实与概念",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 385,
+          "w": 249,
+          "text": "定义、公式、\n历史事件",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 572,
+          "y": 382,
+          "w": 439,
+          "text": "写准定义、说出特征，\n回忆公式及适用条件。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 516,
+          "x2": 1018,
+          "y2": 516,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 546,
+          "w": 215,
+          "text": "原理与规律",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 549,
+          "w": 249,
+          "text": "公式推导、物理\n规律、生物原理",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 572,
+          "y": 546,
+          "w": 439,
+          "text": "解释现象和推导，判断\n条件变化后会怎样。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 680,
+          "x2": 1018,
+          "y2": 680,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 710,
+          "w": 215,
+          "text": "方法与步骤",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 713,
+          "w": 249,
+          "text": "解题方法、实验\n操作、分析流程",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 572,
+          "y": 710,
+          "w": 439,
+          "text": "还原步骤，说明每一步的\n理由，并判断何时适用。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 844,
+          "x2": 1018,
+          "y2": 844,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 874,
+          "w": 215,
+          "text": "复杂知识",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 877,
+          "w": 249,
+          "text": "多个概念、原理\n组成的内容",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 572,
+          "y": 874,
+          "w": 439,
+          "text": "凭记忆画结构，说清各处\n联系和整体怎样形成。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1008,
+          "x2": 1018,
+          "y2": 1008,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1038,
+          "w": 215,
+          "text": "综合应用",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 1041,
+          "w": 249,
+          "text": "综合题、实际\n或跨知识点问题",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 572,
+          "y": 1038,
+          "w": 439,
+          "text": "从新题找相关知识，说清\n选法，再把原理用进去。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1172,
+          "x2": 1018,
+          "y2": 1172,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1219,
+          "w": 928,
+          "text": "让提取任务跟着知识的特点变。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "学习者：怎样把检索练习\n融入自己的日常学习？",
+      "titleSize": 54,
+      "sectionNumber": "07",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 310,
+          "x2": 94,
+          "y2": 310,
+          "stroke": "#688478",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 297,
+          "w": 878,
+          "text": "学完一个知识点",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 346,
+          "w": 899,
+          "text": "合上书，讲出核心内容",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 412,
+          "w": 903,
+          "text": "它解决什么问题？最重要的原理是什么？",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 111,
+          "y1": 509,
+          "x2": 1018,
+          "y2": 509,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 542,
+          "x2": 94,
+          "y2": 542,
+          "stroke": "#688478",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 529,
+          "w": 878,
+          "text": "学完一个章节",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 578,
+          "w": 899,
+          "text": "凭记忆还原知识结构",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 644,
+          "w": 903,
+          "text": "先写重要知识点，再连出关系，最后对照教材查漏。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 111,
+          "y1": 741,
+          "x2": 1018,
+          "y2": 741,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 774,
+          "x2": 94,
+          "y2": 774,
+          "stroke": "#688478",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 761,
+          "w": 878,
+          "text": "做完一道例题",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 810,
+          "w": 899,
+          "text": "收起答案，独立想一遍",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 876,
+          "w": 903,
+          "text": "考了什么？关键条件是什么？为什么这样解？\n如果条件变了，原解法还适用吗？",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 111,
+          "y1": 973,
+          "x2": 1018,
+          "y2": 973,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1006,
+          "x2": 94,
+          "y2": 1006,
+          "stroke": "#688478",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 993,
+          "w": 878,
+          "text": "开始新一轮学习前",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1042,
+          "w": 899,
+          "text": "先回忆上次学了什么",
+          "fontSize": 45,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 1108,
+          "w": 903,
+          "text": "回想之后再打开资料核对，补上想不起来的地方。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用一个数学例子，看看\n检索练习应该怎么做",
+      "titleSize": 54,
+      "sectionNumber": "08",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 74,
+          "y": 299,
+          "w": 939,
+          "text": "以一元二次方程的求根公式为例",
+          "fontSize": 37,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 362,
+          "x2": 1018,
+          "y2": 362,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 390,
+          "w": 930,
+          "text": "第一层　回忆公式",
+          "fontSize": 42,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 451,
+          "w": 926,
+          "text": "不看课本，写出 ax²+bx+c=0（a≠0）的求根公式。",
+          "fontSize": 37,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 528,
+          "x2": 1018,
+          "y2": 528,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 553,
+          "w": 930,
+          "text": "第二层　回忆条件和原理",
+          "fontSize": 42,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 615,
+          "w": 928,
+          "text": "a、b、c 各表示什么？Δ=b²−4ac 有什么作用？\nΔ 大于、等于、小于 0 时，实数根分别怎样？",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 737,
+          "x2": 1018,
+          "y2": 737,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 762,
+          "w": 930,
+          "text": "第三层　独立还原解题过程",
+          "fontSize": 42,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 821,
+          "w": 928,
+          "text": "2x²−5x−3=0",
+          "fontSize": 56,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#8D512F"
+        },
+        {
+          "type": "relationRow",
+          "x": 66,
+          "y": 908,
+          "w": 950,
+          "items": [
+            {
+              "text": "确定系数",
+              "w": 167
+            },
+            {
+              "text": "算判别式",
+              "w": 167
+            },
+            {
+              "text": "代入公式",
+              "w": 167
+            },
+            {
+              "text": "检查结果",
+              "w": 167
+            }
+          ],
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.3,
+          "arrowStroke": "#688478",
+          "arrowStrokeWidth": 3.5,
+          "arrows": [
+            {
+              "w": 94
+            },
+            {
+              "w": 94
+            },
+            {
+              "w": 94
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 983,
+          "x2": 1018,
+          "y2": 983,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1008,
+          "w": 930,
+          "text": "第四层　更换题目，检验能否调用",
+          "fontSize": 42,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 1072,
+          "w": 923,
+          "text": "换一道系数不同的方程，收起前题的过程。\n独立判断能否用公式法，再完成求解。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 1206,
+          "w": 927,
+          "text": "最后检查：能否说清条件，并在新题里正确使用公式？",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "老师：怎样在教学过程中\n使用检索练习？",
+      "titleSize": 54,
+      "sectionNumber": "09",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 144,
+          "y1": 335,
+          "x2": 144,
+          "y2": 1093,
+          "stroke": "#688478",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 144,
+          "y1": 336,
+          "x2": 236,
+          "y2": 336,
+          "stroke": "#688478",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 61,
+          "y": 313,
+          "w": 78,
+          "text": "课前",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 259,
+          "y": 307,
+          "w": 751,
+          "text": "提取学过的知识",
+          "fontSize": 44,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 379,
+          "w": 747,
+          "text": "问上节课学了什么、概念有哪些核心特征。\n请学生说说旧知与新课的联系，了解掌握情况。",
+          "fontSize": 33,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 144,
+          "y1": 580,
+          "x2": 236,
+          "y2": 580,
+          "stroke": "#688478",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 61,
+          "y": 557,
+          "w": 78,
+          "text": "课中",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 259,
+          "y": 551,
+          "w": 751,
+          "text": "讲完先停一停",
+          "fontSize": 44,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 623,
+          "w": 747,
+          "text": "请学生合书写要点、解释概念、还原推导，\n或独立做一道题，检验对刚学知识的理解。",
+          "fontSize": 33,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 144,
+          "y1": 824,
+          "x2": 236,
+          "y2": 824,
+          "stroke": "#688478",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 61,
+          "y": 801,
+          "w": 78,
+          "text": "课后",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 259,
+          "y": 795,
+          "w": 751,
+          "text": "隔一段时间，再调用",
+          "fontSize": 44,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 867,
+          "w": 747,
+          "text": "在后续教学里继续穿插旧知识。",
+          "fontSize": 33,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 259,
+          "y1": 937,
+          "x2": 1005,
+          "y2": 937,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 979,
+          "w": 241,
+          "text": "下一节课",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 1046,
+          "w": 240,
+          "text": "回顾上节重点",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 512,
+          "y": 979,
+          "w": 241,
+          "text": "一周后",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 512,
+          "y": 1046,
+          "w": 240,
+          "text": "穿插旧问题",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 764,
+          "y": 979,
+          "w": 241,
+          "text": "单元结束",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 764,
+          "y": 1046,
+          "w": 240,
+          "text": "做综合回顾",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 1166,
+          "w": 740,
+          "text": "让学生在不同时间、不同问题中反复调用所学。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "老师：一堂课中，\n可以怎样设计检索练习？",
+      "titleSize": 54,
+      "sectionNumber": "10",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 70,
+          "y": 299,
+          "w": 250,
+          "text": "教学时机",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 318,
+          "y": 299,
+          "w": 378,
+          "text": "学生做什么",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 299,
+          "w": 280,
+          "text": "老师观察什么",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 354,
+          "x2": 1018,
+          "y2": 354,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 382,
+          "w": 236,
+          "text": "课堂开始",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 437,
+          "w": 236,
+          "text": "回忆旧知识",
+          "fontSize": 31,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 318,
+          "y": 384,
+          "w": 382,
+          "text": "回忆概念、写公式，\n或解释关键条件。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 384,
+          "w": 277,
+          "text": "旧知能否唤起？\n哪里有缺口？",
+          "fontSize": 35,
+          "fontWeight": 610,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 528,
+          "x2": 1018,
+          "y2": 528,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 562,
+          "w": 236,
+          "text": "知识讲解后",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 617,
+          "w": 236,
+          "text": "主动提取",
+          "fontSize": 31,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 318,
+          "y": 564,
+          "w": 382,
+          "text": "合书写要点、讲原理，\n或试做一道基础题。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 564,
+          "w": 277,
+          "text": "能否调用\n刚学过的内容？",
+          "fontSize": 35,
+          "fontWeight": 610,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 708,
+          "x2": 1018,
+          "y2": 708,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 742,
+          "w": 236,
+          "text": "课堂结束前",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 797,
+          "w": 236,
+          "text": "检验学习结果",
+          "fontSize": 31,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 318,
+          "y": 744,
+          "w": 382,
+          "text": "用一两道辨析、解释\n或独立应用题检查。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 744,
+          "w": 277,
+          "text": "哪些已掌握？\n哪些需要重讲？",
+          "fontSize": 35,
+          "fontWeight": 610,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 888,
+          "x2": 1018,
+          "y2": 888,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 922,
+          "w": 236,
+          "text": "下一次课",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 977,
+          "w": 236,
+          "text": "再次提取",
+          "fontSize": 31,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 318,
+          "y": 924,
+          "w": 382,
+          "text": "把上节重点穿插进\n新课开头。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 924,
+          "w": 277,
+          "text": "间隔之后能否\n再次想起？",
+          "fontSize": 35,
+          "fontWeight": 610,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1068,
+          "x2": 1018,
+          "y2": 1068,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 1122,
+          "w": 938,
+          "text": "让每位学生都试着提取",
+          "fontSize": 40,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1186,
+          "w": 926,
+          "text": "可安排独立书写、随堂小测或同伴讨论，为每个学生留出回忆与表达的时间。",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "家长：怎样在家庭辅导中\n使用检索练习？",
+      "titleSize": 54,
+      "sectionNumber": "11",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 307,
+          "x2": 72,
+          "y2": 440,
+          "stroke": "#688478",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 93,
+          "y": 301,
+          "w": 915,
+          "text": "「今天学的内容，\n你能不能不看书，讲给我听？」",
+          "fontSize": 48,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 95,
+          "y": 450,
+          "w": 903,
+          "text": "听孩子能否说出核心、解释概念、说清关系。\n如果说得不完整，留一点时间让孩子继续想。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 582,
+          "x2": 1018,
+          "y2": 582,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 615,
+          "w": 927,
+          "text": "卡住时，给到哪一步？",
+          "fontSize": 44,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "relationRow",
+          "x": 65,
+          "y": 690,
+          "w": 955,
+          "items": [
+            {
+              "text": "给一点提示",
+              "w": 244,
+              "color": "#8D512F"
+            },
+            {
+              "text": "让孩子再想",
+              "w": 245,
+              "color": "#28483A"
+            }
+          ],
+          "fontSize": 42,
+          "fontWeight": 720,
+          "lineHeight": 1.3,
+          "arrowStroke": "#688478",
+          "arrowStrokeWidth": 3.5,
+          "arrows": [
+            {
+              "w": 130,
+              "stroke": "#688478",
+              "strokeWidth": 3.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 775,
+          "w": 929,
+          "text": "还是想不起来，就回看相关资料、补一点理解，再合上书独立试一次。",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 905,
+          "x2": 1018,
+          "y2": 905,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 937,
+          "w": 927,
+          "text": "把旧知识带进新学习",
+          "fontSize": 43,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 1015,
+          "w": 125,
+          "text": "数学",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 208,
+          "y": 1015,
+          "w": 788,
+          "text": "新题型 → 回忆相关的旧知识",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 73,
+          "y1": 1072,
+          "x2": 1000,
+          "y2": 1072,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 1091,
+          "w": 125,
+          "text": "语文",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 208,
+          "y": 1091,
+          "w": 788,
+          "text": "新课文 → 想起学过的写作手法",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 73,
+          "y1": 1148,
+          "x2": 1000,
+          "y2": 1148,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 1167,
+          "w": 125,
+          "text": "科学",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 208,
+          "y": 1167,
+          "w": 788,
+          "text": "新知识 → 解释和旧原理的联系",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "家长：面对一道题，怎样\n引导孩子主动提取知识？",
+      "titleSize": 52,
+      "sectionNumber": "12",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 298,
+          "x2": 70,
+          "y2": 395,
+          "stroke": "#688478",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 91,
+          "y": 294,
+          "w": 922,
+          "text": "某班原来女生人数占全班人数的40%，后来转入6名女生，\n女生人数占全班人数的50%。求原来全班有多少人。",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 425,
+          "w": 216,
+          "text": "1　回忆知识",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 426,
+          "w": 697,
+          "text": "「这道题涉及我们以前学过的哪些知识？」",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 476,
+          "w": 697,
+          "text": "百分数、数量关系、列方程。",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 525,
+          "x2": 1018,
+          "y2": 525,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 542,
+          "w": 216,
+          "text": "2　分析变化",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 543,
+          "w": 697,
+          "text": "「转入前后，哪些量变了，哪些没变？」",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 308,
+          "y": 596,
+          "w": 198,
+          "text": "比较什么",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 535,
+          "y": 596,
+          "w": 173,
+          "text": "转入前",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 735,
+          "y": 596,
+          "w": 268,
+          "text": "转入后",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 308,
+          "y": 643,
+          "w": 198,
+          "text": "全班人数",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 535,
+          "y": 643,
+          "w": 173,
+          "text": "x",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 735,
+          "y": 643,
+          "w": 268,
+          "text": "x+6",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 308,
+          "y": 685,
+          "w": 198,
+          "text": "女生人数",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 535,
+          "y": 685,
+          "w": 173,
+          "text": "0.4x",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 735,
+          "y": 685,
+          "w": 268,
+          "text": "0.4x+6",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 308,
+          "y": 727,
+          "w": 198,
+          "text": "男生人数",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 535,
+          "y": 727,
+          "w": 173,
+          "text": "0.6x",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 735,
+          "y": 727,
+          "w": 268,
+          "text": "0.6x（不变）",
+          "fontSize": 32,
+          "fontWeight": 450,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 301,
+          "y1": 633,
+          "x2": 999,
+          "y2": 633,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 779,
+          "x2": 1018,
+          "y2": 779,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 795,
+          "w": 214,
+          "text": "3　建立关系",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 796,
+          "w": 704,
+          "text": "「40% 和 50% 各是哪个时点的比例？」\n「设原来有 x 人，女生人数怎么表示？」",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 896,
+          "x2": 1018,
+          "y2": 896,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 914,
+          "w": 214,
+          "text": "4　列式检查",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 913,
+          "w": 697,
+          "text": "转入后，女生人数是全班人数的 50%。",
+          "fontSize": 32,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 971,
+          "w": 697,
+          "text": "0.4x+6=0.5(x+6)",
+          "fontSize": 47,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#8D512F"
+        },
+        {
+          "type": "text",
+          "x": 301,
+          "y": 1033,
+          "w": 697,
+          "text": "解得 x=30，原来全班有 30 人。",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1103,
+          "x2": 1018,
+          "y2": 1103,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 71,
+          "y": 1122,
+          "w": 935,
+          "text": "家长给思考方向，孩子自己建立等量关系",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1180,
+          "w": 927,
+          "text": "观察孩子能否找回旧知、说清数量变化，并独立列式。",
+          "fontSize": 33,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "检索练习中，怎样把握难度和反馈？",
+      "titleSize": 54,
+      "sectionNumber": "13",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 73,
+          "y": 236,
+          "w": 938,
+          "text": "需要花点力气，也有机会想起来",
+          "fontSize": 46,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 104,
+          "y1": 346,
+          "x2": 976,
+          "y2": 346,
+          "stroke": "#688478",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 185,
+          "y1": 330,
+          "x2": 185,
+          "y2": 362,
+          "stroke": "#688478",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 330,
+          "x2": 540,
+          "y2": 362,
+          "stroke": "#28483A",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 895,
+          "y1": 330,
+          "x2": 895,
+          "y2": 362,
+          "stroke": "#688478",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 382,
+          "w": 236,
+          "text": "太简单",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "color": "#45606B",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 67,
+          "y": 443,
+          "w": 236,
+          "text": "不易发现漏洞",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 311,
+          "y": 382,
+          "w": 458,
+          "text": "能努力想出来",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "color": "#28483A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 311,
+          "y": 443,
+          "w": 458,
+          "text": "有机会成功提取",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 777,
+          "y": 382,
+          "w": 235,
+          "text": "太难",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.38,
+          "color": "#45606B",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 777,
+          "y": 443,
+          "w": 235,
+          "text": "完全找不到入口",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#49534C",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 533,
+          "x2": 1018,
+          "y2": 533,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 564,
+          "w": 938,
+          "text": "遇到困难时，按表现调整",
+          "fontSize": 43,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 650,
+          "w": 318,
+          "text": "能够独立回答",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 396,
+          "y": 650,
+          "w": 614,
+          "text": "对照资料，检查是否准确。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 720,
+          "x2": 1018,
+          "y2": 720,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 754,
+          "w": 318,
+          "text": "只想起一部分",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 396,
+          "y": 754,
+          "w": 614,
+          "text": "给一个关键词或适当提示，再继续想。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 824,
+          "x2": 1018,
+          "y2": 824,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 858,
+          "w": 318,
+          "text": "完全想不起来",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 396,
+          "y": 858,
+          "w": 614,
+          "text": "回看相关知识，补理解后再试。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 928,
+          "x2": 1018,
+          "y2": 928,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 962,
+          "w": 318,
+          "text": "反复出现错误",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 396,
+          "y": 962,
+          "w": 614,
+          "text": "检查是不是理解偏了。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1032,
+          "x2": 1018,
+          "y2": 1032,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1094,
+          "x2": 62,
+          "y2": 1167,
+          "stroke": "#28483A",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 1096,
+          "w": 932,
+          "text": "提取之后，及时核对并纠错",
+          "fontSize": 37,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 85,
+          "y": 1184,
+          "w": 922,
+          "text": "对照正确内容，修正错误和遗漏。若同一个错误被反复回忆、从不核对，它可能继续保留下来。",
+          "fontSize": 34,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "使用检索练习时，\n容易出现哪些误区？",
+      "titleSize": 54,
+      "sectionNumber": "14",
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 75,
+          "y": 301,
+          "w": 397,
+          "text": "误区",
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 301,
+          "w": 480,
+          "text": "怎样调整",
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 368,
+          "x2": 1018,
+          "y2": 368,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 396,
+          "w": 396,
+          "text": "刚开始学就大量回忆",
+          "fontSize": 36,
+          "fontWeight": 660,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 396,
+          "w": 479,
+          "text": "先理解基本内容，再练检索。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 511,
+          "x2": 1018,
+          "y2": 511,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 535,
+          "w": 396,
+          "text": "把检索练习做成反复背诵",
+          "fontSize": 36,
+          "fontWeight": 660,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 535,
+          "w": 479,
+          "text": "按知识类型选任务，练解释、还原或应用。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 650,
+          "x2": 1018,
+          "y2": 650,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 674,
+          "w": 396,
+          "text": "只提取，不检查",
+          "fontSize": 36,
+          "fontWeight": 660,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 674,
+          "w": 479,
+          "text": "对照正确内容，检查遗漏，改正错误。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 789,
+          "x2": 1018,
+          "y2": 789,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 813,
+          "w": 396,
+          "text": "只在刚学完时检索",
+          "fontSize": 36,
+          "fontWeight": 660,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 813,
+          "w": 479,
+          "text": "隔一段时间，再独立回忆。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 928,
+          "x2": 1018,
+          "y2": 928,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 952,
+          "w": 396,
+          "text": "背得出就当作真正学会",
+          "fontSize": 36,
+          "fontWeight": 660,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 952,
+          "w": 479,
+          "text": "检索后还要练解释、推理和解决新问题。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1067,
+          "x2": 1018,
+          "y2": 1067,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 1091,
+          "w": 396,
+          "text": "把每次回忆都变成考试",
+          "fontSize": 36,
+          "fontWeight": 660,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 1091,
+          "w": 479,
+          "text": "给孩子留出思考时间，把问题用来帮助学习。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#28483A"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 1206,
+          "x2": 1018,
+          "y2": 1206,
+          "stroke": "#A6B0A4",
+          "strokeWidth": 2
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正有效的学习，\n不只是反复接触知识",
+      "titleSize": 54,
+      "showPageCount": false,
+      "elements": [
+        {
+          "type": "text",
+          "x": 74,
+          "y": 304,
+          "w": 937,
+          "text": "下次需要时，能否想起来、用起来？",
+          "fontSize": 49,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 76,
+          "y": 393,
+          "w": 928,
+          "text": "接触知识以后，还要理解原理、组织关系，\n练习在需要的时候主动提取和运用。",
+          "fontSize": 38,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 62,
+          "y1": 563,
+          "x2": 1018,
+          "y2": 563,
+          "stroke": "#688478",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 612,
+          "w": 196,
+          "text": "学习者",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 271,
+          "y": 615,
+          "w": 729,
+          "text": "主动给自己创造回忆的机会。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 694,
+          "x2": 1007,
+          "y2": 694,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 729,
+          "w": 196,
+          "text": "老师",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 271,
+          "y": 732,
+          "w": 729,
+          "text": "把提取放进课堂，让学生回忆并调用知识。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 811,
+          "x2": 1007,
+          "y2": 811,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "text",
+          "x": 74,
+          "y": 846,
+          "w": 196,
+          "text": "家长",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#45606B"
+        },
+        {
+          "type": "text",
+          "x": 271,
+          "y": 849,
+          "w": 729,
+          "text": "用合适的问题和提示，帮孩子自己发现遗漏。",
+          "fontSize": 36,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 928,
+          "x2": 1007,
+          "y2": 928,
+          "stroke": "#C8CEC2",
+          "strokeWidth": 1.7
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 1054,
+          "x2": 74,
+          "y2": 1193,
+          "stroke": "#688478",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 1047,
+          "w": 910,
+          "text": "从学完合上书开始",
+          "fontSize": 48,
+          "fontWeight": 750,
+          "lineHeight": 1.24,
+          "color": "#28483A"
+        },
+        {
+          "type": "text",
+          "x": 98,
+          "y": 1125,
+          "w": 902,
+          "text": "先把刚刚学过的内容说一遍，再看看哪里需要补充。",
+          "fontSize": 37,
+          "fontWeight": 420,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        }
+      ]
+    }
+  ]
+}
