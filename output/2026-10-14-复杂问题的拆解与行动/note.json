@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "topic": "复杂问题的拆解与行动",
+    "publishTitle": "把一个复杂问题，拆成可以行动的下一步",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者把一个模糊、复杂的问题，转换成当前可以执行和验证的一步。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "把一个复杂问题，\n拆成可以行动的\n下一步",
+      "titleSize": 58,
+      "titleAlign": "center",
+      "elements": [
+        {"type":"text","x":70,"y":438,"w":940,"text":"先看清：现在究竟卡在哪里","fontSize":30,"fontWeight":620,"color":"#718395","align":"center"},
+        {"type":"textBox","x":330,"y":530,"w":420,"minHeight":104,"text":"复杂问题","fontSize":42,"fontWeight":790,"fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7","radius":30},
+        {"type":"line","x1":540,"y1":648,"x2":150,"y2":720,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"line","x1":540,"y1":648,"x2":410,"y2":720,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"line","x1":540,"y1":648,"x2":670,"y2":720,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"line","x1":540,"y1":648,"x2":930,"y2":720,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"pill","x":44,"y":720,"w":212,"h":70,"text":"目标","fill":"#718395","color":"#F4F0E6","fontSize":29,"fontWeight":720},
+        {"type":"pill","x":304,"y":720,"w":212,"h":70,"text":"信息","fill":"#879B82","color":"#F4F0E6","fontSize":29,"fontWeight":720},
+        {"type":"pill","x":564,"y":720,"w":212,"h":70,"text":"依赖","fill":"#718395","color":"#F4F0E6","fontSize":29,"fontWeight":720},
+        {"type":"pill","x":824,"y":720,"w":212,"h":70,"text":"取舍","fill":"#B97855","color":"#F4F0E6","fontSize":29,"fontWeight":720},
+        {"type":"line","x1":150,"y1":806,"x2":540,"y2":896,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"line","x1":410,"y1":806,"x2":540,"y2":896,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"line","x1":670,"y1":806,"x2":540,"y2":896,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"line","x1":930,"y1":806,"x2":540,"y2":896,"stroke":"#AEB6AE","strokeWidth":2.3},
+        {"type":"arrow","x1":540,"y1":898,"x2":540,"y2":972,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"textBox","x":240,"y":992,"w":600,"minHeight":118,"text":"可以行动的下一步","fontSize":40,"fontWeight":820,"fill":"none","stroke":"#B97855","strokeWidth":3.2,"radius":32}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "列出更多待办，不等于拆清问题",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":286,"y":236,"w":508,"minHeight":106,"text":"把这件事做好","fontSize":38,"fontWeight":760,"fill":"none","stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"8 7","radius":28},
+        {"type":"text","x":90,"y":388,"w":900,"text":"于是开始列出更多待办：","fontSize":30,"fontWeight":620,"color":"#718395","align":"center"},
+        {"type":"pill","x":64,"y":462,"w":214,"h":68,"text":"搜资料","fill":"#879B82","color":"#F4F0E6","fontSize":30,"fontWeight":700},
+        {"type":"pill","x":310,"y":462,"w":214,"h":68,"text":"列计划","fill":"#718395","color":"#F4F0E6","fontSize":30,"fontWeight":700},
+        {"type":"pill","x":556,"y":462,"w":214,"h":68,"text":"准备工具","fill":"#879B82","color":"#F4F0E6","fontSize":30,"fontWeight":700},
+        {"type":"pill","x":802,"y":462,"w":214,"h":68,"text":"安排时间","fill":"#718395","color":"#F4F0E6","fontSize":30,"fontWeight":700},
+        {"type":"text","x":76,"y":588,"w":928,"text":"清单变长了，但两个关键问题还没有回答：","fontSize":31,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"textBox","x":90,"y":678,"w":900,"minHeight":94,"text":"做到什么，才算暂时完成？","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":26},
+        {"type":"textBox","x":90,"y":818,"w":900,"minHeight":108,"text":"先验证哪个未知，最能帮助后续判断？","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":2.6,"radius":26},
+        {"type":"line","x1":126,"y1":1002,"x2":954,"y2":1002,"stroke":"#C1C7BF","strokeWidth":1.5},
+        {"type":"text","x":78,"y":1050,"w":924,"text":"拆清问题，不看拆出了多少项。\n要看是否出现了一个能推进的动作。","fontSize":38,"fontWeight":790,"lineHeight":1.48,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先判断：你卡在哪里",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":76,"y":224,"w":928,"text":"它们可以同时存在。先找最影响当前行动的一个。","fontSize":30,"fontWeight":600,"color":"#718395","align":"center"},
+        {"type":"labelRow","x":74,"y":310,"w":932,"h":112,"labelW":220,"gap":34,"label":"目标不清","labelFill":"#718395","labelFontSize":29,"fontSize":32,"fontWeight":700,"text":"先说清：做到什么算暂时完成"},
+        {"type":"labelRow","x":74,"y":466,"w":932,"h":112,"labelW":220,"gap":34,"label":"信息不足","labelFill":"#879B82","labelFontSize":29,"fontSize":32,"fontWeight":700,"text":"先获取：哪些事实会改变判断"},
+        {"type":"labelRow","x":74,"y":622,"w":932,"h":112,"labelW":220,"gap":34,"label":"依赖较多","labelFill":"#718395","labelFontSize":29,"fontSize":32,"fontWeight":700,"text":"先理顺：什么必须发生在前面"},
+        {"type":"labelRow","x":74,"y":778,"w":932,"h":112,"labelW":220,"gap":34,"label":"标准冲突","labelFill":"#B97855","labelFontSize":29,"fontSize":32,"fontWeight":700,"text":"先选择：这一次优先保留什么"},
+        {"type":"line","x1":126,"y1":982,"x2":954,"y2":982,"stroke":"#C1C7BF","strokeWidth":1.5},
+        {"type":"textBox","x":120,"y":1036,"w":840,"minHeight":116,"text":"这不是复杂问题的完整分类，\n而是四个可以优先检查的方向。","fontSize":34,"fontWeight":720,"lineHeight":1.42,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从“学会剪辑”到第一步",
+      "titleSize": 50,
+      "elements": [
+        {"type":"pill","x":416,"y":222,"w":248,"h":64,"text":"假设案例","fill":"#718395","color":"#F4F0E6","fontSize":29,"fontWeight":700},
+        {"type":"textBox","x":116,"y":332,"w":848,"minHeight":104,"text":"模糊目标｜我想学会短视频剪辑","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2.6,"strokeDasharray":"8 7","radius":27},
+        {"type":"arrow","x1":540,"y1":450,"x2":540,"y2":496,"stroke":"#AEB6AE","strokeWidth":2.8},
+        {"type":"textBox","x":116,"y":514,"w":848,"minHeight":104,"text":"先定结果｜独立完成一条 60 秒知识视频","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":27},
+        {"type":"arrow","x1":540,"y1":632,"x2":540,"y2":678,"stroke":"#AEB6AE","strokeWidth":2.8},
+        {"type":"textBox","x":116,"y":696,"w":848,"minHeight":118,"text":"找到关键未知｜我卡在软件操作，\n还是素材组织？","fontSize":33,"fontWeight":730,"lineHeight":1.38,"fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":27},
+        {"type":"arrow","x1":540,"y1":828,"x2":540,"y2":874,"stroke":"#AEB6AE","strokeWidth":2.8},
+        {"type":"textBox","x":116,"y":892,"w":848,"minHeight":132,"text":"第一次测试｜用现有素材剪出第一版，\n记录用时和卡点","fontSize":33,"fontWeight":760,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":86,"y":1090,"w":908,"text":"没有一次规划完整路径，\n只是先把问题缩小到能验证的一步。","fontSize":36,"fontWeight":740,"lineHeight":1.46,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "用六个问题找到下一步",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":82,"y":222,"w":916,"text":"面对当前这个问题，按顺序问：","fontSize":30,"fontWeight":610,"color":"#718395","align":"center"},
+        {"type":"numberedRow","x":82,"y":304,"w":916,"number":"1","text":"我这一次具体要解决什么？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":33,"fontWeight":720,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":82,"y":418,"w":916,"number":"2","text":"做到什么，可以算暂时完成？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":33,"fontWeight":720,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":82,"y":532,"w":916,"number":"3","text":"卡点更像目标、信息、依赖，还是取舍？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":32,"fontWeight":720,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":82,"y":646,"w":916,"number":"4","text":"哪个未知最影响后续方向？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":33,"fontWeight":720,"accent":"#B97855","fill":"none"},
+        {"type":"numberedRow","x":82,"y":760,"w":916,"number":"5","text":"什么小动作能够先验证它？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":33,"fontWeight":720,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":82,"y":874,"w":916,"number":"6","text":"得到结果后，下一步需要怎样调整？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":33,"fontWeight":720,"accent":"#718395","fill":"none"},
+        {"type":"textBox","x":116,"y":1036,"w":848,"minHeight":126,"text":"不要求一次想清全部。\n先减少一个最影响方向的未知。","fontSize":36,"fontWeight":780,"lineHeight":1.42,"fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "什么样的下一步，才有用",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":76,"y":222,"w":928,"text":"可以用三项检查，判断这一步能否推进问题：","fontSize":30,"fontWeight":610,"color":"#718395","align":"center"},
+        {"type":"labelRow","x":78,"y":306,"w":924,"h":104,"labelW":214,"gap":32,"label":"范围明确","labelFill":"#718395","labelFontSize":29,"fontSize":31,"fontWeight":700,"text":"知道现在做什么，也知道做到哪里停"},
+        {"type":"labelRow","x":78,"y":444,"w":924,"h":104,"labelW":214,"gap":32,"label":"结果可见","labelFill":"#879B82","labelFontSize":29,"fontSize":31,"fontWeight":700,"text":"做完以后，有产出、记录或明确反馈"},
+        {"type":"labelRow","x":78,"y":582,"w":924,"h":104,"labelW":214,"gap":32,"label":"帮助判断","labelFill":"#B97855","labelFontSize":29,"fontSize":31,"fontWeight":700,"text":"得到的结果，会影响后续选择"},
+        {"type":"textBox","x":64,"y":760,"w":382,"minHeight":154,"text":"模糊动作\n研究剪辑教程","fontSize":33,"fontWeight":720,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":2.6,"strokeDasharray":"8 7","radius":28},
+        {"type":"arrow","x1":466,"y1":837,"x2":604,"y2":837,"stroke":"#AEB6AE","strokeWidth":3},
+        {"type":"textBox","x":626,"y":738,"w":390,"minHeight":198,"text":"可验证动作\n用现有素材剪出第一版\n并记录卡点","fontSize":31,"fontWeight":750,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"line","x1":126,"y1":1014,"x2":954,"y2":1014,"stroke":"#C1C7BF","strokeWidth":1.5},
+        {"type":"text","x":82,"y":1060,"w":916,"text":"下一步不只是要小，\n还要让你知道接下来怎么走。","fontSize":39,"fontWeight":790,"lineHeight":1.46,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "拆解有边界：有时需要先做取舍",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":82,"y":230,"w":916,"text":"当下的条件，可能无法同时满足\n更快、更完整和更少投入。","fontSize":34,"fontWeight":620,"lineHeight":1.46,"color":"#252724","align":"center"},
+        {"type":"pill","x":68,"y":416,"w":260,"h":76,"text":"更快","fill":"#718395","color":"#F4F0E6","fontSize":31,"fontWeight":730},
+        {"type":"pill","x":410,"y":416,"w":260,"h":76,"text":"更完整","fill":"#879B82","color":"#F4F0E6","fontSize":31,"fontWeight":730},
+        {"type":"pill","x":752,"y":416,"w":260,"h":76,"text":"更少投入","fill":"#B97855","color":"#F4F0E6","fontSize":31,"fontWeight":730},
+        {"type":"line","x1":198,"y1":508,"x2":540,"y2":632,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":540,"y1":508,"x2":540,"y2":632,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"line","x1":882,"y1":508,"x2":540,"y2":632,"stroke":"#B97855","strokeWidth":2.4},
+        {"type":"textBox","x":238,"y":632,"w":604,"minHeight":112,"text":"这一次，优先保留什么？","fontSize":38,"fontWeight":790,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"text","x":82,"y":824,"w":916,"text":"继续把任务拆得更细，\n不会自动消除这些要求之间的冲突。","fontSize":34,"fontWeight":620,"lineHeight":1.46,"color":"#718395","align":"center"},
+        {"type":"line","x1":128,"y1":978,"x2":952,"y2":978,"stroke":"#C1C7BF","strokeWidth":1.5},
+        {"type":"textBox","x":242,"y":1032,"w":596,"minHeight":104,"text":"先做取舍，再拆行动","fontSize":40,"fontWeight":820,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"text","x":84,"y":1194,"w":912,"text":"拆解帮助我们看清选择，\n但不能替我们做选择。","fontSize":36,"fontWeight":730,"lineHeight":1.46,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
