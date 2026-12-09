@@ -1,0 +1,540 @@
+{
+  "meta": {
+    "topic": "机制、人性与道德如何共同影响行为",
+    "publishTitle": "机制 > 人性 > 道德",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "反复出现的问题，除了评价个人，还要检查是什么机制一直在奖励这种行为"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "机制 > 人性 > 道德",
+      "titleSize": 78,
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 360,
+          "w": 888,
+          "text": "很多问题反复出现时，\n不要只问：\n“这个人为什么这样？”",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "textBox",
+          "x": 96,
+          "y": 550,
+          "w": 888,
+          "minHeight": 108,
+          "paddingX": 40,
+          "paddingY": 22,
+          "text": "是什么机制，一直在奖励这种行为？",
+          "fontSize": 37,
+          "fontWeight": 800,
+          "lineHeight": 1.38,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.34,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        },
+        {
+          "type": "image",
+          "src": "./assets/cover.png",
+          "x": 215,
+          "y": 665,
+          "w": 650,
+          "h": 650,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "别急着把问题归到“人”身上",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 280,
+          "w": 840,
+          "text": "一个人不主动，\n我们说他没责任心。\n\n一个人开始推诿，\n我们说他自私。",
+          "fontSize": 36,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 250,
+          "y1": 620,
+          "x2": 830,
+          "y2": 620,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "opacity": 0.65
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 680,
+          "w": 860,
+          "text": "可如果换了一个人，问题还在；\n换了一批人，结果依然一样。",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 860,
+          "w": 840,
+          "text": "那真正该看的，可能就不是“谁不好”，而是：",
+          "fontSize": 32,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 980,
+          "w": 780,
+          "minHeight": 118,
+          "paddingX": 36,
+          "paddingY": 24,
+          "text": "什么在反复制造同一种行为。",
+          "fontSize": 39,
+          "fontWeight": 820,
+          "lineHeight": 1.38,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "道德能告诉你“应该怎样”",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 280,
+          "w": 888,
+          "text": "我们都知道：\n应该负责、诚信、主动、有担当。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 460,
+          "w": 888,
+          "text": "但“应该”解决不了一个问题：\n为什么最后大家都没有这样做？",
+          "fontSize": 33,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 640,
+          "w": 880,
+          "text": "如果主动的人总是多干活、多犯错、多担责，\n而少做的人反而更安全，久而久之——",
+          "fontSize": 29,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 170,
+          "y": 800,
+          "w": 740,
+          "minHeight": 104,
+          "paddingX": 34,
+          "paddingY": 20,
+          "text": "少做，才会成为更理性的选择。",
+          "fontSize": 38,
+          "fontWeight": 820,
+          "lineHeight": 1.35,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.34,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "人性解释行为，机制塑造行为",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 270,
+          "w": 840,
+          "text": "人会趋利避害，会躲避损失和风险。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 360,
+          "w": 860,
+          "text": "真正值得问的，不是“为什么他这么自私？”\n而是“为什么在这里，自私反而更划算？”",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "color": "#718395"
+        },
+        {
+          "type": "image",
+          "src": "./assets/learning-03.png",
+          "x": 160,
+          "y": 500,
+          "w": 760,
+          "h": 570,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1075,
+          "w": 840,
+          "text": "那“不主动”，就不再只是态度问题。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 170,
+          "y": 1150,
+          "w": 740,
+          "minHeight": 106,
+          "text": "它会慢慢变成一种生存策略。",
+          "fontSize": 38,
+          "fontWeight": 820,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "别看一个系统说什么",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 100,
+          "y": 275,
+          "w": 880,
+          "text": "嘴上鼓励创新、担当、真诚，\n但失败就追责、谁接事谁背锅、提出问题的人总吃亏。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "./assets/learning-04.png",
+          "x": 150,
+          "y": 410,
+          "w": 780,
+          "h": 680,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1120,
+          "w": 840,
+          "minHeight": 118,
+          "paddingX": 36,
+          "paddingY": 22,
+          "text": "一个系统最终得到的，往往不是它倡导的，\n而是它长期奖励的。",
+          "fontSize": 34,
+          "fontWeight": 820,
+          "lineHeight": 1.38,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.34,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "反复出现的问题，要往机制里找",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 270,
+          "w": 840,
+          "text": "偶尔一次，\n可以看个人。",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 440,
+          "w": 840,
+          "text": "但如果一种问题：",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 540,
+          "w": 840,
+          "text": "反复出现",
+          "fontSize": 46,
+          "fontWeight": 820,
+          "align": "center",
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 630,
+          "w": 840,
+          "text": "大面积出现",
+          "fontSize": 46,
+          "fontWeight": 820,
+          "align": "center",
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 720,
+          "w": 840,
+          "text": "换了人依然出现",
+          "fontSize": 46,
+          "fontWeight": 820,
+          "align": "center",
+          "color": "#B97855"
+        },
+        {
+          "type": "line",
+          "x1": 250,
+          "y1": 820,
+          "x2": 830,
+          "y2": 820,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 875,
+          "w": 840,
+          "text": "就该往下一层看。\n别只问：“谁做错了？”\n还要问：",
+          "fontSize": 31,
+          "fontWeight": 630,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 140,
+          "y": 1055,
+          "w": 800,
+          "minHeight": 108,
+          "text": "是什么规则，让这种结果一直发生？",
+          "fontSize": 36,
+          "fontWeight": 820,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "但机制，不等于免责",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 270,
+          "w": 840,
+          "text": "理解机制，不是替个人开脱。\n同样的环境里，人依然可以做出不同选择。",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 460,
+          "w": 840,
+          "text": "所以更完整的理解是：",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 270,
+          "y1": 560,
+          "x2": 810,
+          "y2": 560,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 620,
+          "w": 840,
+          "text": "道德告诉我们\n什么值得坚持。",
+          "fontSize": 41,
+          "fontWeight": 800,
+          "lineHeight": 1.35,
+          "align": "center",
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 780,
+          "w": 840,
+          "text": "人性告诉我们\n为什么会动摇。",
+          "fontSize": 41,
+          "fontWeight": 800,
+          "lineHeight": 1.35,
+          "align": "center",
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 940,
+          "w": 840,
+          "text": "机制告诉我们\n什么会被持续放大。",
+          "fontSize": 41,
+          "fontWeight": 800,
+          "lineHeight": 1.35,
+          "align": "center",
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1130,
+          "w": 840,
+          "text": "真正解决问题，不能只停在“谁对谁错”。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "别只听它在要求什么",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 270,
+          "w": 860,
+          "text": "当一个问题只出现一次，也许是人的问题。\n当一个问题反复出现，就别只忙着找一个“坏人”。",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 430,
+          "w": 860,
+          "text": "有时候真正需要改变的，\n不是某一个人，\n而是那个不断把人推向同一种选择的机制。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.4,
+          "align": "center",
+          "color": "#718395"
+        },
+        {
+          "type": "image",
+          "src": "./assets/thinking.png",
+          "x": 170,
+          "y": 640,
+          "w": 740,
+          "h": 520,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 170,
+          "y": 1160,
+          "w": 740,
+          "minHeight": 106,
+          "text": "看看它，究竟在奖励什么。",
+          "fontSize": 39,
+          "fontWeight": 820,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.34,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
