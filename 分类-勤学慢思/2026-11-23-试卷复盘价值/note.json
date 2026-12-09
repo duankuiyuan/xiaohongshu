@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "topic": "试卷复盘价值",
+    "publishTitle": "如何用勤学慢思法，挖掘一张试卷的价值？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "不只分析错题，而是从四类作答表现中发现问题，通过观察、分析、改进和检验找到下一步学习方向。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何用勤学慢思法，\n挖掘一张试卷的价值？",
+      "titleSize": 64,
+      "subtitle": "不只是分析错题，更要找到下一步的学习方向。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":80,"y":425,"w":920,"text":"一张试卷，藏着4类学习信息","fontSize":34,"fontWeight":780,"color":"#718395","align":"center","maxLines":1},
+
+        {"type":"rect","x":48,"y":480,"w":472,"h":126,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":72,"y":490,"w":424,"text":"做错的题","fontSize":32,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":72,"y":535,"w":424,"text":"知识、理解、审题或方法\n可能存在漏洞","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"rect","x":560,"y":480,"w":472,"h":126,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":584,"y":490,"w":424,"text":"猜对或不确定的题","fontSize":32,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":584,"y":535,"w":424,"text":"答案虽然正确，\n理解和依据未必牢固","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"rect","x":48,"y":640,"w":472,"h":126,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":72,"y":650,"w":424,"text":"做对但耗时的题","fontSize":32,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":72,"y":695,"w":424,"text":"思路、方法或步骤\n还不够熟练","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"rect","x":560,"y":640,"w":472,"h":126,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":584,"y":650,"w":424,"text":"做对且有把握的题","fontSize":32,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":584,"y":695,"w":424,"text":"相关知识和方法\n已有一定掌握","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":770,"x2":540,"y2":804,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":100,"y":815,"w":880,"text":"用勤学慢思法复盘一张试卷","fontSize":34,"fontWeight":780,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"rect","x":100,"y":865,"w":880,"h":90,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":875,"w":820,"text":"01  观察试卷｜发现问题","fontSize":31,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":130,"y":916,"w":820,"text":"找出值得分析的作答表现","fontSize":28,"fontWeight":520,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":957,"x2":540,"y2":968,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":100,"y":974,"w":880,"h":90,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":984,"w":820,"text":"02  分析原因｜定位问题","fontSize":31,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":130,"y":1025,"w":820,"text":"判断问题来自知识、理解、审题、方法还是执行","fontSize":28,"fontWeight":520,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":1066,"x2":540,"y2":1077,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":100,"y":1083,"w":880,"h":90,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":1093,"w":820,"text":"03  制定改进｜针对练习","fontSize":31,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":130,"y":1134,"w":820,"text":"根据原因补知识、做辨析或专项练习","fontSize":28,"fontWeight":520,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":1175,"x2":540,"y2":1186,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":100,"y":1192,"w":880,"h":90,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":1202,"w":820,"text":"04  再次检验｜确认进步","fontSize":31,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":130,"y":1243,"w":820,"text":"通过原题、相似题和变式题验证掌握程度","fontSize":28,"fontWeight":520,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"text","x":70,"y":1300,"w":940,"text":"让试卷告诉你：下一步学什么、改进什么、如何验证。","fontSize":28,"fontWeight":760,"color":"#718395","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一张试卷，不只是用来检验分数",
+      "elements": [
+        {"type":"text","x":165,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":225,"w":920,"text":"考试之后，我们通常会看分数、找错题、订正答案。","fontSize":32,"fontWeight":600,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"textBox","x":48,"y":300,"w":214,"minHeight":82,"text":"分数\n一次结果","fontSize":28,"fontWeight":720,"lineHeight":1.25,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"arrow","x1":268,"y1":341,"x2":286,"y2":341,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":292,"y":300,"w":214,"minHeight":82,"text":"作答表现\n分析线索","fontSize":28,"fontWeight":720,"lineHeight":1.25,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"arrow","x1":512,"y1":341,"x2":530,"y2":341,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":536,"y":300,"w":214,"minHeight":82,"text":"问题原因\n具体环节","fontSize":28,"fontWeight":720,"lineHeight":1.25,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"arrow","x1":756,"y1":341,"x2":774,"y2":341,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":780,"y":300,"w":214,"minHeight":82,"text":"学习方向\n下一步行动","fontSize":28,"fontWeight":720,"lineHeight":1.25,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+
+        {"type":"text","x":100,"y":420,"w":880,"text":"如果只把答案改正，就容易错过试卷提供的更多信息。","fontSize":31,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":150,"y1":480,"x2":930,"y2":480,"stroke":"#718395","strokeWidth":2,"opacity":0.5},
+
+        {"type":"text","x":80,"y":520,"w":70,"text":"01","fontSize":30,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"text","x":160,"y":518,"w":840,"text":"哪些知识已经真正掌握？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":160,"y1":574,"x2":1000,"y2":574,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":610,"w":70,"text":"02","fontSize":30,"fontWeight":800,"color":"#718395","maxLines":1},
+        {"type":"text","x":160,"y":608,"w":840,"text":"哪些知识存在理解漏洞？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":160,"y1":664,"x2":1000,"y2":664,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":700,"w":70,"text":"03","fontSize":30,"fontWeight":800,"color":"#B97855","maxLines":1},
+        {"type":"text","x":160,"y":698,"w":840,"text":"哪些题虽然做对了，却没有十足把握？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":160,"y1":754,"x2":1000,"y2":754,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":790,"w":70,"text":"04","fontSize":30,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"text","x":160,"y":788,"w":840,"text":"哪些题耗费了大量时间？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":160,"y1":844,"x2":1000,"y2":844,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":880,"w":70,"text":"05","fontSize":30,"fontWeight":800,"color":"#718395","maxLines":1},
+        {"type":"text","x":160,"y":878,"w":840,"text":"哪些问题反复出现，却始终没有解决？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+
+        {"type":"textBox","x":90,"y":990,"w":900,"minHeight":118,"paddingX":24,"paddingY":14,"text":"分数反映一次学习结果，\n具体表现帮助我们寻找结果背后的原因。","fontSize":36,"fontWeight":780,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":90,"y":1150,"w":900,"text":"试卷分析不应止于订正答案，\n而应从发现问题开始，逐步找到改进方向。","fontSize":34,"fontWeight":760,"lineHeight":1.45,"color":"#60765D","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "观察整张试卷，发现学习问题",
+      "elements": [
+        {"type":"text","x":165,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":48,"y":225,"w":170,"text":"步骤 01","fontSize":28,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"text","x":220,"y":225,"w":812,"text":"不要只盯着错题，还要关注不同的作答表现。","fontSize":31,"fontWeight":600,"color":"#555A54","align":"right","maxLines":1},
+
+        {"type":"rect","x":48,"y":340,"w":472,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":72,"y":367,"w":424,"text":"做错的题","fontSize":34,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":72,"y":415,"w":424,"text":"可能存在知识漏洞、概念混淆，\n也可能是审题或方法出了问题","fontSize":28,"fontWeight":520,"lineHeight":1.28,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"rect","x":560,"y":340,"w":472,"h":190,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"text","x":584,"y":367,"w":424,"text":"猜对或不确定的题","fontSize":34,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":584,"y":415,"w":424,"text":"答案虽然正确，\n对知识的理解可能仍不牢固","fontSize":28,"fontWeight":520,"lineHeight":1.28,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"rect","x":48,"y":580,"w":472,"h":190,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"text","x":72,"y":607,"w":424,"text":"做对但耗时的题","fontSize":34,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":72,"y":652,"w":424,"text":"思路可能不清晰，\n方法还不熟练，\n也可能存在步骤冗余","fontSize":28,"fontWeight":520,"lineHeight":1.24,"color":"#555A54","align":"center","maxLines":3},
+        {"type":"rect","x":560,"y":580,"w":472,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":584,"y":607,"w":424,"text":"做对且有把握的题","fontSize":34,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":584,"y":652,"w":424,"text":"相关知识和方法已有掌握，\n可以进一步巩固和拓展","fontSize":28,"fontWeight":520,"lineHeight":1.28,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":160,"y1":825,"x2":920,"y2":825,"stroke":"#718395","strokeWidth":2,"opacity":0.5},
+        {"type":"text","x":90,"y":870,"w":900,"text":"观察这些表现，不是为了贴上“会”与“不会”的标签，\n而是为了找到值得进一步分析的地方。","fontSize":33,"fontWeight":650,"lineHeight":1.5,"color":"#252724","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":985,"x2":540,"y2":1030,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":120,"y":1045,"w":840,"minHeight":116,"paddingX":24,"paddingY":14,"text":"发现问题越具体，\n后续改进才越有方向。","fontSize":40,"fontWeight":820,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "分析问题，找到真正原因",
+      "elements": [
+        {"type":"text","x":165,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":48,"y":225,"w":170,"text":"步骤 02","fontSize":28,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"text","x":220,"y":225,"w":812,"text":"先别急着抄答案，错误可能发生在不同环节。","fontSize":31,"fontWeight":600,"color":"#555A54","align":"right","maxLines":1},
+
+        {"type":"textBox","x":330,"y":320,"w":420,"minHeight":76,"text":"这道题为什么出错？","fontSize":34,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"line","x1":540,"y1":400,"x2":540,"y2":690,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"arrow","x1":540,"y1":472,"x2":460,"y2":472,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":48,"y":420,"w":410,"h":122,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"text","x":72,"y":432,"w":362,"text":"知识漏洞","fontSize":31,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":72,"y":474,"w":362,"text":"相关知识点没有掌握，\n需要重新学习","fontSize":28,"fontWeight":520,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":472,"x2":620,"y2":472,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":622,"y":420,"w":410,"h":122,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"text","x":646,"y":432,"w":362,"text":"理解偏差","fontSize":31,"fontWeight":820,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":646,"y":474,"w":362,"text":"概念理解不准确，\n或混淆了相似知识","fontSize":28,"fontWeight":520,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":612,"x2":460,"y2":612,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":48,"y":560,"w":410,"h":122,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"text","x":72,"y":572,"w":362,"text":"审题问题","fontSize":31,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":72,"y":614,"w":362,"text":"遗漏题目条件，\n没有识别关键信息","fontSize":28,"fontWeight":520,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":612,"x2":620,"y2":612,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":622,"y":560,"w":410,"h":122,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"text","x":646,"y":572,"w":362,"text":"方法问题","fontSize":31,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":646,"y":614,"w":362,"text":"解题思路不合理，\n或没有选对方法","fontSize":28,"fontWeight":520,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":690,"x2":540,"y2":715,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":330,"y":720,"w":420,"h":122,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"text","x":354,"y":732,"w":372,"text":"执行问题","fontSize":31,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":354,"y":774,"w":372,"text":"计算、推导或操作过程中\n出现错误","fontSize":28,"fontWeight":520,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"text","x":100,"y":860,"w":880,"text":"例如：一道数学题计算错误，不要只写“粗心”。","fontSize":32,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":915,"x2":540,"y2":940,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":195,"y1":940,"x2":885,"y2":940,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":195,"y1":940,"x2":195,"y2":970,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":940,"x2":540,"y2":970,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":885,"y1":940,"x2":885,"y2":970,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":48,"y":978,"w":294,"minHeight":76,"text":"运算能力不足","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":393,"y":978,"w":294,"minHeight":76,"text":"公式使用错误","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"textBox","x":738,"y":978,"w":294,"minHeight":76,"text":"中间步骤遗漏","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+
+        {"type":"textBox","x":120,"y":1095,"w":840,"minHeight":116,"paddingX":24,"paddingY":14,"text":"只有找到问题发生的具体环节，\n才能找到真正有效的改进方法。","fontSize":38,"fontWeight":820,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "针对问题，制定改进方案",
+      "elements": [
+        {"type":"text","x":165,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":48,"y":225,"w":170,"text":"步骤 03","fontSize":28,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"text","x":220,"y":225,"w":812,"text":"不同的问题，需要采用不同的学习方法。","fontSize":31,"fontWeight":600,"color":"#555A54","align":"right","maxLines":1},
+
+        {"type":"text","x":100,"y":330,"w":340,"text":"发现的问题","fontSize":32,"fontWeight":800,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":640,"y":330,"w":340,"text":"改进方向","fontSize":32,"fontWeight":800,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"line","x1":60,"y1":385,"x2":1020,"y2":385,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":80,"y":420,"w":380,"text":"知识没有掌握","fontSize":31,"fontWeight":700,"align":"center","maxLines":1},
+        {"type":"arrow","x1":480,"y1":443,"x2":600,"y2":443,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":620,"y":420,"w":380,"text":"重新学习相关知识","fontSize":31,"fontWeight":700,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"line","x1":100,"y1":505,"x2":980,"y2":505,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":540,"w":380,"text":"概念容易混淆","fontSize":31,"fontWeight":700,"align":"center","maxLines":1},
+        {"type":"arrow","x1":480,"y1":563,"x2":600,"y2":563,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":620,"y":540,"w":380,"text":"对比辨析，建立联系","fontSize":31,"fontWeight":700,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":100,"y1":625,"x2":980,"y2":625,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":660,"w":380,"text":"审题不准确","fontSize":31,"fontWeight":700,"align":"center","maxLines":1},
+        {"type":"arrow","x1":480,"y1":683,"x2":600,"y2":683,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":620,"y":660,"w":380,"text":"提取条件，分析题意","fontSize":31,"fontWeight":700,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"line","x1":100,"y1":745,"x2":980,"y2":745,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":780,"w":380,"text":"解题思路不合理","fontSize":31,"fontWeight":700,"align":"center","maxLines":1},
+        {"type":"arrow","x1":480,"y1":803,"x2":600,"y2":803,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":610,"y":765,"w":400,"text":"学习解题策略，\n分析解题过程","fontSize":30,"fontWeight":700,"lineHeight":1.3,"color":"#60765D","align":"center","maxLines":2},
+        {"type":"line","x1":100,"y1":865,"x2":980,"y2":865,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":900,"w":380,"text":"计算或操作出错","fontSize":31,"fontWeight":700,"align":"center","maxLines":1},
+        {"type":"arrow","x1":480,"y1":923,"x2":600,"y2":923,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":610,"y":885,"w":400,"text":"针对薄弱环节\n进行专项练习","fontSize":30,"fontWeight":700,"lineHeight":1.3,"color":"#718395","align":"center","maxLines":2},
+
+        {"type":"text","x":80,"y":1015,"w":920,"text":"先补知识，再练题；先分清概念，再比较；\n思路不合理，就分析解题过程。","fontSize":29,"fontWeight":600,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"textBox","x":100,"y":1140,"w":880,"minHeight":116,"paddingX":24,"paddingY":14,"text":"改进的关键，不是做更多的事情，\n而是针对真正的问题采取有效行动。","fontSize":37,"fontWeight":820,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "再次检验，确认问题是否真正解决",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":165,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":48,"y":225,"w":170,"text":"步骤 04","fontSize":28,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"text","x":220,"y":225,"w":812,"text":"订正答案，不代表真正掌握。","fontSize":31,"fontWeight":600,"color":"#555A54","align":"right","maxLines":1},
+        {"type":"text","x":100,"y":300,"w":880,"text":"要判断改进是否有效，还需要用新的练习进行检验。","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"rect","x":120,"y":375,"w":840,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":160,"y":402,"w":760,"text":"01  原题重做","fontSize":36,"fontWeight":820,"color":"#60765D","maxLines":1},
+        {"type":"text","x":160,"y":462,"w":760,"text":"不看答案，能否独立完成？\n是否真正理解了原来的错误？","fontSize":29,"fontWeight":560,"lineHeight":1.38,"color":"#555A54","maxLines":2},
+        {"type":"arrow","x1":540,"y1":550,"x2":540,"y2":590,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"rect","x":120,"y":600,"w":840,"h":170,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":160,"y":627,"w":760,"text":"02  相似题练习","fontSize":36,"fontWeight":820,"color":"#718395","maxLines":1},
+        {"type":"text","x":160,"y":687,"w":760,"text":"换一道考查相同知识的题目，\n能否正确运用所学方法？","fontSize":29,"fontWeight":560,"lineHeight":1.38,"color":"#555A54","maxLines":2},
+        {"type":"arrow","x1":540,"y1":775,"x2":540,"y2":815,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":120,"y":825,"w":840,"h":170,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"text","x":160,"y":852,"w":760,"text":"03  变式题检验","fontSize":36,"fontWeight":820,"color":"#A26343","maxLines":1},
+        {"type":"text","x":160,"y":912,"w":760,"text":"改变题目条件或应用情境，\n能否调整思路，解决新的问题？","fontSize":29,"fontWeight":560,"lineHeight":1.38,"color":"#555A54","maxLines":2},
+
+        {"type":"text","x":90,"y":1040,"w":900,"text":"三个层次分别检查订正效果、知识理解和迁移应用。\n如果只记住原题答案，还需要继续学习和改进。","fontSize":29,"fontWeight":600,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"textBox","x":100,"y":1160,"w":880,"minHeight":116,"paddingX":24,"paddingY":14,"text":"真正的掌握，不是记住一道题怎么做，\n而是能够运用知识解决一类问题。","fontSize":37,"fontWeight":820,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "让每一张试卷，\n都成为下一次进步的起点",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":80,"y":270,"w":920,"text":"一张试卷的价值，不应该只体现在分数上。\n它还能帮助我们发现问题，为下一阶段学习提供方向。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"text","x":800,"y":370,"w":190,"text":"新的反馈","fontSize":28,"fontWeight":700,"color":"#718395","align":"right","maxLines":1},
+        {"type":"line","x1":1010,"y1":878,"x2":1032,"y2":878,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"line","x1":1032,"y1":878,"x2":1032,"y2":405,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"line","x1":1032,"y1":405,"x2":260,"y2":405,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"arrow","x1":260,"y1":405,"x2":260,"y2":432,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+
+        {"type":"rect","x":50,"y":430,"w":420,"h":136,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":74,"y":448,"w":372,"text":"发现问题","fontSize":32,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":74,"y":492,"w":372,"text":"从试卷表现中找到\n需要解决的问题","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":478,"y1":498,"x2":602,"y2":498,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":610,"y":430,"w":400,"h":136,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":634,"y":448,"w":352,"text":"主动求知","fontSize":32,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":634,"y":492,"w":352,"text":"针对知识漏洞，\n补充必要知识","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":810,"y1":570,"x2":810,"y2":612,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":610,"y":620,"w":400,"h":136,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":634,"y":638,"w":352,"text":"实践练习","fontSize":32,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":634,"y":682,"w":352,"text":"用有针对性的练习\n改善不足","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":602,"y1":688,"x2":478,"y2":688,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":50,"y":620,"w":420,"h":136,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":74,"y":638,"w":372,"text":"观察反馈","fontSize":32,"fontWeight":820,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":74,"y":682,"w":372,"text":"检查学习效果，\n发现新的问题","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":260,"y1":760,"x2":260,"y2":797,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":50,"y":810,"w":420,"h":136,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":74,"y":828,"w":372,"text":"反思重构","fontSize":32,"fontWeight":820,"color":"#A26343","align":"center","maxLines":1},
+        {"type":"text","x":74,"y":872,"w":372,"text":"分析原因，修正认知，\n建立知识联系","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":478,"y1":878,"x2":602,"y2":878,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":610,"y":810,"w":400,"h":136,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":634,"y":828,"w":352,"text":"迁移应用","fontSize":32,"fontWeight":820,"color":"#60765D","align":"center","maxLines":1},
+        {"type":"text","x":634,"y":872,"w":352,"text":"在新的题目和情境中\n检验学习成果","fontSize":28,"fontWeight":520,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"text","x":80,"y":980,"w":920,"text":"从观察到分析，从改进到验证，\n让一次考试的结果成为下一次学习的依据。","fontSize":32,"fontWeight":680,"lineHeight":1.45,"color":"#252724","align":"center","maxLines":2},
+        {"type":"textBox","x":100,"y":1095,"w":880,"minHeight":116,"paddingX":24,"paddingY":14,"text":"学习的进步，不只是做对更多题，\n而是越来越懂得如何发现问题、解决问题。","fontSize":36,"fontWeight":800,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"text","x":80,"y":1250,"w":920,"text":"一张试卷，不是学习的终点，\n而是下一次进步的起点。","fontSize":34,"fontWeight":800,"lineHeight":1.4,"color":"#718395","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
