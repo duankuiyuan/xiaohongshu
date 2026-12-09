@@ -1,0 +1,1354 @@
+{
+  "meta": {
+    "topic": "如何让知识真正变成自己的",
+    "publishTitle": "如何让知识真正变成自己的？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "呈现知识从独立理解、建立连接、检验运用、间隔提取，到开始改变判断的过程。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何让知识真正变成自己的？",
+      "titleSize": 70,
+      "subtitle": "看懂、记住、会用，中间还差什么？",
+      "subtitleSize": 32,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 356,
+          "x2": 540,
+          "y2": 392,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "opacity": 0.6
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 474,
+          "x2": 540,
+          "y2": 566,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 654,
+          "x2": 540,
+          "y2": 746,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 834,
+          "x2": 540,
+          "y2": 926,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 1014,
+          "x2": 540,
+          "y2": 1096,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 430,
+          "r": 38,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 430,
+          "r": 7,
+          "fill": "#879B82",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 404,
+          "w": 360,
+          "text": "独立理解",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "right"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 610,
+          "r": 38,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 610,
+          "r": 7,
+          "fill": "#718395",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 584,
+          "w": 360,
+          "text": "建立连接",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 790,
+          "r": 38,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 790,
+          "r": 7,
+          "fill": "#879B82",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 764,
+          "w": 360,
+          "text": "检验运用",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "right"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 970,
+          "r": 38,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 970,
+          "r": 7,
+          "fill": "#718395",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 944,
+          "w": 360,
+          "text": "间隔提取",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 1150,
+          "r": 46,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 1150,
+          "r": 34,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 1150,
+          "r": 7,
+          "fill": "#B97855",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1124,
+          "w": 360,
+          "text": "改变判断",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "right"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 1196,
+          "x2": 540,
+          "y2": 1232,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "opacity": 0.72
+        },
+        {
+          "type": "text",
+          "x": 290,
+          "y": 1248,
+          "w": 500,
+          "text": "知识开始参与思考",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "color": "#6C706A",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "看懂了，不代表真正掌握了",
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 153,
+          "y": 65,
+          "w": 60,
+          "text": "01",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 230,
+          "w": 904,
+          "text": "为什么读书时觉得很有道理，合上书却很难讲清楚？",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.45,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 350,
+          "x2": 540,
+          "y2": 790,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8",
+          "opacity": 0.65
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 360,
+          "w": 398,
+          "text": "阅读时",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 594,
+          "y": 360,
+          "w": 398,
+          "text": "合上书后",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 455,
+          "w": 398,
+          "text": "跟随作者的思路\n理解知识",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "lineHeight": 1.35,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 620,
+          "w": 398,
+          "text": "理解沿着原文展开，\n容易产生熟悉感。",
+          "fontSize": 30,
+          "fontWeight": 420,
+          "lineHeight": 1.45,
+          "color": "#626761",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 654,
+          "y": 435,
+          "w": 278,
+          "text": "独立回忆",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 793,
+          "y1": 495,
+          "x2": 793,
+          "y2": 535,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 654,
+          "y": 555,
+          "w": 278,
+          "text": "组织语言",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 793,
+          "y1": 615,
+          "x2": 793,
+          "y2": 655,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 654,
+          "y": 675,
+          "w": 278,
+          "text": "解释原理",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 850,
+          "w": 904,
+          "text": "熟悉知识 ≠ 能够独立调用知识",
+          "fontSize": 46,
+          "fontWeight": 780,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 955,
+          "w": 844,
+          "text": "书本合上后，需要独立回忆、组织语言，\n甚至解释知识背后的原理。",
+          "fontSize": 32,
+          "fontWeight": 460,
+          "lineHeight": 1.48,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1090,
+          "w": 844,
+          "text": "学习的第一步，不是急着记住更多内容，\n而是先分清自己究竟理解了多少。",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用自己的话，把知识讲清楚",
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 153,
+          "y": 65,
+          "w": 60,
+          "text": "02",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 230,
+          "w": 904,
+          "text": "学完一个知识点，先别急着继续往下看。\n合上书，试着回答三个问题：",
+          "fontSize": 32,
+          "fontWeight": 520,
+          "lineHeight": 1.45,
+          "color": "#4F544F"
+        },
+        {
+          "type": "numberedRow",
+          "x": 88,
+          "y": 350,
+          "w": 904,
+          "number": "01",
+          "text": "它究竟在解释什么问题？",
+          "diameter": 60,
+          "gap": 26,
+          "numberFontSize": 28,
+          "fontSize": 36,
+          "fontWeight": 740,
+          "accent": "#879B82",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 422,
+          "w": 818,
+          "text": "弄清楚知识的用途，而不只是记住它的定义。",
+          "fontSize": 30,
+          "fontWeight": 430,
+          "color": "#626761"
+        },
+        {
+          "type": "numberedRow",
+          "x": 88,
+          "y": 505,
+          "w": 904,
+          "number": "02",
+          "text": "它最核心的原理是什么？",
+          "diameter": 60,
+          "gap": 26,
+          "numberFontSize": 28,
+          "fontSize": 36,
+          "fontWeight": 740,
+          "accent": "#718395",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 577,
+          "w": 818,
+          "text": "理解它为什么成立，而不只是记住结论。",
+          "fontSize": 30,
+          "fontWeight": 430,
+          "color": "#626761"
+        },
+        {
+          "type": "numberedRow",
+          "x": 88,
+          "y": 660,
+          "w": 904,
+          "number": "03",
+          "text": "如果不看原文，我能讲清楚吗？",
+          "diameter": 60,
+          "gap": 26,
+          "numberFontSize": 28,
+          "fontSize": 36,
+          "fontWeight": 740,
+          "accent": "#B97855",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 732,
+          "w": 818,
+          "text": "用自己的语言重新组织内容，看看能否把逻辑说完整。",
+          "fontSize": 30,
+          "fontWeight": 430,
+          "color": "#626761"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 842,
+          "w": 250,
+          "text": "如果讲不清楚",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "color": "#B97855"
+        },
+        {
+          "type": "arrow",
+          "x1": 326,
+          "y1": 866,
+          "x2": 406,
+          "y2": 866,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 430,
+          "y": 828,
+          "w": 500,
+          "text": "回到资料，找到理解断裂的地方，\n再重新学习。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "arrow",
+          "x1": 946,
+          "y1": 955,
+          "x2": 946,
+          "y2": 805,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "text",
+          "x": 782,
+          "y": 922,
+          "w": 130,
+          "text": "再讲一次",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#718395",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 1015,
+          "w": 904,
+          "text": "这不是简单复述，而是在检查自己是否真正理解。",
+          "fontSize": 33,
+          "fontWeight": 520,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1130,
+          "w": 844,
+          "text": "能够独立解释，才是从“看懂”走向“掌握”的重要一步。",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把新知识和已有认知连接起来",
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 153,
+          "y": 65,
+          "w": 60,
+          "text": "03",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 230,
+          "w": 904,
+          "text": "知识不是孤立存在的。只记住一个个独立结论，\n很容易学完就忘，也很难在遇到问题时灵活运用。",
+          "fontSize": 32,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 135,
+          "y": 320,
+          "w": 230,
+          "text": "已有认知",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 332,
+          "y1": 450,
+          "x2": 688,
+          "y2": 600,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 332,
+          "y1": 660,
+          "x2": 688,
+          "y2": 660,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 332,
+          "y1": 870,
+          "x2": 688,
+          "y2": 720,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "9 7"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 450,
+          "r": 82,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 660,
+          "r": 82,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 870,
+          "r": 82,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "9 7"
+        },
+        {
+          "type": "circle",
+          "cx": 800,
+          "cy": 660,
+          "r": 112,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 165,
+          "y": 414,
+          "w": 170,
+          "text": "以前学过的\n知识",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.25,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 165,
+          "y": 624,
+          "w": 170,
+          "text": "原来的\n理解",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.25,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 165,
+          "y": 834,
+          "w": 170,
+          "text": "过去的\n困惑",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.25,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 633,
+          "w": 180,
+          "text": "新知识",
+          "fontSize": 40,
+          "fontWeight": 760,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 465,
+          "w": 230,
+          "text": "它和什么有关？",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 612,
+          "w": 230,
+          "text": "有什么不同？",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 748,
+          "w": 230,
+          "text": "能解释什么？",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 975,
+          "w": 904,
+          "text": "通过这些问题，发现知识之间的联系，也可能修正原有理解。",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1050,
+          "w": 844,
+          "text": "不要为了建立联系而强行联想。\n有价值的连接，应当能够帮助你解释问题。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1195,
+          "w": 844,
+          "text": "学习不只是增加新知识，\n也是在重新组织已有的知识。",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "换一个问题，检验自己会不会用",
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 153,
+          "y": 65,
+          "w": 60,
+          "text": "04",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 230,
+          "w": 904,
+          "text": "能够解释一个知识点，不代表已经知道如何运用。\n现实中的问题，很少会直接告诉你应该使用哪一种知识。",
+          "fontSize": 32,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 470,
+          "y1": 575,
+          "x2": 420,
+          "y2": 525,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 610,
+          "y1": 575,
+          "x2": 660,
+          "y2": 525,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 762,
+          "x2": 540,
+          "y2": 830,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 80,
+          "y": 390,
+          "w": 380,
+          "minHeight": 140,
+          "paddingX": 24,
+          "paddingY": 16,
+          "text": "01  换一种情境\n它还适用吗？",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 620,
+          "y": 390,
+          "w": 380,
+          "minHeight": 140,
+          "paddingX": 24,
+          "paddingY": 16,
+          "text": "02  面对新问题\n我能想到它吗？",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 660,
+          "r": 102,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 430,
+          "y": 606,
+          "w": 220,
+          "text": "一个\n知识点",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 340,
+          "y": 850,
+          "w": 400,
+          "minHeight": 150,
+          "paddingX": 24,
+          "paddingY": 16,
+          "text": "03  什么情况下\n它可能不适用？",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "9 7",
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1060,
+          "w": 844,
+          "text": "真正的掌握，是能够判断什么时候适合使用，\n以及为什么适合。",
+          "fontSize": 35,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1195,
+          "w": 844,
+          "text": "会用知识，不只是记住答案，\n更是学会判断。",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "隔一段时间，再把知识提取出来",
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 153,
+          "y": 65,
+          "w": 60,
+          "text": "05",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 230,
+          "w": 904,
+          "text": "刚学完时觉得已经掌握，过几天却想不起很多内容。\n这不意味着之前的学习毫无价值，只是有些知识还需要巩固。",
+          "fontSize": 32,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 350,
+          "y1": 500,
+          "x2": 730,
+          "y2": 500,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 800,
+          "y1": 590,
+          "x2": 600,
+          "y2": 775,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 475,
+          "y1": 775,
+          "x2": 285,
+          "y2": 590,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "strokeDasharray": "10 8"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 500,
+          "r": 92,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 830,
+          "cy": 500,
+          "r": 92,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 850,
+          "r": 92,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 165,
+          "y": 455,
+          "w": 170,
+          "text": "第一步\n先回忆",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 745,
+          "y": 455,
+          "w": 170,
+          "text": "第二步\n再检查",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 455,
+          "y": 805,
+          "w": 170,
+          "text": "第三步\n重学薄弱处",
+          "fontSize": 32,
+          "fontWeight": 740,
+          "lineHeight": 1.3,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 620,
+          "w": 360,
+          "text": "不看笔记，说出核心观点\n和关键原理。",
+          "fontSize": 28,
+          "fontWeight": 430,
+          "lineHeight": 1.42,
+          "color": "#626761",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 650,
+          "y": 620,
+          "w": 360,
+          "text": "对照资料，找出遗漏、错误\n和理解不清楚的地方。",
+          "fontSize": 28,
+          "fontWeight": 430,
+          "lineHeight": 1.42,
+          "color": "#626761",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 742,
+          "w": 300,
+          "text": "隔一段时间",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 330,
+          "y": 970,
+          "w": 420,
+          "text": "把精力放在真正没有掌握的部分，\n不要平均分配给所有内容。",
+          "fontSize": 28,
+          "fontWeight": 430,
+          "lineHeight": 1.42,
+          "color": "#626761",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 1080,
+          "w": 904,
+          "text": "之后继续重复，并根据自己的掌握程度调整复习间隔。",
+          "fontSize": 31,
+          "fontWeight": 600,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1190,
+          "w": 844,
+          "text": "学习不是反复看见同一段内容，\n而是逐渐拥有独立想起它、理解它的能力。",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "lineHeight": 1.46,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "知识真正属于你，是它开始改变你的判断",
+      "titleSize": 48,
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 88,
+          "y": 230,
+          "w": 904,
+          "text": "学习的意义，不只是记住了多少观点，\n也不只是积累了多少笔记。",
+          "fontSize": 32,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 388,
+          "r": 14,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 350,
+          "w": 250,
+          "text": "面对一个问题时",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#718395"
+        },
+        {
+          "type": "arrow",
+          "x1": 415,
+          "y1": 388,
+          "x2": 480,
+          "y2": 388,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 510,
+          "y": 344,
+          "w": 470,
+          "text": "看见过去没有注意到的因素",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 548,
+          "r": 14,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 510,
+          "w": 250,
+          "text": "作出一个判断时",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#879B82"
+        },
+        {
+          "type": "arrow",
+          "x1": 415,
+          "y1": 548,
+          "x2": 480,
+          "y2": 548,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 510,
+          "y": 504,
+          "w": 470,
+          "text": "意识到自己原有理解的局限",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 130,
+          "cy": 708,
+          "r": 14,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 666,
+          "w": 270,
+          "text": "过去的方法\n不再适用时",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.35,
+          "color": "#B97855"
+        },
+        {
+          "type": "arrow",
+          "x1": 415,
+          "y1": 708,
+          "x2": 480,
+          "y2": 708,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 510,
+          "y": 650,
+          "w": 470,
+          "text": "重新审视问题，\n而不是急着寻找熟悉的答案",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 850,
+          "w": 904,
+          "text": "这时，知识不再只是存放在书本里的信息。",
+          "fontSize": 33,
+          "fontWeight": 520,
+          "color": "#4F544F",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 1030,
+          "r": 78,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 460,
+          "y": 990,
+          "w": 160,
+          "text": "知识\n参与思考",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "lineHeight": 1.2,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 1110,
+          "x2": 540,
+          "y2": 1148,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1165,
+          "w": 844,
+          "text": "理解问题  ·  作出判断  ·  重新认识事物",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 118,
+          "y": 1250,
+          "w": 844,
+          "text": "学习不是把更多答案装进头脑，\n而是逐渐拥有理解、判断和解决问题的能力。",
+          "fontSize": 32,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}
