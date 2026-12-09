@@ -1,0 +1,539 @@
+{
+  "meta": {
+    "topic": "真正高效的学习，是不断消灭不会",
+    "publishTitle": "真正高效的学习，是不断消灭“不会”",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "重新解释预习、听课、做题、复习和改错之间的共同目标：不断找到并解决具体的不会"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "真正高效的学习，\n是不断消灭“不会”",
+      "titleSize": 66,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1230,
+          "w": 864,
+          "minHeight": 72,
+          "paddingX": 22,
+          "paddingY": 14,
+          "text": "找到不会  →  解决不会  →  消灭不会",
+          "fontSize": 30,
+          "fontWeight": 880,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.92,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 24,
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/01-cover-path.png",
+          "x": 0,
+          "y": 380,
+          "w": 1080,
+          "h": 835,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "01｜很多人只是“完成了学习”",
+      "titleSize": 46,
+      "elements": [
+        {
+          "type": "text",
+          "x": 112,
+          "y": 280,
+          "w": 430,
+          "text": "书看了，课听了，\n题也做了。\n\n时间花了不少，\n真正不会的地方，\n却可能还在。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#4C504B",
+          "maxLines": 6
+        },
+        {
+          "type": "image",
+          "src": "./assets/02-completed-but-confused.png",
+          "x": 468,
+          "y": 268,
+          "w": 520,
+          "h": 520,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 816,
+          "w": 856,
+          "text": "学习真正重要的不是：",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "textBox",
+          "x": 176,
+          "y": 884,
+          "w": 728,
+          "minHeight": 92,
+          "paddingX": 28,
+          "paddingY": 18,
+          "text": "今天学了多少",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "align": "center",
+          "fill": "#E9ECEF",
+          "fillOpacity": 0.8,
+          "stroke": "#718395",
+          "strokeWidth": 1.5,
+          "radius": 26,
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 1004,
+          "w": 856,
+          "text": "而是：",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#6C706A",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "textBox",
+          "x": 136,
+          "y": 1068,
+          "w": 808,
+          "minHeight": 122,
+          "paddingX": 28,
+          "paddingY": 22,
+          "text": "今天少了多少“不会”。",
+          "fontSize": 42,
+          "fontWeight": 930,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.96,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "02｜预习：找出不会的",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 112,
+          "y": 284,
+          "w": 420,
+          "text": "预习不是提前\n把课学一遍。\n\n真正重要的是\n提前发现问题。",
+          "fontSize": 32,
+          "fontWeight": 760,
+          "lineHeight": 1.46,
+          "color": "#4C504B",
+          "maxLines": 5
+        },
+        {
+          "type": "image",
+          "src": "./assets/03-preview-find.png",
+          "x": 510,
+          "y": 272,
+          "w": 470,
+          "h": 470,
+          "fit": "contain"
+        },
+        {
+          "type": "list",
+          "x": 154,
+          "y": 772,
+          "w": 760,
+          "items": [
+            "哪里看不懂？",
+            "哪里有疑问？",
+            "哪里和以前的知识连不上？"
+          ],
+          "fontSize": 34,
+          "fontWeight": 820,
+          "lineHeight": 1.42,
+          "rowGap": 28,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 1088,
+          "w": 816,
+          "minHeight": 142,
+          "paddingX": 28,
+          "paddingY": 22,
+          "text": "预习的结果，不只是“看完了”，\n而是得到一张：我的问题清单。",
+          "fontSize": 35,
+          "fontWeight": 900,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#F1E8D2",
+          "fillOpacity": 0.94,
+          "stroke": "#D0B57D",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "03｜上课：解决不会的",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 112,
+          "y": 286,
+          "w": 420,
+          "text": "带着问题去听课，\n和从头到尾\n被动地听，\n完全不同。",
+          "fontSize": 32,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "color": "#4C504B",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/04-class-solve.png",
+          "x": 470,
+          "y": 270,
+          "w": 520,
+          "h": 520,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 810,
+          "w": 816,
+          "minHeight": 120,
+          "paddingX": 28,
+          "paddingY": 22,
+          "text": "老师讲到你不会的地方时，\n你更容易知道该重点听哪里。",
+          "fontSize": 33,
+          "fontWeight": 820,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#E9ECEF",
+          "fillOpacity": 0.9,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 976,
+          "w": 856,
+          "text": "听课不是为了“听完”，",
+          "fontSize": 30,
+          "fontWeight": 740,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 1048,
+          "w": 816,
+          "minHeight": 140,
+          "paddingX": 28,
+          "paddingY": 22,
+          "text": "而是把预习时发现的问号，\n一个个变成答案。",
+          "fontSize": 38,
+          "fontWeight": 920,
+          "lineHeight": 1.38,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.96,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "04｜做题：检验还有什么不会",
+      "titleSize": 47,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 156,
+          "y": 282,
+          "w": 768,
+          "minHeight": 104,
+          "paddingX": 28,
+          "paddingY": 20,
+          "text": "“听懂了”  ≠  “真的会了”",
+          "fontSize": 39,
+          "fontWeight": 930,
+          "align": "center",
+          "fill": "#F1E8D2",
+          "fillOpacity": 0.94,
+          "stroke": "#D0B57D",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 1
+        },
+        {
+          "type": "list",
+          "x": 132,
+          "y": 468,
+          "w": 320,
+          "items": [
+            "不会做",
+            "做错",
+            "卡住"
+          ],
+          "fontSize": 35,
+          "fontWeight": 860,
+          "lineHeight": 1.42,
+          "rowGap": 38,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/05-practice-test.png",
+          "x": 390,
+          "y": 414,
+          "w": 590,
+          "h": 590,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 984,
+          "w": 856,
+          "text": "题目的价值，是把隐藏的不会暴露出来。",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 1052,
+          "w": 816,
+          "minHeight": 152,
+          "paddingX": 28,
+          "paddingY": 24,
+          "text": "不会做、做错、卡住，都不是坏事。\n它们是在告诉你：问题还藏在哪里。",
+          "fontSize": 34,
+          "fontWeight": 900,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.96,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "05｜复习和改错：消灭不会",
+      "titleSize": 47,
+      "elements": [
+        {
+          "type": "text",
+          "x": 112,
+          "y": 282,
+          "w": 856,
+          "text": "复习，不是把会的东西再看一遍。\n真正值得花时间的是：",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "list",
+          "x": 118,
+          "y": 430,
+          "w": 390,
+          "items": [
+            "总记不住的",
+            "总做错的",
+            "一遇到变化就不会的"
+          ],
+          "fontSize": 30,
+          "fontWeight": 820,
+          "lineHeight": 1.42,
+          "rowGap": 28,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/06-review-correct.png",
+          "x": 440,
+          "y": 382,
+          "w": 540,
+          "h": 540,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 906,
+          "w": 856,
+          "text": "改错也不只是把正确答案抄下来。要问：",
+          "fontSize": 29,
+          "fontWeight": 760,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 974,
+          "w": 816,
+          "minHeight": 184,
+          "paddingX": 28,
+          "paddingY": 22,
+          "text": "我为什么错？\n缺的是知识，还是理解？\n下一次怎样避免？",
+          "fontSize": 34,
+          "fontWeight": 900,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#F1E8D2",
+          "fillOpacity": 0.94,
+          "stroke": "#D0B57D",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 1212,
+          "w": 856,
+          "text": "直到这个错误，不再重复出现。",
+          "fontSize": 35,
+          "fontWeight": 900,
+          "color": "#597356",
+          "align": "center",
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "我们很容易喜欢“会”的感觉",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 112,
+          "y": 250,
+          "w": 856,
+          "text": "看懂的内容反复看，\n会做的题反复做，熟悉的知识反复复习。\n\n因为这样轻松，也容易获得成就感。",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 4
+        },
+        {
+          "type": "textBox",
+          "x": 132,
+          "y": 450,
+          "w": 816,
+          "minHeight": 116,
+          "paddingX": 28,
+          "paddingY": 22,
+          "text": "看不懂、想不通、做不出、总出错。",
+          "fontSize": 38,
+          "fontWeight": 920,
+          "align": "center",
+          "fill": "#E9ECEF",
+          "fillOpacity": 0.94,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/07-thinking-question.png",
+          "x": 315,
+          "y": 574,
+          "w": 450,
+          "h": 450,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 1040,
+          "w": 856,
+          "text": "这些地方让人不舒服，\n却也是能力开始生长的地方。",
+          "fontSize": 29,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 124,
+          "y": 1130,
+          "w": 832,
+          "minHeight": 132,
+          "paddingX": 28,
+          "paddingY": 24,
+          "text": "“我今天解决了哪个\n原本不会的问题？”",
+          "fontSize": 39,
+          "fontWeight": 930,
+          "lineHeight": 1.38,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.96,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
