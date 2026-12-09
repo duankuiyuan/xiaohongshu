@@ -1,0 +1,223 @@
+{
+  "meta": {
+    "topic": "为什么越想快速解决，问题越严重？",
+    "publishTitle": "为什么越想快速解决，问题越严重？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让读者看见，有些应急办法虽然能让眼前暂时好转，却可能因为维护、检查和改善被推迟而增加后续负担，并形成问题反弹后继续加码的循环"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么越想快速解决，问题越严重？",
+      "titleSize": 1,
+      "titleColor": "#00000000",
+      "elements": [
+        {"type":"text","x":58,"y":158,"w":964,"text":"为什么越想快速解决，","fontSize":78,"fontWeight":920,"color":"#252724"},
+        {"type":"text","x":58,"y":258,"w":964,"text":"问题越严重？","fontSize":78,"fontWeight":920,"color":"#B97855"},
+        {"type":"text","x":62,"y":382,"w":900,"text":"有些办法，缓解了当下的困难，\n也增加了以后的负担。","fontSize":31,"fontWeight":650,"lineHeight":1.48,"color":"#4A4E49"},
+
+        {"type":"circle","cx":540,"cy":614,"r":86,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":446,"y":588,"w":188,"text":"赶紧解决","fontSize":30,"fontWeight":820,"align":"center","color":"#252724"},
+
+        {"type":"circle","cx":806,"cy":806,"r":86,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":712,"y":780,"w":188,"text":"暂时好转","fontSize":30,"fontWeight":820,"align":"center","color":"#879B82"},
+
+        {"type":"circle","cx":540,"cy":998,"r":86,"fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"text","x":446,"y":972,"w":188,"text":"代价延后","fontSize":30,"fontWeight":820,"align":"center","color":"#718395"},
+
+        {"type":"circle","cx":274,"cy":806,"r":86,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":180,"y":780,"w":188,"text":"问题反弹","fontSize":30,"fontWeight":840,"align":"center","color":"#B97855"},
+
+        {"type":"arrow","x1":610,"y1":664,"x2":734,"y2":754,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"arrow","x1":734,"y1":858,"x2":610,"y2":948,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"arrow","x1":470,"y1":948,"x2":346,"y2":858,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"arrow","x1":346,"y1":754,"x2":470,"y2":664,"stroke":"#B97855","strokeWidth":3.6},
+
+        {"type":"circle","cx":540,"cy":806,"r":116,"fill":"none","stroke":"#718395","strokeWidth":2,"strokeDasharray":"4 8","opacity":0.75},
+        {"type":"text","x":408,"y":738,"w":264,"text":"缓解当下\n增加以后负担","fontSize":31,"fontWeight":850,"lineHeight":1.45,"align":"center","color":"#252724"},
+        {"type":"text","x":304,"y":1140,"w":472,"text":"一次应急  →  下一次应急","fontSize":29,"fontWeight":730,"align":"center","color":"#718395"},
+        {"type":"line","x1":340,"y1":1192,"x2":740,"y2":1192,"stroke":"#B97855","strokeWidth":2.5}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "眼前好转，容易被当成问题解决",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":824,"y":70,"w":208,"text":"01 / 05","fontSize":28,"fontWeight":700,"align":"right","color":"#879B82"},
+        {"type":"text","x":82,"y":270,"w":916,"text":"问题一出现，我们很自然地想：先让事情恢复正常。\n进度落后，就赶紧追回来；生产停了，就尽快恢复运转。","fontSize":29,"fontWeight":640,"lineHeight":1.48,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":92,"y":382,"w":896,"text":"一项流程改进研究，记录过一家电子装配厂的困境：","fontSize":29,"fontWeight":710,"align":"center","color":"#718395"},
+
+        {"type":"circle","cx":500,"cy":574,"r":100,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":390,"y":524,"w":220,"text":"主管忙着\n维持生产","fontSize":34,"fontWeight":850,"lineHeight":1.42,"align":"center","color":"#252724"},
+
+        {"type":"arrow","x1":604,"y1":574,"x2":710,"y2":574,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"circle","cx":820,"cy":574,"r":88,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":730,"y":526,"w":180,"text":"眼前生产\n撑住了","fontSize":31,"fontWeight":830,"lineHeight":1.42,"align":"center","color":"#879B82"},
+
+        {"type":"arrow","x1":500,"y1":678,"x2":500,"y2":756,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"textBox","x":252,"y":770,"w":496,"minHeight":112,"text":"没有时间改善流程\n做预防性维护","fontSize":31,"fontWeight":800,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":56},
+        {"type":"arrow","x1":500,"y1":896,"x2":500,"y2":960,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":190,"y":974,"w":620,"minHeight":104,"text":"设备和流程中的隐患仍然存在","fontSize":32,"fontWeight":830,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"8 7","radius":52},
+
+        {"type":"text","x":82,"y":1136,"w":916,"text":"事情暂时能继续，\n不代表造成问题的条件已经改变。","fontSize":38,"fontWeight":880,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"line","x1":206,"y1":1258,"x2":874,"y2":1258,"stroke":"#B97855","strokeWidth":2.7},
+        {"type":"text","x":80,"y":1290,"w":920,"text":"案例依据：Repenning & Sterman（2001）","fontSize":28,"fontWeight":620,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "省下的时间，可能变成以后的负担",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":824,"y":70,"w":208,"text":"02 / 05","fontSize":28,"fontWeight":700,"align":"right","color":"#879B82"},
+        {"type":"text","x":90,"y":266,"w":900,"text":"有些应急办法，在缓解眼前困难的同时，\n也增加了后续风险。","fontSize":31,"fontWeight":690,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":72,"y":388,"w":394,"minHeight":94,"text":"维护被推迟","fontSize":32,"fontWeight":830,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":47},
+        {"type":"textBox","x":614,"y":388,"w":394,"minHeight":94,"text":"质量问题发现得晚","fontSize":31,"fontWeight":830,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":47},
+
+        {"type":"arrow","x1":270,"y1":496,"x2":270,"y2":574,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":810,"y1":496,"x2":810,"y2":574,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":92,"y":592,"w":356,"text":"设备运行\n更不稳定","fontSize":33,"fontWeight":820,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"text","x":632,"y":592,"w":356,"text":"不良品可能\n已经积累一批","fontSize":32,"fontWeight":820,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"line","x1":140,"y1":690,"x2":400,"y2":690,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"line","x1":680,"y1":690,"x2":940,"y2":690,"stroke":"#718395","strokeWidth":2.4},
+
+        {"type":"arrow","x1":324,"y1":714,"x2":452,"y2":788,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":756,"y1":714,"x2":628,"y2":788,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":844,"r":126,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"9 7"},
+        {"type":"text","x":408,"y":788,"w":264,"text":"故障 · 返工\n临时补救","fontSize":35,"fontWeight":860,"lineHeight":1.42,"align":"center","color":"#B97855"},
+        {"type":"text","x":94,"y":1000,"w":892,"text":"这些问题一出现，又需要额外投入时间处理。","fontSize":31,"fontWeight":720,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":86,"y":1074,"w":408,"text":"原本的工作还在","fontSize":32,"fontWeight":810,"align":"center","color":"#252724"},
+        {"type":"text","x":500,"y":1066,"w":80,"text":"＋","fontSize":45,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"text","x":586,"y":1074,"w":408,"text":"补救的工作增加","fontSize":32,"fontWeight":810,"align":"center","color":"#252724"},
+        {"type":"line","x1":144,"y1":1142,"x2":936,"y2":1142,"stroke":"#718395","strokeWidth":2.3,"strokeDasharray":"8 7"},
+        {"type":"text","x":78,"y":1188,"w":924,"text":"为了快而省去的环节，\n可能让以后付出更多时间。","fontSize":39,"fontWeight":880,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "代价来得晚，我们就容易判断错",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":824,"y":70,"w":208,"text":"03 / 05","fontSize":28,"fontWeight":700,"align":"right","color":"#879B82"},
+        {"type":"text","x":82,"y":266,"w":916,"text":"好处马上出现，代价却往往晚一些才来。","fontSize":37,"fontWeight":860,"align":"center","color":"#252724"},
+        {"type":"text","x":86,"y":336,"w":908,"text":"少花时间维护，当天可能多完成一些生产；\n故障和质量问题，却未必当天就出现。","fontSize":30,"fontWeight":660,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+
+        {"type":"line","x1":132,"y1":554,"x2":948,"y2":554,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":216,"cy":554,"r":14,"fill":"#879B82","stroke":"#879B82","strokeWidth":2},
+        {"type":"circle","cx":540,"cy":554,"r":12,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":2.4},
+        {"type":"circle","cx":864,"cy":554,"r":14,"fill":"#B97855","stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":118,"y":480,"w":196,"text":"现在","fontSize":28,"fontWeight":760,"align":"center","color":"#879B82"},
+        {"type":"text","x":440,"y":488,"w":200,"text":"时间差","fontSize":28,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"text","x":766,"y":480,"w":196,"text":"后来","fontSize":28,"fontWeight":760,"align":"center","color":"#B97855"},
+        {"type":"text","x":74,"y":596,"w":300,"text":"产量暂时增加\n好处很容易看见","fontSize":30,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":706,"y":596,"w":300,"text":"故障与质量问题\n代价开始出现","fontSize":30,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"},
+
+        {"type":"line","x1":106,"y1":748,"x2":974,"y2":748,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"8 7"},
+        {"type":"text","x":92,"y":796,"w":274,"text":"只看眼前","fontSize":31,"fontWeight":800,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":364,"y1":822,"x2":494,"y2":822,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":512,"y":796,"w":474,"text":"“这样做有效”","fontSize":34,"fontWeight":860,"align":"center","color":"#879B82"},
+
+        {"type":"text","x":70,"y":902,"w":340,"text":"问题再次出现","fontSize":31,"fontWeight":800,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":408,"y1":928,"x2":500,"y2":928,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":512,"y":878,"w":496,"text":"任务变多了\n执行不到位 · 力度还不够","fontSize":30,"fontWeight":800,"lineHeight":1.44,"align":"center","color":"#B97855"},
+
+        {"type":"path","d":"M 850 1006 C 752 1070, 650 1088, 562 1088","stroke":"#718395","strokeWidth":2.6,"fill":"none","strokeDasharray":"7 7"},
+        {"type":"arrow","x1":562,"y1":1088,"x2":478,"y2":1088,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"text","x":72,"y":1136,"w":936,"text":"时间一拉开，我们就容易忽略：\n今天的麻烦，可能与之前的处理方式有关。","fontSize":36,"fontWeight":860,"lineHeight":1.43,"align":"center","color":"#252724"},
+        {"type":"line","x1":190,"y1":1264,"x2":890,"y2":1264,"stroke":"#B97855","strokeWidth":2.6}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "问题反弹，我们却继续加码",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":824,"y":70,"w":208,"text":"04 / 05","fontSize":28,"fontWeight":700,"align":"right","color":"#879B82"},
+        {"type":"text","x":82,"y":246,"w":916,"text":"如果认定原来的办法有效，问题再次出现时，\n我们可能会更用力地重复它。","fontSize":30,"fontWeight":660,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+
+        {"type":"circle","cx":540,"cy":476,"r":84,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":450,"y":450,"w":180,"text":"进度落后","fontSize":31,"fontWeight":830,"align":"center","color":"#252724"},
+
+        {"type":"circle","cx":808,"cy":696,"r":84,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":718,"y":670,"w":180,"text":"压缩维护","fontSize":31,"fontWeight":830,"align":"center","color":"#B97855"},
+
+        {"type":"circle","cx":540,"cy":916,"r":84,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":450,"y":890,"w":180,"text":"故障增多","fontSize":31,"fontWeight":830,"align":"center","color":"#252724"},
+
+        {"type":"circle","cx":272,"cy":696,"r":84,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":182,"y":650,"w":180,"text":"进度\n更落后","fontSize":30,"fontWeight":840,"lineHeight":1.38,"align":"center","color":"#B97855"},
+
+        {"type":"arrow","x1":608,"y1":532,"x2":738,"y2":638,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"arrow","x1":738,"y1":754,"x2":608,"y2":860,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"arrow","x1":472,"y1":860,"x2":342,"y2":754,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"arrow","x1":342,"y1":638,"x2":472,"y2":532,"stroke":"#718395","strokeWidth":3.2},
+
+        {"type":"circle","cx":540,"cy":696,"r":124,"fill":"none","stroke":"#879B82","strokeWidth":2,"strokeDasharray":"4 8"},
+        {"type":"text","x":408,"y":620,"w":264,"text":"每次应急\n缓解当下压力\n反复应急\n挤掉改善时间","fontSize":28,"fontWeight":800,"lineHeight":1.4,"align":"center","color":"#252724"},
+
+        {"type":"text","x":84,"y":1040,"w":912,"text":"到后来，大家一直很忙，\n同样的问题也一直回来。","fontSize":32,"fontWeight":720,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":184,"y1":1150,"x2":896,"y2":1150,"stroke":"#718395","strokeWidth":2.4,"strokeDasharray":"8 7"},
+        {"type":"text","x":72,"y":1192,"w":936,"text":"忙着处理问题，\n逐渐挤掉了减少问题的机会。","fontSize":39,"fontWeight":890,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "应急之后，要给修复留下时间",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":824,"y":70,"w":208,"text":"05 / 05","fontSize":28,"fontWeight":700,"align":"right","color":"#879B82"},
+        {"type":"text","x":82,"y":226,"w":916,"text":"紧急情况需要及时处理。\n但应急争取来的时间，也需要被用来改善。","fontSize":30,"fontWeight":680,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+
+        {"type":"line","x1":132,"y1":372,"x2":132,"y2":1012,"stroke":"#718395","strokeWidth":2.4,"strokeDasharray":"8 7"},
+
+        {"type":"numberedRow","x":96,"y":354,"w":890,"number":"1","text":"记下这次还没解决的事","diameter":72,"gap":28,"numberFontSize":30,"fontSize":35,"fontWeight":850,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":196,"y":440,"w":790,"text":"这次只是恢复了运转，还是改变了造成故障的条件？\n哪些隐患仍然存在？","fontSize":28,"fontWeight":630,"lineHeight":1.48,"color":"#4A4E49"},
+
+        {"type":"numberedRow","x":96,"y":598,"w":890,"number":"2","text":"把修复放进具体安排","diameter":72,"gap":28,"numberFontSize":30,"fontSize":35,"fontWeight":850,"accent":"#718395","fill":"none"},
+        {"type":"text","x":196,"y":684,"w":790,"text":"明确改什么、谁负责、什么时候做。\n“以后有空再处理”，很容易被下一次紧急任务挤掉。","fontSize":28,"fontWeight":630,"lineHeight":1.48,"color":"#4A4E49"},
+
+        {"type":"numberedRow","x":96,"y":842,"w":890,"number":"3","text":"回头看问题是否减少","diameter":72,"gap":28,"numberFontSize":30,"fontSize":35,"fontWeight":850,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":196,"y":928,"w":790,"text":"除了看这次完成得多快，也看看后续是否还在\n反复出错、返工、临时补救。","fontSize":28,"fontWeight":630,"lineHeight":1.48,"color":"#4A4E49"},
+
+        {"type":"arrow","x1":132,"y1":1012,"x2":132,"y2":1070,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":196,"y1":1092,"x2":920,"y2":1092,"stroke":"#879B82","strokeWidth":2.6},
+        {"type":"text","x":80,"y":1144,"w":920,"text":"一次处理是否有效，\n需要把后续代价一起算进去。","fontSize":40,"fontWeight":900,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有些进步，体现在问题没有发生",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":74,"y":226,"w":932,"text":"我们很容易看见一次漂亮的救场，\n却很难看见一次提前完成的检查，究竟避免了多少麻烦。","fontSize":30,"fontWeight":660,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+
+        {"type":"text","x":92,"y":386,"w":896,"text":"发现风险  ·  确认细节  ·  改善流程","fontSize":33,"fontWeight":830,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":540,"y1":446,"x2":540,"y2":512,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"circle","cx":540,"cy":632,"r":112,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"9 7"},
+        {"type":"text","x":420,"y":580,"w":240,"text":"问题\n没有发生","fontSize":38,"fontWeight":880,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"text","x":94,"y":774,"w":892,"text":"这些工作做得越充分，后面可能越显得平静。\n于是，它们反而容易被忽略。","fontSize":30,"fontWeight":680,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+
+        {"type":"text","x":76,"y":906,"w":360,"text":"反复确认","fontSize":31,"fontWeight":800,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":430,"y1":932,"x2":630,"y2":932,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":640,"y":906,"w":364,"text":"一次说清","fontSize":31,"fontWeight":840,"align":"center","color":"#879B82"},
+
+        {"type":"text","x":76,"y":996,"w":360,"text":"总会出错","fontSize":31,"fontWeight":800,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":430,"y1":1022,"x2":630,"y2":1022,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":640,"y":996,"w":364,"text":"稳定完成","fontSize":31,"fontWeight":840,"align":"center","color":"#B97855"},
+
+        {"type":"line","x1":178,"y1":1110,"x2":902,"y2":1110,"stroke":"#718395","strokeWidth":2.4,"strokeDasharray":"8 7"},
+        {"type":"text","x":66,"y":1156,"w":948,"text":"那些终于不再反复消耗你的事，\n也值得被算作进步。","fontSize":43,"fontWeight":900,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
