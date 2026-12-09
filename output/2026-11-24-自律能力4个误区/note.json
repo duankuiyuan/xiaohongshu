@@ -1,0 +1,277 @@
+{
+  "meta": {
+    "topic": "提升自律能力的4个常见误区",
+    "publishTitle": "提升自律能力，别再陷入这4个误区",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "分析提升自律能力时常见的四个误区，并呈现从一味控制自己到设计行为的思路转变"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "提升自律能力的\n4个常见误区",
+      "titleSize": 74,
+      "elements": [
+        {"type":"text","x":48,"y":360,"w":984,"text":"同一个目标，两种行动思路","fontSize":30,"fontWeight":650,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":70,"y":415,"w":430,"h":130,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":100,"y":433,"w":370,"text":"旧思路","fontSize":30,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":115,"y1":477,"x2":455,"y2":477,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":100,"y":491,"w":370,"text":"一味控制自己","fontSize":34,"fontWeight":760,"align":"center"},
+
+        {"type":"rect","x":580,"y":415,"w":430,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":610,"y":433,"w":370,"text":"核心转变","fontSize":30,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"line","x1":625,"y1":477,"x2":965,"y2":477,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":610,"y":491,"w":370,"text":"学会设计行为","fontSize":34,"fontWeight":760,"align":"center"},
+
+        {"type":"arrow","x1":285,"y1":545,"x2":285,"y2":590,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":795,"y1":545,"x2":795,"y2":590,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":60,"y":590,"w":450,"h":420,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"text","x":90,"y":611,"w":390,"text":"常见误区","fontSize":32,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"rect","x":82,"y":670,"w":195,"h":128,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":98,"y":693,"w":163,"text":"只靠意志力\n硬撑","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"rect","x":293,"y":670,"w":195,"h":128,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":309,"y":693,"w":163,"text":"把拖延当成\n性格问题","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"rect","x":82,"y":825,"w":195,"h":128,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":98,"y":848,"w":163,"text":"只盯结果\n忽略过程","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"rect","x":293,"y":825,"w":195,"h":128,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":309,"y":848,"w":163,"text":"一次改变\n太多习惯","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+
+        {"type":"rect","x":570,"y":590,"w":450,"h":420,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"text","x":600,"y":611,"w":390,"text":"行为设计","fontSize":32,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"textBox","x":600,"y":666,"w":390,"minHeight":64,"text":"识别触发因素","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":600,"y":750,"w":390,"minHeight":64,"text":"调整行动环境","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":600,"y":834,"w":390,"minHeight":64,"text":"关注行动过程","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":600,"y":918,"w":390,"minHeight":64,"text":"逐步建立习惯","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+
+        {"type":"arrow","x1":285,"y1":1010,"x2":285,"y2":1050,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":795,"y1":1010,"x2":795,"y2":1050,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":60,"y":1050,"w":450,"minHeight":110,"text":"反复消耗精力\n容易拖延、放弃、自责","fontSize":30,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"textBox","x":570,"y":1050,"w":450,"minHeight":110,"text":"让正确的行为\n更容易发生","fontSize":30,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":285,"y1":1160,"x2":420,"y2":1202,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":795,"y1":1160,"x2":660,"y2":1202,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":80,"y":1202,"w":920,"minHeight":112,"text":"自律不是更用力地控制自己，\n而是让正确的行为更容易发生","fontSize":35,"fontWeight":780,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":24}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "重新认识自律：自律不只是控制自己",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"rect","x":60,"y":230,"w":450,"h":730,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"text","x":90,"y":258,"w":390,"text":"控制行为","fontSize":36,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":100,"y1":312,"x2":470,"y2":312,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"textBox","x":90,"y":350,"w":390,"minHeight":70,"text":"少玩手机","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":90,"y":445,"w":390,"minHeight":70,"text":"克服惰性","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":90,"y":540,"w":390,"minHeight":70,"text":"坚持计划","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":90,"y":635,"w":390,"minHeight":70,"text":"抵制诱惑","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":285,"y1":715,"x2":285,"y2":770,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":90,"y":770,"w":390,"minHeight":125,"text":"每次都要重新克制\n容易持续消耗自己","fontSize":30,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":20},
+
+        {"type":"rect","x":570,"y":230,"w":450,"h":730,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"text","x":600,"y":258,"w":390,"text":"设计行为","fontSize":36,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"line","x1":610,"y1":312,"x2":980,"y2":312,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"textBox","x":600,"y":365,"w":390,"minHeight":82,"text":"调整环境","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":600,"y":485,"w":390,"minHeight":82,"text":"改变习惯","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":600,"y":605,"w":390,"minHeight":82,"text":"规划行动","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":795,"y1":700,"x2":795,"y2":770,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":600,"y":770,"w":390,"minHeight":125,"text":"提前准备行动条件\n让正确的事更容易发生","fontSize":30,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":20},
+
+        {"type":"text","x":370,"y":1005,"w":340,"text":"换一种思路","fontSize":31,"fontWeight":730,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":260,"y1":1060,"x2":820,"y2":1060,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":100,"y":1125,"w":880,"minHeight":130,"text":"与其不断要求自己控制行为，\n不如学会设计自己的行为。","fontSize":36,"fontWeight":780,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":24}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "误区一：把自律等同于依靠意志力硬撑",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":60,"y":285,"w":960,"text":"常见表现：每次行动，都靠临场硬撑","fontSize":33,"fontWeight":730,"color":"#B97855"},
+        {"type":"textBox","x":70,"y":345,"w":270,"minHeight":86,"text":"想学习","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":365,"y1":388,"x2":445,"y2":388,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":470,"y":345,"w":540,"minHeight":86,"text":"强迫自己坐下来","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":70,"y":465,"w":270,"minHeight":86,"text":"想少玩手机","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":365,"y1":508,"x2":445,"y2":508,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":470,"y":465,"w":540,"minHeight":86,"text":"不断提醒自己不要玩","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":70,"y":585,"w":270,"minHeight":86,"text":"想坚持运动","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":365,"y1":628,"x2":445,"y2":628,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":470,"y":585,"w":540,"minHeight":86,"text":"每天依靠决心逼自己出门","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":540,"y1":685,"x2":540,"y2":725,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":150,"y":725,"w":780,"minHeight":100,"text":"每一次行动，都要重新抵抗诱惑、克服干扰","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":20},
+
+        {"type":"text","x":60,"y":875,"w":960,"text":"调整：提前改变行动条件","fontSize":34,"fontWeight":760,"color":"#879B82"},
+        {"type":"textBox","x":70,"y":935,"w":940,"minHeight":72,"text":"学习时｜把手机放到另一个房间","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":70,"y":1028,"w":940,"minHeight":72,"text":"运动前｜提前准备好衣服和装备","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":70,"y":1121,"w":940,"minHeight":72,"text":"工作时｜关闭不必要的消息提醒","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":70,"y":1230,"w":940,"minHeight":88,"text":"核心：减少需要临场克制的事情，让正确的选择更容易发生。","fontSize":31,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":20}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "误区二：把拖延当成自己的性格问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":60,"y":225,"w":960,"text":"一种可能：拖延已经形成固定的反应模式","fontSize":32,"fontWeight":730,"color":"#B97855"},
+        {"type":"textBox","x":60,"y":305,"w":190,"minHeight":88,"text":"困难任务","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":258,"y1":349,"x2":288,"y2":349,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":295,"y":305,"w":190,"minHeight":88,"text":"感到压力","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":493,"y1":349,"x2":523,"y2":349,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":530,"y":305,"w":190,"minHeight":88,"text":"拿起手机","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":728,"y1":349,"x2":758,"y2":349,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":765,"y":305,"w":255,"minHeight":88,"text":"暂时获得轻松感","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":540,"y1":410,"x2":540,"y2":462,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":230,"y":462,"w":620,"minHeight":94,"text":"不断重复后，容易形成固定反应","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":20},
+
+        {"type":"text","x":60,"y":610,"w":960,"text":"先观察，不急着给自己贴标签","fontSize":34,"fontWeight":760,"color":"#879B82"},
+        {"type":"textBox","x":80,"y":670,"w":920,"minHeight":70,"text":"什么情况下最容易拖延？","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":80,"y":760,"w":920,"minHeight":70,"text":"通常是什么事情触发了拖延？","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"textBox","x":80,"y":850,"w":920,"minHeight":70,"text":"拖延时，自己是在逃避什么？","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+
+        {"type":"textBox","x":60,"y":980,"w":240,"minHeight":86,"text":"触发因素","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":318,"y1":1023,"x2":402,"y2":1023,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":420,"y":980,"w":240,"minHeight":86,"text":"原来的反应","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":678,"y1":1023,"x2":762,"y2":1023,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":780,"y":980,"w":240,"minHeight":86,"text":"10分钟小步骤","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":90,"y":1100,"w":900,"text":"遇到困难任务时，不拿起手机，先完成一个能开始的小步骤。","fontSize":30,"fontWeight":600,"color":"#4C504B","align":"center"},
+        {"type":"textBox","x":80,"y":1205,"w":920,"minHeight":102,"text":"核心：不要只想着改变性格，\n要学会改变已经形成的行为习惯。","fontSize":32,"fontWeight":760,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":20}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "误区三：只关注最终结果，却忽略行动过程",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"textBox","x":60,"y":285,"w":270,"minHeight":86,"text":"庞大的结果目标","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":345,"y1":328,"x2":390,"y2":328,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":405,"y":285,"w":270,"minHeight":86,"text":"不知道从哪里开始","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"arrow","x1":690,"y1":328,"x2":735,"y2":328,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":750,"y":285,"w":270,"minHeight":86,"text":"心理负担增加","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+
+        {"type":"text","x":60,"y":420,"w":960,"text":"把结果目标，转成眼前能完成的过程","fontSize":34,"fontWeight":760,"color":"#879B82"},
+        {"type":"textBox","x":60,"y":485,"w":390,"minHeight":94,"text":"今晚学完整章","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"arrow","x1":470,"y1":532,"x2":610,"y2":532,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":630,"y":485,"w":390,"minHeight":94,"text":"先专注学习25分钟","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+        {"type":"textBox","x":60,"y":625,"w":390,"minHeight":94,"text":"马上写完文章","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"arrow","x1":470,"y1":672,"x2":610,"y2":672,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":630,"y":625,"w":390,"minHeight":94,"text":"先完成一个段落","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+        {"type":"textBox","x":60,"y":765,"w":390,"minHeight":94,"text":"立即掌握一项技能","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"arrow","x1":470,"y1":812,"x2":610,"y2":812,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":630,"y":765,"w":390,"minHeight":94,"text":"先完成一次有效练习","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+
+        {"type":"text","x":100,"y":925,"w":880,"text":"把注意力从最终结果，转移到眼前能够完成的行动。","fontSize":32,"fontWeight":650,"color":"#4C504B","align":"center"},
+        {"type":"rect","x":100,"y":1030,"w":380,"h":170,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":1060,"w":320,"text":"结果","fontSize":38,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":150,"y1":1112,"x2":430,"y2":1112,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":130,"y":1135,"w":320,"text":"决定方向","fontSize":31,"fontWeight":650,"align":"center"},
+        {"type":"rect","x":600,"y":1030,"w":380,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":630,"y":1060,"w":320,"text":"过程","fontSize":38,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":650,"y1":1112,"x2":930,"y2":1112,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":630,"y":1135,"w":320,"text":"决定每天如何前进","fontSize":31,"fontWeight":650,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "误区四：试图一次性改变太多习惯",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":60,"y":230,"w":960,"text":"一次安排太多变化","fontSize":34,"fontWeight":760,"color":"#B97855"},
+        {"type":"rect","x":60,"y":290,"w":960,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":100,"y":320,"w":880,"text":"早起  ｜  阅读  ｜  运动\n学习  ｜  少玩手机  ｜  规律作息","fontSize":34,"fontWeight":700,"lineHeight":1.45,"align":"center"},
+        {"type":"arrow","x1":540,"y1":440,"x2":540,"y2":495,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":250,"y":495,"w":580,"minHeight":110,"text":"多个计划同时启动\n执行负担增加，难以兼顾","fontSize":31,"fontWeight":730,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":20},
+
+        {"type":"text","x":60,"y":655,"w":960,"text":"调整：让改变逐步稳定下来","fontSize":34,"fontWeight":760,"color":"#879B82"},
+        {"type":"rect","x":80,"y":720,"w":920,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":18},
+        {"type":"text","x":110,"y":748,"w":210,"text":"先做少一点","fontSize":31,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":340,"y":748,"w":620,"text":"一次优先改变一个重要习惯","fontSize":30,"fontWeight":600},
+        {"type":"arrow","x1":540,"y1":820,"x2":540,"y2":845,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":80,"y":845,"w":920,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":18},
+        {"type":"text","x":110,"y":873,"w":210,"text":"拆小一点","fontSize":31,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":340,"y":873,"w":620,"text":"把大目标拆成容易执行的小行动","fontSize":30,"fontWeight":600},
+        {"type":"arrow","x1":540,"y1":945,"x2":540,"y2":970,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":80,"y":970,"w":920,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":18},
+        {"type":"text","x":110,"y":998,"w":210,"text":"先求稳定","fontSize":31,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":340,"y":998,"w":620,"text":"建立稳定的行为节奏","fontSize":30,"fontWeight":600},
+        {"type":"arrow","x1":540,"y1":1070,"x2":540,"y2":1095,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":80,"y":1095,"w":920,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":18},
+        {"type":"text","x":110,"y":1123,"w":210,"text":"再逐步增加","fontSize":31,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":340,"y":1123,"w":620,"text":"增加要求，并定期回顾调整","fontSize":30,"fontWeight":600},
+        {"type":"textBox","x":80,"y":1230,"w":920,"minHeight":82,"text":"核心：让一个个有效的行为，逐渐稳定下来。","fontSize":32,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":20}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "如何建立一套适合自己的自律机制？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"06","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"rect","x":100,"y":245,"w":880,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":270,"w":820,"text":"第一，识别触发因素","fontSize":35,"fontWeight":780,"color":"#879B82"},
+        {"type":"line","x1":130,"y1":320,"x2":950,"y2":320,"stroke":"#879B82","strokeWidth":2,"opacity":0.5},
+        {"type":"text","x":130,"y":342,"w":820,"text":"观察什么时候容易分心、拖延，\n哪些环境和情境会影响行动。","fontSize":29,"fontWeight":500,"lineHeight":1.38,"color":"#4C504B"},
+        {"type":"arrow","x1":540,"y1":415,"x2":540,"y2":450,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":100,"y":450,"w":880,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":475,"w":820,"text":"第二，调整行动环境","fontSize":35,"fontWeight":780,"color":"#879B82"},
+        {"type":"line","x1":130,"y1":525,"x2":950,"y2":525,"stroke":"#879B82","strokeWidth":2,"opacity":0.5},
+        {"type":"text","x":130,"y":547,"w":820,"text":"减少不必要的干扰，提前准备，\n让正确的行为更容易开始。","fontSize":29,"fontWeight":500,"lineHeight":1.38,"color":"#4C504B"},
+        {"type":"arrow","x1":540,"y1":620,"x2":540,"y2":655,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":100,"y":655,"w":880,"h":170,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":680,"w":820,"text":"第三，设计具体过程","fontSize":35,"fontWeight":780,"color":"#718395"},
+        {"type":"line","x1":130,"y1":730,"x2":950,"y2":730,"stroke":"#718395","strokeWidth":2,"opacity":0.5},
+        {"type":"text","x":130,"y":752,"w":820,"text":"把大目标拆成短时间、可执行、能完成的行动，\n提前安排好开始的时间和方式。","fontSize":29,"fontWeight":500,"lineHeight":1.38,"color":"#4C504B"},
+        {"type":"arrow","x1":540,"y1":825,"x2":540,"y2":860,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":100,"y":860,"w":880,"h":170,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":130,"y":885,"w":820,"text":"第四，建立稳定习惯","fontSize":35,"fontWeight":780,"color":"#718395"},
+        {"type":"line","x1":130,"y1":935,"x2":950,"y2":935,"stroke":"#718395","strokeWidth":2,"opacity":0.5},
+        {"type":"text","x":130,"y":957,"w":820,"text":"通过持续实践、适当奖励和定期复盘，\n让行动逐渐成为稳定的日常行为。","fontSize":29,"fontWeight":500,"lineHeight":1.38,"color":"#4C504B"},
+
+        {"type":"textBox","x":100,"y":1100,"w":880,"minHeight":150,"text":"自律不是制定一份完美的计划，\n而是不断调整行动方式，\n直到找到适合自己的节奏。","fontSize":34,"fontWeight":760,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "自律的真正目的，\n不是让自己变得更能忍耐",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":80,"y":290,"w":920,"text":"逐渐了解自己，才能更有针对性地调整行动方式。","fontSize":32,"fontWeight":680,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":70,"y":370,"w":360,"h":118,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":100,"y":389,"w":300,"text":"容易分心","fontSize":31,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":85,"y":435,"w":330,"text":"知道哪些环境会影响行动","fontSize":28,"fontWeight":500,"color":"#4C504B","align":"center"},
+        {"type":"arrow","x1":455,"y1":429,"x2":600,"y2":429,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":625,"y":370,"w":385,"minHeight":118,"text":"提前调整环境","fontSize":33,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+
+        {"type":"rect","x":70,"y":525,"w":360,"h":118,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":100,"y":544,"w":300,"text":"容易拖延","fontSize":31,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":85,"y":590,"w":330,"text":"知道哪些任务难以开始","fontSize":28,"fontWeight":500,"color":"#4C504B","align":"center"},
+        {"type":"arrow","x1":455,"y1":584,"x2":600,"y2":584,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":625,"y":525,"w":385,"minHeight":118,"text":"降低开始的难度","fontSize":33,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+
+        {"type":"rect","x":70,"y":680,"w":360,"h":118,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":100,"y":699,"w":300,"text":"容易半途而废","fontSize":31,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":85,"y":745,"w":330,"text":"知道目标过多会难以兼顾","fontSize":28,"fontWeight":500,"color":"#4C504B","align":"center"},
+        {"type":"arrow","x1":455,"y1":739,"x2":600,"y2":739,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":625,"y":680,"w":385,"minHeight":118,"text":"不一次安排太多目标","fontSize":32,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+
+        {"type":"rect","x":70,"y":835,"w":360,"h":118,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":100,"y":854,"w":300,"text":"精力有起伏","fontSize":31,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":85,"y":900,"w":330,"text":"知道状态不会永远稳定","fontSize":28,"fontWeight":500,"color":"#4C504B","align":"center"},
+        {"type":"arrow","x1":455,"y1":894,"x2":600,"y2":894,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":625,"y":835,"w":385,"minHeight":118,"text":"留出休息和恢复时间","fontSize":32,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+
+        {"type":"textBox","x":100,"y":1015,"w":880,"minHeight":205,"text":"自律不是要求自己永远不犯错、\n不分心、不懈怠，\n而是即使状态出现波动，\n也知道如何重新回到正确的轨道。","fontSize":34,"fontWeight":760,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":100,"y":1260,"w":880,"text":"不必每天都和自己较劲，也能一步步向前。","fontSize":31,"fontWeight":680,"color":"#B97855","align":"center"}
+      ]
+    }
+  ]
+}
