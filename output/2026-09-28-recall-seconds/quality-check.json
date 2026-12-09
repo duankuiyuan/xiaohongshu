@@ -1,0 +1,67 @@
+{
+  "designPlanVersion": "v1",
+  "pages": [
+    {
+      "page": 1,
+      "exactTitle": true,
+      "exactSourceBody": true,
+      "exactRenderedBody": true,
+      "illustrationCount": 1,
+      "filledContentBoxes": 0
+    },
+    {
+      "page": 2,
+      "exactTitle": true,
+      "exactSourceBody": true,
+      "exactRenderedBody": true,
+      "illustrationCount": 0,
+      "filledContentBoxes": 0
+    },
+    {
+      "page": 3,
+      "exactTitle": true,
+      "exactSourceBody": true,
+      "exactRenderedBody": true,
+      "illustrationCount": 0,
+      "filledContentBoxes": 0
+    },
+    {
+      "page": 4,
+      "exactTitle": true,
+      "exactSourceBody": true,
+      "exactRenderedBody": true,
+      "illustrationCount": 0,
+      "filledContentBoxes": 0
+    },
+    {
+      "page": 5,
+      "exactTitle": true,
+      "exactSourceBody": true,
+      "exactRenderedBody": true,
+      "illustrationCount": 0,
+      "filledContentBoxes": 0
+    },
+    {
+      "page": 6,
+      "exactTitle": true,
+      "exactSourceBody": true,
+      "exactRenderedBody": true,
+      "illustrationCount": 0,
+      "filledContentBoxes": 0
+    },
+    {
+      "page": 7,
+      "exactTitle": true,
+      "exactSourceBody": true,
+      "exactRenderedBody": true,
+      "illustrationCount": 0,
+      "filledContentBoxes": 0
+    }
+  ],
+  "originalIllustrationUnchanged": true,
+  "illustrationSHA256": "350912dbb8802a9b2e01c4dce4c7393e4749914fb40e9add40eb9ed1cafe8535",
+  "coverChosen": "A",
+  "coverComparison": "A在缩略图中标题、插画、辅助句沿同一中轴顺畅阅读；B的辅助句右对齐分散焦点。两版均保留原图完整主体，正式采用A。",
+  "visualInspection": "七张正式尺寸逐张检查：标题无改动，正文无裁切或重叠；04条件紧邻对应动作；06结尾位于内容安全区；仅封面含插画。",
+  "passed": true
+}
