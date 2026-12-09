@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "topic": "建立不依赖结果的自信",
+    "publishTitle": "如何建立不依赖结果的自信？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者把一次结果、当前能力和自我价值分开，不再用一次失败全面否定自己"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何建立不依赖结果的\n自信？",
+      "titleSize": 70,
+      "subtitle": "不是相信自己一定会赢，\n而是不再因为一次失败，就否定自己。",
+      "subtitleY": 365,
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"text","x":72,"y":490,"w":360,"text":"结果可以帮助我们判断","fontSize":29,"fontWeight":600,"color":"#718395","align":"center"},
+        {"type":"text","x":625,"y":490,"w":350,"text":"它不能替我们定义自己","fontSize":29,"fontWeight":600,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":72,"y":560,"w":360,"h":104,"text":"一次结果","fontSize":36,"fontWeight":700,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":252,"y1":676,"x2":252,"y2":738,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":72,"y":756,"w":360,"h":104,"text":"这次表现","fontSize":36,"fontWeight":700,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":252,"y1":872,"x2":252,"y2":934,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":72,"y":952,"w":360,"h":108,"text":"当前能力","fontSize":36,"fontWeight":700,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"line","x1":540,"y1":535,"x2":540,"y2":1080,"stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"10 10"},
+        {"type":"text","x":475,"y":1095,"w":130,"text":"判断边界","fontSize":28,"fontWeight":600,"color":"#B97855","align":"center"},
+        {"type":"circle","cx":800,"cy":800,"r":188,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":800,"cy":800,"r":165,"fill":"none","stroke":"#D9C9A5","strokeWidth":2,"strokeDasharray":"8 8"},
+        {"type":"text","x":630,"y":710,"w":340,"text":"自我价值","fontSize":46,"fontWeight":750,"color":"#252724","align":"center"},
+        {"type":"text","x":620,"y":815,"w":360,"text":"不由一次结果决定","fontSize":31,"fontWeight":600,"color":"#B97855","align":"center"},
+        {"type":"line","x1":170,"y1":1168,"x2":910,"y2":1168,"stroke":"#879B82","strokeWidth":1.5},
+        {"type":"text","x":72,"y":1205,"w":936,"text":"一次表现，不等于全部的自己","fontSize":40,"fontWeight":750,"color":"#879B82","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么一次失败，就开始怀疑自己？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":230,"w":936,"text":"一次工作失误，就觉得自己能力不够。\n一次努力没有得到回应，就怀疑自己是不是不够优秀。","fontSize":34,"fontWeight":450,"lineHeight":1.5,"color":"#252724"},
+        {"type":"text","x":72,"y":365,"w":936,"text":"明明只是一件事情没有做好，\n我们却常常把它变成对自己的否定。","fontSize":34,"fontWeight":600,"lineHeight":1.5,"color":"#252724"},
+        {"type":"textBox","x":250,"y":520,"w":580,"h":102,"text":"一件事情没有做好","fontSize":35,"fontWeight":700,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":540,"y1":634,"x2":540,"y2":696,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":250,"y":714,"w":580,"h":102,"text":"赋予失败某种意义","fontSize":35,"fontWeight":700,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":540,"y1":828,"x2":540,"y2":890,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":250,"y":908,"w":580,"h":118,"text":"把评价扩大成\n对自己的否定","fontSize":34,"fontWeight":700,"lineHeight":1.35,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"9 7","radius":24},
+        {"type":"line","x1":72,"y1":1080,"x2":232,"y2":1080,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":72,"y":1112,"w":936,"text":"真正让我们失去自信的，\n有时不是失败本身，而是我们赋予失败的意义。","fontSize":40,"fontWeight":750,"lineHeight":1.46,"color":"#879B82"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "当结果成为自我价值的证明",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":230,"w":936,"text":"我们习惯通过结果，来确认自己是不是足够好。","fontSize":34,"fontWeight":500,"color":"#252724"},
+        {"type":"textBox","x":330,"y":350,"w":420,"h":100,"text":"通过结果确认自己","fontSize":34,"fontWeight":700,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":500,"y1":462,"x2":300,"y2":540,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":580,"y1":462,"x2":780,"y2":540,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":72,"y":560,"w":380,"h":120,"text":"成功了\n肯定自己有能力、有价值","fontSize":30,"fontWeight":650,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":628,"y":560,"w":380,"h":120,"text":"失败了\n重新怀疑之前的肯定","fontSize":30,"fontWeight":650,"lineHeight":1.4,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":262,"y1":692,"x2":430,"y2":772,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":818,"y1":692,"x2":650,"y2":772,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":330,"y":790,"w":420,"h":118,"text":"自信变成一件\n需要不断证明的事情","fontSize":32,"fontWeight":750,"lineHeight":1.35,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"path","d":"M 330 849 L 150 849 L 150 400","stroke":"#87918A","strokeWidth":2.5,"strokeDasharray":"10 9","fill":"none"},
+        {"type":"arrow","x1":150,"y1":400,"x2":316,"y2":400,"stroke":"#87918A","strokeWidth":2.5,"strokeDasharray":"10 9"},
+        {"type":"line","x1":72,"y1":984,"x2":232,"y2":984,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":72,"y":1018,"w":936,"text":"问题不是我们太在意结果，\n而是把对事情的评价，\n变成了对自己的审判。","fontSize":40,"fontWeight":750,"lineHeight":1.43,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一次表现，不等于全部的自己",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":230,"w":936,"text":"结果当然重要。\n它能帮助我们发现能力的不足、方法的问题，以及现实与预期的差距。","fontSize":34,"fontWeight":450,"lineHeight":1.5,"color":"#252724"},
+        {"type":"textBox","x":150,"y":390,"w":780,"h":100,"text":"“这次没做好”\n是对表现的评价","fontSize":33,"fontWeight":650,"lineHeight":1.35,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":540,"y1":502,"x2":540,"y2":548,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":150,"y":565,"w":780,"h":100,"text":"“我还不擅长”\n是对当前能力的判断","fontSize":33,"fontWeight":650,"lineHeight":1.35,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":250,"y1":742,"x2":830,"y2":742,"stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"8 8"},
+        {"type":"text","x":390,"y":690,"w":300,"text":"判断边界","fontSize":28,"fontWeight":650,"color":"#B97855","align":"center"},
+        {"type":"text","x":500,"y":720,"w":80,"text":"×","fontSize":42,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":150,"y":800,"w":780,"h":108,"text":"“我这个人不行”\n却是对自己的全面否定","fontSize":33,"fontWeight":700,"lineHeight":1.35,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"9 7","radius":24},
+        {"type":"text","x":72,"y":980,"w":936,"text":"我们可以根据结果修正对能力的判断，\n却不必根据结果决定自己的价值。","fontSize":38,"fontWeight":750,"lineHeight":1.45,"color":"#879B82"},
+        {"type":"line","x1":72,"y1":1135,"x2":1008,"y2":1135,"stroke":"#C2C7C0","strokeWidth":1.5},
+        {"type":"text","x":72,"y":1180,"w":936,"text":"承认自己有不足，不等于否定自己。","fontSize":36,"fontWeight":700,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "如何让自信逐渐稳定下来？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":230,"w":270,"text":"① 从自我否定","fontSize":35,"fontWeight":750,"color":"#252724"},
+        {"type":"arrow","x1":355,"y1":252,"x2":545,"y2":252,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":575,"y":230,"w":433,"text":"转向具体评价","fontSize":35,"fontWeight":750,"color":"#879B82"},
+        {"type":"text","x":72,"y":310,"w":936,"text":"不再笼统地认为“我不行”，而是找到具体哪里没有做好。","fontSize":32,"fontWeight":450,"color":"#252724"},
+        {"type":"line","x1":72,"y1":400,"x2":1008,"y2":400,"stroke":"#C2C7C0","strokeWidth":1.5},
+        {"type":"text","x":72,"y":455,"w":270,"text":"② 从证明自己","fontSize":35,"fontWeight":750,"color":"#252724"},
+        {"type":"arrow","x1":355,"y1":477,"x2":545,"y2":477,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":575,"y":455,"w":433,"text":"转向积累能力","fontSize":35,"fontWeight":750,"color":"#718395"},
+        {"type":"text","x":72,"y":535,"w":936,"text":"不急着通过一次成功获得肯定，\n而是在不断尝试、修正中，积累真实的能力。","fontSize":32,"fontWeight":450,"lineHeight":1.48,"color":"#252724"},
+        {"type":"line","x1":72,"y1":670,"x2":1008,"y2":670,"stroke":"#C2C7C0","strokeWidth":1.5},
+        {"type":"text","x":72,"y":725,"w":270,"text":"③ 从害怕失败","fontSize":35,"fontWeight":750,"color":"#252724"},
+        {"type":"arrow","x1":355,"y1":747,"x2":545,"y2":747,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":575,"y":725,"w":433,"text":"转向相信自己能够应对","fontSize":34,"fontWeight":750,"color":"#B97855"},
+        {"type":"text","x":72,"y":805,"w":936,"text":"允许结果不如预期，也相信自己有能力面对问题，\n寻找下一步。","fontSize":32,"fontWeight":450,"lineHeight":1.48,"color":"#252724"},
+        {"type":"line","x1":72,"y1":945,"x2":1008,"y2":945,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":72,"y":1010,"w":936,"text":"稳定的自信，不是确信自己不会失败，\n而是逐渐相信自己能够面对失败。","fontSize":40,"fontWeight":750,"lineHeight":1.48,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "当你不再需要反复证明自己",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":230,"w":936,"text":"如果只有成功才能让我们肯定自己，\n那么成功也会成为一种负担。","fontSize":34,"fontWeight":500,"lineHeight":1.5,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":490,"r":108,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":432,"y":465,"w":216,"text":"赢了一次","fontSize":36,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"circle","cx":300,"cy":760,"r":120,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":180,"y":710,"w":240,"text":"还要赢\n下一次","fontSize":34,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":780,"cy":760,"r":120,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"9 7"},
+        {"type":"text","x":660,"y":710,"w":240,"text":"越来越\n害怕失败","fontSize":34,"fontWeight":700,"lineHeight":1.35,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":468,"y1":575,"x2":360,"y2":650,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":432,"y1":760,"x2":648,"y2":760,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":720,"y1":650,"x2":612,"y2":575,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"9 7"},
+        {"type":"text","x":72,"y":930,"w":936,"text":"我们可能越来越优秀，却依然害怕失败。","fontSize":34,"fontWeight":600,"color":"#252724","align":"center"},
+        {"type":"text","x":72,"y":1005,"w":936,"text":"或许真正稳定的自信，不是拥有越来越多\n证明自己的结果，而是终于明白：","fontSize":33,"fontWeight":450,"lineHeight":1.5,"color":"#718395","align":"center"},
+        {"type":"line","x1":120,"y1":1125,"x2":960,"y2":1125,"stroke":"#718395","strokeWidth":1.5},
+        {"type":"text","x":96,"y":1170,"w":888,"text":"你可以认真争取一个结果，\n却不必把自己交给结果来评判。","fontSize":40,"fontWeight":750,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
