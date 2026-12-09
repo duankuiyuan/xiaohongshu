@@ -1,0 +1,361 @@
+{
+  "meta": {
+    "topic": "引导孩子自主纠错",
+    "publishTitle": "如何引导孩子自己纠正错误？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "不急着告诉孩子答案，而是通过发现错误、分析原因、自主修正和验证结果，逐渐把纠错的主动权交还给孩子"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何引导孩子自己纠正错误？",
+      "titleSize": 64,
+      "subtitle": "不要急着告诉孩子正确答案。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"rect","x":60,"y":330,"w":430,"h":150,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":90,"y":350,"w":370,"text":"常见问题","fontSize":34,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":135,"y1":397,"x2":415,"y2":397,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":86,"y":410,"w":378,"text":"孩子改过的错题，\n下次还是会错","fontSize":29,"fontWeight":600,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+        {"type":"arrow","x1":500,"y1":405,"x2":580,"y2":405,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":590,"y":330,"w":430,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":620,"y":350,"w":370,"text":"核心目标","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":665,"y1":397,"x2":945,"y2":397,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":616,"y":410,"w":378,"text":"让孩子逐渐掌握\n自己纠错的方法","fontSize":29,"fontWeight":600,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":480,"x2":540,"y2":515,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":250,"y":520,"w":580,"text":"自主纠错的四个环节","fontSize":38,"fontWeight":880,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"rect","x":48,"y":595,"w":228,"h":165,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":20},
+        {"type":"text","x":68,"y":615,"w":188,"text":"发现错误","fontSize":31,"fontWeight":880,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":88,"y1":660,"x2":236,"y2":660,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":68,"y":684,"w":188,"text":"找到错误位置","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"arrow","x1":278,"y1":678,"x2":296,"y2":678,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":300,"y":595,"w":228,"h":165,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":20},
+        {"type":"text","x":320,"y":615,"w":188,"text":"分析原因","fontSize":31,"fontWeight":880,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":340,"y1":660,"x2":488,"y2":660,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":320,"y":684,"w":188,"text":"找到具体原因","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"arrow","x1":530,"y1":678,"x2":548,"y2":678,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":552,"y":595,"w":228,"h":165,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":20},
+        {"type":"text","x":572,"y":615,"w":188,"text":"自主修正","fontSize":31,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":592,"y1":660,"x2":740,"y2":660,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":572,"y":684,"w":188,"text":"重新解决问题","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"arrow","x1":782,"y1":678,"x2":800,"y2":678,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":804,"y":595,"w":228,"h":165,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":20},
+        {"type":"text","x":824,"y":615,"w":188,"text":"验证结果","fontSize":31,"fontWeight":880,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":844,"y1":660,"x2":992,"y2":660,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":824,"y":684,"w":188,"text":"检查是否正确","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":760,"x2":540,"y2":800,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":70,"y":815,"w":430,"text":"家长怎样引导","fontSize":34,"fontWeight":860,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":120,"y1":866,"x2":450,"y2":866,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":86,"y":890,"w":398,"text":"— 通过提问，帮助定位\n— 适当提示，支持修正\n— 引导孩子检查和验证","fontSize":29,"fontWeight":590,"lineHeight":1.55,"color":"#252724","maxLines":3},
+        {"type":"line","x1":540,"y1":815,"x2":540,"y2":1050,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":580,"y":815,"w":430,"text":"需要注意","fontSize":34,"fontWeight":860,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":630,"y1":866,"x2":960,"y2":866,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":596,"y":890,"w":398,"text":"— 不直接告诉正确答案\n— 不只说“仔细检查”\n— 答不上来时，适当示范","fontSize":29,"fontWeight":590,"lineHeight":1.55,"color":"#252724","maxLines":3},
+
+        {"type":"rect","x":120,"y":1100,"w":840,"h":200,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":160,"y":1125,"w":760,"text":"纠错的目标","fontSize":32,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":330,"y1":1170,"x2":750,"y2":1170,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":160,"y":1185,"w":760,"text":"不只是把答案改对，\n更要让孩子逐渐学会处理错误。","fontSize":32,"fontWeight":780,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ]
+    },
+
+    {
+      "kind": "learning",
+      "title": "为什么孩子改过的错题，\n下次还是会错？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"01","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":280,"w":900,"text":"孩子做错—家长指出—重新写一遍：\n看起来，这道题已经改好了。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":80,"y":385,"w":440,"text":"只改正当前答案","fontSize":34,"fontWeight":860,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":130,"y1":435,"x2":470,"y2":435,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":560,"y":385,"w":440,"text":"经历完整纠错过程","fontSize":34,"fontWeight":860,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":610,"y1":435,"x2":950,"y2":435,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":100,"y":468,"w":400,"text":"家长指出错误","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":300,"y1":514,"x2":300,"y2":548,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":100,"y":560,"w":400,"text":"告诉正确方法","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":300,"y1":606,"x2":300,"y2":640,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":100,"y":652,"w":400,"text":"孩子重新写一遍","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":300,"y1":698,"x2":300,"y2":732,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":100,"y":744,"w":400,"text":"这次改对","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":300,"y1":790,"x2":300,"y2":830,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":100,"y":842,"w":400,"text":"可能只是记住答案","fontSize":31,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":300,"y1":888,"x2":300,"y2":928,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":940,"w":420,"text":"类似题仍可能出错","fontSize":32,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"text","x":580,"y":468,"w":400,"text":"自己发现错误","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":780,"y1":514,"x2":780,"y2":548,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":580,"y":560,"w":400,"text":"回顾并分析原因","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":780,"y1":606,"x2":780,"y2":640,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":580,"y":652,"w":400,"text":"尝试自主修正","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":780,"y1":698,"x2":780,"y2":732,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":580,"y":744,"w":400,"text":"检查并验证结果","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":780,"y1":790,"x2":780,"y2":830,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":580,"y":842,"w":400,"text":"理解方法与原因","fontSize":31,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":780,"y1":888,"x2":780,"y2":928,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":570,"y":940,"w":420,"text":"逐渐学会处理错误","fontSize":32,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"line","x1":90,"y1":1030,"x2":990,"y2":1030,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"textBox","x":110,"y":1080,"w":860,"minHeight":112,"text":"改正一道题，不等于学会了纠正错误。","fontSize":38,"fontWeight":880,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":100,"y":1235,"w":880,"text":"有价值的纠错，要让孩子经历处理错误的过程。","fontSize":31,"fontWeight":720,"color":"#4F544E","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+
+    {
+      "kind": "learning",
+      "title": "让孩子学会自主纠错，\n需要经历4个环节",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"02","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":100,"y":280,"w":880,"text":"不要一看到孩子做错题，就急着讲解。","fontSize":31,"fontWeight":680,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"rect","x":80,"y":350,"w":920,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"rect","x":110,"y":395,"w":70,"h":50,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":110,"y":405,"w":70,"text":"01","fontSize":28,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":215,"y":372,"w":730,"text":"发现错误","fontSize":35,"fontWeight":880,"color":"#647B62","maxLines":1},
+        {"type":"text","x":215,"y":425,"w":730,"text":"找到错误出现的位置，明确问题在哪里。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"arrow","x1":540,"y1":500,"x2":540,"y2":535,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"rect","x":80,"y":540,"w":920,"h":150,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"rect","x":110,"y":585,"w":70,"h":50,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":12},
+        {"type":"text","x":110,"y":595,"w":70,"text":"02","fontSize":28,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":215,"y":562,"w":730,"text":"分析原因","fontSize":35,"fontWeight":880,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":215,"y":615,"w":730,"text":"回顾自己的思考过程，弄清错误是怎样产生的。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"arrow","x1":540,"y1":690,"x2":540,"y2":725,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":80,"y":730,"w":920,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"rect","x":110,"y":775,"w":70,"h":50,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":12},
+        {"type":"text","x":110,"y":785,"w":70,"text":"03","fontSize":28,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":215,"y":752,"w":730,"text":"自主修正","fontSize":35,"fontWeight":880,"color":"#A46546","maxLines":1},
+        {"type":"text","x":215,"y":805,"w":730,"text":"根据发现的问题，重新调用知识和方法，尝试解决。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"arrow","x1":540,"y1":880,"x2":540,"y2":915,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":80,"y":920,"w":920,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"rect","x":110,"y":965,"w":70,"h":50,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":110,"y":975,"w":70,"text":"04","fontSize":28,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":215,"y":942,"w":730,"text":"验证结果","fontSize":35,"fontWeight":880,"color":"#647B62","maxLines":1},
+        {"type":"text","x":215,"y":995,"w":730,"text":"检查修改是否正确，理解原因，并思考下次如何避免。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+
+        {"type":"line","x1":130,"y1":1130,"x2":950,"y2":1130,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":100,"y":1175,"w":880,"text":"四个环节连在一起，\n才构成一个完整的纠错过程。","fontSize":36,"fontWeight":850,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+
+    {
+      "kind": "learning",
+      "title": "第一步：引导孩子发现错误",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"03","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":80,"y":220,"w":920,"text":"先别直接指出错误位置，\n让孩子沿着检查路线自己寻找。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"relationRow","x":70,"y":340,"w":940,"fontSize":31,"fontWeight":840,"lineHeight":1.35,"items":[{"text":"01  从头检查\n解题过程","w":260,"color":"#647B62"},{"text":"02  回到题目\n检查条件","w":260,"color":"#5F7182"},{"text":"03  标记最值得\n怀疑的步骤","w":260,"color":"#A46546"}],"arrows":[{"w":80,"paddingX":14,"stroke":"#879B82","strokeWidth":3},{"w":80,"paddingX":14,"stroke":"#718395","strokeWidth":3}]},
+        {"type":"text","x":70,"y":445,"w":260,"text":"逐步检查，\n找出可疑之处。","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":410,"y":445,"w":260,"text":"有没有漏看条件？\n方法是否符合要求？","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":750,"y":445,"w":260,"text":"从最不确定的\n地方开始检查。","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"line","x1":90,"y1":585,"x2":990,"y2":585,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":100,"y":630,"w":880,"text":"家长可以这样问","fontSize":35,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":110,"y1":728,"x2":160,"y2":728,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":190,"y":700,"w":790,"text":"你觉得哪一步最值得检查？","fontSize":33,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"line","x1":110,"y1":838,"x2":160,"y2":838,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":190,"y":810,"w":790,"text":"这一步是根据什么得出来的？","fontSize":33,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"line","x1":110,"y1":948,"x2":160,"y2":948,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":190,"y":920,"w":790,"text":"题目给出的条件，你都考虑到了吗？","fontSize":33,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"rect","x":110,"y":1060,"w":860,"h":210,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":150,"y":1085,"w":780,"text":"引导重点","fontSize":31,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":150,"y":1145,"w":780,"text":"不是让孩子重新做一遍，\n而是让孩子学会定位问题。","fontSize":35,"fontWeight":820,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+
+    {
+      "kind": "learning",
+      "title": "第二步：引导孩子分析错误原因",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"04","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":220,"w":900,"text":"找到错误位置，还要弄清：\n为什么会出现这个错误？","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"rect","x":320,"y":320,"w":440,"h":90,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":350,"y":340,"w":380,"text":"错误出现的位置","fontSize":36,"fontWeight":870,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":410,"x2":540,"y2":455,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":150,"y1":455,"x2":930,"y2":455,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":150,"y1":455,"x2":150,"y2":485,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":410,"y1":455,"x2":410,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":670,"y1":455,"x2":670,"y2":485,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":930,"y1":455,"x2":930,"y2":485,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":45,"y":500,"w":210,"text":"知识理解问题","fontSize":30,"fontWeight":870,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":75,"y1":547,"x2":225,"y2":547,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":45,"y":568,"w":210,"text":"概念或规则\n是否真正理解？","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":305,"y":500,"w":210,"text":"条件识别问题","fontSize":30,"fontWeight":870,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":335,"y1":547,"x2":485,"y2":547,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":305,"y":568,"w":210,"text":"是否漏看条件？\n是否看懂关系？","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":565,"y":500,"w":210,"text":"方法选择问题","fontSize":30,"fontWeight":870,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":595,"y1":547,"x2":745,"y2":547,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":565,"y":568,"w":210,"text":"知识已经学过，\n方法是否选对？","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":825,"y":500,"w":210,"text":"过程执行问题","fontSize":30,"fontWeight":870,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":855,"y1":547,"x2":1005,"y2":547,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":825,"y":568,"w":210,"text":"思路正确，\n执行是否失误？","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"line","x1":90,"y1":710,"x2":990,"y2":710,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":100,"y":750,"w":880,"text":"可以这样追问","fontSize":34,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":825,"w":300,"text":"你当时是怎么\n想到这一步的？","fontSize":29,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2},
+        {"type":"line","x1":360,"y1":815,"x2":360,"y2":930,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":390,"y":825,"w":300,"text":"你用到的知识\n和规则是什么？","fontSize":29,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2},
+        {"type":"line","x1":690,"y1":815,"x2":690,"y2":930,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":720,"y":825,"w":300,"text":"现在回头看，\n哪个环节出了问题？","fontSize":29,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":90,"y":970,"w":900,"text":"说不清时，可以结合草稿和解题步骤回看。","fontSize":29,"fontWeight":600,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"line","x1":150,"y1":1040,"x2":930,"y2":1040,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1080,"w":880,"text":"不要急着把错误归结为粗心。","fontSize":37,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":1160,"w":880,"text":"只有找到具体原因，\n才能知道下一步应该改什么。","fontSize":34,"fontWeight":820,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+
+    {
+      "kind": "learning",
+      "title": "第三步：引导孩子自己修正错误",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"05","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":220,"w":900,"text":"分析出原因后，先别报答案。\n给出适当提示，让孩子自己完成修正。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":260,"y":310,"w":560,"text":"3/4 + 1/2 = 4/6","fontSize":48,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":370,"x2":540,"y2":405,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":70,"y":420,"w":150,"h":58,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":70,"y":432,"w":150,"text":"第一问","fontSize":28,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":250,"y":410,"w":760,"text":"两个分数的分数单位相同吗？","fontSize":33,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"arrow","x1":145,"y1":478,"x2":145,"y2":540,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":70,"y":560,"w":150,"h":58,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":12},
+        {"type":"text","x":70,"y":572,"w":150,"text":"第二问","fontSize":28,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":250,"y":545,"w":760,"text":"如果要把它们变成相同的分数单位，\n可以怎样处理？","fontSize":32,"fontWeight":760,"lineHeight":1.42,"color":"#252724","maxLines":2},
+        {"type":"arrow","x1":145,"y1":618,"x2":145,"y2":680,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":70,"y":700,"w":150,"h":58,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":12},
+        {"type":"text","x":70,"y":712,"w":150,"text":"第三问","fontSize":28,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":250,"y":690,"w":760,"text":"1/2 可以改写成几个 1/4？","fontSize":33,"fontWeight":760,"color":"#252724","maxLines":1},
+
+        {"type":"relationRow","x":90,"y":820,"w":900,"fontSize":40,"fontWeight":900,"items":[{"text":"1/2 = 2/4","w":300,"color":"#647B62"},{"text":"3/4 + 2/4 = 5/4","w":420,"color":"#253B58"}],"arrows":[{"w":180,"paddingX":26,"stroke":"#B97855","strokeWidth":4}]},
+        {"type":"text","x":90,"y":920,"w":900,"text":"孩子不只是改对了这道题，\n还重新理解了分数加法为什么要先通分。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"rect","x":100,"y":1040,"w":880,"h":145,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":135,"y":1060,"w":810,"text":"如果孩子还不会","fontSize":31,"fontWeight":860,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":135,"y":1110,"w":810,"text":"可以适当讲解，再让孩子自己完成后面的步骤。","fontSize":29,"fontWeight":600,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"textBox","x":100,"y":1220,"w":880,"minHeight":100,"text":"提示的目的，是帮助孩子继续思考，\n而不是替孩子完成思考。","fontSize":33,"fontWeight":850,"lineHeight":1.35,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    },
+
+    {
+      "kind": "learning",
+      "title": "第四步：引导孩子验证纠错结果",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"06","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":90,"y":220,"w":900,"text":"答案改对之后，还要确认：\n这次修改是否正确？原来的错误是否理解？","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":70,"y":335,"w":70,"h":50,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":70,"y":345,"w":70,"text":"01","fontSize":28,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":170,"y":325,"w":810,"text":"检查修改后的过程","fontSize":35,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":170,"y":380,"w":810,"text":"每一步是否符合相关知识和规则？推导过程是否完整？","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"line","x1":90,"y1":460,"x2":990,"y2":460,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":70,"y":500,"w":70,"h":50,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":12},
+        {"type":"text","x":70,"y":510,"w":70,"text":"02","fontSize":28,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":170,"y":490,"w":810,"text":"换一种方式验证","fontSize":35,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":170,"y":545,"w":810,"text":"用估算判断结果是否合理：","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"relationRow","x":70,"y":620,"w":940,"fontSize":30,"fontWeight":820,"items":[{"text":"3/4 接近 1","w":230,"color":"#647B62"},{"text":"再加 1/2","w":220,"color":"#5F7182"},{"text":"结果应该大于 1","w":250,"color":"#253B58"}],"arrows":[{"w":120,"paddingX":18,"stroke":"#879B82","strokeWidth":3},{"w":120,"paddingX":18,"stroke":"#718395","strokeWidth":3}]},
+        {"type":"relationRow","x":200,"y":710,"w":680,"fontSize":31,"fontWeight":850,"items":[{"text":"原来的 4/6 小于 1","w":300,"color":"#A46546"},{"text":"结果不合理","w":260,"color":"#A46546"}],"arrows":[{"w":120,"paddingX":18,"stroke":"#B97855","strokeWidth":3}]},
+        {"type":"line","x1":90,"y1":800,"x2":990,"y2":800,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":70,"y":840,"w":70,"h":50,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":12},
+        {"type":"text","x":70,"y":850,"w":70,"text":"03","fontSize":28,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":170,"y":830,"w":810,"text":"尝试一道类似的问题","fontSize":35,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":170,"y":885,"w":810,"text":"用刚才理解的方法，独立解决一道\n相似但条件有所变化的题目。","fontSize":29,"fontWeight":560,"lineHeight":1.42,"color":"#4F544E","maxLines":2},
+        {"type":"textBox","x":110,"y":1045,"w":860,"minHeight":130,"text":"能够正确完成，并解释为什么这样做，\n这次纠错才真正发挥了作用。","fontSize":34,"fontWeight":850,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    },
+
+    {
+      "kind": "learning",
+      "title": "孩子不会纠错，家长应该怎么办？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"07","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":80,"y":220,"w":920,"text":"不是所有错误，都适合让孩子独立思考。\n要根据当前掌握情况，提供不同程度的帮助。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":835,"y":315,"w":170,"text":"帮助较多","fontSize":28,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":990,"y1":360,"x2":990,"y2":1040,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":60,"y":350,"w":150,"h":54,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":60,"y":361,"w":150,"text":"情况一","fontSize":28,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":240,"y":335,"w":700,"text":"知识还没有掌握","fontSize":34,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":240,"y":390,"w":700,"text":"先重新学习相关概念、公式或方法，不要反复追问。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"line","x1":80,"y1":485,"x2":950,"y2":485,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":60,"y":530,"w":150,"h":54,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":12},
+        {"type":"text","x":60,"y":541,"w":150,"text":"情况二","fontSize":28,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":240,"y":515,"w":700,"text":"知道知识，但找不到错误","fontSize":34,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":240,"y":570,"w":700,"text":"缩小检查范围，提示他关注某个条件或解题步骤。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"line","x1":80,"y1":665,"x2":950,"y2":665,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":60,"y":710,"w":150,"h":54,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":12},
+        {"type":"text","x":60,"y":721,"w":150,"text":"情况三","fontSize":28,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":240,"y":695,"w":700,"text":"找到错误，却不知道怎么修改","fontSize":34,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":240,"y":750,"w":700,"text":"可以示范一部分，再让孩子接着完成。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"line","x1":80,"y1":845,"x2":950,"y2":845,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":60,"y":890,"w":150,"h":54,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":60,"y":901,"w":150,"text":"情况四","fontSize":28,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":240,"y":875,"w":700,"text":"能够独立修改","fontSize":34,"fontWeight":860,"color":"#253B58","maxLines":1},
+        {"type":"text","x":240,"y":930,"w":700,"text":"尽量把检查、修正和验证交给孩子自己完成。","fontSize":29,"fontWeight":560,"color":"#4F544E","maxLines":1},
+        {"type":"text","x":835,"y":1050,"w":170,"text":"帮助减少","fontSize":28,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"line","x1":120,"y1":1110,"x2":960,"y2":1110,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1140,"w":900,"text":"不是一下子放手，\n而是随着孩子能力提高，逐渐减少帮助。","fontSize":34,"fontWeight":840,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"relationRow","x":160,"y":1260,"w":760,"fontSize":33,"fontWeight":850,"items":[{"text":"依赖家长纠错","w":260,"color":"#A46546"},{"text":"逐渐自己纠错","w":260,"color":"#647B62"}],"arrows":[{"w":240,"paddingX":30,"stroke":"#718395","strokeWidth":4}]}
+      ],
+      "footer": "勤学慢思"
+    },
+
+    {
+      "kind": "thinking",
+      "title": "真正重要的，不是孩子不犯错",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":90,"y":220,"w":900,"text":"学习本身会经历发现问题、修正理解的过程。\n孩子做错一道题并不可怕，\n更值得关注的是他接下来怎样处理。","fontSize":31,"fontWeight":650,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":3},
+
+        {"type":"rect","x":80,"y":420,"w":140,"h":56,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":80,"y":432,"w":140,"text":"发现","fontSize":28,"fontWeight":840,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":260,"y":415,"w":720,"text":"能不能发现自己的问题？","fontSize":34,"fontWeight":820,"color":"#253B58","maxLines":1},
+        {"type":"arrow","x1":150,"y1":476,"x2":150,"y2":535,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":80,"y":550,"w":140,"h":56,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":12},
+        {"type":"text","x":80,"y":562,"w":140,"text":"理解","fontSize":28,"fontWeight":840,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":260,"y":545,"w":720,"text":"能不能理解错误产生的原因？","fontSize":34,"fontWeight":820,"color":"#253B58","maxLines":1},
+        {"type":"arrow","x1":150,"y1":606,"x2":150,"y2":665,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":80,"y":680,"w":140,"h":56,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":12},
+        {"type":"text","x":80,"y":692,"w":140,"text":"修正","fontSize":28,"fontWeight":840,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":260,"y":675,"w":720,"text":"能不能找到修正的方法？","fontSize":34,"fontWeight":820,"color":"#253B58","maxLines":1},
+        {"type":"arrow","x1":150,"y1":736,"x2":150,"y2":795,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":80,"y":810,"w":140,"h":56,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":12},
+        {"type":"text","x":80,"y":822,"w":140,"text":"调整","fontSize":28,"fontWeight":840,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":260,"y":792,"w":720,"text":"遇到类似问题时，\n能不能主动调整自己的思路？","fontSize":33,"fontWeight":820,"lineHeight":1.4,"color":"#253B58","maxLines":2},
+
+        {"type":"line","x1":120,"y1":950,"x2":960,"y2":950,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":995,"w":900,"text":"纠错的目的，不只是把一道错题改正确，\n而是让孩子逐渐学会发现和修正自己的问题。","fontSize":35,"fontWeight":840,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"textBox","x":100,"y":1140,"w":880,"minHeight":155,"text":"当孩子不再只等待家长指出错误，\n而是开始主动检查、分析和验证时，\n自主学习的能力才真正开始形成。","fontSize":32,"fontWeight":830,"lineHeight":1.4,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
