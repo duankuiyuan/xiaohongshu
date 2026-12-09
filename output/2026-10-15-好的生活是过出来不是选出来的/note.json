@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "topic": "好的生活是过出来，不是选出来的",
+    "publishTitle": "好的生活是过出来，不是选出来的",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "选择能够创造机会和条件，但生活最终要在每一个普通日子里被真实地度过"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "好的生活是过出来，\n不是选出来的",
+      "titleSize": 72,
+      "elements": [
+        {"type":"textBox","x":270,"y":370,"w":540,"minHeight":82,"text":"选择了什么","fontSize":36,"fontWeight":700,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":540,"y1":462,"x2":540,"y2":520,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":230,"y":545,"w":620,"minHeight":88,"text":"拥有怎样的机会和条件","fontSize":36,"fontWeight":700,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":540,"y1":643,"x2":540,"y2":702,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":176,"y":723,"w":728,"h":126,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":36,"opacity":0.48},
+        {"type":"textBox","x":190,"y":737,"w":700,"minHeight":98,"text":"如何度过每一天","fontSize":43,"fontWeight":780,"fill":"none","stroke":"#B97855","strokeWidth":4,"radius":30},
+        {"type":"arrow","x1":540,"y1":852,"x2":540,"y2":914,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":250,"y":940,"w":580,"minHeight":88,"text":"生活最终的模样","fontSize":38,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"line","x1":92,"y1":1095,"x2":92,"y2":1308,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":126,"y":1092,"w":830,"text":"我们总以为，做出更好的选择，\n就能拥有更好的生活。\n可真正决定生活模样的，\n还有我们如何度过每一天。","fontSize":30,"fontWeight":580,"lineHeight":1.48,"color":"#3F433E"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总把希望寄托在下一个选择上",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":76,"y":240,"w":928,"text":"换一份更好的工作，搬到更喜欢的城市，\n拥有更好的经济条件——生活似乎就会慢慢好起来。","fontSize":34,"fontWeight":520,"lineHeight":1.48,"color":"#3F433E"},
+        {"type":"text","x":86,"y":390,"w":320,"text":"想象中的时间线","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"line","x1":126,"y1":492,"x2":934,"y2":492,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8"},
+        {"type":"circle","cx":160,"cy":492,"r":13,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":540,"cy":492,"r":13,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":900,"cy":492,"r":13,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":92,"y":526,"w":150,"text":"现在","fontSize":30,"fontWeight":650,"align":"center"},
+        {"type":"text","x":380,"y":526,"w":320,"text":"工作／城市／经济条件","fontSize":28,"fontWeight":650,"align":"center"},
+        {"type":"text","x":780,"y":526,"w":240,"text":"真正的生活开始","fontSize":30,"fontWeight":650,"align":"center"},
+        {"type":"text","x":86,"y":655,"w":320,"text":"真实正在发生的时间","fontSize":28,"fontWeight":700,"color":"#718395"},
+        {"type":"line","x1":126,"y1":758,"x2":934,"y2":758,"stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":160,"cy":758,"r":12,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":350,"cy":758,"r":8,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":758,"r":8,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":730,"cy":758,"r":8,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":900,"cy":758,"r":12,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":92,"y":792,"w":150,"text":"今天","fontSize":30,"fontWeight":650,"align":"center"},
+        {"type":"text","x":310,"y":792,"w":460,"text":"那些被当作过渡的日子","fontSize":34,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"text","x":825,"y":792,"w":150,"text":"未来","fontSize":30,"fontWeight":650,"align":"center"},
+        {"type":"line","x1":84,"y1":952,"x2":996,"y2":952,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":1000,"w":900,"text":"可我们容易忘记，那些被当作过渡的日子，\n同样是无法重来的人生。","fontSize":42,"fontWeight":780,"lineHeight":1.5,"align":"center","color":"#252724"},
+        {"type":"line","x1":250,"y1":1162,"x2":830,"y2":1162,"stroke":"#B97855","strokeWidth":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "更好的选择，不等于更好的每一天",
+      "titleSize": 52,
+      "elements": [
+        {"type":"textBox","x":62,"y":230,"w":250,"minHeight":92,"text":"做出选择","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":308,"y":253,"w":100,"text":"决定","fontSize":28,"fontWeight":650,"align":"center","color":"#879B82"},
+        {"type":"arrow","x1":318,"y1":313,"x2":405,"y2":313,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":410,"y":230,"w":280,"minHeight":92,"text":"机会和条件","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":684,"y":248,"w":120,"text":"不会自动","fontSize":28,"fontWeight":650,"align":"center","color":"#B97855"},
+        {"type":"arrow","x1":700,"y1":313,"x2":790,"y2":313,"stroke":"#B97855","strokeWidth":4,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":796,"y":230,"w":222,"minHeight":92,"text":"好的生活","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7","radius":26},
+        {"type":"text","x":84,"y":430,"w":270,"text":"更高的收入","fontSize":33,"fontWeight":700,"align":"center"},
+        {"type":"text","x":350,"y":430,"w":240,"text":"不一定意味着","fontSize":28,"fontWeight":650,"align":"center","color":"#B97855"},
+        {"type":"text","x":610,"y":430,"w":390,"text":"更多属于自己的时间","fontSize":33,"fontWeight":700,"align":"center"},
+        {"type":"line","x1":106,"y1":492,"x2":974,"y2":492,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":84,"y":530,"w":270,"text":"喜欢的城市","fontSize":33,"fontWeight":700,"align":"center"},
+        {"type":"text","x":350,"y":530,"w":240,"text":"也不一定带来","fontSize":28,"fontWeight":650,"align":"center","color":"#B97855"},
+        {"type":"text","x":610,"y":530,"w":390,"text":"每一天的满足感","fontSize":33,"fontWeight":700,"align":"center"},
+        {"type":"line","x1":540,"y1":642,"x2":540,"y2":900,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":72,"y":650,"w":400,"text":"做选择时看见","fontSize":30,"fontWeight":720,"color":"#879B82","align":"center"},
+        {"type":"text","x":72,"y":716,"w":400,"text":"未来生活中\n令人向往的一面","fontSize":36,"fontWeight":650,"lineHeight":1.48,"align":"center"},
+        {"type":"text","x":608,"y":650,"w":400,"text":"真正生活时面对","fontSize":30,"fontWeight":720,"color":"#718395","align":"center"},
+        {"type":"text","x":608,"y":716,"w":400,"text":"具体的责任\n琐碎的日常\n无法预料的变化","fontSize":34,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+        {"type":"line","x1":84,"y1":1000,"x2":996,"y2":1000,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":1046,"w":900,"text":"选择可以为生活创造可能，\n但无法替我们完成生活本身。","fontSize":42,"fontWeight":780,"lineHeight":1.5,"align":"center"},
+        {"type":"line","x1":262,"y1":1206,"x2":818,"y2":1206,"stroke":"#B97855","strokeWidth":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "好的生活，藏在每一个普通的日子里",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":84,"y":238,"w":912,"text":"生活不只由重要结果衡量，\n也真实地发生在我们如何度过每一天。","fontSize":34,"fontWeight":540,"lineHeight":1.45,"align":"center","color":"#3F433E"},
+        {"type":"line","x1":420,"y1":510,"x2":295,"y2":418,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":660,"y1":510,"x2":785,"y2":418,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":420,"y1":666,"x2":292,"y2":742,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":660,"y1":666,"x2":788,"y2":742,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":590,"r":132,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"circle","cx":540,"cy":590,"r":148,"fill":"none","stroke":"#B97855","strokeWidth":2,"opacity":0.38},
+        {"type":"text","x":390,"y":535,"w":300,"text":"一个普通的\n日子","fontSize":40,"fontWeight":780,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":60,"y":350,"w":360,"text":"按照自己的节奏做事","fontSize":33,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"line","x1":118,"y1":405,"x2":362,"y2":405,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":660,"y":350,"w":360,"text":"投入喜欢的事情","fontSize":33,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"line","x1":718,"y1":405,"x2":962,"y2":405,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":54,"y":738,"w":380,"text":"与重要的人保持\n真实的连接","fontSize":33,"fontWeight":700,"lineHeight":1.42,"align":"center","color":"#718395"},
+        {"type":"text","x":646,"y":738,"w":380,"text":"在疲惫时允许\n自己休息","fontSize":33,"fontWeight":700,"lineHeight":1.42,"align":"center","color":"#718395"},
+        {"type":"text","x":92,"y":898,"w":896,"text":"好的生活，不一定意味着每天都快乐，\n也不是所有事情都如自己所愿。","fontSize":34,"fontWeight":600,"lineHeight":1.48,"align":"center"},
+        {"type":"text","x":130,"y":1018,"w":300,"text":"压力与遗憾","fontSize":32,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"line","x1":422,"y1":1042,"x2":658,"y2":1042,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":650,"y":1018,"w":300,"text":"满足与意义","fontSize":32,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"text","x":80,"y":1115,"w":920,"text":"毕竟，人生不是由少数几个重要时刻组成的，\n而是由无数普通的日子构成的。","fontSize":40,"fontWeight":780,"lineHeight":1.5,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "好的生活，需要经营，也允许调整",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":84,"y":238,"w":912,"text":"好的生活，并不是做对一次选择，\n就可以一劳永逸。","fontSize":35,"fontWeight":600,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":70,"y":370,"w":250,"minHeight":92,"text":"认识自己","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":330,"y1":418,"x2":404,"y2":418,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":414,"y":370,"w":252,"minHeight":92,"text":"看清什么重要","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":676,"y1":418,"x2":750,"y2":418,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":760,"y":370,"w":250,"minHeight":92,"text":"把时间留给\n值得的事情","fontSize":32,"fontWeight":720,"lineHeight":1.36,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":885,"y1":480,"x2":885,"y2":548,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":555,"y":570,"w":420,"minHeight":105,"text":"逐渐建立适合自己的\n生活方式","fontSize":34,"fontWeight":720,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":40,"y":580,"w":460,"text":"经营不是一次完成，\n而是在日常中继续认识自己。","fontSize":30,"fontWeight":560,"lineHeight":1.48,"color":"#4A4E49","align":"center"},
+        {"type":"textBox","x":76,"y":760,"w":610,"minHeight":112,"text":"工作／关系／生活状态\n持续消耗自己","fontSize":34,"fontWeight":700,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"9 7","radius":28},
+        {"type":"arrow","x1":698,"y1":816,"x2":780,"y2":816,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":792,"y":760,"w":218,"minHeight":112,"text":"允许\n重新调整","fontSize":34,"fontWeight":760,"lineHeight":1.38,"fill":"none","stroke":"#B97855","strokeWidth":4,"radius":28},
+        {"type":"text","x":92,"y":930,"w":896,"text":"认真生活，不意味着必须接受所有不如意，\n更不意味着要把每一种处境都坚持到底。","fontSize":33,"fontWeight":600,"lineHeight":1.48,"align":"center"},
+        {"type":"line","x1":84,"y1":1075,"x2":996,"y2":1075,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":92,"y":1120,"w":896,"text":"好的生活，是在现实条件允许的范围内，\n不断靠近自己真正想要的生活。","fontSize":40,"fontWeight":780,"lineHeight":1.5,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "你不必用一生证明当初的选择",
+      "titleSize": 52,
+      "elements": [
+        {"type":"line","x1":130,"y1":350,"x2":950,"y2":350,"stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":150,"cy":350,"r":18,"fill":"#F4F0E6","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":410,"cy":350,"r":18,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":670,"cy":350,"r":18,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":930,"cy":350,"r":22,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":58,"y":230,"w":184,"text":"过去\n做出选择","fontSize":31,"fontWeight":720,"lineHeight":1.4,"align":"center","color":"#879B82"},
+        {"type":"text","x":306,"y":386,"w":208,"text":"经历以后\n才知道是否适合","fontSize":30,"fontWeight":700,"lineHeight":1.42,"align":"center","color":"#718395"},
+        {"type":"text","x":566,"y":230,"w":208,"text":"现在\n想法可能改变","fontSize":30,"fontWeight":700,"lineHeight":1.42,"align":"center","color":"#718395"},
+        {"type":"text","x":826,"y":386,"w":208,"text":"未来\n仍然可以调整","fontSize":30,"fontWeight":720,"lineHeight":1.42,"align":"center","color":"#B97855"},
+        {"type":"text","x":80,"y":590,"w":920,"text":"人生不是一道选完就不能修改的题。","fontSize":42,"fontWeight":780,"align":"center"},
+        {"type":"text","x":100,"y":698,"w":880,"text":"有些选择，只有真正经历过，\n才知道是否适合自己。\n有些曾经向往的生活，也会随着经历和认知的改变，\n不再是我们想要的模样。","fontSize":34,"fontWeight":540,"lineHeight":1.48,"align":"center","color":"#3F433E"},
+        {"type":"text","x":130,"y":960,"w":820,"text":"所以，不必因为过去的选择，\n困住未来的自己。","fontSize":36,"fontWeight":720,"lineHeight":1.48,"align":"center","color":"#B97855"},
+        {"type":"line","x1":84,"y1":1085,"x2":996,"y2":1085,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":88,"y":1122,"w":904,"text":"人生的意义，不在于始终证明自己选得正确，\n而在于无论身处什么阶段，\n都不放弃把生活过好的可能。","fontSize":36,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
