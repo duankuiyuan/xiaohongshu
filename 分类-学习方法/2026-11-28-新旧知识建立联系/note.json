@@ -1,0 +1,2216 @@
+{
+  "meta": {
+    "topic": "学习新内容时怎样与已有知识产生联系",
+    "publishTitle": "学习新内容时，怎样与已有知识产生联系？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "用五个具体动作说明怎样让新知识与已有知识建立准确联系，并通过相似三角形案例展示这些联系如何共同用于解决问题"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学习新内容时，\n怎样与已有知识产生联系？",
+      "titleSize": 68,
+      "elements": [
+        {
+          "type": "text",
+          "x": 82,
+          "y": 360,
+          "w": 300,
+          "text": "已有知识",
+          "fontSize": 39,
+          "fontWeight": 780,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 698,
+          "y": 360,
+          "w": 300,
+          "text": "新内容",
+          "fontSize": 39,
+          "fontWeight": 780,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 232,
+          "y1": 430,
+          "x2": 232,
+          "y2": 1060,
+          "stroke": "#879B82",
+          "strokeWidth": 5
+        },
+        {
+          "type": "line",
+          "x1": 848,
+          "y1": 430,
+          "x2": 848,
+          "y2": 1060,
+          "stroke": "#718395",
+          "strokeWidth": 5
+        },
+        {
+          "type": "line",
+          "x1": 232,
+          "y1": 504,
+          "x2": 382,
+          "y2": 504,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 382,
+          "y": 487,
+          "w": 316,
+          "text": "01 唤起已有知识",
+          "fontSize": 33,
+          "fontWeight": 760,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 698,
+          "y1": 504,
+          "x2": 848,
+          "y2": 504,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "manualTextAxisVerified": true
+        },
+        {
+          "type": "line",
+          "x1": 232,
+          "y1": 624,
+          "x2": 382,
+          "y2": 624,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 382,
+          "y": 607,
+          "w": 316,
+          "text": "02 寻找相似之处",
+          "fontSize": 33,
+          "fontWeight": 760,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 698,
+          "y1": 624,
+          "x2": 848,
+          "y2": 624,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "manualTextAxisVerified": true
+        },
+        {
+          "type": "line",
+          "x1": 232,
+          "y1": 744,
+          "x2": 382,
+          "y2": 744,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 382,
+          "y": 727,
+          "w": 316,
+          "text": "03 比较不同之处",
+          "fontSize": 33,
+          "fontWeight": 760,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 698,
+          "y1": 744,
+          "x2": 848,
+          "y2": 744,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "manualTextAxisVerified": true
+        },
+        {
+          "type": "line",
+          "x1": 232,
+          "y1": 864,
+          "x2": 382,
+          "y2": 864,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 382,
+          "y": 847,
+          "w": 316,
+          "text": "04 理解知识位置",
+          "fontSize": 33,
+          "fontWeight": 760,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 698,
+          "y1": 864,
+          "x2": 848,
+          "y2": 864,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "manualTextAxisVerified": true
+        },
+        {
+          "type": "line",
+          "x1": 232,
+          "y1": 984,
+          "x2": 382,
+          "y2": 984,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 382,
+          "y": 967,
+          "w": 316,
+          "text": "05 尝试结合运用",
+          "fontSize": 33,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 698,
+          "y1": 984,
+          "x2": 848,
+          "y2": 984,
+          "stroke": "#B97855",
+          "strokeWidth": 3.5,
+          "manualTextAxisVerified": true
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 1080,
+          "w": 848,
+          "text": "五个动作，让旧知与新知逐步接起来",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "relationRow",
+          "x": 92,
+          "y": 1176,
+          "w": 896,
+          "fontSize": 31,
+          "fontWeight": 720,
+          "items": [
+            {
+              "text": "孤立的知识点",
+              "w": 330,
+              "color": "#565A55"
+            },
+            {
+              "text": "相互联系的知识体系",
+              "w": 420,
+              "color": "#252724"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 146,
+              "paddingX": 28,
+              "stroke": "#B97855",
+              "strokeWidth": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么要建立知识之间的联系？",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 160,
+          "y": 68,
+          "w": 80,
+          "text": "01",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 234,
+          "w": 936,
+          "text": "学习新知识时，我们经常只关注眼前的内容：",
+          "fontSize": 31,
+          "fontWeight": 600,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 58,
+          "y": 322,
+          "w": 300,
+          "text": "记住一个概念",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 382,
+          "y1": 318,
+          "x2": 382,
+          "y2": 376,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 322,
+          "w": 300,
+          "text": "理解一个原理",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 714,
+          "y1": 318,
+          "x2": 714,
+          "y2": 376,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 322,
+          "w": 300,
+          "text": "掌握一种方法",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 116,
+          "y1": 406,
+          "x2": 964,
+          "y2": 406,
+          "stroke": "#252724",
+          "strokeWidth": 1,
+          "opacity": 0.28
+        },
+        {
+          "type": "textBox",
+          "x": 76,
+          "y": 492,
+          "w": 372,
+          "minHeight": 112,
+          "text": "过去学过的内容",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 22
+        },
+        {
+          "type": "textBox",
+          "x": 632,
+          "y": 492,
+          "w": 372,
+          "minHeight": 112,
+          "text": "刚学到的新知识",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 22
+        },
+        {
+          "type": "line",
+          "x1": 448,
+          "y1": 548,
+          "x2": 496,
+          "y2": 548,
+          "stroke": "#565A55",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 8"
+        },
+        {
+          "type": "line",
+          "x1": 584,
+          "y1": 548,
+          "x2": 632,
+          "y2": 548,
+          "stroke": "#565A55",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 8"
+        },
+        {
+          "type": "text",
+          "x": 466,
+          "y": 522,
+          "w": 148,
+          "text": "彼此孤立",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 664,
+          "w": 896,
+          "text": "学完以后，新知识还是新知识，旧知识仍是旧知识，\n很难形成完整的理解。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 94,
+          "y": 800,
+          "w": 892,
+          "minHeight": 132,
+          "paddingX": 34,
+          "text": "想一想：它和我已经知道的东西有什么关系？",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "relationRow",
+          "x": 110,
+          "y": 1000,
+          "w": 860,
+          "fontSize": 32,
+          "fontWeight": 700,
+          "items": [
+            {
+              "text": "已有知识",
+              "w": 230,
+              "color": "#879B82"
+            },
+            {
+              "text": "帮助理解",
+              "w": 230,
+              "color": "#565A55"
+            },
+            {
+              "text": "新知识",
+              "w": 230,
+              "color": "#718395"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 85,
+              "paddingX": 12,
+              "stroke": "#879B82",
+              "strokeWidth": 3
+            },
+            {
+              "w": 85,
+              "paddingX": 12,
+              "stroke": "#879B82",
+              "strokeWidth": 3
+            }
+          ]
+        },
+        {
+          "type": "relationRow",
+          "x": 110,
+          "y": 1122,
+          "w": 860,
+          "fontSize": 32,
+          "fontWeight": 700,
+          "items": [
+            {
+              "text": "新知识",
+              "w": 210,
+              "color": "#718395"
+            },
+            {
+              "text": "重新认识",
+              "w": 230,
+              "color": "#565A55"
+            },
+            {
+              "text": "过去的知识",
+              "w": 250,
+              "color": "#879B82"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 85,
+              "paddingX": 12,
+              "stroke": "#718395",
+              "strokeWidth": 3
+            },
+            {
+              "w": 85,
+              "paddingX": 12,
+              "stroke": "#718395",
+              "strokeWidth": 3
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1250,
+          "w": 880,
+          "text": "多做这一步，知识才可能从一个个点连成更完整的理解。",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：先唤起已有知识",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 160,
+          "y": 68,
+          "w": 80,
+          "text": "02",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 234,
+          "w": 936,
+          "text": "遇到一个新知识，不要急着往下学。\n先停下来，问自己：",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 358,
+          "w": 70,
+          "text": "01",
+          "fontSize": 29,
+          "fontWeight": 780,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 164,
+          "y": 356,
+          "w": 820,
+          "text": "这个内容涉及哪些我已经学过的知识？",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 434,
+          "w": 70,
+          "text": "02",
+          "fontSize": 29,
+          "fontWeight": 780,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 164,
+          "y": 432,
+          "w": 820,
+          "text": "有没有相关的概念、原理或方法？",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 510,
+          "w": 70,
+          "text": "03",
+          "fontSize": 29,
+          "fontWeight": 780,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 164,
+          "y": 508,
+          "w": 820,
+          "text": "以前遇到过类似的问题吗？",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 586,
+          "x2": 988,
+          "y2": 586,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.28
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 626,
+          "w": 900,
+          "text": "例如：学习相似三角形之前",
+          "fontSize": 31,
+          "fontWeight": 680,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 352,
+          "y": 700,
+          "w": 376,
+          "minHeight": 104,
+          "text": "相似三角形",
+          "fontSize": 38,
+          "fontWeight": 770,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 22
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 804,
+          "x2": 540,
+          "y2": 850,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 236,
+          "y1": 850,
+          "x2": 844,
+          "y2": 850,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 236,
+          "y1": 850,
+          "x2": 236,
+          "y2": 884,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 844,
+          "y1": 850,
+          "x2": 844,
+          "y2": 884,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 900,
+          "w": 352,
+          "text": "全等三角形的\n对应关系",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.35,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 668,
+          "y": 900,
+          "w": 352,
+          "text": "三角形内角之间的\n关系",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.35,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 994,
+          "x2": 348,
+          "y2": 994,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 732,
+          "y1": 994,
+          "x2": 956,
+          "y2": 994,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 236,
+          "y1": 850,
+          "x2": 236,
+          "y2": 1044,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8"
+        },
+        {
+          "type": "line",
+          "x1": 844,
+          "y1": 850,
+          "x2": 844,
+          "y2": 1044,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8"
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 1060,
+          "w": 352,
+          "text": "比例的基本性质",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 668,
+          "y": 1060,
+          "w": 352,
+          "text": "以前学过的比例计算",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 124,
+          "y1": 1118,
+          "x2": 348,
+          "y2": 1118,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 732,
+          "y1": 1118,
+          "x2": 956,
+          "y2": 1118,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1198,
+          "w": 880,
+          "text": "不必一下子找到所有联系。\n先知道自己已经掌握什么，才能进一步理解正在学习什么。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：寻找相似之处",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 160,
+          "y": 68,
+          "w": 80,
+          "text": "03",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 234,
+          "w": 936,
+          "text": "找到相关的旧知识后，先比较共同点：\n现象是否相似？原理是否相同？解题思路是否接近？",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 378,
+          "w": 360,
+          "text": "全等三角形",
+          "fontSize": 39,
+          "fontWeight": 770,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 648,
+          "y": 378,
+          "w": 360,
+          "text": "相似三角形",
+          "fontSize": 39,
+          "fontWeight": 770,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 150,
+          "y1": 438,
+          "x2": 354,
+          "y2": 438,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 726,
+          "y1": 438,
+          "x2": 930,
+          "y2": 438,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 252,
+          "y1": 458,
+          "x2": 480,
+          "y2": 510,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 828,
+          "y1": 458,
+          "x2": 600,
+          "y2": 510,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 510,
+          "x2": 540,
+          "y2": 790,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 250,
+          "y": 506,
+          "w": 580,
+          "text": "共同关系",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 584,
+          "w": 760,
+          "text": "都要确定对应顶点、对应边和对应角",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 242,
+          "y1": 644,
+          "x2": 838,
+          "y2": 644,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 694,
+          "w": 760,
+          "text": "都要求对应角相等",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 320,
+          "y1": 752,
+          "x2": 760,
+          "y2": 752,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "textBox",
+          "x": 116,
+          "y": 842,
+          "w": 848,
+          "minHeight": 126,
+          "text": "全等三角形，可以看作\n相似比为 1 的特殊相似三角形",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "lineHeight": 1.38,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 1040,
+          "w": 856,
+          "text": "从共同点出发，熟悉的知识就能成为理解陌生内容的支点。",
+          "fontSize": 32,
+          "fontWeight": 660,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1170,
+          "w": 840,
+          "text": "寻找相似，不是把两种知识混为一谈；\n而是先找到可以借力理解的部分。",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：比较不同之处",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 160,
+          "y": 68,
+          "w": 80,
+          "text": "04",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 234,
+          "w": 936,
+          "text": "知识之间有相似性，不代表它们完全相同。",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 68,
+          "y": 326,
+          "w": 440,
+          "text": "全等三角形",
+          "fontSize": 38,
+          "fontWeight": 770,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 572,
+          "y": 326,
+          "w": 440,
+          "text": "相似三角形",
+          "fontSize": 38,
+          "fontWeight": 770,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 76,
+          "y1": 392,
+          "x2": 1004,
+          "y2": 392,
+          "stroke": "#252724",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 316,
+          "x2": 540,
+          "y2": 850,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.3
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 430,
+          "w": 392,
+          "text": "对应角",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 430,
+          "w": 392,
+          "text": "对应角",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 478,
+          "w": 392,
+          "text": "相等",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 478,
+          "w": 392,
+          "text": "相等",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 76,
+          "y1": 550,
+          "x2": 1004,
+          "y2": 550,
+          "stroke": "#252724",
+          "strokeWidth": 1,
+          "opacity": 0.26
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 586,
+          "w": 392,
+          "text": "对应边",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 586,
+          "w": 392,
+          "text": "对应边",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 634,
+          "w": 392,
+          "text": "相等",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 634,
+          "w": 392,
+          "text": "成比例，不一定相等",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 76,
+          "y1": 706,
+          "x2": 1004,
+          "y2": 706,
+          "stroke": "#252724",
+          "strokeWidth": 1,
+          "opacity": 0.26
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 742,
+          "w": 392,
+          "text": "形状和大小",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 742,
+          "w": 392,
+          "text": "形状和大小",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 790,
+          "w": 392,
+          "text": "都相同",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 790,
+          "w": 392,
+          "text": "形状相同，大小可不同",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 76,
+          "y1": 850,
+          "x2": 1004,
+          "y2": 850,
+          "stroke": "#252724",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 120,
+          "y": 940,
+          "w": 840,
+          "fontSize": 34,
+          "fontWeight": 720,
+          "items": [
+            {
+              "text": "比较相似之处",
+              "w": 330,
+              "color": "#879B82"
+            },
+            {
+              "text": "建立联系",
+              "w": 330,
+              "color": "#252724"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 180,
+              "paddingX": 34,
+              "stroke": "#879B82",
+              "strokeWidth": 4
+            }
+          ]
+        },
+        {
+          "type": "relationRow",
+          "x": 120,
+          "y": 1062,
+          "w": 840,
+          "fontSize": 34,
+          "fontWeight": 720,
+          "items": [
+            {
+              "text": "辨别不同之处",
+              "w": 330,
+              "color": "#718395"
+            },
+            {
+              "text": "准确理解",
+              "w": 330,
+              "color": "#252724"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 180,
+              "paddingX": 34,
+              "stroke": "#718395",
+              "strokeWidth": 4
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 104,
+          "y": 1200,
+          "w": 872,
+          "text": "先找到联系，再看清边界。\n相似，不能代替准确。",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "lineHeight": 1.45,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：理解新旧知识之间的关系",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 160,
+          "y": 68,
+          "w": 80,
+          "text": "05",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 232,
+          "w": 936,
+          "text": "有些新知识不是独立出现的，\n而是对已有知识的补充、解释或进一步发展。",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 322,
+          "y": 360,
+          "w": 436,
+          "minHeight": 118,
+          "text": "已有知识\n全等三角形",
+          "fontSize": 35,
+          "fontWeight": 750,
+          "lineHeight": 1.35,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 478,
+          "x2": 540,
+          "y2": 548,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 620,
+          "y": 500,
+          "w": 260,
+          "text": "进一步拓展",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#B97855"
+        },
+        {
+          "type": "textBox",
+          "x": 322,
+          "y": 560,
+          "w": 436,
+          "minHeight": 118,
+          "text": "新知识\n相似三角形",
+          "fontSize": 35,
+          "fontWeight": 750,
+          "lineHeight": 1.35,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 50,
+          "y": 596,
+          "w": 236,
+          "text": "角度关系",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 286,
+          "y1": 620,
+          "x2": 312,
+          "y2": 620,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 794,
+          "y": 596,
+          "w": 236,
+          "text": "比例知识",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 794,
+          "y1": 620,
+          "x2": 768,
+          "y2": 620,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 422,
+          "y": 714,
+          "w": 236,
+          "text": "三角形性质",
+          "fontSize": 30,
+          "fontWeight": 720,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 470,
+          "y1": 762,
+          "x2": 610,
+          "y2": 762,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "relationRow",
+          "x": 94,
+          "y": 842,
+          "w": 892,
+          "fontSize": 33,
+          "fontWeight": 720,
+          "items": [
+            {
+              "text": "满足相似判定条件",
+              "w": 330,
+              "color": "#879B82"
+            },
+            {
+              "text": "对应边成比例",
+              "w": 310,
+              "color": "#718395"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 180,
+              "paddingX": 30,
+              "stroke": "#B97855",
+              "strokeWidth": 4
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 958,
+          "w": 896,
+          "text": "即使两个三角形大小不同，\n只要满足判定条件，仍可以确定它们相似。",
+          "fontSize": 32,
+          "fontWeight": 640,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 178,
+          "y1": 1082,
+          "x2": 902,
+          "y2": 1082,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.28
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 1130,
+          "w": 856,
+          "text": "不要只记住新知识是什么，\n还要理解它在原有知识体系中处于什么位置。",
+          "fontSize": 35,
+          "fontWeight": 750,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第五步：尝试把新旧知识结合起来运用",
+      "titleSize": 47,
+      "elements": [
+        {
+          "type": "text",
+          "x": 160,
+          "y": 68,
+          "w": 80,
+          "text": "06",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 242,
+          "w": 936,
+          "text": "已知 △ABC 和 △DEF 中：\n∠A=∠D，∠B=∠E，AB=4cm，DE=6cm，BC=5cm。求 EF。",
+          "fontSize": 29,
+          "fontWeight": 620,
+          "lineHeight": 1.4,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 78,
+          "y": 360,
+          "w": 80,
+          "text": "01",
+          "fontSize": 31,
+          "fontWeight": 800,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 152,
+          "y": 356,
+          "w": 360,
+          "text": "判断相似",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 152,
+          "y1": 410,
+          "x2": 480,
+          "y2": 410,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 152,
+          "y": 432,
+          "w": 400,
+          "text": "两组对应角分别相等\n△ABC ∽ △DEF",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.4,
+          "color": "#565A55"
+        },
+        {
+          "type": "arrow",
+          "x1": 480,
+          "y1": 510,
+          "x2": 640,
+          "y2": 570,
+          "stroke": "#B97855",
+          "strokeWidth": 3.5
+        },
+        {
+          "type": "text",
+          "x": 610,
+          "y": 566,
+          "w": 80,
+          "text": "02",
+          "fontSize": 31,
+          "fontWeight": 800,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 684,
+          "y": 562,
+          "w": 318,
+          "text": "写出比例",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 684,
+          "y1": 616,
+          "x2": 1000,
+          "y2": 616,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 684,
+          "y": 644,
+          "w": 318,
+          "text": "AB / DE = BC / EF",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "color": "#565A55"
+        },
+        {
+          "type": "arrow",
+          "x1": 684,
+          "y1": 704,
+          "x2": 480,
+          "y2": 780,
+          "stroke": "#B97855",
+          "strokeWidth": 3.5
+        },
+        {
+          "type": "text",
+          "x": 78,
+          "y": 780,
+          "w": 80,
+          "text": "03",
+          "fontSize": 31,
+          "fontWeight": 800,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 152,
+          "y": 776,
+          "w": 360,
+          "text": "代入数据",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 152,
+          "y1": 830,
+          "x2": 480,
+          "y2": 830,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 152,
+          "y": 858,
+          "w": 360,
+          "text": "4 / 6 = 5 / EF",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#565A55"
+        },
+        {
+          "type": "arrow",
+          "x1": 480,
+          "y1": 908,
+          "x2": 640,
+          "y2": 968,
+          "stroke": "#B97855",
+          "strokeWidth": 3.5
+        },
+        {
+          "type": "text",
+          "x": 610,
+          "y": 964,
+          "w": 80,
+          "text": "04",
+          "fontSize": 31,
+          "fontWeight": 800,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 684,
+          "y": 960,
+          "w": 318,
+          "text": "解比例式",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 684,
+          "y1": 1014,
+          "x2": 1000,
+          "y2": 1014,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 684,
+          "y": 1040,
+          "w": 318,
+          "text": "EF = 7.5cm",
+          "fontSize": 38,
+          "fontWeight": 780,
+          "color": "#B97855"
+        },
+        {
+          "type": "line",
+          "x1": 80,
+          "y1": 1132,
+          "x2": 1000,
+          "y2": 1132,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.28
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 1172,
+          "w": 940,
+          "text": "角的关系  +  相似判定  +  比例关系  +  方程求解",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1245,
+          "w": 896,
+          "text": "能把不同知识结合起来解决问题，\n才真正体现了知识连接的价值。",
+          "fontSize": 31,
+          "fontWeight": 740,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把知识连接变成一种学习习惯",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 160,
+          "y": 68,
+          "w": 80,
+          "text": "07",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 234,
+          "w": 936,
+          "text": "以后每学习一个新内容，都可以问自己这五个问题：",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 112,
+          "y1": 350,
+          "x2": 112,
+          "y2": 1060,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 112,
+          "y1": 374,
+          "x2": 152,
+          "y2": 374,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 342,
+          "w": 88,
+          "text": "01",
+          "fontSize": 30,
+          "fontWeight": 800,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 266,
+          "y": 338,
+          "w": 720,
+          "text": "我以前学过哪些相关知识？",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 266,
+          "y1": 400,
+          "x2": 900,
+          "y2": 400,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.26
+        },
+        {
+          "type": "line",
+          "x1": 112,
+          "y1": 522,
+          "x2": 152,
+          "y2": 522,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 490,
+          "w": 88,
+          "text": "02",
+          "fontSize": 30,
+          "fontWeight": 800,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 266,
+          "y": 486,
+          "w": 720,
+          "text": "它们之间有什么相似之处？",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 266,
+          "y1": 548,
+          "x2": 900,
+          "y2": 548,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.26
+        },
+        {
+          "type": "line",
+          "x1": 112,
+          "y1": 670,
+          "x2": 152,
+          "y2": 670,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 638,
+          "w": 88,
+          "text": "03",
+          "fontSize": 30,
+          "fontWeight": 800,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 266,
+          "y": 634,
+          "w": 720,
+          "text": "它们之间有什么不同？",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 266,
+          "y1": 696,
+          "x2": 900,
+          "y2": 696,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.26
+        },
+        {
+          "type": "line",
+          "x1": 112,
+          "y1": 818,
+          "x2": 152,
+          "y2": 818,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 786,
+          "w": 88,
+          "text": "04",
+          "fontSize": 30,
+          "fontWeight": 800,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 266,
+          "y": 782,
+          "w": 720,
+          "text": "新知识补充或改变了什么？",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 266,
+          "y1": 844,
+          "x2": 900,
+          "y2": 844,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.26
+        },
+        {
+          "type": "line",
+          "x1": 112,
+          "y1": 966,
+          "x2": 152,
+          "y2": 966,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 174,
+          "y": 934,
+          "w": 88,
+          "text": "05",
+          "fontSize": 30,
+          "fontWeight": 800,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 266,
+          "y": 930,
+          "w": 720,
+          "text": "我能不能把新旧知识结合起来运用？",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 266,
+          "y1": 992,
+          "x2": 900,
+          "y2": 992,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.26
+        },
+        {
+          "type": "arrow",
+          "x1": 112,
+          "y1": 1060,
+          "x2": 112,
+          "y2": 1110,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 1138,
+          "w": 888,
+          "text": "不必每次都找到五种联系，\n也不必为了联系而联系。",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 104,
+          "y": 1260,
+          "w": 872,
+          "text": "关键是养成主动调动已有知识、比较和思考的习惯。",
+          "fontSize": 32,
+          "fontWeight": 750,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "学习，不只是不断增加新的知识，\n更是不断丰富知识之间的联系。",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 54,
+          "y": 292,
+          "w": 270,
+          "text": "知识点 A",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 94,
+          "y1": 346,
+          "x2": 284,
+          "y2": 346,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 54,
+          "y": 414,
+          "w": 270,
+          "text": "知识点 B",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 94,
+          "y1": 468,
+          "x2": 284,
+          "y2": 468,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 54,
+          "y": 536,
+          "w": 270,
+          "text": "知识点 C",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 94,
+          "y1": 590,
+          "x2": 284,
+          "y2": 590,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 386,
+          "y": 306,
+          "w": 190,
+          "text": "理解",
+          "fontSize": 36,
+          "fontWeight": 780,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 386,
+          "y": 426,
+          "w": 190,
+          "text": "比较",
+          "fontSize": 36,
+          "fontWeight": 780,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 386,
+          "y": 546,
+          "w": 190,
+          "text": "重组",
+          "fontSize": 36,
+          "fontWeight": 780,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 324,
+          "y1": 322,
+          "x2": 386,
+          "y2": 322,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 324,
+          "y1": 444,
+          "x2": 386,
+          "y2": 444,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 324,
+          "y1": 566,
+          "x2": 386,
+          "y2": 566,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 576,
+          "y1": 322,
+          "x2": 664,
+          "y2": 408,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 576,
+          "y1": 444,
+          "x2": 664,
+          "y2": 444,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 576,
+          "y1": 566,
+          "x2": 664,
+          "y2": 480,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 664,
+          "y": 344,
+          "w": 344,
+          "minHeight": 210,
+          "text": "相互联系的\n知识体系",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 700,
+          "w": 900,
+          "text": "当我们只关注一个个独立的知识点时，\n学到的往往是零散的信息。",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 180,
+          "y1": 822,
+          "x2": 900,
+          "y2": 822,
+          "stroke": "#252724",
+          "strokeWidth": 1.5,
+          "opacity": 0.26
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 864,
+          "w": 904,
+          "text": "当我们开始理解知识之间的关系，\n过去的内容有了新的意义，新内容也有了可以依托的基础。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 1010,
+          "w": 904,
+          "text": "有时，一个新知识并没有增加多少内容，\n却可能让我们重新理解过去学过的很多东西。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#565A55",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 240,
+          "y1": 1132,
+          "x2": 840,
+          "y2": 1132,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1170,
+          "w": 896,
+          "text": "让新知识与已有认知相互连接，\n在不断理解、比较和重组中，形成属于自己的知识体系。",
+          "fontSize": 32,
+          "fontWeight": 750,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}
