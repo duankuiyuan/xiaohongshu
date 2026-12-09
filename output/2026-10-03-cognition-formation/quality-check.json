@@ -1,0 +1,115 @@
+{
+  "textAudit": [
+    {
+      "page": 1,
+      "titleUnchanged": true,
+      "bodyUnchanged": true,
+      "sourceCharacters": 41
+    },
+    {
+      "page": 2,
+      "titleUnchanged": true,
+      "bodyUnchanged": true,
+      "sourceCharacters": 114
+    },
+    {
+      "page": 3,
+      "titleUnchanged": true,
+      "bodyUnchanged": true,
+      "sourceCharacters": 123
+    },
+    {
+      "page": 4,
+      "titleUnchanged": true,
+      "bodyUnchanged": true,
+      "sourceCharacters": 135
+    },
+    {
+      "page": 5,
+      "titleUnchanged": true,
+      "bodyUnchanged": true,
+      "sourceCharacters": 144
+    },
+    {
+      "page": 6,
+      "titleUnchanged": true,
+      "bodyUnchanged": true,
+      "sourceCharacters": 145
+    },
+    {
+      "page": 7,
+      "titleUnchanged": true,
+      "bodyUnchanged": true,
+      "sourceCharacters": 159
+    }
+  ],
+  "images": [
+    {
+      "file": "00-cover.png",
+      "width": 1080,
+      "height": 1440,
+      "format": "png"
+    },
+    {
+      "file": "01-learning.png",
+      "width": 1080,
+      "height": 1440,
+      "format": "png"
+    },
+    {
+      "file": "02-learning.png",
+      "width": 1080,
+      "height": 1440,
+      "format": "png"
+    },
+    {
+      "file": "03-learning.png",
+      "width": 1080,
+      "height": 1440,
+      "format": "png"
+    },
+    {
+      "file": "04-learning.png",
+      "width": 1080,
+      "height": 1440,
+      "format": "png"
+    },
+    {
+      "file": "05-learning.png",
+      "width": 1080,
+      "height": 1440,
+      "format": "png"
+    },
+    {
+      "file": "06-thinking.png",
+      "width": 1080,
+      "height": 1440,
+      "format": "png"
+    }
+  ],
+  "structuralValidation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "visualReview": {
+    "allSevenPagesViewedAtFullSize": true,
+    "contactSheetViewed": true,
+    "coverCandidatesCompared": true,
+    "selectedCover": "A",
+    "reason": "保持原文叙述连贯；标题与关键句在缩略图上清楚。",
+    "corrections": [
+      "学习篇01两段图示文字与箭头使用同一中轴。"
+    ],
+    "contentContainersWithColoredFill": 0,
+    "bodyTextMinimumPx": 34,
+    "diagramLabelMinimumPx": 30
+  },
+  "planConsistency": {
+    "version": "v1",
+    "pageOrder": "cover, learning01-05, thinking",
+    "noAddedCoreClaims": true,
+    "noDeletedOriginalText": true,
+    "noExternalSources": true
+  }
+}
