@@ -1,0 +1,231 @@
+{
+  "meta": {
+    "topic": "教育的真正目的",
+    "publishTitle": "教育的真正目的是什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "从五种能力说明，教育如何帮助一个人独立面对世界"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "教育的真正目的是什么？",
+      "titleSize": 72,
+      "subtitle": "不是记住更多答案，\n而是拥有独立面对世界的能力。",
+      "subtitleY": 270,
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"rect","x":130,"y":390,"w":820,"h":112,"fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":28},
+        {"type":"text","x":170,"y":408,"w":740,"text":"认识世界","fontSize":37,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":170,"y":457,"w":740,"text":"获取知识 · 理解规律","fontSize":28,"fontWeight":480,"align":"center","color":"#59645B"},
+        {"type":"arrow","x1":540,"y1":516,"x2":540,"y2":552,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"rect","x":130,"y":565,"w":820,"h":112,"fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":28},
+        {"type":"text","x":170,"y":583,"w":740,"text":"独立思考","fontSize":37,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":170,"y":632,"w":740,"text":"提出问题 · 形成判断","fontSize":28,"fontWeight":480,"align":"center","color":"#596274"},
+        {"type":"arrow","x1":540,"y1":691,"x2":540,"y2":727,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":130,"y":740,"w":820,"h":112,"fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":28},
+        {"type":"text","x":170,"y":758,"w":740,"text":"解决问题","fontSize":37,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":170,"y":807,"w":740,"text":"运用知识 · 实践行动","fontSize":28,"fontWeight":480,"align":"center","color":"#755B4F"},
+        {"type":"arrow","x1":540,"y1":866,"x2":540,"y2":902,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":130,"y":915,"w":820,"h":112,"fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":28},
+        {"type":"text","x":170,"y":933,"w":740,"text":"与人共处","fontSize":37,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":170,"y":982,"w":740,"text":"理解他人 · 承担责任","fontSize":28,"fontWeight":480,"align":"center","color":"#596274"},
+        {"type":"arrow","x1":540,"y1":1041,"x2":540,"y2":1077,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":110,"y":1090,"w":860,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":3.2,"radius":30},
+        {"type":"text","x":150,"y":1110,"w":780,"text":"自我教育","fontSize":39,"fontWeight":820,"align":"center","color":"#252724"},
+        {"type":"text","x":150,"y":1162,"w":780,"text":"主动学习 · 持续成长","fontSize":29,"fontWeight":500,"align":"center","color":"#48614E"},
+
+        {"type":"line","x1":250,"y1":1262,"x2":830,"y2":1262,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":90,"y":1292,"w":900,"text":"最终指向：拥有独立面对世界的能力","fontSize":30,"fontWeight":650,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "认识世界：从知识积累到理解世界",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":226,"w":940,"text":"教育从知识开始，但不能止于知识。","fontSize":32,"fontWeight":560,"align":"center","color":"#4F554F"},
+
+        {"type":"numberedRow","x":96,"y":320,"w":900,"number":"1","text":"获取知识","diameter":76,"gap":38,"numberFontSize":30,"fontSize":37,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":210,"y":383,"w":760,"text":"建立对世界的基本认识。","fontSize":30,"fontWeight":470,"color":"#555B56"},
+        {"type":"arrow","x1":134,"y1":425,"x2":134,"y2":472,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"numberedRow","x":96,"y":485,"w":900,"number":"2","text":"理解规律","diameter":76,"gap":38,"numberFontSize":30,"fontSize":37,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":210,"y":548,"w":760,"text":"看见现象背后的原因。","fontSize":30,"fontWeight":470,"color":"#555B56"},
+        {"type":"arrow","x1":134,"y1":590,"x2":134,"y2":637,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"numberedRow","x":96,"y":650,"w":900,"number":"3","text":"建立联系","diameter":76,"gap":38,"numberFontSize":30,"fontSize":37,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":210,"y":713,"w":760,"text":"让零散知识形成系统。","fontSize":30,"fontWeight":470,"color":"#555B56"},
+        {"type":"arrow","x1":134,"y1":755,"x2":134,"y2":802,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"numberedRow","x":96,"y":815,"w":900,"number":"4","text":"学会学习","diameter":76,"gap":38,"numberFontSize":30,"fontSize":37,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":210,"y":878,"w":760,"text":"面对新问题，知道如何继续探索。","fontSize":30,"fontWeight":470,"color":"#555B56"},
+
+        {"type":"line","x1":210,"y1":1038,"x2":870,"y2":1038,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":80,"y":1090,"w":920,"text":"知识不只是用来记住的，\n更是理解世界的工具。","fontSize":39,"fontWeight":790,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "独立思考：从接受答案到形成判断",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":62,"y":226,"w":956,"text":"教育不应该只教人寻找答案，还应该教人如何判断答案。","fontSize":30,"fontWeight":540,"align":"center","color":"#4F554F"},
+
+        {"type":"circle","cx":540,"cy":350,"r":58,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":462,"y":329,"w":156,"text":"已有答案","fontSize":31,"fontWeight":760,"align":"center","color":"#252724"},
+        {"type":"line","x1":540,"y1":408,"x2":540,"y2":955,"stroke":"#718395","strokeWidth":3,"opacity":0.55},
+
+        {"type":"circle","cx":540,"cy":478,"r":15,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":70,"y":449,"w":390,"text":"提出问题","fontSize":35,"fontWeight":760,"align":"right","color":"#252724"},
+        {"type":"text","x":600,"y":442,"w":400,"text":"不把已有结论\n当成唯一答案。","fontSize":29,"fontWeight":470,"lineHeight":1.38,"color":"#555B56"},
+
+        {"type":"circle","cx":540,"cy":620,"r":15,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":70,"y":591,"w":390,"text":"辨别信息","fontSize":35,"fontWeight":760,"align":"right","color":"#252724"},
+        {"type":"text","x":600,"y":584,"w":400,"text":"区分事实、观点\n与推测。","fontSize":29,"fontWeight":470,"lineHeight":1.38,"color":"#555B56"},
+
+        {"type":"circle","cx":540,"cy":762,"r":15,"fill":"none","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":70,"y":733,"w":390,"text":"寻找证据","fontSize":35,"fontWeight":760,"align":"right","color":"#252724"},
+        {"type":"text","x":600,"y":726,"w":400,"text":"不轻易被情绪\n和权威左右。","fontSize":29,"fontWeight":470,"lineHeight":1.38,"color":"#555B56"},
+
+        {"type":"circle","cx":540,"cy":904,"r":15,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":70,"y":875,"w":390,"text":"修正观点","fontSize":35,"fontWeight":760,"align":"right","color":"#252724"},
+        {"type":"text","x":600,"y":868,"w":400,"text":"允许新的证据\n改变自己的认知。","fontSize":29,"fontWeight":470,"lineHeight":1.38,"color":"#555B56"},
+
+        {"type":"arrow","x1":540,"y1":934,"x2":540,"y2":990,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":330,"y":1000,"w":420,"h":88,"text":"有依据的判断","fontSize":36,"fontWeight":790,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"line","x1":220,"y1":1132,"x2":860,"y2":1132,"stroke":"#252724","strokeWidth":1.5,"opacity":0.18},
+        {"type":"text","x":75,"y":1172,"w":930,"text":"独立思考，不是凡事怀疑，\n而是有依据地形成判断。","fontSize":36,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "解决问题：从知道到做到",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":226,"w":940,"text":"知识只有进入现实，才能真正体现它的价值。","fontSize":32,"fontWeight":560,"align":"center","color":"#4F554F"},
+
+        {"type":"textBox","x":350,"y":320,"w":380,"h":118,"text":"明确问题\n找到真正需要解决的事情","fontSize":30,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":32},
+        {"type":"arrow","x1":720,"y1":410,"x2":770,"y2":500,"stroke":"#879B82","strokeWidth":3.2},
+
+        {"type":"textBox","x":690,"y":500,"w":310,"h":150,"text":"分析问题\n识别关键因素\n和因果关系","fontSize":29,"fontWeight":680,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":30},
+        {"type":"arrow","x1":770,"y1":650,"x2":700,"y2":760,"stroke":"#718395","strokeWidth":3.2},
+
+        {"type":"textBox","x":350,"y":760,"w":380,"h":118,"text":"采取行动\n运用知识寻找解决方案","fontSize":30,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":32},
+        {"type":"arrow","x1":360,"y1":820,"x2":310,"y2":650,"stroke":"#B97855","strokeWidth":3.2},
+
+        {"type":"textBox","x":80,"y":500,"w":310,"h":150,"text":"复盘结果\n根据实际反馈\n调整方法","fontSize":29,"fontWeight":680,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":30},
+        {"type":"arrow","x1":310,"y1":500,"x2":370,"y2":410,"stroke":"#718395","strokeWidth":3.2},
+
+        {"type":"text","x":390,"y":570,"w":300,"text":"把知识\n带进现实","fontSize":38,"fontWeight":790,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"line","x1":210,"y1":1012,"x2":870,"y2":1012,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":70,"y":1065,"w":940,"text":"教育不仅要让人知道是什么，\n更要让人知道如何去做。","fontSize":39,"fontWeight":790,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "与人共处：从个人成长到理解他人",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":62,"y":226,"w":956,"text":"教育不仅关乎个人能力，也关乎一个人如何与他人相处。","fontSize":30,"fontWeight":540,"align":"center","color":"#4F554F"},
+
+        {"type":"text","x":340,"y":320,"w":400,"text":"理解差异","fontSize":36,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":250,"y":370,"w":580,"text":"尊重不同的观点与立场","fontSize":29,"fontWeight":470,"align":"center","color":"#555B56"},
+        {"type":"path","d":"M 470 420 C 430 465, 350 490, 300 548","stroke":"#718395","strokeWidth":2.5,"fill":"none"},
+        {"type":"path","d":"M 610 420 C 650 465, 730 490, 780 548","stroke":"#718395","strokeWidth":2.5,"fill":"none"},
+
+        {"type":"text","x":390,"y":475,"w":300,"text":"有效沟通","fontSize":34,"fontWeight":760,"align":"center","color":"#879B82"},
+        {"type":"text","x":350,"y":520,"w":380,"text":"表达自己，也认真倾听","fontSize":28,"fontWeight":470,"align":"center","color":"#555B56"},
+
+        {"type":"circle","cx":280,"cy":650,"r":100,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":190,"y":626,"w":180,"text":"自己","fontSize":38,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"circle","cx":800,"cy":650,"r":100,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":710,"y":626,"w":180,"text":"他人","fontSize":38,"fontWeight":780,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":390,"y1":620,"x2":690,"y2":620,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":690,"y1":680,"x2":390,"y2":680,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"path","d":"M 280 750 C 300 805, 430 805, 485 842","stroke":"#879B82","strokeWidth":2.5,"fill":"none"},
+        {"type":"path","d":"M 800 750 C 780 805, 650 805, 595 842","stroke":"#718395","strokeWidth":2.5,"fill":"none"},
+        {"type":"text","x":350,"y":835,"w":380,"text":"合作共事","fontSize":36,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"text","x":220,"y":885,"w":640,"text":"学会分工、协作与共同承担","fontSize":29,"fontWeight":470,"align":"center","color":"#555B56"},
+
+        {"type":"line","x1":170,"y1":970,"x2":910,"y2":970,"stroke":"#252724","strokeWidth":1.5,"opacity":0.2},
+        {"type":"text","x":350,"y":1005,"w":380,"text":"承担责任","fontSize":36,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":130,"y":1055,"w":820,"text":"理解个人行为对他人和社会的影响","fontSize":29,"fontWeight":470,"align":"center","color":"#555B56"},
+
+        {"type":"line","x1":210,"y1":1142,"x2":870,"y2":1142,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":70,"y":1180,"w":940,"text":"真正的成长，不只是成为独立的个体，\n也要学会与他人共同生活。","fontSize":35,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "自我教育：从被动学习到主动成长",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":226,"w":940,"text":"教育不应该随着毕业而结束。","fontSize":32,"fontWeight":560,"align":"center","color":"#4F554F"},
+
+        {"type":"textBox","x":325,"y":320,"w":430,"h":120,"text":"发现不足\n知道自己还有哪些地方不懂","fontSize":28,"fontWeight":690,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":32},
+        {"type":"arrow","x1":745,"y1":410,"x2":765,"y2":535,"stroke":"#879B82","strokeWidth":3.2},
+
+        {"type":"textBox","x":690,"y":535,"w":310,"h":150,"text":"主动学习\n能够寻找资源、\n提出问题","fontSize":29,"fontWeight":680,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":30},
+        {"type":"arrow","x1":765,"y1":685,"x2":700,"y2":785,"stroke":"#718395","strokeWidth":3.2},
+
+        {"type":"textBox","x":360,"y":785,"w":360,"h":120,"text":"反思修正\n根据实践和反馈更新认知","fontSize":29,"fontWeight":690,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":32},
+        {"type":"arrow","x1":370,"y1":845,"x2":305,"y2":685,"stroke":"#B97855","strokeWidth":3.2},
+
+        {"type":"textBox","x":80,"y":535,"w":310,"h":150,"text":"适应变化\n面对新环境，\n持续学习新知识","fontSize":29,"fontWeight":680,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":30},
+        {"type":"arrow","x1":305,"y1":535,"x2":335,"y2":410,"stroke":"#718395","strokeWidth":3.2},
+
+        {"type":"text","x":390,"y":575,"w":300,"text":"自我教育\n持续发生","fontSize":38,"fontWeight":790,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"line","x1":210,"y1":1018,"x2":870,"y2":1018,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":70,"y":1065,"w":940,"text":"教育更深层的价值，\n是让一个人逐渐拥有自我教育的能力。","fontSize":37,"fontWeight":790,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "教育不是替一个人准备好所有答案，\n而是帮助他形成面对未知的能力",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":70,"y":292,"w":940,"text":"走出课堂，面对复杂多变的世界","fontSize":35,"fontWeight":650,"align":"center","color":"#586D80"},
+
+        {"type":"text","x":70,"y":405,"w":350,"text":"准备好所有答案","fontSize":33,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"line","x1":245,"y1":470,"x2":245,"y2":675,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"9 8","opacity":0.65},
+        {"type":"line","x1":210,"y1":675,"x2":280,"y2":675,"stroke":"#718395","strokeWidth":4,"opacity":0.65},
+
+        {"type":"text","x":510,"y":405,"w":500,"text":"面对未知的能力","fontSize":33,"fontWeight":760,"align":"center","color":"#B97855"},
+        {"type":"line","x1":760,"y1":470,"x2":760,"y2":948,"stroke":"#879B82","strokeWidth":3,"opacity":0.65},
+
+        {"type":"circle","cx":760,"cy":520,"r":13,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":800,"y":498,"w":210,"text":"认识世界","fontSize":31,"fontWeight":700,"color":"#252724"},
+        {"type":"circle","cx":760,"cy":620,"r":13,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":800,"y":598,"w":210,"text":"独立思考","fontSize":31,"fontWeight":700,"color":"#252724"},
+        {"type":"circle","cx":760,"cy":720,"r":13,"fill":"none","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":800,"y":698,"w":210,"text":"解决问题","fontSize":31,"fontWeight":700,"color":"#252724"},
+        {"type":"circle","cx":760,"cy":820,"r":13,"fill":"none","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":800,"y":798,"w":210,"text":"理解他人","fontSize":31,"fontWeight":700,"color":"#252724"},
+        {"type":"circle","cx":760,"cy":920,"r":13,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":800,"y":898,"w":230,"text":"不断更新自己","fontSize":31,"fontWeight":700,"color":"#252724"},
+        {"type":"arrow","x1":760,"y1":935,"x2":760,"y2":985,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"text","x":100,"y":1012,"w":880,"text":"理解世界 · 选择方向 · 承担选择","fontSize":37,"fontWeight":790,"align":"center","color":"#B97855"},
+        {"type":"line","x1":180,"y1":1082,"x2":900,"y2":1082,"stroke":"#252724","strokeWidth":1.5,"opacity":0.2},
+        {"type":"text","x":70,"y":1125,"w":940,"text":"教育的真正目的，不是让每个人走向同一条路，\n而是让每个人拥有理解世界、选择方向、\n承担选择的能力。","fontSize":33,"fontWeight":760,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
