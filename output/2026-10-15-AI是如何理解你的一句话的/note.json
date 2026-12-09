@@ -1,0 +1,1264 @@
+{
+  "meta": {
+    "topic": "AI是如何理解你的一句话的",
+    "publishTitle": "AI是如何理解你的一句话的？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "通过同一个‘冷’在两句话中的不同含义，解释大语言模型如何结合上下文处理语言"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "AI是如何理解\n你的一句话的？",
+      "titleSize": 82,
+      "elements": [
+        {
+          "type": "text",
+          "x": 565,
+          "y": 76,
+          "w": 443,
+          "text": "慢思AI · 认知篇 02",
+          "fontSize": 28,
+          "fontWeight": 560,
+          "color": "#718395",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 470,
+          "w": 900,
+          "text": "“这杯水有点冷。”",
+          "fontSize": 44,
+          "fontWeight": 660,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 625,
+          "r": 56,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 244,
+          "y": 598,
+          "w": 112,
+          "text": "水",
+          "fontSize": 38,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 780,
+          "cy": 625,
+          "r": 56,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 724,
+          "y": 598,
+          "w": 112,
+          "text": "冷",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 358,
+          "y1": 625,
+          "x2": 722,
+          "y2": 625,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 395,
+          "y": 568,
+          "w": 290,
+          "text": "温度线索",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 735,
+          "w": 900,
+          "text": "“他的回复有点冷。”",
+          "fontSize": 44,
+          "fontWeight": 660,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 890,
+          "r": 64,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 236,
+          "y": 863,
+          "w": 128,
+          "text": "回复",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 780,
+          "cy": 890,
+          "r": 56,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 724,
+          "y": 863,
+          "w": 112,
+          "text": "冷",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 366,
+          "y1": 890,
+          "x2": 722,
+          "y2": 890,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 833,
+          "w": 300,
+          "text": "交流态度线索",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1030,
+          "w": 880,
+          "text": "同样一个“冷”，\n为什么AI能分辨其中的不同？",
+          "fontSize": 42,
+          "fontWeight": 720,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "01｜一句话进入模型，\n会先被转换成数字",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 90,
+          "y": 285,
+          "w": 900,
+          "text": "输入一句话：这杯水有点冷。",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 348,
+          "x2": 540,
+          "y2": 397,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 410,
+          "w": 780,
+          "minHeight": 112,
+          "text": "切成 Token（示意）\n这｜杯｜水｜有点｜冷｜。",
+          "fontSize": 34,
+          "fontWeight": 610,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 545,
+          "w": 880,
+          "text": "Token可能是一个字、词的一部分或标点，\n并不固定等于一个完整的词。",
+          "fontSize": 30,
+          "fontWeight": 470,
+          "lineHeight": 1.45,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 655,
+          "x2": 540,
+          "y2": 705,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 190,
+          "y": 720,
+          "w": 700,
+          "minHeight": 112,
+          "text": "转换成对应编号\nID1 · ID2 · ID3 · …",
+          "fontSize": 34,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 845,
+          "x2": 540,
+          "y2": 895,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 230,
+          "y": 910,
+          "w": 620,
+          "minHeight": 92,
+          "text": "进入后续的数字表示与计算",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1045,
+          "w": 880,
+          "text": "给文字编了号，为什么就能处理它的含义？",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 220,
+          "y1": 1122,
+          "x2": 860,
+          "y2": 1122,
+          "stroke": "#D0C8B8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1160,
+          "w": 860,
+          "text": "编号只是入口，\n关键还在后面的数字表示与计算。",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "02｜数字之间的关系，\n是模型在训练中学到的",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 70,
+          "y": 310,
+          "w": 280,
+          "minHeight": 104,
+          "text": "Token 编号",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 365,
+          "y1": 362,
+          "x2": 455,
+          "y2": 362,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 470,
+          "y": 300,
+          "w": 540,
+          "minHeight": 124,
+          "text": "映射成向量\n一组组数字表示",
+          "fontSize": 34,
+          "fontWeight": 660,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 740,
+          "y1": 438,
+          "x2": 650,
+          "y2": 535,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 210,
+          "y": 550,
+          "w": 660,
+          "minHeight": 135,
+          "text": "训练：根据前文预测后续内容\n数字表示与模型参数不断调整",
+          "fontSize": 33,
+          "fontWeight": 620,
+          "lineHeight": 1.45,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 28
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 700,
+          "x2": 540,
+          "y2": 770,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 205,
+          "y1": 770,
+          "x2": 875,
+          "y2": 770,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 205,
+          "y1": 770,
+          "x2": 205,
+          "y2": 817,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 770,
+          "x2": 540,
+          "y2": 817,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 875,
+          "y1": 770,
+          "x2": 875,
+          "y2": 817,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "textBox",
+          "x": 55,
+          "y": 830,
+          "w": 300,
+          "minHeight": 92,
+          "text": "词语的搭配",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "textBox",
+          "x": 390,
+          "y": 830,
+          "w": 300,
+          "minHeight": 92,
+          "text": "句子的结构",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "textBox",
+          "x": 725,
+          "y": 830,
+          "w": 300,
+          "minHeight": 92,
+          "text": "知识与关系",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 970,
+          "w": 880,
+          "text": "这些学习成果保存在模型的内部参数里，\n参与之后的计算。",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1090,
+          "w": 880,
+          "text": "文字变成数字之后，模型可以利用训练中学到的关系，\n进一步处理它。",
+          "fontSize": 36,
+          "fontWeight": 740,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 220,
+          "y1": 1210,
+          "x2": 860,
+          "y2": 1210,
+          "stroke": "#D0C8B8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1240,
+          "w": 880,
+          "text": "每个数字通常不能直接翻译成一个中文含义。",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#718395",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "03｜一个词在这里是什么意思，\n需要结合上下文判断",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 90,
+          "y": 285,
+          "w": 900,
+          "text": "“这杯水有点冷。”",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 430,
+          "r": 58,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 242,
+          "y": 403,
+          "w": 116,
+          "text": "水",
+          "fontSize": 38,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 780,
+          "cy": 430,
+          "r": 58,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 403,
+          "w": 116,
+          "text": "冷",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 360,
+          "y1": 430,
+          "x2": 720,
+          "y2": 430,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 372,
+          "w": 300,
+          "text": "温度方面的线索",
+          "fontSize": 29,
+          "fontWeight": 540,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 570,
+          "w": 900,
+          "text": "“他的回复有点冷。”",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 300,
+          "cy": 715,
+          "r": 64,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 236,
+          "y": 688,
+          "w": 128,
+          "text": "回复",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 780,
+          "cy": 715,
+          "r": 58,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 688,
+          "w": 116,
+          "text": "冷",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 366,
+          "y1": 715,
+          "x2": 720,
+          "y2": 715,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 385,
+          "y": 657,
+          "w": 310,
+          "text": "交流态度方面的线索",
+          "fontSize": 29,
+          "fontWeight": 540,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 825,
+          "w": 880,
+          "text": "注意力机制等运算，会计算不同位置的信息之间有什么关联。",
+          "fontSize": 31,
+          "fontWeight": 540,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 890,
+          "x2": 540,
+          "y2": 940,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 260,
+          "y": 955,
+          "w": 560,
+          "minHeight": 118,
+          "text": "再经过多层处理\n形成结合上下文的数字表示",
+          "fontSize": 33,
+          "fontWeight": 660,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "radius": 26
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1120,
+          "w": 880,
+          "text": "同一个“冷”，放进不同的句子，\n参与计算的信息也会不同。",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1250,
+          "w": 880,
+          "text": "字词、彼此的关系和出现顺序，都会影响模型的处理。",
+          "fontSize": 29,
+          "fontWeight": 480,
+          "color": "#718395",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "04｜模型会利用上下文，\n逐步生成回应",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 370,
+          "y": 300,
+          "w": 340,
+          "minHeight": 96,
+          "text": "当前上下文",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 730,
+          "y": 470,
+          "w": 300,
+          "minHeight": 128,
+          "text": "计算下一个\nToken 的可能性",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 370,
+          "y": 650,
+          "w": 340,
+          "minHeight": 96,
+          "text": "生成下一个 Token",
+          "fontSize": 33,
+          "fontWeight": 660,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 50,
+          "y": 470,
+          "w": 300,
+          "minHeight": 128,
+          "text": "加入已经\n生成的内容",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 695,
+          "y1": 385,
+          "x2": 755,
+          "y2": 463,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 820,
+          "y1": 610,
+          "x2": 690,
+          "y2": 660,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 390,
+          "y1": 700,
+          "x2": 330,
+          "y2": 610,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 260,
+          "y1": 465,
+          "x2": 385,
+          "y2": 385,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 800,
+          "w": 880,
+          "text": "如果你继续问：“把他的回复改得温暖一点。”",
+          "fontSize": 34,
+          "fontWeight": 660,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 80,
+          "y": 915,
+          "w": 390,
+          "minHeight": 92,
+          "text": "前文里的“回复”",
+          "fontSize": 31,
+          "fontWeight": 600,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "textBox",
+          "x": 610,
+          "y": 915,
+          "w": 390,
+          "minHeight": 92,
+          "text": "这次提出的修改要求",
+          "fontSize": 31,
+          "fontWeight": 600,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "arrow",
+          "x1": 275,
+          "y1": 1020,
+          "x2": 430,
+          "y2": 1090,
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 805,
+          "y1": 1020,
+          "x2": 650,
+          "y2": 1090,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "textBox",
+          "x": 300,
+          "y": 1095,
+          "w": 480,
+          "minHeight": 92,
+          "text": "生成语气更柔和的文字",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1240,
+          "w": 880,
+          "text": "逐步生成的背后，是对上下文和已学知识的持续利用。",
+          "fontSize": 33,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "05｜能够回应你的话，\n不代表准确知道你的本意",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 250,
+          "y": 300,
+          "w": 580,
+          "minHeight": 100,
+          "text": "“帮我写得好一点”",
+          "fontSize": 38,
+          "fontWeight": 720,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.8,
+          "radius": 26
+        },
+        {
+          "type": "path",
+          "d": "M 540 410 C 400 445, 250 455, 205 500 M 540 410 C 540 450, 540 465, 540 500 M 540 410 C 680 445, 830 455, 875 500",
+          "stroke": "#718395",
+          "strokeWidth": 2.8,
+          "fill": "none"
+        },
+        {
+          "type": "textBox",
+          "x": 55,
+          "y": 515,
+          "w": 300,
+          "minHeight": 92,
+          "text": "更简洁",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "textBox",
+          "x": 390,
+          "y": 515,
+          "w": 300,
+          "minHeight": 92,
+          "text": "更有说服力",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "textBox",
+          "x": 725,
+          "y": 515,
+          "w": 300,
+          "minHeight": 92,
+          "text": "更适合某类读者",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 665,
+          "w": 880,
+          "text": "模型可能生成一种合理的修改，\n但那未必符合你的期待。",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "lineHeight": 1.43,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 775,
+          "w": 840,
+          "text": "可以进一步告诉它：",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "color": "#718395",
+          "align": "left"
+        },
+        {
+          "type": "list",
+          "x": 155,
+          "y": 830,
+          "w": 770,
+          "items": [
+            "这段话写给谁看？",
+            "准备用在哪里？",
+            "具体哪里让你觉得不合适？"
+          ],
+          "fontSize": 33,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "rowGap": 22,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1040,
+          "w": 880,
+          "text": "补充背景和标准，能帮助模型减少对你要求的误判。",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 170,
+          "y1": 1130,
+          "x2": 910,
+          "y2": 1130,
+          "stroke": "#D0C8B8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1170,
+          "w": 330,
+          "text": "理解要求",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 445,
+          "y": 1168,
+          "w": 190,
+          "text": "需要分别判断",
+          "fontSize": 28,
+          "fontWeight": 520,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 640,
+          "y": 1170,
+          "w": 330,
+          "text": "事实正确",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1260,
+          "w": 880,
+          "text": "流畅的回答，也需要核对其中的信息。",
+          "fontSize": 30,
+          "fontWeight": 520,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "与AI对话，也是在\n澄清自己的想法",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 100,
+          "y": 295,
+          "w": 880,
+          "text": "有时，一句“再好一点”背后，\n连我们自己也还没确定哪里不满意、希望变成什么样。",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 260,
+          "y": 465,
+          "w": 560,
+          "minHeight": 96,
+          "text": "模糊的“再好一点”",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.8,
+          "radius": 26
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 575,
+          "x2": 250,
+          "y2": 660,
+          "stroke": "#879B82",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "circle",
+          "cx": 180,
+          "cy": 700,
+          "r": 72,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 652,
+          "w": 144,
+          "text": "补充\n背景",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.38,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 255,
+          "y1": 700,
+          "x2": 455,
+          "y2": 700,
+          "stroke": "#879B82",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 700,
+          "r": 72,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 468,
+          "y": 652,
+          "w": 144,
+          "text": "辨认\n差异",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.38,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 615,
+          "y1": 700,
+          "x2": 815,
+          "y2": 700,
+          "stroke": "#718395",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "circle",
+          "cx": 900,
+          "cy": 700,
+          "r": 72,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 828,
+          "y": 652,
+          "w": 144,
+          "text": "说清\n标准",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 900,
+          "y1": 780,
+          "x2": 700,
+          "y2": 875,
+          "stroke": "#B97855",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "textBox",
+          "x": 280,
+          "y": 890,
+          "w": 520,
+          "minHeight": 96,
+          "text": "模糊的念头逐渐具体",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.8,
+          "radius": 26
+        },
+        {
+          "type": "line",
+          "x1": 220,
+          "y1": 1040,
+          "x2": 860,
+          "y2": 1040,
+          "stroke": "#D0C8B8",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 105,
+          "y": 1090,
+          "w": 870,
+          "text": "把需要表达清楚的过程，\n也是在让自己的思考变得清晰。",
+          "fontSize": 43,
+          "fontWeight": 760,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1265,
+          "w": 840,
+          "text": "我们没有说出的背景、期待和判断标准，\n也会在表达中慢慢显现。",
+          "fontSize": 29,
+          "fontWeight": 480,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
