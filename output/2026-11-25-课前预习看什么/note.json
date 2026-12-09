@@ -1,0 +1,368 @@
+{
+  "meta": {
+    "topic": "课前预习应该看什么",
+    "publishTitle": "课前预习，到底应该看什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明课前预习主要看内容框架、核心概念、例题和图表以及尚未理解的问题，并展示它们如何帮助学习者带着方向和问题进入课堂"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "课前预习，\n到底应该看什么？",
+      "titleSize": 76,
+      "elements": [
+        {"type":"text","x":80,"y":390,"w":920,"text":"不是把明天的课提前学一遍，而是为课堂学习做好准备。","fontSize":31,"fontWeight":580,"lineHeight":1.45,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":50,"y":485,"w":980,"h":600,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"text","x":90,"y":515,"w":900,"text":"预习主要看四件事","fontSize":34,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"line","x1":145,"y1":566,"x2":935,"y2":566,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+
+        {"type":"rect","x":85,"y":595,"w":430,"h":215,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":115,"y":622,"w":370,"text":"看框架","fontSize":37,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":145,"y1":680,"x2":455,"y2":680,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":115,"y":704,"w":370,"text":"知道这节课\n要学什么","fontSize":30,"fontWeight":560,"lineHeight":1.34,"align":"center"},
+
+        {"type":"rect","x":565,"y":595,"w":430,"h":215,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":595,"y":622,"w":370,"text":"认概念","fontSize":37,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":625,"y1":680,"x2":935,"y2":680,"stroke":"#718395","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":595,"y":704,"w":370,"text":"对新知识\n有初步认识","fontSize":30,"fontWeight":560,"lineHeight":1.34,"align":"center"},
+
+        {"type":"rect","x":85,"y":830,"w":430,"h":215,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":115,"y":857,"w":370,"text":"看应用","fontSize":37,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":145,"y1":915,"x2":455,"y2":915,"stroke":"#718395","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":115,"y":939,"w":370,"text":"知道知识可能\n在什么情况下使用","fontSize":29,"fontWeight":560,"lineHeight":1.34,"align":"center"},
+
+        {"type":"rect","x":565,"y":830,"w":430,"h":215,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":595,"y":857,"w":370,"text":"留问题","fontSize":37,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":625,"y1":915,"x2":935,"y2":915,"stroke":"#B97855","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":595,"y":939,"w":370,"text":"知道课堂上\n需要重点听什么","fontSize":30,"fontWeight":560,"lineHeight":1.34,"align":"center"},
+
+        {"type":"arrow","x1":540,"y1":1085,"x2":540,"y2":1140,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":175,"y":1145,"w":730,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":210,"y":1168,"w":660,"text":"带着方向和问题","fontSize":39,"fontWeight":820,"color":"#252724","align":"center"},
+        {"type":"line","x1":300,"y1":1223,"x2":780,"y2":1223,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":210,"y":1237,"w":660,"text":"进入课堂","fontSize":30,"fontWeight":600,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先弄清楚：预习的目的是什么？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"01","fontSize":28,"fontWeight":720,"color":"#879B82","letterSpacing":1},
+
+        {"type":"rect","x":60,"y":230,"w":410,"h":250,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":90,"y":260,"w":350,"text":"常见误区","fontSize":37,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":115,"y1":318,"x2":415,"y2":318,"stroke":"#B97855","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":95,"y":345,"w":340,"text":"提前把课本看一遍\n最好把所有知识点都弄懂","fontSize":29,"fontWeight":560,"lineHeight":1.48,"align":"center"},
+
+        {"type":"arrow","x1":485,"y1":355,"x2":585,"y2":355,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":600,"y":230,"w":420,"h":250,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":630,"y":260,"w":360,"text":"真正目的","fontSize":37,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":655,"y1":318,"x2":965,"y2":318,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":635,"y":339,"w":350,"text":"在正式学习之前，\n先建立对新知识的初步认识","fontSize":30,"fontWeight":600,"lineHeight":1.43,"align":"center"},
+
+        {"type":"line","x1":810,"y1":480,"x2":810,"y2":540,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":190,"y1":540,"x2":890,"y2":540,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":190,"y1":540,"x2":190,"y2":590,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":540,"x2":540,"y2":590,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":890,"y1":540,"x2":890,"y2":590,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":55,"y":590,"w":270,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":75,"y":614,"w":230,"text":"知道学什么","fontSize":31,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":95,"y1":663,"x2":285,"y2":663,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":75,"y":682,"w":230,"text":"明确本节内容","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"rect","x":405,"y":590,"w":270,"h":150,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"text","x":425,"y":614,"w":230,"text":"联系旧知识","fontSize":31,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":445,"y1":663,"x2":635,"y2":663,"stroke":"#718395","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":425,"y":682,"w":230,"text":"认出接触过的内容","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"rect","x":755,"y":590,"w":270,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"text","x":775,"y":614,"w":230,"text":"发现不理解","fontSize":31,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":795,"y1":663,"x2":985,"y2":663,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":775,"y":682,"w":230,"text":"标记暂时没懂的地方","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"line","x1":190,"y1":740,"x2":190,"y2":790,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":740,"x2":540,"y2":790,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":890,"y1":740,"x2":890,"y2":790,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":190,"y1":790,"x2":890,"y2":790,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":790,"x2":540,"y2":845,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":160,"y":850,"w":760,"h":135,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":195,"y":874,"w":690,"text":"进入课堂","fontSize":36,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":310,"y1":927,"x2":770,"y2":927,"stroke":"#718395","strokeWidth":1.7,"opacity":0.55},
+        {"type":"text","x":195,"y":943,"w":690,"text":"注意力有了明确方向","fontSize":30,"fontWeight":600,"align":"center"},
+
+        {"type":"text","x":95,"y":1050,"w":890,"text":"只是提前读完课本，却没有形成认识、也没有发现问题，\n这样的预习很难发挥作用。","fontSize":31,"fontWeight":580,"lineHeight":1.48,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：看标题和目录，了解内容框架",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"02","fontSize":28,"fontWeight":720,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":80,"y":225,"w":920,"text":"先扫一遍，不急着逐字阅读","fontSize":32,"fontWeight":650,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":60,"y":285,"w":280,"h":110,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":85,"y":317,"w":230,"text":"标题","fontSize":35,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":355,"y1":340,"x2":385,"y2":340,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":400,"y":285,"w":280,"h":110,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":425,"y":317,"w":230,"text":"小标题","fontSize":35,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":695,"y1":340,"x2":725,"y2":340,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":740,"y":285,"w":280,"h":110,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":765,"y":317,"w":230,"text":"目录","fontSize":35,"fontWeight":800,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":80,"y":455,"w":920,"text":"用三个问题搭出内容框架","fontSize":35,"fontWeight":780,"color":"#879B82","align":"center"},
+
+        {"type":"rect","x":90,"y":520,"w":900,"h":112,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":120,"y":552,"w":210,"text":"主要内容","fontSize":31,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"line","x1":350,"y1":540,"x2":350,"y2":612,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":390,"y":552,"w":560,"text":"这节课主要学习什么？","fontSize":31,"fontWeight":600,"align":"left"},
+
+        {"type":"rect","x":90,"y":665,"w":900,"h":112,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"text","x":120,"y":697,"w":210,"text":"组成部分","fontSize":31,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"line","x1":350,"y1":685,"x2":350,"y2":757,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":390,"y":697,"w":560,"text":"它可以分成哪几个部分？","fontSize":31,"fontWeight":600,"align":"left"},
+
+        {"type":"rect","x":90,"y":810,"w":900,"h":112,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"text","x":120,"y":842,"w":210,"text":"相互联系","fontSize":31,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"line","x1":350,"y1":830,"x2":350,"y2":902,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":390,"y":842,"w":560,"text":"这些部分之间有什么联系？","fontSize":31,"fontWeight":600,"align":"left"},
+
+        {"type":"text","x":75,"y":972,"w":90,"text":"例如","fontSize":29,"fontWeight":740,"color":"#718395","align":"left"},
+        {"type":"rect","x":80,"y":1020,"w":190,"h":90,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":18},
+        {"type":"text","x":100,"y":1046,"w":150,"text":"概念","fontSize":31,"fontWeight":780,"align":"center"},
+        {"type":"arrow","x1":285,"y1":1065,"x2":320,"y2":1065,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":335,"y":1020,"w":190,"h":90,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":18},
+        {"type":"text","x":355,"y":1046,"w":150,"text":"特点","fontSize":31,"fontWeight":780,"align":"center"},
+        {"type":"arrow","x1":540,"y1":1065,"x2":575,"y2":1065,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":590,"y":1020,"w":190,"h":90,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":610,"y":1046,"w":150,"text":"分类","fontSize":31,"fontWeight":780,"align":"center"},
+        {"type":"arrow","x1":795,"y1":1065,"x2":830,"y2":1065,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":845,"y":1020,"w":190,"h":90,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":18},
+        {"type":"text","x":865,"y":1046,"w":150,"text":"应用","fontSize":31,"fontWeight":780,"align":"center"},
+
+        {"type":"text","x":90,"y":1165,"w":900,"text":"先看整体，再看细节。","fontSize":41,"fontWeight":850,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：看核心概念，认识新知识",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"03","fontSize":28,"fontWeight":720,"color":"#879B82","letterSpacing":1},
+
+        {"type":"rect","x":55,"y":230,"w":435,"h":610,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":90,"y":260,"w":365,"text":"重点看什么","fontSize":37,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":105,"y1":318,"x2":440,"y2":318,"stroke":"#718395","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":95,"y":360,"w":355,"text":"新概念和术语","fontSize":32,"fontWeight":760,"align":"center"},
+        {"type":"line","x1":125,"y1":430,"x2":420,"y2":430,"stroke":"#D9C9A5","strokeWidth":1.8},
+        {"type":"text","x":95,"y":475,"w":355,"text":"重要的定义、公式和规律","fontSize":31,"fontWeight":650,"lineHeight":1.35,"align":"center"},
+        {"type":"line","x1":125,"y1":575,"x2":420,"y2":575,"stroke":"#D9C9A5","strokeWidth":1.8},
+        {"type":"text","x":95,"y":625,"w":355,"text":"课本强调的关键知识点","fontSize":31,"fontWeight":650,"lineHeight":1.35,"align":"center"},
+
+        {"type":"arrow","x1":505,"y1":540,"x2":575,"y2":540,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"rect","x":590,"y":230,"w":435,"h":610,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":625,"y":260,"w":365,"text":"阅读时做什么","fontSize":37,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":640,"y1":318,"x2":975,"y2":318,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.55},
+
+        {"type":"text","x":625,"y":350,"w":365,"text":"用自己的话","fontSize":31,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":625,"y":394,"w":365,"text":"说说它大致是什么意思","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"line","x1":660,"y1":450,"x2":955,"y2":450,"stroke":"#D9C9A5","strokeWidth":1.8},
+
+        {"type":"text","x":625,"y":485,"w":365,"text":"联系旧知识","fontSize":31,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"text","x":625,"y":529,"w":365,"text":"想想和以前学过的什么有关","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"line","x1":660,"y1":585,"x2":955,"y2":585,"stroke":"#D9C9A5","strokeWidth":1.8},
+
+        {"type":"text","x":625,"y":620,"w":365,"text":"做好标记","fontSize":31,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":625,"y":664,"w":365,"text":"指出暂时理解不了的地方","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"textBox","x":105,"y":910,"w":870,"minHeight":160,"text":"预习阶段不要求完全理解，\n而是要知道自己正在学习什么。","fontSize":36,"fontWeight":820,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"text","x":105,"y":1125,"w":870,"text":"有了初步认识，课堂上再听讲解，\n更容易把新知识和已有知识联系起来。","fontSize":31,"fontWeight":580,"lineHeight":1.46,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：看例题和图表，了解知识如何应用",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"04","fontSize":28,"fontWeight":720,"color":"#879B82","letterSpacing":1},
+
+        {"type":"rect","x":55,"y":240,"w":280,"h":205,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":80,"y":270,"w":230,"text":"概念和定义","fontSize":33,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":100,"y1":323,"x2":290,"y2":323,"stroke":"#718395","strokeWidth":1.7,"opacity":0.55},
+        {"type":"text","x":80,"y":351,"w":230,"text":"知道知识\n是什么","fontSize":29,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+
+        {"type":"arrow","x1":350,"y1":342,"x2":385,"y2":342,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":400,"y":240,"w":280,"h":205,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":425,"y":270,"w":230,"text":"例题和图表","fontSize":33,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":445,"y1":323,"x2":635,"y2":323,"stroke":"#879B82","strokeWidth":1.7,"opacity":0.55},
+        {"type":"text","x":425,"y":351,"w":230,"text":"看知识如何\n出现在问题中","fontSize":29,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+
+        {"type":"arrow","x1":695,"y1":342,"x2":730,"y2":342,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":745,"y":240,"w":280,"h":205,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":770,"y":270,"w":230,"text":"应用情境","fontSize":33,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":790,"y1":323,"x2":980,"y2":323,"stroke":"#B97855","strokeWidth":1.7,"opacity":0.55},
+        {"type":"text","x":770,"y":351,"w":230,"text":"知道什么时候\n可能用得上","fontSize":29,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+
+        {"type":"rect","x":105,"y":515,"w":870,"h":425,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":145,"y":545,"w":790,"text":"观察四件事","fontSize":36,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":165,"y1":600,"x2":915,"y2":600,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.55},
+        {"type":"line","x1":540,"y1":630,"x2":540,"y2":900,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":145,"y1":765,"x2":935,"y2":765,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":145,"y":650,"w":350,"text":"例题想解决\n什么问题？","fontSize":31,"fontWeight":700,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":585,"y":650,"w":350,"text":"题目提供了\n哪些条件？","fontSize":31,"fontWeight":700,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":145,"y":800,"w":350,"text":"解题中用到了\n哪些知识？","fontSize":31,"fontWeight":700,"lineHeight":1.38,"align":"center"},
+        {"type":"text","x":585,"y":800,"w":350,"text":"图表展示了\n什么关系？","fontSize":31,"fontWeight":700,"lineHeight":1.38,"align":"center"},
+
+        {"type":"textBox","x":110,"y":990,"w":860,"minHeight":140,"text":"这个知识点，\n在什么情况下可以派上用场？","fontSize":38,"fontWeight":840,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26},
+        {"type":"text","x":120,"y":1180,"w":840,"text":"不必急着记住完整的解题过程。","fontSize":31,"fontWeight":600,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：留下问题，明确课堂学习重点",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"05","fontSize":28,"fontWeight":720,"color":"#879B82","letterSpacing":1},
+
+        {"type":"rect","x":60,"y":225,"w":430,"h":120,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":90,"y":246,"w":370,"text":"看完课本","fontSize":34,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":145,"y1":295,"x2":405,"y2":295,"stroke":"#718395","strokeWidth":1.6,"opacity":0.55},
+        {"type":"text","x":90,"y":310,"w":370,"text":"不只检查记住了多少","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"arrow","x1":505,"y1":285,"x2":575,"y2":285,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"rect","x":590,"y":225,"w":430,"h":120,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":620,"y":246,"w":370,"text":"发现疑问","fontSize":34,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":675,"y1":295,"x2":935,"y2":295,"stroke":"#B97855","strokeWidth":1.6,"opacity":0.55},
+        {"type":"text","x":620,"y":310,"w":370,"text":"找出暂时没有弄明白的地方","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"arrow","x1":805,"y1":345,"x2":805,"y2":395,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":70,"y":410,"w":940,"h":500,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":110,"y":440,"w":860,"text":"把问题简单记下来","fontSize":36,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":145,"y1":496,"x2":935,"y2":496,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.55},
+
+        {"type":"text","x":115,"y":530,"w":850,"text":"这个概念为什么这样定义？","fontSize":31,"fontWeight":650,"align":"center"},
+        {"type":"line","x1":180,"y1":590,"x2":900,"y2":590,"stroke":"#D9C9A5","strokeWidth":1.7},
+        {"type":"text","x":115,"y":617,"w":850,"text":"这个公式是怎么推导出来的？","fontSize":31,"fontWeight":650,"align":"center"},
+        {"type":"line","x1":180,"y1":677,"x2":900,"y2":677,"stroke":"#D9C9A5","strokeWidth":1.7},
+        {"type":"text","x":115,"y":704,"w":850,"text":"例题为什么采用这种方法？","fontSize":31,"fontWeight":650,"align":"center"},
+        {"type":"line","x1":180,"y1":764,"x2":900,"y2":764,"stroke":"#D9C9A5","strokeWidth":1.7},
+        {"type":"text","x":115,"y":791,"w":850,"text":"这个知识点和之前学过的内容有什么区别？","fontSize":30,"fontWeight":650,"align":"center"},
+
+        {"type":"arrow","x1":540,"y1":910,"x2":540,"y2":960,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":135,"y":965,"w":810,"h":135,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":170,"y":988,"w":740,"text":"第二天听课","fontSize":35,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":285,"y1":1040,"x2":795,"y2":1040,"stroke":"#718395","strokeWidth":1.7,"opacity":0.55},
+        {"type":"text","x":170,"y":1054,"w":740,"text":"重点听、认真思考，看看能否解决之前的疑问","fontSize":29,"fontWeight":580,"align":"center"},
+
+        {"type":"text","x":90,"y":1160,"w":900,"text":"带着问题学习，比没有目的地听讲更容易抓住重点。","fontSize":36,"fontWeight":830,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "预习不需要做到什么程度？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":72,"text":"06","fontSize":28,"fontWeight":720,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":80,"y":220,"w":920,"text":"预习并不是越深入越好，有些事情没有必要在课前完成。","fontSize":31,"fontWeight":620,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":55,"y":285,"w":610,"h":670,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":90,"y":315,"w":540,"text":"课前不需要完成","fontSize":37,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":120,"y1":373,"x2":600,"y2":373,"stroke":"#B97855","strokeWidth":1.8,"opacity":0.55},
+
+        {"type":"text","x":105,"y":415,"w":500,"text":"01  把所有知识点都背下来","fontSize":31,"fontWeight":650,"align":"left"},
+        {"type":"line","x1":120,"y1":480,"x2":600,"y2":480,"stroke":"#D9C9A5","strokeWidth":1.7},
+        {"type":"text","x":105,"y":520,"w":500,"text":"02  把每个概念都理解透彻","fontSize":31,"fontWeight":650,"align":"left"},
+        {"type":"line","x1":120,"y1":585,"x2":600,"y2":585,"stroke":"#D9C9A5","strokeWidth":1.7},
+        {"type":"text","x":105,"y":625,"w":500,"text":"03  把所有例题和练习都做一遍","fontSize":30,"fontWeight":650,"align":"left"},
+        {"type":"line","x1":120,"y1":690,"x2":600,"y2":690,"stroke":"#D9C9A5","strokeWidth":1.7},
+        {"type":"text","x":105,"y":730,"w":500,"text":"04  遇到不懂就花大量时间查资料，\n      直到完全弄懂","fontSize":29,"fontWeight":650,"lineHeight":1.42,"align":"left"},
+
+        {"type":"arrow","x1":680,"y1":585,"x2":705,"y2":585,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":720,"y":375,"w":305,"h":425,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":750,"y":405,"w":245,"text":"现在只做两件事","fontSize":32,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":770,"y1":459,"x2":975,"y2":459,"stroke":"#879B82","strokeWidth":1.7,"opacity":0.55},
+        {"type":"text","x":750,"y":505,"w":245,"text":"做好标记","fontSize":32,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"text","x":750,"y":551,"w":245,"text":"指出暂时没懂的地方","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"line","x1":770,"y1":615,"x2":975,"y2":615,"stroke":"#D9C9A5","strokeWidth":1.7},
+        {"type":"text","x":750,"y":659,"w":245,"text":"留到课堂","fontSize":32,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":750,"y":705,"w":245,"text":"进一步听讲和理解","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"rect","x":90,"y":1025,"w":900,"h":195,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":125,"y":1055,"w":830,"text":"预习  =  为课堂做好准备","fontSize":38,"fontWeight":830,"color":"#879B82","align":"center"},
+        {"type":"line","x1":190,"y1":1122,"x2":890,"y2":1122,"stroke":"#718395","strokeWidth":1.8,"opacity":0.55},
+        {"type":"text","x":125,"y":1145,"w":830,"text":"预习  ≠  替代课堂","fontSize":38,"fontWeight":830,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":100,"y":1265,"w":880,"text":"遇到暂时理解不了的内容，先做好标记。","fontSize":30,"fontWeight":600,"color":"#4C504B","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "好的预习，是带着思考进入课堂",
+      "titleSize": 48,
+      "elements": [
+        {"type":"rect","x":55,"y":230,"w":280,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":80,"y":252,"w":230,"text":"初步认识","fontSize":33,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":105,"y1":302,"x2":285,"y2":302,"stroke":"#879B82","strokeWidth":1.6,"opacity":0.55},
+        {"type":"text","x":80,"y":318,"w":230,"text":"知道要学什么","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"arrow","x1":350,"y1":295,"x2":385,"y2":295,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":400,"y":230,"w":280,"h":130,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":425,"y":252,"w":230,"text":"课堂深入理解","fontSize":32,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":450,"y1":302,"x2":630,"y2":302,"stroke":"#718395","strokeWidth":1.6,"opacity":0.55},
+        {"type":"text","x":425,"y":318,"w":230,"text":"带着问题听与思考","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"arrow","x1":695,"y1":295,"x2":730,"y2":295,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":745,"y":230,"w":280,"h":130,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":770,"y":252,"w":230,"text":"练习检验和巩固","fontSize":31,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":795,"y1":302,"x2":975,"y2":302,"stroke":"#B97855","strokeWidth":1.6,"opacity":0.55},
+        {"type":"text","x":770,"y":318,"w":230,"text":"检查理解是否稳定","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"textBox","x":90,"y":420,"w":900,"minHeight":150,"text":"预习的价值，不在于提前掌握了多少知识，\n而在于让自己在正式学习之前，就开始思考。","fontSize":35,"fontWeight":790,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+
+        {"type":"rect","x":90,"y":625,"w":390,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":120,"y":646,"w":330,"text":"带着认识和疑问","fontSize":33,"fontWeight":810,"color":"#879B82","align":"center"},
+        {"type":"line","x1":160,"y1":695,"x2":410,"y2":695,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":120,"y":710,"w":330,"text":"进入课堂","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":495,"y1":685,"x2":585,"y2":685,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"rect","x":600,"y":625,"w":390,"h":120,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":630,"y":646,"w":330,"text":"主动参与理解过程","fontSize":33,"fontWeight":810,"color":"#718395","align":"center"},
+        {"type":"line","x1":670,"y1":695,"x2":920,"y2":695,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":630,"y":710,"w":330,"text":"不再只是被动听讲","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"line","x1":100,"y1":795,"x2":980,"y2":795,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":80,"y":825,"w":920,"text":"预习检查清单","fontSize":37,"fontWeight":830,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":55,"y":885,"w":465,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"text","x":85,"y":906,"w":405,"text":"学什么","fontSize":31,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"line","x1":135,"y1":955,"x2":440,"y2":955,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":85,"y":970,"w":405,"text":"我知道本节主要内容了吗？","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"rect","x":560,"y":885,"w":465,"h":130,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"text","x":590,"y":906,"w":405,"text":"新知识","fontSize":31,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"line","x1":640,"y1":955,"x2":945,"y2":955,"stroke":"#718395","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":590,"y":970,"w":405,"text":"我认识哪些新概念和知识点？","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"rect","x":55,"y":1045,"w":465,"h":130,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"text","x":85,"y":1066,"w":405,"text":"旧联系","fontSize":31,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"line","x1":135,"y1":1115,"x2":440,"y2":1115,"stroke":"#718395","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":85,"y":1130,"w":405,"text":"它和以前的什么知识有关？","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"rect","x":560,"y":1045,"w":465,"h":130,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":20},
+        {"type":"text","x":590,"y":1066,"w":405,"text":"不理解","fontSize":31,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"line","x1":640,"y1":1115,"x2":945,"y2":1115,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.5},
+        {"type":"text","x":590,"y":1130,"w":405,"text":"哪些地方要在课堂重点听？","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"text","x":80,"y":1225,"w":920,"text":"都有初步答案，这次预习就达到了应有的目的。","fontSize":29,"fontWeight":650,"color":"#4C504B","align":"center"}
+      ]
+    }
+  ]
+}
