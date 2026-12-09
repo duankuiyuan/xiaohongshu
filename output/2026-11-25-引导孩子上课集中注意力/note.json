@@ -1,0 +1,323 @@
+{
+  "meta": {
+    "topic": "引导孩子上课集中注意力",
+    "publishTitle": "如何引导孩子上课集中注意力？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让家长快速看懂，孩子走神可能卡在不同环节，需要教给孩子一条能够重新参与课堂的路径"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何引导孩子上课集中注意力？",
+      "titleSize": 60,
+      "elements": [
+        {"type":"text","x":70,"y":255,"w":940,"text":"不只是要求孩子认真听讲，更要教会孩子如何跟上课堂。","fontSize":31,"fontWeight":620,"color":"#4C504B","align":"center","maxLines":1},
+        {"type":"line","x1":90,"y1":315,"x2":990,"y2":315,"stroke":"#252724","strokeWidth":2.5,"opacity":0.72},
+
+        {"type":"rect","x":390,"y":335,"w":300,"h":60,"fill":"none","stroke":"#252724","strokeWidth":3,"radius":18},
+        {"type":"text","x":410,"y":349,"w":260,"text":"先看问题","fontSize":35,"fontWeight":900,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":395,"x2":540,"y2":420,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":260,"y":425,"w":560,"h":66,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":290,"y":442,"w":210,"text":"听不懂","fontSize":32,"fontWeight":880,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"text","x":505,"y":438,"w":50,"text":"→","fontSize":36,"fontWeight":850,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":560,"y":442,"w":230,"text":"逐渐跟不上","fontSize":32,"fontWeight":760,"color":"#252724","align":"left","maxLines":1},
+        {"type":"arrow","x1":540,"y1":491,"x2":540,"y2":510,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":260,"y":515,"w":560,"h":66,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":290,"y":532,"w":210,"text":"不知道听什么","fontSize":30,"fontWeight":880,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"text","x":505,"y":528,"w":50,"text":"→","fontSize":36,"fontWeight":850,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":560,"y":532,"w":230,"text":"抓不住重点","fontSize":32,"fontWeight":760,"color":"#252724","align":"left","maxLines":1},
+        {"type":"arrow","x1":540,"y1":581,"x2":540,"y2":600,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":260,"y":605,"w":560,"h":66,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":290,"y":622,"w":210,"text":"走神后","fontSize":32,"fontWeight":880,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"text","x":505,"y":618,"w":50,"text":"→","fontSize":36,"fontWeight":850,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":560,"y":622,"w":230,"text":"回来接不上","fontSize":32,"fontWeight":760,"color":"#252724","align":"left","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":671,"x2":540,"y2":690,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"rect","x":150,"y":695,"w":780,"h":84,"fill":"none","stroke":"#718395","strokeWidth":3.5,"radius":22},
+        {"type":"text","x":170,"y":718,"w":200,"text":"核心思路","fontSize":35,"fontWeight":920,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":385,"y1":708,"x2":385,"y2":766,"stroke":"#718395","strokeWidth":1.8,"opacity":0.7},
+        {"type":"text","x":405,"y":718,"w":495,"text":"帮助孩子学会参与课堂","fontSize":35,"fontWeight":850,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":779,"x2":540,"y2":810,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":390,"y":815,"w":300,"h":60,"fill":"none","stroke":"#252724","strokeWidth":3,"radius":18},
+        {"type":"text","x":410,"y":829,"w":260,"text":"引导路径","fontSize":35,"fontWeight":900,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":875,"x2":540,"y2":895,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"rect","x":200,"y":900,"w":680,"h":62,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":17},
+        {"type":"text","x":230,"y":916,"w":120,"text":"课前","fontSize":30,"fontWeight":900,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"line","x1":365,"y1":910,"x2":365,"y2":952,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.65},
+        {"type":"text","x":380,"y":916,"w":470,"text":"带着问题进入课堂","fontSize":29,"fontWeight":680,"color":"#252724","align":"left","maxLines":1},
+        {"type":"arrow","x1":540,"y1":962,"x2":540,"y2":972,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":200,"y":977,"w":680,"h":62,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":17},
+        {"type":"text","x":230,"y":993,"w":120,"text":"课中","fontSize":30,"fontWeight":900,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"line","x1":365,"y1":987,"x2":365,"y2":1029,"stroke":"#718395","strokeWidth":1.5,"opacity":0.65},
+        {"type":"text","x":380,"y":993,"w":470,"text":"跟上老师｜抓住重点｜检查理解","fontSize":28,"fontWeight":680,"color":"#252724","align":"left","maxLines":1},
+        {"type":"arrow","x1":540,"y1":1039,"x2":540,"y2":1049,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":200,"y":1054,"w":680,"h":62,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":17},
+        {"type":"text","x":230,"y":1070,"w":120,"text":"走神后","fontSize":30,"fontWeight":900,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"line","x1":365,"y1":1064,"x2":365,"y2":1106,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.65},
+        {"type":"text","x":380,"y":1070,"w":470,"text":"发现走神｜找到位置｜重新跟上","fontSize":28,"fontWeight":680,"color":"#252724","align":"left","maxLines":1},
+        {"type":"arrow","x1":540,"y1":1116,"x2":540,"y2":1126,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":200,"y":1131,"w":680,"h":62,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":17},
+        {"type":"text","x":230,"y":1147,"w":120,"text":"课后","fontSize":30,"fontWeight":900,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"line","x1":365,"y1":1141,"x2":365,"y2":1183,"stroke":"#718395","strokeWidth":1.5,"opacity":0.65},
+        {"type":"text","x":380,"y":1147,"w":470,"text":"复盘内容｜发现断点｜调整方法","fontSize":28,"fontWeight":680,"color":"#252724","align":"left","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":1193,"x2":540,"y2":1210,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":190,"y":1215,"w":700,"h":125,"fill":"none","stroke":"#879B82","strokeWidth":3.5,"radius":24},
+        {"type":"text","x":220,"y":1234,"w":640,"text":"最终目标","fontSize":38,"fontWeight":930,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":275,"y1":1282,"x2":805,"y2":1282,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.65},
+        {"type":"text","x":215,"y":1296,"w":650,"text":"被动提醒 → 主动参与课堂 → 逐渐管理注意力","fontSize":29,"fontWeight":760,"color":"#252724","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先弄清楚：孩子到底在哪个环节容易走神？",
+      "titleSize": 44,
+      "elements": [
+        {"type":"text","x":166,"y":68,"w":72,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":1,"maxLines":1},
+        {"type":"text","x":75,"y":225,"w":930,"text":"表现可能相似，但背后的困难并不一样。","fontSize":31,"fontWeight":650,"color":"#4C504B","align":"center","maxLines":1},
+
+        {"type":"rect","x":70,"y":300,"w":940,"h":210,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":105,"y":328,"w":870,"text":"01｜听不懂，逐渐跟不上","fontSize":34,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":125,"y1":382,"x2":955,"y2":382,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":115,"y":410,"w":850,"text":"前面的知识没有理解，老师又开始讲新的内容。\n孩子不知道老师在讲什么，注意力也就容易离开课堂。","fontSize":29,"fontWeight":560,"lineHeight":1.43,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"rect","x":70,"y":545,"w":940,"h":210,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":105,"y":573,"w":870,"text":"02｜不知道听什么，抓不住重点","fontSize":34,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":125,"y1":627,"x2":955,"y2":627,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":115,"y":655,"w":850,"text":"人在听课，却不知道哪些是重点、哪些需要理解、\n哪些内容需要记下来，只是在被动接收信息。","fontSize":29,"fontWeight":560,"lineHeight":1.43,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"rect","x":70,"y":790,"w":940,"h":210,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":105,"y":818,"w":870,"text":"03｜容易走神，回来后接不上","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":125,"y1":872,"x2":955,"y2":872,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":115,"y":900,"w":850,"text":"重新看向黑板时，已经不知道老师讲到哪里，\n也不知道怎样重新跟上。","fontSize":29,"fontWeight":560,"lineHeight":1.43,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":1000,"x2":540,"y2":1040,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":120,"y":1045,"w":840,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":155,"y":1070,"w":770,"text":"先了解孩子究竟在哪个环节遇到了困难","fontSize":35,"fontWeight":850,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":240,"y1":1122,"x2":840,"y2":1122,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":155,"y":1143,"w":770,"text":"不要一上来只要求孩子“认真听讲”","fontSize":29,"fontWeight":600,"color":"#647B62","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "课前：帮助孩子带着问题进入课堂",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":166,"y":68,"w":72,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":1,"maxLines":1},
+        {"type":"text","x":75,"y":225,"w":930,"text":"听课不是从老师开始讲课才开始的。\n课前的初步了解，可以减少课堂上的陌生感。","fontSize":30,"fontWeight":620,"lineHeight":1.42,"color":"#4C504B","align":"center","maxLines":2},
+
+        {"type":"rect","x":110,"y":350,"w":860,"h":178,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":145,"y":376,"w":790,"text":"01｜了解今天要学什么","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":185,"y1":430,"x2":895,"y2":430,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":155,"y":455,"w":770,"text":"看课本标题和主要内容，知道这节课大致要解决什么问题。","fontSize":29,"fontWeight":560,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":528,"x2":540,"y2":567,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":110,"y":572,"w":860,"h":178,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":145,"y":598,"w":790,"text":"02｜回忆之前学过什么","fontSize":34,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":185,"y1":652,"x2":895,"y2":652,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":150,"y":675,"w":780,"text":"想一想今天的内容与旧知识有什么联系，\n哪些知识可能会用到。","fontSize":29,"fontWeight":560,"lineHeight":1.38,"color":"#252724","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":750,"x2":540,"y2":789,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":110,"y":794,"w":860,"h":178,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":145,"y":820,"w":790,"text":"03｜找出一个自己想弄懂的问题","fontSize":34,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":185,"y1":874,"x2":895,"y2":874,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":150,"y":897,"w":780,"text":"把不理解的地方先记下来，\n带着问题去听老师讲解。","fontSize":29,"fontWeight":560,"lineHeight":1.38,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":972,"x2":540,"y2":1015,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":110,"y":1020,"w":860,"h":175,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":145,"y":1045,"w":790,"text":"预习不需要变成另一堂课","fontSize":35,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":215,"y1":1098,"x2":865,"y2":1098,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":155,"y":1120,"w":770,"text":"重点是形成初步认识，知道进入课堂后应该关注什么。","fontSize":29,"fontWeight":600,"color":"#252724","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "课中：教孩子主动跟随老师的教学",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":68,"w":72,"text":"03","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":1,"maxLines":1},
+        {"type":"text","x":70,"y":225,"w":940,"text":"有效的听课，不是被动接收，\n而是跟着老师的讲解不断思考和理解。","fontSize":30,"fontWeight":620,"lineHeight":1.4,"color":"#4C504B","align":"center","maxLines":2},
+
+        {"type":"rect","x":90,"y":350,"w":900,"h":205,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":125,"y":378,"w":830,"text":"01｜老师现在讲到哪里了？","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":155,"y1":432,"x2":925,"y2":432,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":135,"y":458,"w":810,"text":"跟上教学进度，知道当前正在学习哪个知识点，\n避免听着听着就不知道讲到哪里。","fontSize":29,"fontWeight":560,"lineHeight":1.42,"align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":555,"x2":540,"y2":588,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":90,"y":593,"w":900,"h":245,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":125,"y":621,"w":830,"text":"02｜老师正在讲什么重点？","fontSize":34,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":155,"y1":675,"x2":925,"y2":675,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":130,"y":700,"w":820,"text":"关注反复强调的内容、关键概念、重要步骤，\n以及不同知识之间的联系。\n不要记下每一句话，要抓住真正重要的信息。","fontSize":28,"fontWeight":560,"lineHeight":1.38,"align":"center","maxLines":3},
+        {"type":"arrow","x1":540,"y1":838,"x2":540,"y2":871,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":90,"y":876,"w":900,"h":245,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":125,"y":904,"w":830,"text":"03｜我现在听懂了吗？","fontSize":34,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":155,"y1":958,"x2":925,"y2":958,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":130,"y":983,"w":820,"text":"检查哪些已经明白、哪些还不清楚、\n哪些问题需要进一步思考。\n发现没理解时，先把疑问标记下来。","fontSize":28,"fontWeight":560,"lineHeight":1.38,"align":"center","maxLines":3},
+
+        {"type":"arrow","x1":540,"y1":1121,"x2":540,"y2":1160,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":130,"y":1165,"w":820,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":160,"y":1194,"w":760,"text":"跟上位置｜抓住重点｜检查理解","fontSize":35,"fontWeight":850,"color":"#252724","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "走神后：教孩子重新回到课堂",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":166,"y":68,"w":72,"text":"04","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":1,"maxLines":1},
+        {"type":"text","x":70,"y":225,"w":940,"text":"孩子很难保证整节课每一分钟都不走神。\n更重要的是：走神之后，知道怎样重新跟上。","fontSize":30,"fontWeight":620,"lineHeight":1.4,"color":"#4C504B","align":"center","maxLines":2},
+
+        {"type":"rect","x":105,"y":350,"w":870,"h":175,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":140,"y":376,"w":800,"text":"第一步｜发现自己走神了","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":185,"y1":430,"x2":895,"y2":430,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":150,"y":455,"w":780,"text":"意识到刚才没有跟上，不要继续沉浸在刚才的事情里。","fontSize":29,"fontWeight":560,"align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":525,"x2":540,"y2":565,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":105,"y":570,"w":870,"h":175,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":140,"y":596,"w":800,"text":"第二步｜找到老师当前讲解的位置","fontSize":34,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":185,"y1":650,"x2":895,"y2":650,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":150,"y":675,"w":780,"text":"看黑板、课本或课堂笔记，确认老师现在讲到了哪里。","fontSize":29,"fontWeight":560,"align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":745,"x2":540,"y2":785,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":105,"y":790,"w":870,"h":210,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":140,"y":818,"w":800,"text":"第三步｜抓住接下来的内容","fontSize":34,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":185,"y1":872,"x2":895,"y2":872,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":145,"y":898,"w":790,"text":"先跟上老师接下来的讲解，\n把错过或没有听懂的地方标记下来，课后再补。","fontSize":29,"fontWeight":560,"lineHeight":1.42,"align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":1000,"x2":540,"y2":1045,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":95,"y":1050,"w":890,"h":175,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":130,"y":1076,"w":820,"text":"先重新接上课堂，再回头补上遗漏的内容","fontSize":34,"fontWeight":880,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":185,"y1":1130,"x2":895,"y2":1130,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":140,"y":1153,"w":800,"text":"不要因为错过前面一句话，就放弃后面整段内容。","fontSize":29,"fontWeight":600,"color":"#647B62","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "课后：帮助孩子复盘听课效果",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":166,"y":68,"w":72,"text":"05","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":1,"maxLines":1},
+        {"type":"text","x":70,"y":225,"w":940,"text":"不要只问：“今天上课认真听了吗？”\n换成三个更具体的问题。","fontSize":30,"fontWeight":620,"lineHeight":1.4,"color":"#4C504B","align":"center","maxLines":2},
+
+        {"type":"rect","x":90,"y":350,"w":900,"h":195,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":125,"y":378,"w":830,"text":"01｜今天这节课，你真正听懂了什么？","fontSize":33,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":160,"y1":432,"x2":920,"y2":432,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":140,"y":458,"w":800,"text":"回忆课堂的主要内容，看看自己是否真正理解。","fontSize":29,"fontWeight":560,"align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":545,"x2":540,"y2":580,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":90,"y":585,"w":900,"h":205,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":125,"y":613,"w":830,"text":"02｜有没有哪个地方，你从这里开始就没跟上？","fontSize":32,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":160,"y1":667,"x2":920,"y2":667,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":135,"y":693,"w":810,"text":"找到听课过程中的断点，判断是知识没理解，\n还是注意力被打断。","fontSize":29,"fontWeight":560,"lineHeight":1.42,"align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":790,"x2":540,"y2":825,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":90,"y":830,"w":900,"h":235,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":125,"y":858,"w":830,"text":"03｜下次遇到类似情况，你准备怎么做？","fontSize":33,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":160,"y1":912,"x2":920,"y2":912,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":130,"y":938,"w":820,"text":"可以课前多了解一个知识点、课堂上主动标记疑问，\n或者走神后及时寻找老师讲解的位置。","fontSize":28,"fontWeight":560,"lineHeight":1.42,"align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":1065,"x2":540,"y2":1105,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":110,"y":1110,"w":860,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":145,"y":1135,"w":790,"text":"课后复盘不只是检查听课结果","fontSize":35,"fontWeight":850,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":230,"y1":1188,"x2":850,"y2":1188,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":145,"y":1208,"w":790,"text":"也是在帮助孩子改进自己的学习过程","fontSize":29,"fontWeight":620,"color":"#647B62","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "家长：不要一次要求孩子改变所有问题",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":166,"y":68,"w":72,"text":"06","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":1,"maxLines":1},
+        {"type":"text","x":65,"y":225,"w":950,"text":"如果孩子连跟上讲解都比较困难，\n就不必同时要求记笔记、抓重点、主动思考和及时提问。","fontSize":29,"fontWeight":620,"lineHeight":1.4,"color":"#4C504B","align":"center","maxLines":2},
+
+        {"type":"rect","x":170,"y":345,"w":740,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":200,"y":374,"w":680,"text":"一次选择一个需要改进的地方","fontSize":36,"fontWeight":880,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":445,"x2":540,"y2":495,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":205,"y1":495,"x2":875,"y2":495,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":205,"y1":495,"x2":205,"y2":535,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":495,"x2":540,"y2":535,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":875,"y1":495,"x2":875,"y2":535,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":55,"y":540,"w":300,"h":285,"fill":"none","stroke":"#879B82","strokeWidth":2.2,"radius":22},
+        {"type":"text","x":80,"y":567,"w":250,"text":"不知道老师\n讲到哪里","fontSize":30,"fontWeight":850,"lineHeight":1.3,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"line","x1":95,"y1":650,"x2":315,"y2":650,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":80,"y":683,"w":250,"text":"先练习\n跟随课堂进度","fontSize":29,"fontWeight":620,"lineHeight":1.38,"align":"center","maxLines":2},
+
+        {"type":"rect","x":390,"y":540,"w":300,"h":285,"fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":22},
+        {"type":"text","x":415,"y":567,"w":250,"text":"听课不知道\n关注什么","fontSize":30,"fontWeight":850,"lineHeight":1.3,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"line","x1":430,"y1":650,"x2":650,"y2":650,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":415,"y":683,"w":250,"text":"先练习识别\n老师讲解的重点","fontSize":29,"fontWeight":620,"lineHeight":1.38,"align":"center","maxLines":2},
+
+        {"type":"rect","x":725,"y":540,"w":300,"h":285,"fill":"none","stroke":"#B97855","strokeWidth":2.2,"radius":22},
+        {"type":"text","x":750,"y":567,"w":250,"text":"经常走神","fontSize":30,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":765,"y1":650,"x2":985,"y2":650,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":750,"y":683,"w":250,"text":"先练习发现走神后\n重新接上课堂","fontSize":29,"fontWeight":620,"lineHeight":1.38,"align":"center","maxLines":2},
+
+        {"type":"line","x1":205,"y1":825,"x2":205,"y2":870,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":825,"x2":540,"y2":870,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":875,"y1":825,"x2":875,"y2":870,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":205,"y1":870,"x2":875,"y2":870,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":870,"x2":540,"y2":910,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":145,"y":915,"w":790,"h":145,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":180,"y":940,"w":720,"text":"和老师沟通，了解课堂中的实际表现","fontSize":33,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":230,"y1":992,"x2":850,"y2":992,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":180,"y":1012,"w":720,"text":"看看问题主要出现在哪些课程、哪些教学环节","fontSize":28,"fontWeight":580,"align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":1060,"x2":540,"y2":1100,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":105,"y":1105,"w":870,"h":155,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":145,"y":1135,"w":790,"text":"一次解决一个具体问题","fontSize":37,"fontWeight":900,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":255,"y1":1190,"x2":825,"y2":1190,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":145,"y":1210,"w":790,"text":"比反复要求孩子集中注意力更有意义","fontSize":30,"fontWeight":650,"color":"#647B62","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "真正需要培养的，是孩子管理注意力的能力",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":70,"y":225,"w":940,"text":"只要求“认真听讲”，更多是在说明应该怎样表现，\n却没有教会孩子怎样管理自己的注意力。","fontSize":30,"fontWeight":620,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"rect","x":115,"y":350,"w":850,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":150,"y":378,"w":780,"text":"主动进入学习","fontSize":35,"fontWeight":880,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":205,"y1":432,"x2":875,"y2":432,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":155,"y":457,"w":770,"text":"知道自己要学什么，带着问题进入课堂。","fontSize":30,"fontWeight":600,"align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":520,"x2":540,"y2":560,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":115,"y":565,"w":850,"h":170,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":150,"y":593,"w":780,"text":"主动跟进学习","fontSize":35,"fontWeight":880,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":205,"y1":647,"x2":875,"y2":647,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":155,"y":672,"w":770,"text":"知道自己应该关注什么，及时检查自己的理解。","fontSize":30,"fontWeight":600,"align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":735,"x2":540,"y2":775,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":115,"y":780,"w":850,"h":170,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":150,"y":808,"w":780,"text":"主动调整学习","fontSize":35,"fontWeight":880,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":205,"y1":862,"x2":875,"y2":862,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+        {"type":"text","x":155,"y":887,"w":770,"text":"发现自己没跟上时，知道如何重新回到学习状态。","fontSize":30,"fontWeight":600,"align":"center","maxLines":1},
+
+        {"type":"text","x":85,"y":1005,"w":910,"text":"孩子不可能永远不走神，也不可能每次都一次听懂。\n但可以逐渐学会发现问题、调整状态、重新投入学习。","fontSize":29,"fontWeight":620,"lineHeight":1.45,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"rect","x":95,"y":1130,"w":890,"h":175,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":135,"y":1160,"w":810,"text":"我们要培养的，不是一个时刻等待提醒的孩子，\n而是一个逐渐能够管理自己学习过程的孩子。","fontSize":33,"fontWeight":860,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
