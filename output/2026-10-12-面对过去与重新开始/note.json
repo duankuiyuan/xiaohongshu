@@ -1,0 +1,1186 @@
+{
+  "meta": {
+    "topic": "面对过去与重新开始",
+    "publishTitle": "人一定要有翻篇的能力",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "解释为什么过去已经结束，人却仍可能被它困住，以及怎样在不否定过去的前提下继续生活"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人一定要有\n翻篇的能力",
+      "titleDisplay": "人一定要有\n翻篇的能力",
+      "titleSize": 68,
+      "subtitle": "不是忘记过去，\n而是不让过去困住余生。",
+      "subtitleSize": 32,
+      "subtitleY": 350,
+      "elements": [
+        {
+          "type": "path",
+          "d": "M 112 526 Q 314 470 512 522 Q 540 532 568 522 Q 766 470 968 526 L 938 986 Q 748 940 568 994 Q 540 1004 512 994 Q 332 940 142 986 Z",
+          "fill": "#252724",
+          "stroke": "none",
+          "opacity": 0.08
+        },
+        {
+          "type": "path",
+          "d": "M 90 500 Q 305 446 520 502 L 520 962 Q 328 906 122 956 Z",
+          "fill": "#F1EEE5",
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "path",
+          "d": "M 560 502 Q 775 446 990 500 L 958 956 Q 752 906 560 962 Z",
+          "fill": "#FBF8EF",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 514,
+          "x2": 540,
+          "y2": 978,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 530,
+          "w": 310,
+          "text": "已经发生",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 148,
+          "y": 590,
+          "w": 320,
+          "text": "过去",
+          "fontSize": 54,
+          "fontWeight": 780,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 700,
+          "w": 310,
+          "text": "错误的选择\n没有结果的付出\n无法改变的结局",
+          "fontSize": 28,
+          "fontWeight": 520,
+          "lineHeight": 1.75,
+          "color": "#596F83"
+        },
+        {
+          "type": "line",
+          "x1": 148,
+          "y1": 670,
+          "x2": 452,
+          "y2": 670,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 770,
+          "y": 600,
+          "w": 150,
+          "text": "继续\n生活",
+          "fontSize": 43,
+          "fontWeight": 760,
+          "lineHeight": 1.42,
+          "color": "#526B55",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 650,
+          "y1": 784,
+          "x2": 900,
+          "y2": 784,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "opacity": 0.55
+        },
+        {
+          "type": "line",
+          "x1": 650,
+          "y1": 838,
+          "x2": 900,
+          "y2": 838,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "opacity": 0.4
+        },
+        {
+          "type": "line",
+          "x1": 650,
+          "y1": 892,
+          "x2": 852,
+          "y2": 892,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "opacity": 0.28
+        },
+        {
+          "type": "path",
+          "d": "M 520 502 Q 668 466 806 538 Q 732 610 682 720 Q 616 864 560 962 Q 544 972 520 962 Z",
+          "fill": "#F8F3E8",
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M 806 538 Q 690 554 614 664 Q 654 570 520 502",
+          "fill": "none",
+          "stroke": "#D09A79",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 534,
+          "y": 620,
+          "w": 174,
+          "text": "翻过去",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 622 708 C 694 682 748 632 778 578",
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "strokeDasharray": "7 7"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "有些事过去了，\n却始终没有翻篇",
+      "titleDisplay": "有些事过去了，\n却始终没有翻篇",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 276,
+          "w": 290,
+          "h": 110,
+          "text": "一次错误的\n选择",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "lineHeight": 1.36,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 18
+        },
+        {
+          "type": "textBox",
+          "x": 395,
+          "y": 276,
+          "w": 290,
+          "h": 110,
+          "text": "一段结束的\n关系",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "lineHeight": 1.36,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 18
+        },
+        {
+          "type": "textBox",
+          "x": 730,
+          "y": 276,
+          "w": 290,
+          "h": 110,
+          "text": "一场没有回报的\n付出",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.36,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "radius": 18
+        },
+        {
+          "type": "line",
+          "x1": 205,
+          "y1": 386,
+          "x2": 205,
+          "y2": 450,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 386,
+          "x2": 540,
+          "y2": 450,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 875,
+          "y1": 386,
+          "x2": 875,
+          "y2": 450,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 205,
+          "y1": 450,
+          "x2": 875,
+          "y2": 450,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 450,
+          "x2": 540,
+          "y2": 492,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 350,
+          "y": 500,
+          "w": 380,
+          "h": 88,
+          "text": "事情明明已经过去了",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 44
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 594,
+          "x2": 540,
+          "y2": 656,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 170,
+          "y": 666,
+          "w": 740,
+          "text": "我们却还是忍不住反复回想",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 112,
+          "cy": 796,
+          "r": 10,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 148,
+          "y": 766,
+          "w": 820,
+          "text": "如果当初换一种选择，结局会不会不同？",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 112,
+          "y1": 806,
+          "x2": 112,
+          "y2": 900,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2,
+          "strokeDasharray": "6 7"
+        },
+        {
+          "type": "circle",
+          "cx": 112,
+          "cy": 910,
+          "r": 10,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 148,
+          "y": 880,
+          "w": 820,
+          "text": "如果那时候再努力一点，是不是就不会留下遗憾？",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1000,
+          "x2": 1008,
+          "y2": 1000,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 1050,
+          "w": 916,
+          "text": "有时候，最难放下的不是失去本身，\n而是那个原本以为可以拥有的结果。",
+          "fontSize": 40,
+          "fontWeight": 760,
+          "lineHeight": 1.5,
+          "color": "#596F83",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们总是很难翻篇？",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "因为我们总想为过去找到一个更好的结局。",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 310,
+          "w": 300,
+          "h": 86,
+          "text": "做错选择的人",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 14
+        },
+        {
+          "type": "arrow",
+          "x1": 382,
+          "y1": 353,
+          "x2": 630,
+          "y2": 353,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 650,
+          "y": 310,
+          "w": 370,
+          "h": 86,
+          "text": "想重新来过",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 43
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 430,
+          "w": 300,
+          "h": 86,
+          "text": "受到委屈的人",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 14
+        },
+        {
+          "type": "arrow",
+          "x1": 382,
+          "y1": 473,
+          "x2": 630,
+          "y2": 473,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 650,
+          "y": 430,
+          "w": 370,
+          "h": 86,
+          "text": "想得到一个公道",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 43
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 550,
+          "w": 300,
+          "h": 86,
+          "text": "留下遗憾的人",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 14
+        },
+        {
+          "type": "arrow",
+          "x1": 382,
+          "y1": 593,
+          "x2": 630,
+          "y2": 593,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 650,
+          "y": 550,
+          "w": 370,
+          "h": 86,
+          "text": "想再拥有一次机会",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "radius": 43
+        },
+        {
+          "type": "line",
+          "x1": 180,
+          "y1": 690,
+          "x2": 900,
+          "y2": 690,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 720,
+          "w": 840,
+          "text": "于是，我们不断回想、假设，试图找到另一种可能。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 850,
+          "r": 62,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 188,
+          "y": 822,
+          "w": 124,
+          "text": "回想",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "color": "#526B55",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 318,
+          "y1": 850,
+          "x2": 465,
+          "y2": 850,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 850,
+          "r": 62,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 478,
+          "y": 822,
+          "w": 124,
+          "text": "假设",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "color": "#596F83",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 608,
+          "y1": 850,
+          "x2": 755,
+          "y2": 850,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 830,
+          "cy": 850,
+          "r": 70,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 750,
+          "y": 808,
+          "w": 160,
+          "text": "另一种\n可能",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.35,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 830 926 C 742 986, 350 986, 250 920",
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2,
+          "strokeDasharray": "7 7",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 974,
+          "w": 860,
+          "text": "可无论在脑海里重来多少次，\n都无法改变已经发生的事实。",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 100,
+          "y1": 1088,
+          "x2": 980,
+          "y2": 1088,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 1130,
+          "w": 916,
+          "text": "很多时候，困住我们的不是过去，\n而是不愿接受过去只能是现在这个样子。",
+          "fontSize": 39,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "color": "#596F83",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "翻篇，不是要否定过去",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "翻篇，不是忘记曾经发生的事，\n也不是强迫自己原谅所有伤害。",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 372,
+          "x2": 540,
+          "y2": 770,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 380,
+          "w": 400,
+          "text": "仍然可以",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "color": "#526B55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 610,
+          "y": 380,
+          "w": 400,
+          "text": "不必等待",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "list",
+          "x": 92,
+          "y": 466,
+          "w": 390,
+          "items": [
+            "承认自己的遗憾",
+            "保留自己的委屈",
+            "反思做错的事情",
+            "为受到的伤害争取公道"
+          ],
+          "fontSize": 31,
+          "fontWeight": 600,
+          "lineHeight": 1.4,
+          "rowGap": 30,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 604,
+          "y": 474,
+          "w": 396,
+          "text": "所有遗憾都被弥补，\n所有委屈都有了交代，\n才允许自己\n重新开始生活。",
+          "fontSize": 32,
+          "fontWeight": 600,
+          "lineHeight": 1.55,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 824,
+          "x2": 1008,
+          "y2": 824,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 872,
+          "w": 350,
+          "text": "评价过去",
+          "fontSize": 40,
+          "fontWeight": 740,
+          "color": "#596F83",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 480,
+          "y": 858,
+          "w": 120,
+          "text": "≠",
+          "fontSize": 58,
+          "fontWeight": 500,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 640,
+          "y": 872,
+          "w": 350,
+          "text": "决定未来",
+          "fontSize": 40,
+          "fontWeight": 740,
+          "color": "#526B55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 938,
+          "w": 350,
+          "text": "评价可以保留",
+          "fontSize": 28,
+          "fontWeight": 500,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 640,
+          "y": 938,
+          "w": 350,
+          "text": "未来不再交给过去",
+          "fontSize": 28,
+          "fontWeight": 500,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 120,
+          "y1": 1012,
+          "x2": 960,
+          "y2": 1012,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 1060,
+          "w": 916,
+          "text": "翻篇，不是改变对过去的评价，\n而是不再让过去决定自己的未来。",
+          "fontSize": 40,
+          "fontWeight": 760,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正的翻篇，是把人生还给自己",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "过去值得回头理解，却不值得永远停留。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 310,
+          "w": 250,
+          "h": 88,
+          "text": "做错的选择",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 14
+        },
+        {
+          "type": "arrow",
+          "x1": 326,
+          "y1": 354,
+          "x2": 370,
+          "y2": 354,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 394,
+          "y": 324,
+          "w": 626,
+          "text": "吸取经验，而不是反复责怪自己",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "color": "#252724"
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 430,
+          "w": 250,
+          "h": 88,
+          "text": "受到的伤害",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 14
+        },
+        {
+          "type": "arrow",
+          "x1": 326,
+          "y1": 474,
+          "x2": 370,
+          "y2": 474,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 394,
+          "y": 444,
+          "w": 626,
+          "text": "重新建立边界，而不是一直困在委屈里",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#252724"
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 550,
+          "w": 250,
+          "h": 88,
+          "text": "无法改变的结局",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 14
+        },
+        {
+          "type": "arrow",
+          "x1": 326,
+          "y1": 594,
+          "x2": 370,
+          "y2": 594,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 394,
+          "y": 564,
+          "w": 626,
+          "text": "允许遗憾存在，也允许新的生活发生",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 694,
+          "x2": 1008,
+          "y2": 694,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 730,
+          "w": 860,
+          "text": "当你又一次想起过去，不妨问问自己：",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 90,
+          "y": 792,
+          "w": 900,
+          "h": 106,
+          "text": "这件事，还有什么是现在的我能够改变的？",
+          "fontSize": 36,
+          "fontWeight": 760,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 53
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 900,
+          "x2": 540,
+          "y2": 950,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 285,
+          "y1": 950,
+          "x2": 795,
+          "y2": 950,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "arrow",
+          "x1": 285,
+          "y1": 950,
+          "x2": 285,
+          "y2": 988,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 795,
+          "y1": 950,
+          "x2": 795,
+          "y2": 988,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 82,
+          "y": 998,
+          "w": 406,
+          "h": 112,
+          "text": "能改变的\n就从现在开始行动",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 18
+        },
+        {
+          "type": "textBox",
+          "x": 592,
+          "y": 998,
+          "w": 406,
+          "h": 112,
+          "text": "无法改变的\n就试着停止与过去争论",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 18
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 1168,
+          "w": 916,
+          "text": "翻篇不是某天突然释怀，\n而是在一次次回望之后，\n依然选择把目光投向未来。",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "lineHeight": 1.43,
+          "color": "#596F83",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "人生，不必每一页都有答案",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 90,
+          "y": 230,
+          "w": 900,
+          "text": "如果我们总在等待过去变得圆满，",
+          "fontSize": 37,
+          "fontWeight": 620,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 250,
+          "cy": 520,
+          "r": 108,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 478,
+          "w": 216,
+          "text": "过去\n尚未圆满",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#596F83",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 360,
+          "y1": 520,
+          "x2": 486,
+          "y2": 520,
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 370,
+          "y": 448,
+          "w": 120,
+          "text": "等待",
+          "fontSize": 28,
+          "fontWeight": 550,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 480,
+          "y": 490,
+          "w": 120,
+          "text": "……",
+          "fontSize": 38,
+          "fontWeight": 500,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 594,
+          "y1": 520,
+          "x2": 716,
+          "y2": 520,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 830,
+          "cy": 520,
+          "r": 108,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 722,
+          "y": 478,
+          "w": 216,
+          "text": "新的生活\n尚未开始",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 706,
+          "w": 900,
+          "text": "那些尚未发生的美好，又该在哪里开始？",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 180,
+          "y1": 814,
+          "x2": 900,
+          "y2": 814,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 890,
+          "w": 880,
+          "text": "人生不需要每一页都圆满，\n才值得继续写下去。",
+          "fontSize": 48,
+          "fontWeight": 780,
+          "lineHeight": 1.5,
+          "color": "#596F83",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 250,
+          "y1": 1110,
+          "x2": 724,
+          "y2": 1110,
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 724,
+          "y1": 1110,
+          "x2": 850,
+          "y2": 1110,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
