@@ -1,0 +1,48 @@
+{
+  "result": "pass",
+  "normalization": "仅忽略空白与由矢量箭头实现的 →；所有文字、标点和标题逐字核对。",
+  "pages": [
+    {
+      "page": 1,
+      "title": "封面",
+      "allOriginalTextPreserved": true,
+      "minimumBodySize": 46
+    },
+    {
+      "page": 2,
+      "title": "学习篇01｜看过很多，不代表真正拥有",
+      "allOriginalTextPreserved": true,
+      "minimumBodySize": 38
+    },
+    {
+      "page": 3,
+      "title": "学习篇02｜勤学习，不是不断囤积知识",
+      "allOriginalTextPreserved": true,
+      "minimumBodySize": 36
+    },
+    {
+      "page": 4,
+      "title": "学习篇03｜慢思考，是不让答案太早结束问题",
+      "allOriginalTextPreserved": true,
+      "minimumBodySize": 39
+    },
+    {
+      "page": 5,
+      "title": "学习篇04｜知识要在你这里重新经历一遍",
+      "allOriginalTextPreserved": true,
+      "minimumBodySize": 38
+    },
+    {
+      "page": 6,
+      "title": "学习篇05｜学习，不是把知识搬进大脑",
+      "allOriginalTextPreserved": true,
+      "minimumBodySize": 38
+    },
+    {
+      "page": 7,
+      "title": "思考篇｜真正留下来的，也许不是知识本身",
+      "allOriginalTextPreserved": true,
+      "minimumBodySize": 36
+    }
+  ]
+}
