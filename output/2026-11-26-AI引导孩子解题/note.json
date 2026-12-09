@@ -1,0 +1,342 @@
+{
+  "meta": {
+    "topic": "AI一步步引导孩子解错题和难题",
+    "publishTitle": "怎样让AI一步步引导孩子解错题和难题？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让家长看见孩子从理解题目走向独立解题的思考主线，以及AI通过提问、提示和分步引导从侧面提供帮助的关系"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "怎样让AI一步步\n引导孩子解错题和难题？",
+      "titleSize": 69,
+      "subtitle": "让AI不再直接给答案，而是帮助孩子找到解题思路。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":393,"y":242,"w":390,"text":"错题和难题","fontSize":69,"fontWeight":750,"color":"#B97855","maxLines":1},
+        {"type":"text","x":68,"y":455,"w":235,"text":"AI提供支持","fontSize":28,"fontWeight":760,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":380,"y":455,"w":430,"text":"孩子的思考主线","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center","maxLines":1},
+
+        {"type":"rect","x":380,"y":505,"w":430,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":410,"y":528,"w":370,"text":"理解题目","fontSize":37,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"line","x1":430,"y1":582,"x2":760,"y2":582,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":410,"y":602,"w":370,"text":"先弄清题目在问什么","fontSize":28,"fontWeight":620,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"rect","x":68,"y":530,"w":235,"h":100,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":88,"y":552,"w":195,"text":"AI提问","fontSize":32,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":88,"y":594,"w":195,"text":"一次问一个","fontSize":28,"fontWeight":560,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"arrow","x1":315,"y1":580,"x2":365,"y2":580,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"arrow","x1":595,"y1":670,"x2":595,"y2":715,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":380,"y":730,"w":430,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":410,"y":753,"w":370,"text":"找到思路","fontSize":37,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"line","x1":430,"y1":807,"x2":760,"y2":807,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":410,"y":827,"w":370,"text":"整理条件 · 定位卡点","fontSize":28,"fontWeight":620,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"rect","x":68,"y":755,"w":235,"h":100,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":88,"y":777,"w":195,"text":"AI提示","fontSize":32,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":88,"y":819,"w":195,"text":"只给当前所需","fontSize":28,"fontWeight":560,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"arrow","x1":315,"y1":805,"x2":365,"y2":805,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"arrow","x1":595,"y1":895,"x2":595,"y2":940,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":380,"y":955,"w":430,"h":155,"fill":"none","stroke":"#718395","strokeWidth":4,"radius":24},
+        {"type":"text","x":410,"y":978,"w":370,"text":"独立解题","fontSize":38,"fontWeight":900,"color":"#5D7184","align":"center","maxLines":1},
+        {"type":"line","x1":430,"y1":1033,"x2":760,"y2":1033,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":410,"y":1053,"w":370,"text":"复述 · 重做 · 类题迁移","fontSize":28,"fontWeight":650,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"rect","x":68,"y":980,"w":235,"h":100,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":88,"y":1002,"w":195,"text":"AI分步引导","fontSize":30,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":88,"y":1044,"w":195,"text":"必要时再增加","fontSize":28,"fontWeight":560,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"arrow","x1":315,"y1":1030,"x2":365,"y2":1030,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"line","x1":135,"y1":1170,"x2":945,"y2":1170,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":120,"y":1202,"w":840,"text":"AI参与孩子的思考过程，但不替孩子完成思考。","fontSize":32,"fontWeight":820,"color":"#252724","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么AI讲完了，孩子还是不会？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":80,"text":"01","fontSize":28,"fontWeight":720,"letterSpacing":1,"color":"#879B82","maxLines":1},
+
+        {"type":"rect","x":55,"y":225,"w":205,"h":135,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":75,"y":244,"w":165,"text":"题目","fontSize":31,"fontWeight":850,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":85,"y1":292,"x2":230,"y2":292,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":75,"y":310,"w":165,"text":"孩子不会做","fontSize":28,"fontWeight":580,"align":"center","maxLines":1},
+        {"type":"arrow","x1":270,"y1":292,"x2":300,"y2":292,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":310,"y":225,"w":205,"h":135,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":330,"y":244,"w":165,"text":"AI","fontSize":31,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":340,"y1":292,"x2":485,"y2":292,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":330,"y":300,"w":165,"text":"给出完整\n解题步骤","fontSize":28,"fontWeight":580,"lineHeight":1.28,"align":"center","maxLines":2},
+        {"type":"arrow","x1":525,"y1":292,"x2":555,"y2":292,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":565,"y":225,"w":205,"h":135,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":585,"y":244,"w":165,"text":"孩子","fontSize":31,"fontWeight":850,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":595,"y1":292,"x2":740,"y2":292,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":585,"y":300,"w":165,"text":"看着觉得\n听懂了","fontSize":28,"fontWeight":580,"lineHeight":1.28,"align":"center","maxLines":2},
+        {"type":"arrow","x1":780,"y1":292,"x2":810,"y2":292,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":820,"y":225,"w":205,"h":135,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":20},
+        {"type":"text","x":840,"y":244,"w":165,"text":"换题","fontSize":31,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":850,"y1":292,"x2":995,"y2":292,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":840,"y":300,"w":165,"text":"仍不知道从\n哪里下手","fontSize":28,"fontWeight":580,"lineHeight":1.28,"align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":380,"x2":540,"y2":430,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":80,"y":445,"w":430,"h":250,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":110,"y":472,"w":370,"text":"AI完成了什么","fontSize":36,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":125,"y1":530,"x2":465,"y2":530,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":115,"y":565,"w":360,"text":"分析\n判断\n推理","fontSize":32,"fontWeight":680,"lineHeight":1.5,"align":"center","maxLines":3},
+        {"type":"rect","x":570,"y":445,"w":430,"h":250,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":600,"y":472,"w":370,"text":"孩子实际做了什么","fontSize":36,"fontWeight":900,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":615,"y1":530,"x2":955,"y2":530,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":605,"y":575,"w":360,"text":"跟着看了一遍\n觉得自己听懂了","fontSize":32,"fontWeight":680,"lineHeight":1.55,"align":"center","maxLines":2},
+
+        {"type":"textBox","x":105,"y":760,"w":870,"minHeight":138,"text":"看懂AI的解题过程，\n不等于自己具备了解题能力。","fontSize":38,"fontWeight":900,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":4,"radius":26},
+        {"type":"text","x":90,"y":945,"w":900,"text":"要让AI参与孩子的思考过程，而不只是回答问题。","fontSize":31,"fontWeight":680,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"rect","x":115,"y":1030,"w":345,"h":130,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":145,"y":1050,"w":285,"text":"答案提供者","fontSize":34,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":145,"y":1099,"w":285,"text":"替孩子完成过程","fontSize":28,"fontWeight":560,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"arrow","x1":480,"y1":1095,"x2":600,"y2":1095,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":620,"y":1030,"w":345,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":3.5,"radius":22},
+        {"type":"text","x":650,"y":1050,"w":285,"text":"解题引导者","fontSize":34,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"text","x":650,"y":1099,"w":285,"text":"帮助孩子自己推进","fontSize":28,"fontWeight":560,"color":"#565A55","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：先理解题目，而不是急着解题",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":80,"text":"02","fontSize":28,"fontWeight":720,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"rect","x":80,"y":225,"w":920,"h":410,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":110,"y":250,"w":860,"text":"AI先通过提问，帮助孩子读懂题目","fontSize":34,"fontWeight":880,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":125,"y1":305,"x2":955,"y2":305,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":115,"y":340,"w":70,"text":"01","fontSize":29,"fontWeight":850,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":210,"y":338,"w":730,"text":"这道题要求我们解决什么问题？","fontSize":32,"fontWeight":680,"maxLines":1},
+        {"type":"line","x1":210,"y1":395,"x2":940,"y2":395,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":115,"y":430,"w":70,"text":"02","fontSize":29,"fontWeight":850,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":210,"y":428,"w":730,"text":"题目中已经告诉了我们哪些信息？","fontSize":32,"fontWeight":680,"maxLines":1},
+        {"type":"line","x1":210,"y1":485,"x2":940,"y2":485,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":115,"y":520,"w":70,"text":"03","fontSize":29,"fontWeight":850,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":210,"y":518,"w":730,"text":"哪些条件需要重点关注？","fontSize":32,"fontWeight":680,"maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":655,"x2":540,"y2":700,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":60,"y":715,"w":275,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":85,"y":738,"w":225,"text":"AI提问","fontSize":33,"fontWeight":880,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":100,"y1":791,"x2":295,"y2":791,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":85,"y":811,"w":225,"text":"先不整理答案","fontSize":28,"fontWeight":580,"align":"center","maxLines":1},
+        {"type":"arrow","x1":350,"y1":790,"x2":395,"y2":790,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"rect","x":405,"y":715,"w":275,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":430,"y":738,"w":225,"text":"孩子先回答","fontSize":33,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":791,"x2":640,"y2":791,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":430,"y":811,"w":225,"text":"尝试说出理解","fontSize":28,"fontWeight":580,"align":"center","maxLines":1},
+        {"type":"arrow","x1":695,"y1":790,"x2":740,"y2":790,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":750,"y":715,"w":275,"h":150,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":775,"y":738,"w":225,"text":"AI再补充","fontSize":33,"fontWeight":880,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":790,"y1":791,"x2":985,"y2":791,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":775,"y":811,"w":225,"text":"根据回答纠正","fontSize":28,"fontWeight":580,"align":"center","maxLines":1},
+
+        {"type":"textBox","x":100,"y":940,"w":880,"minHeight":145,"text":"先让孩子弄清楚题目在说什么，\n才能进一步思考应该怎么做。","fontSize":37,"fontWeight":900,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":4,"radius":26},
+        {"type":"text","x":105,"y":1135,"w":870,"text":"重点不是AI整理得多快，而是孩子是否参与了读题。","fontSize":30,"fontWeight":680,"color":"#565A55","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：整理条件，寻找解题线索",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":80,"text":"03","fontSize":28,"fontWeight":720,"letterSpacing":1,"color":"#879B82","maxLines":1},
+
+        {"type":"rect","x":90,"y":230,"w":640,"h":145,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":120,"y":252,"w":580,"text":"条件有什么作用？","fontSize":34,"fontWeight":900,"color":"#718395","maxLines":1},
+        {"type":"line","x1":120,"y1":305,"x2":700,"y2":305,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":120,"y":325,"w":580,"text":"先看每条已知信息能帮助判断什么","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+        {"type":"arrow","x1":410,"y1":390,"x2":410,"y2":430,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"rect","x":90,"y":445,"w":640,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":120,"y":467,"w":580,"text":"条件之间有什么联系？","fontSize":34,"fontWeight":900,"color":"#526A55","maxLines":1},
+        {"type":"line","x1":120,"y1":520,"x2":700,"y2":520,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":120,"y":540,"w":580,"text":"寻找能够共同指向解题方向的关系","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+        {"type":"arrow","x1":410,"y1":605,"x2":410,"y2":645,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":90,"y":660,"w":640,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":120,"y":682,"w":580,"text":"能否联系学过的知识？","fontSize":34,"fontWeight":900,"color":"#526A55","maxLines":1},
+        {"type":"line","x1":120,"y1":735,"x2":700,"y2":735,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":120,"y":755,"w":580,"text":"把已知条件与已有知识连接起来","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+        {"type":"arrow","x1":410,"y1":820,"x2":410,"y2":860,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":90,"y":875,"w":640,"h":145,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":120,"y":897,"w":580,"text":"还需要找到什么？","fontSize":34,"fontWeight":900,"color":"#B97855","maxLines":1},
+        {"type":"line","x1":120,"y1":950,"x2":700,"y2":950,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":120,"y":970,"w":580,"text":"明确距离目标还缺少哪一步","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+
+        {"type":"line","x1":730,"y1":732,"x2":775,"y2":732,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"rect","x":785,"y":630,"w":240,"h":205,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"8 6","radius":22},
+        {"type":"text","x":810,"y":655,"w":190,"text":"孩子卡住时","fontSize":30,"fontWeight":880,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":820,"y1":705,"x2":990,"y2":705,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":810,"y":735,"w":190,"text":"给一个小提示\n让思考继续","fontSize":28,"fontWeight":620,"lineHeight":1.45,"align":"center","maxLines":2},
+
+        {"type":"textBox","x":100,"y":1080,"w":880,"minHeight":145,"text":"解题的关键，不只是找到已知条件，\n更是学会利用条件之间的联系。","fontSize":35,"fontWeight":900,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":4,"radius":26}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：找到真正不会的地方",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":80,"text":"04","fontSize":28,"fontWeight":720,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"textBox","x":360,"y":225,"w":360,"minHeight":105,"text":"“这道题不会”","fontSize":36,"fontWeight":900,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":24},
+        {"type":"line","x1":540,"y1":340,"x2":540,"y2":395,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"line","x1":250,"y1":395,"x2":830,"y2":395,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"line","x1":250,"y1":395,"x2":250,"y2":430,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":830,"y1":395,"x2":830,"y2":430,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":70,"y":440,"w":360,"h":175,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":100,"y":465,"w":300,"text":"题意","fontSize":34,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"line","x1":115,"y1":518,"x2":385,"y2":518,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":100,"y":548,"w":300,"text":"没有理解题目","fontSize":29,"fontWeight":620,"align":"center","maxLines":1},
+        {"type":"rect","x":650,"y":440,"w":360,"h":175,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":680,"y":465,"w":300,"text":"知识选择","fontSize":34,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":695,"y1":518,"x2":965,"y2":518,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":680,"y":540,"w":300,"text":"不知道应该使用\n什么知识","fontSize":28,"fontWeight":620,"lineHeight":1.4,"align":"center","maxLines":2},
+
+        {"type":"line","x1":250,"y1":615,"x2":250,"y2":650,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":830,"y1":615,"x2":830,"y2":650,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":70,"y":660,"w":360,"h":175,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":100,"y":685,"w":300,"text":"知识运用","fontSize":34,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":115,"y1":738,"x2":385,"y2":738,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":100,"y":760,"w":300,"text":"知道相关知识\n却不会运用","fontSize":28,"fontWeight":620,"lineHeight":1.4,"align":"center","maxLines":2},
+        {"type":"rect","x":650,"y":660,"w":360,"h":175,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":680,"y":685,"w":300,"text":"下一步","fontSize":34,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":695,"y1":738,"x2":965,"y2":738,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":680,"y":760,"w":300,"text":"已有思路\n却不知道怎么继续","fontSize":28,"fontWeight":620,"lineHeight":1.4,"align":"center","maxLines":2},
+
+        {"type":"rect","x":105,"y":900,"w":870,"h":175,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":135,"y":925,"w":170,"text":"先问清楚","fontSize":32,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"line","x1":330,"y1":925,"x2":330,"y2":1050,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":365,"y":920,"w":570,"text":"你目前想到哪一步了？\n你尝试过哪些方法？\n你觉得自己具体卡在哪里？","fontSize":29,"fontWeight":620,"lineHeight":1.55,"maxLines":3},
+        {"type":"arrow","x1":540,"y1":1090,"x2":540,"y2":1130,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":110,"y":1140,"w":860,"minHeight":110,"text":"定位具体环节，只帮助孩子卡住的这一步。","fontSize":34,"fontWeight":900,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":24}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：让AI循序渐进地提供提示",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":80,"text":"05","fontSize":28,"fontWeight":720,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":700,"y":220,"w":300,"text":"帮助逐层增加 ↓","fontSize":28,"fontWeight":760,"color":"#B97855","align":"right","maxLines":1},
+        {"type":"line","x1":95,"y1":270,"x2":95,"y2":950,"stroke":"#D9C9A5","strokeWidth":4},
+
+        {"type":"text","x":55,"y":303,"w":80,"text":"1","fontSize":34,"fontWeight":900,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":325,"x2":140,"y2":325,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":150,"y":255,"w":840,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":180,"y":277,"w":780,"text":"方向提示","fontSize":34,"fontWeight":900,"color":"#526A55","maxLines":1},
+        {"type":"line","x1":180,"y1":330,"x2":960,"y2":330,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":180,"y":350,"w":780,"text":"提醒孩子关注某个条件，或者回忆相关知识。","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+
+        {"type":"text","x":55,"y":488,"w":80,"text":"2","fontSize":34,"fontWeight":900,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":510,"x2":140,"y2":510,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":150,"y":440,"w":840,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":22},
+        {"type":"text","x":180,"y":462,"w":780,"text":"思路提示","fontSize":34,"fontWeight":900,"color":"#526A55","maxLines":1},
+        {"type":"line","x1":180,"y1":515,"x2":960,"y2":515,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":180,"y":535,"w":780,"text":"帮助发现已知条件之间的联系，寻找可能方向。","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+
+        {"type":"text","x":55,"y":673,"w":80,"text":"3","fontSize":34,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":695,"x2":140,"y2":695,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":150,"y":625,"w":840,"h":145,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":180,"y":647,"w":780,"text":"分步引导","fontSize":34,"fontWeight":900,"color":"#718395","maxLines":1},
+        {"type":"line","x1":180,"y1":700,"x2":960,"y2":700,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":180,"y":720,"w":780,"text":"把当前困难拆成更小的问题，让孩子逐步完成推理。","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+
+        {"type":"text","x":55,"y":858,"w":80,"text":"4","fontSize":34,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":880,"x2":140,"y2":880,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":150,"y":810,"w":840,"h":145,"fill":"none","stroke":"#B97855","strokeWidth":3.5,"radius":22},
+        {"type":"text","x":180,"y":832,"w":780,"text":"完整讲解","fontSize":34,"fontWeight":900,"color":"#B97855","maxLines":1},
+        {"type":"line","x1":180,"y1":885,"x2":960,"y2":885,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":180,"y":905,"w":780,"text":"多次尝试后仍无法解决，再解释完整的解题过程。","fontSize":28,"fontWeight":580,"color":"#565A55","maxLines":1},
+
+        {"type":"textBox","x":100,"y":1020,"w":880,"minHeight":145,"text":"每次只给孩子当前最需要的帮助，\n不要一次性把答案全部告诉他。","fontSize":36,"fontWeight":900,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":4,"radius":26},
+        {"type":"text","x":105,"y":1210,"w":870,"text":"既避免无效思考，也保留独立探索的机会。","fontSize":30,"fontWeight":680,"color":"#565A55","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第五步：让孩子脱离AI，重新独立解题",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":80,"text":"06","fontSize":28,"fontWeight":720,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":80,"y":220,"w":920,"text":"一道题在AI帮助下做出来，还需要经过独立验证。","fontSize":30,"fontWeight":700,"color":"#565A55","align":"center","maxLines":1},
+
+        {"type":"rect","x":55,"y":285,"w":285,"h":300,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":80,"y":313,"w":235,"text":"1 复述解题思路","fontSize":32,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":368,"x2":300,"y2":368,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":85,"y":405,"w":225,"text":"用自己的话\n讲清分析过程\n和解题步骤","fontSize":29,"fontWeight":620,"lineHeight":1.55,"align":"center","maxLines":3},
+        {"type":"arrow","x1":350,"y1":435,"x2":385,"y2":435,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"rect","x":395,"y":285,"w":285,"h":300,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":420,"y":313,"w":235,"text":"2 独立重新解题","fontSize":32,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":435,"y1":368,"x2":640,"y2":368,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":425,"y":405,"w":225,"text":"暂时关闭AI\n不看任何提示\n重新完成这道题","fontSize":29,"fontWeight":620,"lineHeight":1.55,"align":"center","maxLines":3},
+        {"type":"arrow","x1":690,"y1":435,"x2":725,"y2":435,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"rect","x":735,"y":285,"w":290,"h":300,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":760,"y":313,"w":240,"text":"3 尝试类似问题","fontSize":32,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":775,"y1":368,"x2":985,"y2":368,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":765,"y":405,"w":230,"text":"改变部分条件\n看看能否独立\n分析并解决","fontSize":29,"fontWeight":620,"lineHeight":1.55,"align":"center","maxLines":3},
+
+        {"type":"line","x1":197,"y1":585,"x2":197,"y2":660,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":537,"y1":585,"x2":537,"y2":660,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":880,"y1":585,"x2":880,"y2":660,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":197,"y1":660,"x2":880,"y2":660,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":660,"x2":540,"y2":715,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":125,"y":730,"w":830,"minHeight":130,"text":"能解释  ＋  能独立完成  ＋  能迁移","fontSize":37,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":4,"radius":26},
+        {"type":"text","x":120,"y":905,"w":840,"text":"三个动作都能完成，才说明这次学习产生了效果。","fontSize":31,"fontWeight":720,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"textBox","x":95,"y":995,"w":890,"minHeight":180,"text":"AI帮助孩子完成一道题只是开始，\n帮助孩子获得独立解决问题的能力\n才是目的。","fontSize":35,"fontWeight":900,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":4,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "给家长一段可以直接使用的AI提示词",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":80,"text":"07","fontSize":28,"fontWeight":720,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"rect","x":50,"y":220,"w":980,"h":1070,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":80,"y":244,"w":920,"text":"你是一位耐心的学习辅导老师，请通过循序渐进的提问，\n引导孩子独立解决接下来提供的题目。","fontSize":30,"fontWeight":880,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2},
+        {"type":"line","x1":80,"y1":335,"x2":1000,"y2":335,"stroke":"#718395","strokeWidth":2.5},
+
+        {"type":"text","x":75,"y":370,"w":135,"text":"开始前","fontSize":31,"fontWeight":900,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":225,"y1":360,"x2":225,"y2":535,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":255,"y":360,"w":730,"text":"1. 先了解年级、学科和知识基础，不默认孩子已经掌握。\n2. 不直接给出答案或完整解题过程。\n3. 一次只问一个问题，等孩子回答后再继续。","fontSize":28,"fontWeight":620,"lineHeight":1.72,"color":"#4C504B","maxLines":3},
+        {"type":"line","x1":80,"y1":555,"x2":1000,"y2":555,"stroke":"#D9C9A5","strokeWidth":2.5},
+
+        {"type":"text","x":75,"y":685,"w":135,"text":"解题中","fontSize":31,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":225,"y1":585,"x2":225,"y2":850,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":255,"y":580,"w":730,"text":"4. 先引导理解题意、整理已知条件，再分析解题思路。\n5. 遇到困难，先给小提示，再逐步增加提示。\n6. 思路有误时，指出需要检查的地方，引导自己修正。\n7. 根据回答调整引导方式，不机械重复固定问题。","fontSize":28,"fontWeight":620,"lineHeight":1.68,"color":"#4C504B","maxLines":4},
+        {"type":"line","x1":80,"y1":875,"x2":1000,"y2":875,"stroke":"#D9C9A5","strokeWidth":2.5},
+
+        {"type":"text","x":75,"y":948,"w":135,"text":"结束后","fontSize":31,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":225,"y1":905,"x2":225,"y2":1015,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":255,"y":900,"w":730,"text":"8. 充分尝试后仍无法解决，再讲解完整思路。\n9. 解题结束后，引导复述、独立解题，并尝试类似问题。","fontSize":28,"fontWeight":620,"lineHeight":1.72,"color":"#4C504B","maxLines":2},
+
+        {"type":"line","x1":80,"y1":1045,"x2":1000,"y2":1045,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":100,"y":1080,"w":880,"text":"请始终记住：你的任务不是替孩子完成题目，\n而是帮助孩子学会思考和解决问题。","fontSize":32,"fontWeight":900,"lineHeight":1.45,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":100,"y":1215,"w":880,"text":"把题目和这段提示词一起交给AI，就可以开始互动辅导。","fontSize":28,"fontWeight":650,"color":"#565A55","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "AI可以提供帮助，但不能替代孩子思考",
+      "titleSize": 49,
+      "elements": [
+        {"type":"rect","x":60,"y":235,"w":430,"h":520,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":90,"y":265,"w":370,"text":"AI可以提供","fontSize":37,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":110,"y1":325,"x2":440,"y2":325,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":110,"y":365,"w":330,"text":"提问\n\n小提示\n\n补充信息\n\n根据回答调整讲解","fontSize":31,"fontWeight":680,"lineHeight":1.45,"color":"#4C504B","align":"center","maxLines":7},
+
+        {"type":"rect","x":590,"y":235,"w":430,"h":520,"fill":"none","stroke":"#879B82","strokeWidth":4,"radius":24},
+        {"type":"text","x":620,"y":265,"w":370,"text":"孩子必须完成","fontSize":37,"fontWeight":900,"color":"#526A55","align":"center","maxLines":1},
+        {"type":"line","x1":640,"y1":325,"x2":970,"y2":325,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":640,"y":360,"w":330,"text":"理解  ·  分析\n\n尝试  ·  修正\n\n复述思路\n\n独立解决","fontSize":31,"fontWeight":700,"lineHeight":1.5,"color":"#4C504B","align":"center","maxLines":7},
+
+        {"type":"arrow","x1":500,"y1":495,"x2":575,"y2":495,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":115,"y":820,"w":850,"minHeight":150,"text":"AI的帮助进入孩子的思考过程，\n但不能越过孩子，直接抵达答案。","fontSize":36,"fontWeight":900,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":26},
+        {"type":"line","x1":150,"y1":1030,"x2":930,"y2":1030,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":95,"y":1070,"w":890,"text":"好的学习，不是有人替我们找到答案，\n而是逐渐拥有自己寻找答案的能力。","fontSize":36,"fontWeight":900,"lineHeight":1.45,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":110,"y":1215,"w":860,"text":"AI可以成为辅助者，真正需要成长的始终是孩子自己。","fontSize":30,"fontWeight":680,"color":"#565A55","align":"center","maxLines":1}
+      ]
+    }
+  ]
+}
