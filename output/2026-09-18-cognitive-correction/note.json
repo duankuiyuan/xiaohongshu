@@ -1,0 +1,888 @@
+{
+  "meta": {
+    "topic": "认知提升与修正判断",
+    "publishTitle": "认知提升，是不断修正自己的过程",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释认知提升如何通过现实反馈和判断修正发生，而不只是积累更多知识"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "认知提升，是不断修正自己的过程",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 188,
+          "w": 888,
+          "text": "认知提升，",
+          "fontSize": 64,
+          "fontWeight": 840,
+          "lineHeight": 1.2,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 280,
+          "w": 908,
+          "text": "是不断修正自己的过程",
+          "fontSize": 68,
+          "fontWeight": 860,
+          "lineHeight": 1.2,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 382,
+          "w": 840,
+          "text": "一个人认知越高，越允许自己推翻过去的自己。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.4,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/cover-journey.png",
+          "x": 40,
+          "y": 390,
+          "w": 1000,
+          "h": 1000,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总以为，认知提升是“知道更多”",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 154,
+          "w": 888,
+          "text": "我们总以为，\n认知提升是“知道更多”",
+          "fontSize": 48,
+          "fontWeight": 830,
+          "lineHeight": 1.26,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 346,
+          "w": 840,
+          "text": "读更多书，",
+          "fontSize": 40,
+          "fontWeight": 720,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 416,
+          "w": 840,
+          "text": "懂更多道理，",
+          "fontSize": 40,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 486,
+          "w": 840,
+          "text": "见过更多事情。",
+          "fontSize": 40,
+          "fontWeight": 720,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 330,
+          "y1": 570,
+          "x2": 750,
+          "y2": 570,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 620,
+          "w": 840,
+          "text": "这些当然重要。\n但知道很多，并不意味着认知一定很高。",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.5,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 758,
+          "w": 840,
+          "text": "真正决定认知水平的，\n不是脑子里装了多少答案，而是——",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 430,
+          "y1": 900,
+          "x2": 650,
+          "y2": 900,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 956,
+          "w": 840,
+          "text": "当现实和答案不一样时，",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1036,
+          "w": 880,
+          "text": "你愿不愿意修改答案？",
+          "fontSize": 48,
+          "fontWeight": 860,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "真正难修正的，不是知识，而是判断",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 154,
+          "w": 888,
+          "text": "真正难修正的，不是知识，\n而是判断",
+          "fontSize": 48,
+          "fontWeight": 830,
+          "lineHeight": 1.26,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 330,
+          "w": 840,
+          "text": "“我一直以为这种人就是这样。”",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 402,
+          "w": 840,
+          "text": "“我以前就是这么做成功的。”",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 474,
+          "w": 840,
+          "text": "“这件事肯定是他的原因。”",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 546,
+          "w": 840,
+          "text": "“我觉得这个方法没有问题。”",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 660,
+          "w": 840,
+          "text": "一个判断存在得越久，\n越容易从——",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 784,
+          "w": 360,
+          "text": "“我的一种判断”",
+          "fontSize": 34,
+          "fontWeight": 800,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "arrow",
+          "x1": 444,
+          "y1": 808,
+          "x2": 636,
+          "y2": 808,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 624,
+          "y": 784,
+          "w": 360,
+          "text": "“事情本来就是这样”",
+          "fontSize": 34,
+          "fontWeight": 800,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 930,
+          "w": 840,
+          "text": "认知停滞，常从这里开始：",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 380,
+          "y1": 1002,
+          "x2": 700,
+          "y2": 1002,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1060,
+          "w": 860,
+          "text": "把自己的解释，\n当成了事实本身。",
+          "fontSize": 44,
+          "fontWeight": 860,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "现实不是来证明你的，而是来校准你的",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-03-calibration.png",
+          "x": 20,
+          "y": 280,
+          "w": 1040,
+          "h": 1040,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 154,
+          "w": 888,
+          "text": "现实不是来证明你的，\n而是来校准你的",
+          "fontSize": 48,
+          "fontWeight": 830,
+          "lineHeight": 1.26,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 338,
+          "w": 860,
+          "text": "预期落空时，我们很容易先找理由，\n证明自己没错。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.46,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 456,
+          "w": 888,
+          "text": "结果和我的预期，\n为什么不一样？",
+          "fontSize": 41,
+          "fontWeight": 850,
+          "lineHeight": 1.34,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 114,
+          "y": 588,
+          "w": 180,
+          "text": "低估了什么？",
+          "fontSize": 28,
+          "fontWeight": 740,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 328,
+          "y": 588,
+          "w": 180,
+          "text": "高估了什么？",
+          "fontSize": 28,
+          "fontWeight": 740,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 542,
+          "y": 588,
+          "w": 180,
+          "text": "忽略了什么？",
+          "fontSize": 28,
+          "fontWeight": 740,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 746,
+          "y": 588,
+          "w": 220,
+          "text": "把什么想简单了？",
+          "fontSize": 28,
+          "fontWeight": 740,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1160,
+          "w": 860,
+          "text": "现实重要的价值之一，\n不是验证我们，而是修正我们。",
+          "fontSize": 34,
+          "fontWeight": 820,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "认知提升，其实是一个不断迭代的循环",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 154,
+          "w": 888,
+          "text": "认知提升，\n其实是一个不断迭代的循环",
+          "fontSize": 48,
+          "fontWeight": 830,
+          "lineHeight": 1.26,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 322,
+          "w": 888,
+          "text": "判断  →  行动  →  结果  →  修正",
+          "fontSize": 42,
+          "fontWeight": 850,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/learning-04-iteration.png",
+          "x": 90,
+          "y": 386,
+          "w": 900,
+          "h": 700,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 1058,
+          "w": 900,
+          "text": "“只要工作做得好，就一定会被看见”\n→ 埋头做事，结果却不完全如此\n→ 修正：工作结果重要；表达、协作、信息同步和机会结构，也会影响结果。",
+          "fontSize": 30,
+          "fontWeight": 640,
+          "lineHeight": 1.42,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1240,
+          "w": 860,
+          "text": "不是从一个绝对答案，\n跳到另一个绝对答案。",
+          "fontSize": 30,
+          "fontWeight": 820,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "如何判断自己有没有真的在提升认知？",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 154,
+          "w": 888,
+          "text": "如何判断自己\n有没有真的在提升认知？",
+          "fontSize": 48,
+          "fontWeight": 830,
+          "lineHeight": 1.26,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 338,
+          "w": 104,
+          "text": "01",
+          "fontSize": 44,
+          "fontWeight": 860,
+          "color": "#879B82",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 338,
+          "w": 740,
+          "text": "我看到的是事实，\n还是我的解释？",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 454,
+          "x2": 984,
+          "y2": 454,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "opacity": 0.42
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 486,
+          "w": 104,
+          "text": "02",
+          "fontSize": 44,
+          "fontWeight": 860,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 486,
+          "w": 740,
+          "text": "我的判断，\n建立在哪些假设上？",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 602,
+          "x2": 984,
+          "y2": 602,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "opacity": 0.42
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 634,
+          "w": 104,
+          "text": "03",
+          "fontSize": 44,
+          "fontWeight": 860,
+          "color": "#B97855",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 634,
+          "w": 740,
+          "text": "现实出现了什么，\n和我的预期不同？",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 96,
+          "y1": 750,
+          "x2": 984,
+          "y2": 750,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "opacity": 0.42
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 782,
+          "w": 104,
+          "text": "04",
+          "fontSize": 44,
+          "fontWeight": 860,
+          "color": "#879B82",
+          "align": "left",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 782,
+          "w": 740,
+          "text": "哪一部分判断需要修改，\n而不是为自己辩护？",
+          "fontSize": 32,
+          "fontWeight": 720,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 340,
+          "y1": 938,
+          "x2": 740,
+          "y2": 938,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 994,
+          "w": 860,
+          "text": "真正值得积累的，不只是答案，",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1080,
+          "w": 880,
+          "text": "而是修改答案的能力。",
+          "fontSize": 46,
+          "fontWeight": 860,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "认知越成熟，答案反而越少绝对",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 154,
+          "w": 888,
+          "text": "认知越成熟，\n答案反而越少绝对",
+          "fontSize": 48,
+          "fontWeight": 830,
+          "lineHeight": 1.26,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 340,
+          "x2": 540,
+          "y2": 682,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "opacity": 0.46
+        },
+        {
+          "type": "text",
+          "x": 104,
+          "y": 340,
+          "w": 350,
+          "text": "理解还不充分时，\n我们更容易说：",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 104,
+          "y": 456,
+          "w": 350,
+          "text": "“就是这样。”\n“一定是因为这个。”\n“这种人都一样。”",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "lineHeight": 1.55,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 626,
+          "y": 340,
+          "w": 350,
+          "text": "理解逐渐成熟后，\n反而会看见：",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 626,
+          "y": 456,
+          "w": 350,
+          "text": "条件 · 概率\n边界 · 例外\n代价",
+          "fontSize": 38,
+          "fontWeight": 820,
+          "lineHeight": 1.48,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "line",
+          "x1": 250,
+          "y1": 748,
+          "x2": 830,
+          "y2": 748,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 806,
+          "w": 860,
+          "text": "答案会随着信息、环境和经验，\n不断被修正。",
+          "fontSize": 40,
+          "fontWeight": 840,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 958,
+          "w": 840,
+          "text": "一个人真正成熟的标志之一，\n不是从此不再犯错，而是——",
+          "fontSize": 31,
+          "fontWeight": 680,
+          "lineHeight": 1.48,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1100,
+          "w": 880,
+          "text": "不再需要靠“我一直是对的”，\n来维持自己的确定感。",
+          "fontSize": 40,
+          "fontWeight": 850,
+          "lineHeight": 1.42,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "我们不是靠一次想明白而成为更好的人",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/thinking-revision.png",
+          "x": 0,
+          "y": 300,
+          "w": 1080,
+          "h": 1000,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 154,
+          "w": 888,
+          "text": "我们不是靠一次想明白\n而成为更好的人",
+          "fontSize": 48,
+          "fontWeight": 830,
+          "lineHeight": 1.26,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 360,
+          "y1": 344,
+          "x2": 720,
+          "y2": 344,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 410,
+          "w": 860,
+          "text": "而是在一次次发现自己错了以后，\n仍然愿意重新理解这个世界。",
+          "fontSize": 37,
+          "fontWeight": 780,
+          "lineHeight": 1.52,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
