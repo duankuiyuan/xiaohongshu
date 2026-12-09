@@ -1,0 +1,50 @@
+{
+  "designPlanVersion": "v1",
+  "pages": [
+    {
+      "page": 1,
+      "title": "学习的本质是什么？",
+      "sourceTextPreserved": true,
+      "noFilledBlocks": true
+    },
+    {
+      "page": 2,
+      "title": "为什么学了，不等于学会了？",
+      "sourceTextPreserved": true,
+      "noFilledBlocks": true
+    },
+    {
+      "page": 3,
+      "title": "学习的本质，是让改变发生",
+      "sourceTextPreserved": true,
+      "noFilledBlocks": true
+    },
+    {
+      "page": 4,
+      "title": "这种改变，是如何发生的？",
+      "sourceTextPreserved": true,
+      "noFilledBlocks": true
+    },
+    {
+      "page": 5,
+      "title": "如何判断自己真正学会了？",
+      "sourceTextPreserved": true,
+      "noFilledBlocks": true
+    },
+    {
+      "page": 6,
+      "title": "学习，是为了不必永远从零开始",
+      "sourceTextPreserved": true,
+      "noFilledBlocks": true
+    }
+  ],
+  "manualReview": "Original five inner pages retained byte-for-byte. Cover replaced by user-provided transparent illustration; full-size and thumbnail comparison completed. Original title and subtitle retained. No clipping, text overlap, or filled content blocks.",
+  "coverRevision": {
+    "version": "2026-10-09-user-illustration",
+    "selection": "B centered",
+    "originalAssetUnmodified": true,
+    "alphaChecked": true,
+    "originalTitlesPreserved": true,
+    "protectedFilesHashVerified": true
+  }
+}

@@ -1,0 +1,681 @@
+{
+  "meta": {
+    "topic": "学习的本质是什么？",
+    "publishTitle": "学习的本质是什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "为什么学了很多，却没有真正学会？理解接触与掌握的区别、学习带来的改变及其检验方式。",
+    "coverRevision": "2026-10-09-user-illustration"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学习的本质是什么？",
+      "titleSize": 94,
+      "titleX": 48,
+      "titleW": 984,
+      "titleAlign": "center",
+      "subtitle": "为什么学了很多，\n却没有真正学会？",
+      "subtitleSize": 42,
+      "subtitleY": 302,
+      "subtitleAlign": "center",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/user-book-illustration.png",
+          "x": 40,
+          "y": 446,
+          "w": 1000,
+          "h": 964,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么学了，\n不等于学会了？",
+      "titleSize": 62,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 318,
+          "w": 984,
+          "text": "我们读了很多书、听了很多课、\n收藏了很多学习方法。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 460,
+          "w": 984,
+          "text": "可真正需要使用时，\n却发现自己还是不会。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 634,
+          "w": 984,
+          "text": "因为接触知识，\n不等于掌握知识。",
+          "fontSize": 52,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.38
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 805,
+          "x2": 1032,
+          "y2": 805,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 850,
+          "w": 984,
+          "text": "看懂一个解释，可能只是因为\n有人替我们梳理好了思路。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1020,
+          "w": 984,
+          "text": "离开这些提示，\n能否独立理解、回忆和使用，\n才更能检验学习是否真正发生。",
+          "fontSize": 38,
+          "fontWeight": 500,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "学习的本质，\n是让改变发生",
+      "titleSize": 62,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 318,
+          "w": 984,
+          "text": "学习，不只是知识数量的增加，\n更是知识、理解和能力的改变。",
+          "fontSize": 42,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 505,
+          "w": 450,
+          "text": "原来不知道的，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#535A52",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "arrow",
+          "x1": 443,
+          "y1": 528,
+          "x2": 535,
+          "y2": 528,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 574,
+          "y": 505,
+          "w": 458,
+          "text": "现在知道了。",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 602,
+          "x2": 1032,
+          "y2": 602,
+          "stroke": "#B3BBAA",
+          "strokeWidth": 1.3
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 650,
+          "w": 450,
+          "text": "原来无法理解的，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#535A52",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "arrow",
+          "x1": 443,
+          "y1": 673,
+          "x2": 535,
+          "y2": 673,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 574,
+          "y": 650,
+          "w": 458,
+          "text": "现在能够解释了。",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 747,
+          "x2": 1032,
+          "y2": 747,
+          "stroke": "#B3BBAA",
+          "strokeWidth": 1.3
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 795,
+          "w": 450,
+          "text": "原来不会做的，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#535A52",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "arrow",
+          "x1": 443,
+          "y1": 818,
+          "x2": 535,
+          "y2": 818,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 574,
+          "y": 795,
+          "w": 458,
+          "text": "现在能够\n独立完成了。",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 970,
+          "w": 984,
+          "text": "原来看待问题的方式，\n也可能因为新的知识与经验而改变。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1160,
+          "w": 984,
+          "text": "真正的学习，会在我们身上\n留下相对持久的变化。",
+          "fontSize": 42,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "这种改变，\n是如何发生的？",
+      "titleSize": 62,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 318,
+          "w": 984,
+          "text": "知识不会因为被看见，\n就自动成为我们的能力。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 448,
+          "w": 984,
+          "text": "要让学习深入，通常需要主动参与：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 560,
+          "w": 850,
+          "text": "① 建立联系",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 630,
+          "w": 850,
+          "text": "用已有知识和经验理解新知识，\n让它不再是孤立的信息。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 775,
+          "w": 850,
+          "text": "② 主动提取",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 845,
+          "w": 850,
+          "text": "离开资料，尝试回忆、解释，\n发现自己究竟理解了多少。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 990,
+          "w": 850,
+          "text": "③ 实践与修正",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1060,
+          "w": 850,
+          "text": "把所学用于问题，通过反馈发现错误，\n调整原有理解。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "path",
+          "d": "M 970 583 C 1014 583 1014 583 1014 630 L 1014 1136 Q 1014 1174 970 1174 L 62 1174 Q 48 1174 48 1156 L 48 623 Q 48 583 78 583",
+          "stroke": "#879B82",
+          "strokeWidth": 2.1,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 70,
+          "y1": 583,
+          "x2": 88,
+          "y2": 583,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1220,
+          "w": 880,
+          "text": "这些过程可以反复进行，\n让知识逐渐变得更容易提取和使用。",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "如何判断自己\n真正学会了？",
+      "titleSize": 62,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 318,
+          "w": 984,
+          "text": "下次学完一个知识，不妨做三个检验：",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 430,
+          "w": 984,
+          "text": "① 不看资料，能解释吗？",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 505,
+          "w": 984,
+          "text": "尝试用自己的话讲清楚，而不是复述原文。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 596,
+          "x2": 1032,
+          "y2": 596,
+          "stroke": "#B3BBAA",
+          "strokeWidth": 1.3
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 636,
+          "w": 984,
+          "text": "② 过几天，还记得吗？",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 711,
+          "w": 984,
+          "text": "隔一段时间重新回忆，\n检查知识是否得到保留。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 842,
+          "x2": 1032,
+          "y2": 842,
+          "stroke": "#B3BBAA",
+          "strokeWidth": 1.3
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 882,
+          "w": 984,
+          "text": "③ 换个问题，还会用吗？",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 957,
+          "w": 984,
+          "text": "尝试判断知识适用于什么情况，\n又有什么限制。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1100,
+          "w": 984,
+          "text": "对于技能类学习，还要看自己\n能否独立完成相应任务。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1240,
+          "w": 984,
+          "text": "不要只用学习的时长衡量成果，\n也要看看自己真正获得了什么能力。",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "color": "#52694F",
+          "align": "left",
+          "lineHeight": 1.35
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "学习，是为了\n不必永远从零开始",
+      "titleSize": 62,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 318,
+          "w": 984,
+          "text": "我们无法提前学会解决未来所有问题。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 425,
+          "w": 984,
+          "text": "但每一次真正的学习，\n都可能为理解下一个问题积累基础。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 652,
+          "w": 400,
+          "text": "过去学过的知识",
+          "fontSize": 42,
+          "fontWeight": 600,
+          "color": "#546D80",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 716,
+          "w": 400,
+          "text": "会影响我们",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#535A52",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "line",
+          "x1": 420,
+          "y1": 710,
+          "x2": 535,
+          "y2": 710,
+          "stroke": "#546D80",
+          "strokeWidth": 2.2
+        },
+        {
+          "type": "path",
+          "d": "M 535 598 L 535 830",
+          "stroke": "#546D80",
+          "strokeWidth": 2.2,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 535,
+          "y1": 598,
+          "x2": 608,
+          "y2": 598,
+          "stroke": "#546D80",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 535,
+          "y1": 710,
+          "x2": 608,
+          "y2": 710,
+          "stroke": "#546D80",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 535,
+          "y1": 830,
+          "x2": 608,
+          "y2": 830,
+          "stroke": "#546D80",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 644,
+          "y": 574,
+          "w": 380,
+          "text": "如何观察",
+          "fontSize": 42,
+          "fontWeight": 500,
+          "color": "#546D80",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 644,
+          "y": 686,
+          "w": 380,
+          "text": "如何判断",
+          "fontSize": 42,
+          "fontWeight": 500,
+          "color": "#546D80",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 644,
+          "y": 806,
+          "w": 388,
+          "text": "如何寻找答案",
+          "fontSize": 42,
+          "fontWeight": 500,
+          "color": "#546D80",
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1010,
+          "w": 984,
+          "text": "学习的意义，\n不只是让我们知道更多答案，\n也是让我们拥有面对未知的能力。",
+          "fontSize": 44,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.62
+        }
+      ]
+    }
+  ]
+}
