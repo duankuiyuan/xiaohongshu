@@ -1,0 +1,667 @@
+{
+  "meta": {
+    "topic": "愿你尝尽人世炊烟不染眉眼",
+    "publishTitle": "愿你尝尽人世炊烟不染眉眼",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "一个人经历生活的复杂与风霜之后，仍能保持眉眼清澈、内心温柔"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "愿你尝尽人世炊烟\n不染眉眼",
+      "titleSize": 76,
+      "titleColor": "rgba(0,0,0,0)",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/01.png",
+          "x": 0,
+          "y": 80,
+          "w": 1080,
+          "h": 1280,
+          "fit": "contain",
+          "opacity": 0.98
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 164,
+          "w": 984,
+          "text": "愿你",
+          "fontSize": 64,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 252,
+          "w": 984,
+          "text": "尝尽人世炊烟不染眉眼",
+          "fontSize": 78,
+          "fontWeight": 820,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 275,
+          "y1": 358,
+          "x2": 805,
+          "y2": 358,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "opacity": 0.82
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 392,
+          "w": 984,
+          "text": "走过人间百味，依然心有清欢。",
+          "fontSize": 31,
+          "fontWeight": 450,
+          "color": "#555A54",
+          "align": "center",
+          "maxLines": 1
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "见过复杂，依然保持善良",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/02.png",
+          "x": 10,
+          "y": 360,
+          "w": 750,
+          "h": 1000,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 60,
+          "text": "01",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 224,
+          "w": 912,
+          "text": "人生走得越远，越会发现人性的复杂。\n\n有人真诚，也有人虚伪；\n有人雪中送炭，也有人趋利避害。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 458,
+          "w": 912,
+          "text": "经历得多了，难免会有失望。\n\n但愿你不要因为见过几分凉薄，\n就否定所有温暖。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 550,
+          "y": 718,
+          "w": 430,
+          "text": "善良不是不懂人情世故，\n而是看懂了人情世故，\n依然愿意保留自己的善意。",
+          "fontSize": 29,
+          "fontWeight": 600,
+          "lineHeight": 1.46,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 570,
+          "y": 914,
+          "w": 390,
+          "text": "看清复杂，\n却不变得刻薄。",
+          "fontSize": 38,
+          "fontWeight": 820,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "经历失望，依然相信美好",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/03.png",
+          "x": 350,
+          "y": 370,
+          "w": 730,
+          "h": 974,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 60,
+          "text": "02",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 224,
+          "w": 912,
+          "text": "人生不可能事事如愿。\n\n有些期待注定落空，有些付出未必有回应，\n有些关系也终究走不到最后。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 414,
+          "w": 912,
+          "text": "我们无法决定别人如何对待自己，\n却可以决定如何面对这些经历。\n\n不必因为一次失望，就关闭自己的心门。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 620,
+          "w": 550,
+          "text": "也不必因为曾经受过伤，\n就认定真诚不值得。",
+          "fontSize": 31,
+          "fontWeight": 600,
+          "lineHeight": 1.44,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 782,
+          "w": 540,
+          "text": "不要让过去的不愉快，\n成为未来生活的底色。",
+          "fontSize": 36,
+          "fontWeight": 820,
+          "lineHeight": 1.36,
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "尝过生活的苦，依然热爱生活",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/04.png",
+          "x": 380,
+          "y": 350,
+          "w": 700,
+          "h": 934,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 60,
+          "text": "03",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 220,
+          "w": 912,
+          "text": "成年人的生活，大多没有想象中那么轻松。\n\n工作有压力，生活有琐碎，肩上有责任，\n心里也有许多不为人知的难处。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 406,
+          "w": 912,
+          "text": "但生活并不只有这些。",
+          "fontSize": 33,
+          "fontWeight": 760,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 474,
+          "w": 540,
+          "text": "一顿可口的饭菜，\n一次久违的相聚，\n一段独处的时光，\n一场恰到好处的日落。",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 690,
+          "w": 500,
+          "text": "这些看似普通的瞬间，\n同样值得珍惜。\n\n生活不必时时精彩，\n但希望你始终有感受美好的能力。",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 982,
+          "w": 470,
+          "text": "别只顾着赶路，\n也别忘了感受\n沿途的风景。",
+          "fontSize": 35,
+          "fontWeight": 820,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "经历得失，依然保持从容",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/05.png",
+          "x": 0,
+          "y": 380,
+          "w": 820,
+          "h": 960,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 60,
+          "text": "04",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 224,
+          "w": 912,
+          "text": "人生有太多无法两全的事情。\n\n有所得，就可能有所失；\n有些路走过了，才知道不适合；\n有些机会错过了，也未必意味着遗憾。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 458,
+          "w": 912,
+          "text": "慢慢明白，不是所有事情都需要争个输赢，\n也不是所有选择都需要证明正确。",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 650,
+          "w": 460,
+          "text": "允许事情有遗憾，\n允许人生有不完美。\n\n不被一时的得失困住，\n才能腾出心力继续向前。",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.44,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 954,
+          "w": 460,
+          "text": "人生不必事事圆满，\n懂得取舍也是一种成长。",
+          "fontSize": 35,
+          "fontWeight": 820,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "经历世事，依然不失本真",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/06.png",
+          "x": 300,
+          "y": 410,
+          "w": 780,
+          "h": 940,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 60,
+          "text": "05",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 224,
+          "w": 912,
+          "text": "走过一些路，遇见一些人，我们会慢慢改变。\n\n变得更加谨慎，更加理性，\n也更加懂得保护自己。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 408,
+          "w": 912,
+          "text": "但希望你不要在成长的过程中，\n逐渐丢失曾经珍视的东西。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 526,
+          "w": 912,
+          "text": "依然有自己的喜欢，依然有自己的原则，\n依然愿意为美好的事情心动。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 654,
+          "w": 560,
+          "text": "可以变得成熟，\n但不必变得世故。\n\n可以懂得保护自己，\n但不必失去真诚。",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 972,
+          "w": 390,
+          "text": "愿你越来越成熟，\n却没有变成自己\n曾经不喜欢的模样。",
+          "fontSize": 33,
+          "fontWeight": 820,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学会与平凡的人生和解",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/07.png",
+          "x": 350,
+          "y": 360,
+          "w": 730,
+          "h": 974,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 60,
+          "text": "06",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 224,
+          "w": 912,
+          "text": "不是每个人都能拥有轰轰烈烈的人生。\n\n有些日子没有惊喜，有些努力没有回报，\n有些梦想也许最终只是梦想。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 418,
+          "w": 912,
+          "text": "但平凡不意味着人生缺少价值。",
+          "fontSize": 32,
+          "fontWeight": 760,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 492,
+          "w": 490,
+          "text": "认真工作，好好吃饭，\n照顾自己在意的人，\n经营自己的生活。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 676,
+          "w": 450,
+          "text": "能够在普通的日子里\n找到属于自己的幸福，\n本身就是一种难得的能力。",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 870,
+          "w": 420,
+          "text": "不必总想着成为\n多么了不起的人。",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 1014,
+          "w": 430,
+          "text": "把平凡的日子过好，\n也是一种本事。",
+          "fontSize": 35,
+          "fontWeight": 820,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不染眉眼，\n是一种怎样的人生态度？",
+      "titleSize": 46,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/08.png",
+          "x": 390,
+          "y": 400,
+          "w": 690,
+          "h": 920,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 276,
+          "w": 912,
+          "text": "我们终究要走进人间烟火。\n\n去经历，去选择，去感受，去承担。",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 432,
+          "w": 912,
+          "text": "在这个过程中，我们会失望，会疲惫，会改变，\n也会慢慢看清许多事情。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 554,
+          "w": 912,
+          "text": "但愿我们在认识世界的复杂之后，不失内心的善良；\n在经历生活的风雨之后，不失对美好的期待；\n在看清人生的无常之后，依然认真地生活。",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 744,
+          "w": 470,
+          "text": "所谓不染眉眼，\n不是从未经历风霜，\n而是历经风霜之后，\n依然没有弄丢自己。",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 1010,
+          "w": 390,
+          "text": "愿你尝尽人世炊烟，\n眉眼依旧清澈，\n内心依然温柔。",
+          "fontSize": 34,
+          "fontWeight": 820,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
