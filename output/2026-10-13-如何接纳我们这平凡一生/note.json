@@ -1,0 +1,1229 @@
+{
+  "meta": {
+    "topic": "如何接纳我们这平凡一生",
+    "publishTitle": "如何接纳我们这平凡一生",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "呈现曾经期待的人生与真实经历的人生之间的落差，并思考没有活成期待中的模样时，该如何看待这一生。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何接纳我们这平凡一生",
+      "titleSize": 70,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 284,
+          "w": 414,
+          "text": "我们曾以为",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 594,
+          "y": 284,
+          "w": 414,
+          "text": "后来才发现",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 128,
+          "y1": 344,
+          "x2": 430,
+          "y2": 344,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 650,
+          "y1": 344,
+          "x2": 952,
+          "y2": 344,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 310,
+          "x2": 540,
+          "y2": 754,
+          "stroke": "#B9B4A9",
+          "strokeWidth": 1.5,
+          "strokeDasharray": "6 10"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 405,
+          "w": 374,
+          "text": "人生有很多种可能",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 526,
+          "w": 374,
+          "text": "梦想会实现",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 647,
+          "w": 374,
+          "text": "努力有回报",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 614,
+          "y": 405,
+          "w": 374,
+          "text": "有些愿望无法完成",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 614,
+          "y": 526,
+          "w": 374,
+          "text": "有些努力会落空",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 614,
+          "y": 647,
+          "w": 374,
+          "text": "许多日子平淡重复",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 279 734 C 330 790, 430 822, 540 842",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 801 734 C 750 790, 650 822, 540 842",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 842,
+          "r": 9,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 910,
+          "w": 896,
+          "text": "如果没能活成期待中的模样，\n我们该如何看待这一生？",
+          "fontSize": 45,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "别用一时的失意，定义整个人生",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 228,
+          "w": 936,
+          "text": "人生不如意的时候，我们很容易用眼前的一小段，\n否定自己走过的全部。",
+          "fontSize": 35,
+          "fontWeight": 420,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 365,
+          "w": 270,
+          "text": "过去的自己",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 348,
+          "w": 300,
+          "text": "眼前的处境",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 738,
+          "y": 365,
+          "w": 270,
+          "text": "尚未展开的未来",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 110,
+          "y1": 438,
+          "x2": 970,
+          "y2": 438,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 438,
+          "y1": 438,
+          "x2": 642,
+          "y2": 438,
+          "stroke": "#B97855",
+          "strokeWidth": 9
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 438,
+          "r": 8,
+          "fill": "#718395"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 438,
+          "r": 11,
+          "fill": "#B97855"
+        },
+        {
+          "type": "circle",
+          "cx": 970,
+          "cy": 438,
+          "r": 8,
+          "fill": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 484,
+          "w": 936,
+          "text": "人生很长，眼前的处境只是其中的一部分。",
+          "fontSize": 34,
+          "fontWeight": 650,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 586,
+          "w": 258,
+          "text": "一次失败",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "arrow",
+          "x1": 352,
+          "y1": 608,
+          "x2": 446,
+          "y2": 608,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 476,
+          "y": 586,
+          "w": 510,
+          "text": "就怀疑自己的能力",
+          "fontSize": 35,
+          "fontWeight": 500,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 680,
+          "w": 258,
+          "text": "一段日子不好",
+          "fontSize": 35,
+          "fontWeight": 700,
+          "color": "#252724"
+        },
+        {
+          "type": "arrow",
+          "x1": 352,
+          "y1": 702,
+          "x2": 446,
+          "y2": 702,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 476,
+          "y": 680,
+          "w": 510,
+          "text": "就否定这些年的努力",
+          "fontSize": 35,
+          "fontWeight": 500,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 782,
+          "x2": 1008,
+          "y2": 782,
+          "stroke": "#B9B4A9",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 840,
+          "w": 896,
+          "text": "你可以对现在的生活不满意，\n但不必因此否定过去的自己，\n更不必提前判定未来。",
+          "fontSize": 38,
+          "fontWeight": 540,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1092,
+          "w": 896,
+          "text": "一时的失意，\n不是整个人生的结论。",
+          "fontSize": 48,
+          "fontWeight": 780,
+          "lineHeight": 1.45,
+          "color": "#879B82",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些愿望，可能真的实现不了",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 228,
+          "w": 936,
+          "text": "年轻时，我们总觉得人生有无限可能：去更远的地方，\n做喜欢的事，成为自己期待中的人。",
+          "fontSize": 34,
+          "fontWeight": 430,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "textBox",
+          "x": 72,
+          "y": 382,
+          "w": 380,
+          "h": 108,
+          "text": "没能实现曾经的愿望",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.5,
+          "radius": 54
+        },
+        {
+          "type": "text",
+          "x": 470,
+          "y": 395,
+          "w": 140,
+          "text": "≠",
+          "fontSize": 58,
+          "fontWeight": 500,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 628,
+          "y": 382,
+          "w": 380,
+          "h": 108,
+          "text": "如今的人生失去价值",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 54
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 538,
+          "w": 936,
+          "text": "随着年龄增长，责任与牵绊增多。\n有些梦想渐渐远去，有些选择再也无法重来。",
+          "fontSize": 34,
+          "fontWeight": 430,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 688,
+          "w": 896,
+          "text": "我们当然可以遗憾，也不必假装自己从未期待过。",
+          "fontSize": 34,
+          "fontWeight": 600,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 760,
+          "x2": 540,
+          "y2": 812,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 812,
+          "x2": 280,
+          "y2": 858,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 812,
+          "x2": 800,
+          "y2": 858,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 872,
+          "w": 416,
+          "text": "怀念没有实现的可能",
+          "fontSize": 36,
+          "fontWeight": 720,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 592,
+          "y": 872,
+          "w": 416,
+          "text": "认真对待眼前的生活",
+          "fontSize": 36,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 940,
+          "w": 416,
+          "text": "承认遗憾存在",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 592,
+          "y": 940,
+          "w": 416,
+          "text": "珍惜真实的现在",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1058,
+          "w": 896,
+          "text": "愿望没有实现，\n不代表人生失去了价值。",
+          "fontSize": 47,
+          "fontWeight": 780,
+          "lineHeight": 1.46,
+          "color": "#718395",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "人生允许有一段没有结果的日子",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 228,
+          "w": 936,
+          "text": "我们习惯用结果衡量生活：学习要有进步，努力要有回报，\n付出的时间最好都能有所收获。",
+          "fontSize": 34,
+          "fontWeight": 430,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 360,
+          "w": 360,
+          "text": "一段普通的日子",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#718395"
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 432,
+          "x2": 190,
+          "y2": 980,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 190,
+          "cy": 478,
+          "r": 11,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 190,
+          "cy": 630,
+          "r": 11,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 190,
+          "cy": 782,
+          "r": 11,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 190,
+          "cy": 934,
+          "r": 11,
+          "fill": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 250,
+          "y": 452,
+          "w": 450,
+          "text": "按时上班",
+          "fontSize": 37,
+          "fontWeight": 650,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 250,
+          "y": 604,
+          "w": 450,
+          "text": "认真吃饭",
+          "fontSize": 37,
+          "fontWeight": 650,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 250,
+          "y": 756,
+          "w": 450,
+          "text": "照顾家人",
+          "fontSize": 37,
+          "fontWeight": 650,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 250,
+          "y": 908,
+          "w": 450,
+          "text": "过着重复而普通的生活",
+          "fontSize": 37,
+          "fontWeight": 650,
+          "color": "#252724"
+        },
+        {
+          "type": "path",
+          "d": "M 884 448 L 924 448 L 924 964 L 884 964",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 720,
+          "y": 642,
+          "w": 164,
+          "text": "没有掌声\n没有成绩",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.6,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1032,
+          "x2": 1008,
+          "y2": 1032,
+          "stroke": "#B9B4A9",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1074,
+          "w": 896,
+          "text": "不是每一段日子都必须有所成就，\n才值得被认真度过。",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1222,
+          "w": 896,
+          "text": "这些普通日子，同样构成真实的一生。",
+          "fontSize": 40,
+          "fontWeight": 760,
+          "color": "#879B82",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "乌云还在，生活也可以有光",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 228,
+          "w": 936,
+          "text": "我们总以为，等生活变好了，才能真正感受到幸福。",
+          "fontSize": 36,
+          "fontWeight": 470,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 342,
+          "w": 280,
+          "text": "等工作稳定",
+          "fontSize": 32,
+          "fontWeight": 600,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 400,
+          "y": 342,
+          "w": 280,
+          "text": "等烦恼消失",
+          "fontSize": 32,
+          "fontWeight": 600,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 728,
+          "y": 342,
+          "w": 280,
+          "text": "等一切如愿",
+          "fontSize": 32,
+          "fontWeight": 600,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 170,
+          "y1": 406,
+          "x2": 910,
+          "y2": 406,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "strokeDasharray": "4 10"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 466,
+          "w": 896,
+          "text": "可人生很少有万事圆满的时候。",
+          "fontSize": 38,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 340,
+          "y": 580,
+          "w": 400,
+          "text": "同一段生活",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 126,
+          "y1": 724,
+          "x2": 954,
+          "y2": 724,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 252,
+          "y1": 675,
+          "x2": 252,
+          "y2": 724,
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 494,
+          "y1": 675,
+          "x2": 494,
+          "y2": 724,
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "circle",
+          "cx": 252,
+          "cy": 724,
+          "r": 8,
+          "fill": "#718395"
+        },
+        {
+          "type": "circle",
+          "cx": 494,
+          "cy": 724,
+          "r": 8,
+          "fill": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 628,
+          "w": 272,
+          "text": "烦恼仍在",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 358,
+          "y": 628,
+          "w": 272,
+          "text": "心中仍有遗憾",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 606,
+          "y1": 724,
+          "x2": 606,
+          "y2": 776,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 764,
+          "y1": 724,
+          "x2": 764,
+          "y2": 776,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 922,
+          "y1": 724,
+          "x2": 922,
+          "y2": 776,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "circle",
+          "cx": 606,
+          "cy": 724,
+          "r": 8,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 764,
+          "cy": 724,
+          "r": 8,
+          "fill": "#879B82"
+        },
+        {
+          "type": "circle",
+          "cx": 922,
+          "cy": 724,
+          "r": 8,
+          "fill": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 792,
+          "w": 172,
+          "text": "温暖午后",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 678,
+          "y": 792,
+          "w": 172,
+          "text": "喜欢的饭",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 836,
+          "y": 792,
+          "w": 172,
+          "text": "真诚相聚",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 940,
+          "w": 896,
+          "text": "生活的美好，不是因为它没有缺憾，\n而是即使存在缺憾，\n依然有值得珍惜的部分。",
+          "fontSize": 41,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "接受人生无常，不是放弃期待",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 228,
+          "w": 936,
+          "text": "我们无法决定每一次努力的结果，\n也无法保证所有期待都能实现。",
+          "fontSize": 35,
+          "fontWeight": 430,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 364,
+          "w": 896,
+          "text": "接纳平凡，不是向生活认输",
+          "fontSize": 39,
+          "fontWeight": 740,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 340,
+          "y": 438,
+          "w": 400,
+          "text": "而是慢慢学会区分",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 494,
+          "x2": 540,
+          "y2": 538,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 538,
+          "x2": 282,
+          "y2": 584,
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 538,
+          "x2": 798,
+          "y2": 584,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "textBox",
+          "x": 72,
+          "y": 584,
+          "w": 420,
+          "h": 96,
+          "text": "无法改变的事情",
+          "fontSize": 36,
+          "fontWeight": 720,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 48
+        },
+        {
+          "type": "textBox",
+          "x": 588,
+          "y": 584,
+          "w": 420,
+          "h": 96,
+          "text": "依然可以选择的事情",
+          "fontSize": 36,
+          "fontWeight": 720,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.5,
+          "radius": 48
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 734,
+          "w": 380,
+          "text": "接受过去的遗憾\n不再苛求事事如愿",
+          "fontSize": 35,
+          "fontWeight": 600,
+          "lineHeight": 1.55,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 608,
+          "y": 734,
+          "w": 380,
+          "text": "保留未来的可能\n继续成长、认真生活",
+          "fontSize": 35,
+          "fontWeight": 600,
+          "lineHeight": 1.55,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 924,
+          "w": 300,
+          "text": "接纳无常",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 708,
+          "y": 924,
+          "w": 300,
+          "text": "保留期待",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 240,
+          "y1": 1000,
+          "x2": 840,
+          "y2": 1000,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 1000,
+          "r": 8,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 380,
+          "y": 1027,
+          "w": 320,
+          "text": "可以同时存在",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1105,
+          "w": 896,
+          "text": "接受过去的遗憾，不代表放弃未来的可能。\n承认自己的普通，也不意味着停止成长。",
+          "fontSize": 36,
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1252,
+          "w": 896,
+          "text": "依然愿意认真生活。",
+          "fontSize": 43,
+          "fontWeight": 780,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "平凡，从来不是人生的缺憾",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 228,
+          "w": 936,
+          "text": "我们终其一生，也许都无法成为曾经期待中的自己。",
+          "fontSize": 35,
+          "fontWeight": 470,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 338,
+          "w": 896,
+          "text": "人生不是一场必须证明什么的比赛，\n也不是只有被人羡慕，才算值得。",
+          "fontSize": 40,
+          "fontWeight": 730,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 210,
+          "y1": 536,
+          "x2": 870,
+          "y2": 536,
+          "stroke": "#A9B3A4",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 594,
+          "w": 896,
+          "text": "接纳平凡，不是承认这一生不够好，\n而是终于明白：",
+          "fontSize": 38,
+          "fontWeight": 570,
+          "lineHeight": 1.52,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 340,
+          "y": 768,
+          "w": 400,
+          "text": "我们不必活成",
+          "fontSize": 34,
+          "fontWeight": 600,
+          "color": "#6C706A",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 180,
+          "y": 830,
+          "w": 720,
+          "text": "多么了不起的模样",
+          "fontSize": 47,
+          "fontWeight": 780,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 906,
+          "x2": 540,
+          "y2": 948,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 400,
+          "y": 962,
+          "w": 280,
+          "text": "才值得",
+          "fontSize": 32,
+          "fontWeight": 600,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 1014,
+          "x2": 540,
+          "y2": 1056,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 1082,
+          "w": 800,
+          "text": "好好度过这一生",
+          "fontSize": 54,
+          "fontWeight": 800,
+          "color": "#879B82",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
