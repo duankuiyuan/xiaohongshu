@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "topic": "如何看待孩子的成绩、努力与天赋",
+    "publishTitle": "如何看待孩子的成绩、努力与天赋？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助家长理解成绩、努力和天赋分别能说明什么，以及怎样从中发现问题、理解过程并调整支持方式"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何看待孩子的\n成绩、努力与天赋？",
+      "titleSize": 70,
+      "elements": [
+        {
+          "type": "text",
+          "x": 82,
+          "y": 370,
+          "w": 916,
+          "text": "不要用成绩定义孩子，不要用努力要求孩子，\n也不要用天赋限制孩子。",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 118,
+          "y1": 468,
+          "x2": 962,
+          "y2": 468,
+          "stroke": "#252724",
+          "strokeWidth": 2,
+          "opacity": 0.28
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 496,
+          "w": 780,
+          "minHeight": 94,
+          "paddingX": 26,
+          "paddingY": 16,
+          "text": "三者都重要，但都不能被简单化理解",
+          "fontSize": 35,
+          "fontWeight": 850,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#252724",
+          "strokeWidth": 2.6,
+          "radius": 22
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 594,
+          "x2": 540,
+          "y2": 650,
+          "stroke": "#252724",
+          "strokeWidth": 3.2
+        },
+        {
+          "type": "line",
+          "x1": 210,
+          "y1": 650,
+          "x2": 870,
+          "y2": 650,
+          "stroke": "#252724",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "line",
+          "x1": 210,
+          "y1": 650,
+          "x2": 210,
+          "y2": 690,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 650,
+          "x2": 540,
+          "y2": 690,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 870,
+          "y1": 650,
+          "x2": 870,
+          "y2": 690,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "rect",
+          "x": 56,
+          "y": 690,
+          "w": 308,
+          "h": 164,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2.6,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 76,
+          "y": 710,
+          "w": 268,
+          "text": "成绩",
+          "fontSize": 43,
+          "fontWeight": 900,
+          "color": "#879B82",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 104,
+          "y1": 774,
+          "x2": 316,
+          "y2": 774,
+          "stroke": "#879B82",
+          "strokeWidth": 1.8,
+          "opacity": 0.55
+        },
+        {
+          "type": "text",
+          "x": 76,
+          "y": 795,
+          "w": 268,
+          "text": "学习表现的反馈",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "rect",
+          "x": 386,
+          "y": 690,
+          "w": 308,
+          "h": 164,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2.6,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 406,
+          "y": 710,
+          "w": 268,
+          "text": "努力",
+          "fontSize": 43,
+          "fontWeight": 900,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 434,
+          "y1": 774,
+          "x2": 646,
+          "y2": 774,
+          "stroke": "#B97855",
+          "strokeWidth": 1.8,
+          "opacity": 0.55
+        },
+        {
+          "type": "text",
+          "x": 406,
+          "y": 795,
+          "w": 268,
+          "text": "学习过程的投入",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "rect",
+          "x": 716,
+          "y": 690,
+          "w": 308,
+          "h": 164,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.6,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 736,
+          "y": 710,
+          "w": 268,
+          "text": "天赋",
+          "fontSize": 43,
+          "fontWeight": 900,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 764,
+          "y1": 774,
+          "x2": 976,
+          "y2": 774,
+          "stroke": "#718395",
+          "strokeWidth": 1.8,
+          "opacity": 0.55
+        },
+        {
+          "type": "text",
+          "x": 736,
+          "y": 795,
+          "w": 268,
+          "text": "个体差异的表现",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 890,
+          "w": 300,
+          "text": "看掌握了什么\n看问题出在哪里",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "lineHeight": 1.72,
+          "color": "#53644F",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 890,
+          "w": 300,
+          "text": "不只看时间长短\n更要看方法是否有效",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "lineHeight": 1.72,
+          "color": "#8E5B40",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 720,
+          "y": 890,
+          "w": 300,
+          "text": "承认差异存在\n不能过早下结论",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "lineHeight": 1.72,
+          "color": "#526779",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 210,
+          "y1": 1004,
+          "x2": 210,
+          "y2": 1045,
+          "stroke": "#879B82",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 1004,
+          "x2": 540,
+          "y2": 1045,
+          "stroke": "#B97855",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 870,
+          "y1": 1004,
+          "x2": 870,
+          "y2": 1045,
+          "stroke": "#718395",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 210,
+          "y1": 1045,
+          "x2": 870,
+          "y2": 1045,
+          "stroke": "#252724",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 1045,
+          "x2": 540,
+          "y2": 1092,
+          "stroke": "#252724",
+          "strokeWidth": 3.2
+        },
+        {
+          "type": "text",
+          "x": 160,
+          "y": 1100,
+          "w": 760,
+          "text": "家长真正要做的",
+          "fontSize": 32,
+          "fontWeight": 850,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "relationRow",
+          "x": 74,
+          "y": 1174,
+          "w": 932,
+          "fontSize": 31,
+          "fontWeight": 850,
+          "lineHeight": 1.35,
+          "items": [
+            { "text": "发现问题", "w": 220, "color": "#879B82" },
+            { "text": "理解过程", "w": 220, "color": "#B97855" },
+            { "text": "调整支持方式", "w": 270, "color": "#718395" }
+          ],
+          "arrows": [
+            { "w": 108, "paddingX": 18, "stroke": "#879B82", "strokeWidth": 3.2 },
+            { "w": 108, "paddingX": 18, "stroke": "#718395", "strokeWidth": 3.2 }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么家长容易陷入两个极端？",
+      "titleSize": 52,
+      "elements": [
+        { "type": "text", "x": 150, "y": 66, "w": 70, "text": "01", "fontSize": 28, "fontWeight": 750, "color": "#879B82", "letterSpacing": 2, "maxLines": 1 },
+        { "type": "text", "x": 96, "y": 230, "w": 888, "text": "孩子花了很多时间学习，\n成绩却没有明显提高。", "fontSize": 32, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 540, "y1": 332, "x2": 540, "y2": 386, "stroke": "#252724", "strokeWidth": 2.8 },
+        { "type": "line", "x1": 290, "y1": 386, "x2": 790, "y2": 386, "stroke": "#252724", "strokeWidth": 2.8 },
+        { "type": "arrow", "x1": 290, "y1": 386, "x2": 290, "y2": 424, "stroke": "#B97855", "strokeWidth": 3 },
+        { "type": "arrow", "x1": 790, "y1": 386, "x2": 790, "y2": 424, "stroke": "#718395", "strokeWidth": 3 },
+        { "type": "rect", "x": 66, "y": 424, "w": 448, "h": 180, "fill": "none", "stroke": "#B97855", "strokeWidth": 2.4, "radius": 24 },
+        { "type": "text", "x": 90, "y": 446, "w": 400, "text": "第一种：孩子还不够努力", "fontSize": 32, "fontWeight": 850, "color": "#8E5B40", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 116, "y1": 500, "x2": 464, "y2": 500, "stroke": "#B97855", "strokeWidth": 1.8, "opacity": 0.5 },
+        { "type": "text", "x": 100, "y": 520, "w": 380, "text": "增加学习时间和练习量，\n希望换来更好成绩。", "fontSize": 28, "fontWeight": 560, "lineHeight": 1.4, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "rect", "x": 566, "y": 424, "w": 448, "h": 180, "fill": "none", "stroke": "#718395", "strokeWidth": 2.4, "radius": 24 },
+        { "type": "text", "x": 590, "y": 446, "w": 400, "text": "第二种：孩子可能没有天赋", "fontSize": 32, "fontWeight": 850, "color": "#526779", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 616, "y1": 500, "x2": 964, "y2": 500, "stroke": "#718395", "strokeWidth": 1.8, "opacity": 0.5 },
+        { "type": "text", "x": 600, "y": 520, "w": 380, "text": "看到别人学得轻松，\n便怀疑孩子不够聪明。", "fontSize": 28, "fontWeight": 560, "lineHeight": 1.4, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 290, "y1": 604, "x2": 290, "y2": 654, "stroke": "#B97855", "strokeWidth": 2.5 },
+        { "type": "line", "x1": 790, "y1": 604, "x2": 790, "y2": 654, "stroke": "#718395", "strokeWidth": 2.5 },
+        { "type": "line", "x1": 290, "y1": 654, "x2": 790, "y2": 654, "stroke": "#252724", "strokeWidth": 2.5 },
+        { "type": "arrow", "x1": 540, "y1": 654, "x2": 540, "y2": 704, "stroke": "#252724", "strokeWidth": 3 },
+        { "type": "text", "x": 140, "y": 716, "w": 800, "text": "但这两种判断都可能过于简单", "fontSize": 38, "fontWeight": 900, "color": "#252724", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 112, "y1": 788, "x2": 968, "y2": 788, "stroke": "#252724", "strokeWidth": 1.8, "opacity": 0.25 },
+        { "type": "text", "x": 120, "y": 826, "w": 840, "text": "成绩不仅与努力有关，也受到多项因素影响", "fontSize": 31, "fontWeight": 760, "color": "#383B37", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 86, "y": 908, "w": 908, "text": "知识基础   ·   学习方法   ·   教学方式", "fontSize": 31, "fontWeight": 820, "color": "#879B82", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 86, "y": 972, "w": 908, "text": "练习质量   ·   个体差异", "fontSize": 31, "fontWeight": 820, "color": "#718395", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 210, "y1": 1046, "x2": 870, "y2": 1046, "stroke": "#B97855", "strokeWidth": 2.4, "opacity": 0.55 },
+        { "type": "text", "x": 120, "y": 1084, "w": 840, "text": "没有弄清问题就急着评价孩子，\n可能会忽略真正需要解决的事情。", "fontSize": 32, "fontWeight": 790, "lineHeight": 1.46, "color": "#252724", "align": "center", "maxLines": 2 }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "应该怎样看待孩子的成绩？",
+      "titleSize": 52,
+      "elements": [
+        { "type": "text", "x": 150, "y": 66, "w": 70, "text": "02", "fontSize": 28, "fontWeight": 750, "color": "#879B82", "letterSpacing": 2, "maxLines": 1 },
+        { "type": "text", "x": 110, "y": 230, "w": 860, "text": "成绩是学习状况的反馈，\n不是对孩子能力的最终评价。", "fontSize": 35, "fontWeight": 850, "lineHeight": 1.42, "color": "#252724", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 78, "y": 350, "w": 924, "text": "特定时间  ＋  特定内容  ＋  评价方式  →  一次表现", "fontSize": 29, "fontWeight": 720, "color": "#718395", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 96, "y1": 418, "x2": 984, "y2": 418, "stroke": "#252724", "strokeWidth": 1.8, "opacity": 0.24 },
+        { "type": "line", "x1": 104, "y1": 470, "x2": 104, "y2": 618, "stroke": "#879B82", "strokeWidth": 5 },
+        { "type": "text", "x": 136, "y": 458, "w": 800, "text": "1｜看掌握情况", "fontSize": 34, "fontWeight": 860, "color": "#53644F", "maxLines": 1 },
+        { "type": "text", "x": 136, "y": 516, "w": 820, "text": "哪些知识已经真正理解？\n哪些还停留在记忆和模仿阶段？", "fontSize": 30, "fontWeight": 580, "lineHeight": 1.46, "color": "#383B37", "maxLines": 2 },
+        { "type": "line", "x1": 104, "y1": 684, "x2": 104, "y2": 832, "stroke": "#B97855", "strokeWidth": 5 },
+        { "type": "text", "x": 136, "y": 672, "w": 800, "text": "2｜看问题所在", "fontSize": 34, "fontWeight": 860, "color": "#8E5B40", "maxLines": 1 },
+        { "type": "text", "x": 136, "y": 730, "w": 820, "text": "失分来自知识、解题思路，\n还是审题、计算和表达？", "fontSize": 30, "fontWeight": 580, "lineHeight": 1.46, "color": "#383B37", "maxLines": 2 },
+        { "type": "line", "x1": 104, "y1": 898, "x2": 104, "y2": 1046, "stroke": "#718395", "strokeWidth": 5 },
+        { "type": "text", "x": 136, "y": 886, "w": 800, "text": "3｜看变化趋势", "fontSize": 34, "fontWeight": 860, "color": "#526779", "maxLines": 1 },
+        { "type": "text", "x": 136, "y": 944, "w": 820, "text": "哪些方面有了进步？\n哪些问题反复出现、还需要培养？", "fontSize": 30, "fontWeight": 580, "lineHeight": 1.46, "color": "#383B37", "maxLines": 2 },
+        { "type": "text", "x": 160, "y": 1092, "w": 760, "text": "不要只问考了多少分，更要看：", "fontSize": 29, "fontWeight": 700, "color": "#383B37", "align": "center", "maxLines": 1 },
+        {
+          "type": "relationRow",
+          "x": 76,
+          "y": 1158,
+          "w": 928,
+          "fontSize": 30,
+          "fontWeight": 850,
+          "lineHeight": 1.35,
+          "items": [
+            { "text": "分数", "w": 150, "color": "#252724" },
+            { "text": "学会了什么", "w": 250, "color": "#879B82" },
+            { "text": "还有什么没学会", "w": 300, "color": "#718395" }
+          ],
+          "arrows": [
+            { "w": 112, "paddingX": 18, "stroke": "#879B82", "strokeWidth": 3 },
+            { "w": 112, "paddingX": 18, "stroke": "#718395", "strokeWidth": 3 }
+          ]
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "应该怎样看待孩子的努力？",
+      "titleSize": 52,
+      "elements": [
+        { "type": "text", "x": 150, "y": 66, "w": 70, "text": "03", "fontSize": 28, "fontWeight": 750, "color": "#879B82", "letterSpacing": 2, "maxLines": 1 },
+        { "type": "text", "x": 90, "y": 230, "w": 900, "text": "学习时间长  ≠  学习效果好", "fontSize": 42, "fontWeight": 900, "color": "#252724", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 120, "y": 300, "w": 840, "text": "问题可能不是投入不够，而是投入没有有效转化。", "fontSize": 29, "fontWeight": 650, "color": "#718395", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 90, "y1": 368, "x2": 990, "y2": 368, "stroke": "#252724", "strokeWidth": 1.8, "opacity": 0.23 },
+        { "type": "line", "x1": 102, "y1": 414, "x2": 102, "y2": 530, "stroke": "#B97855", "strokeWidth": 5 },
+        { "type": "text", "x": 130, "y": 402, "w": 380, "text": "只看例题和答案", "fontSize": 29, "fontWeight": 820, "color": "#8E5B40", "maxLines": 1 },
+        { "type": "text", "x": 130, "y": 456, "w": 380, "text": "没有独立思考", "fontSize": 28, "fontWeight": 560, "color": "#383B37", "maxLines": 1 },
+        { "type": "line", "x1": 562, "y1": 414, "x2": 562, "y2": 530, "stroke": "#718395", "strokeWidth": 5 },
+        { "type": "text", "x": 590, "y": 402, "w": 380, "text": "只抄正确答案", "fontSize": 29, "fontWeight": 820, "color": "#526779", "maxLines": 1 },
+        { "type": "text", "x": 590, "y": 456, "w": 380, "text": "没有弄清错误原因", "fontSize": 28, "fontWeight": 560, "color": "#383B37", "maxLines": 1 },
+        { "type": "line", "x1": 102, "y1": 570, "x2": 102, "y2": 686, "stroke": "#879B82", "strokeWidth": 5 },
+        { "type": "text", "x": 130, "y": 558, "w": 390, "text": "反复练已掌握内容", "fontSize": 29, "fontWeight": 820, "color": "#53644F", "maxLines": 1 },
+        { "type": "text", "x": 130, "y": 612, "w": 390, "text": "没有针对薄弱环节", "fontSize": 28, "fontWeight": 560, "color": "#383B37", "maxLines": 1 },
+        { "type": "line", "x1": 562, "y1": 570, "x2": 562, "y2": 686, "stroke": "#B97855", "strokeWidth": 5 },
+        { "type": "text", "x": 590, "y": 558, "w": 380, "text": "学完之后没有检验", "fontSize": 29, "fontWeight": 820, "color": "#8E5B40", "maxLines": 1 },
+        { "type": "text", "x": 590, "y": 612, "w": 380, "text": "以为会了却不能独立运用", "fontSize": 28, "fontWeight": 560, "color": "#383B37", "maxLines": 1 },
+        { "type": "line", "x1": 90, "y1": 730, "x2": 990, "y2": 730, "stroke": "#252724", "strokeWidth": 1.8, "opacity": 0.23 },
+        { "type": "text", "x": 100, "y": 764, "w": 880, "text": "真正有效的学习，需要形成一个过程", "fontSize": 32, "fontWeight": 820, "color": "#252724", "align": "center", "maxLines": 1 },
+        {
+          "type": "relationRow",
+          "x": 50,
+          "y": 840,
+          "w": 980,
+          "fontSize": 28,
+          "fontWeight": 820,
+          "lineHeight": 1.32,
+          "items": [
+            { "text": "明确目标", "w": 114, "color": "#879B82" },
+            { "text": "选择方法", "w": 114, "color": "#879B82" },
+            { "text": "主动练习", "w": 114, "color": "#B97855" },
+            { "text": "获取反馈", "w": 114, "color": "#B97855" },
+            { "text": "发现问题", "w": 114, "color": "#718395" },
+            { "text": "调整改进", "w": 114, "color": "#718395" }
+          ],
+          "arrows": [
+            { "w": 58, "paddingX": 8, "stroke": "#879B82", "strokeWidth": 2.8 },
+            { "w": 58, "paddingX": 8, "stroke": "#879B82", "strokeWidth": 2.8 },
+            { "w": 58, "paddingX": 8, "stroke": "#B97855", "strokeWidth": 2.8 },
+            { "w": 58, "paddingX": 8, "stroke": "#718395", "strokeWidth": 2.8 },
+            { "w": 58, "paddingX": 8, "stroke": "#718395", "strokeWidth": 2.8 }
+          ]
+        },
+        { "type": "line", "x1": 150, "y1": 938, "x2": 930, "y2": 938, "stroke": "#879B82", "strokeWidth": 2, "opacity": 0.4 },
+        { "type": "text", "x": 120, "y": 980, "w": 840, "text": "家长不仅要看花了多少时间，\n更要看这些时间带来了什么变化。", "fontSize": 31, "fontWeight": 680, "lineHeight": 1.45, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 110, "y": 1114, "w": 860, "text": "已经很努力却没有效果时，\n先检查学习过程。", "fontSize": 35, "fontWeight": 880, "lineHeight": 1.45, "color": "#B97855", "align": "center", "maxLines": 2 }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "应该怎样看待孩子的天赋？",
+      "titleSize": 52,
+      "elements": [
+        { "type": "text", "x": 150, "y": 66, "w": 70, "text": "04", "fontSize": 28, "fontWeight": 750, "color": "#879B82", "letterSpacing": 2, "maxLines": 1 },
+        { "type": "text", "x": 110, "y": 230, "w": 860, "text": "承认个体差异，\n但不要过早给孩子设定能力边界。", "fontSize": 35, "fontWeight": 860, "lineHeight": 1.42, "color": "#252724", "align": "center", "maxLines": 2 },
+        {
+          "type": "relationRow",
+          "x": 52,
+          "y": 380,
+          "w": 976,
+          "fontSize": 29,
+          "fontWeight": 850,
+          "lineHeight": 1.36,
+          "items": [
+            { "text": "差异确实存在", "w": 240, "color": "#879B82" },
+            { "text": "当前表现受多项因素影响", "w": 300, "color": "#B97855" },
+            { "text": "不能过早下结论", "w": 260, "color": "#718395" }
+          ],
+          "arrows": [
+            { "w": 80, "paddingX": 12, "stroke": "#879B82", "strokeWidth": 3 },
+            { "w": 80, "paddingX": 12, "stroke": "#718395", "strokeWidth": 3 }
+          ]
+        },
+        { "type": "line", "x1": 370, "y1": 482, "x2": 370, "y2": 640, "stroke": "#252724", "strokeWidth": 1.5, "opacity": 0.2 },
+        { "type": "line", "x1": 710, "y1": 482, "x2": 710, "y2": 640, "stroke": "#252724", "strokeWidth": 1.5, "opacity": 0.2 },
+        { "type": "text", "x": 58, "y": 500, "w": 300, "text": "语言理解、空间思维、\n掌握新知识的速度不同", "fontSize": 28, "fontWeight": 600, "lineHeight": 1.45, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 390, "y": 500, "w": 300, "text": "知识基础、学习经历、\n教学环境、练习机会", "fontSize": 28, "fontWeight": 600, "lineHeight": 1.45, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 730, "y": 500, "w": 292, "text": "阶段性表现，\n不能直接定义能力", "fontSize": 28, "fontWeight": 600, "lineHeight": 1.45, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 110, "y1": 666, "x2": 970, "y2": 666, "stroke": "#252724", "strokeWidth": 1.8, "opacity": 0.22 },
+        { "type": "text", "x": 86, "y": 710, "w": 908, "text": "某个阶段表现不好  ≠  缺乏相应的学习能力", "fontSize": 34, "fontWeight": 850, "color": "#526779", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 70, "y": 790, "w": 940, "text": "某一门学科暂时落后  ≠  不适合学习这门学科", "fontSize": 32, "fontWeight": 820, "color": "#8E5B40", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 150, "y1": 870, "x2": 930, "y2": 870, "stroke": "#879B82", "strokeWidth": 2, "opacity": 0.35 },
+        { "type": "text", "x": 100, "y": 910, "w": 880, "text": "认识天赋和个体差异，是为了理解孩子的特点，\n不是判断孩子能走多远。", "fontSize": 30, "fontWeight": 680, "lineHeight": 1.48, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 150, "y1": 1046, "x2": 930, "y2": 1046, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.35 },
+        { "type": "text", "x": 130, "y": 1084, "w": 820, "text": "尊重差异  ≠  降低期待", "fontSize": 36, "fontWeight": 900, "color": "#879B82", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 130, "y": 1168, "w": 820, "text": "认识不足  ≠  放弃培养", "fontSize": 36, "fontWeight": 900, "color": "#718395", "align": "center", "maxLines": 1 }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "家长应该怎样结合这三件事？",
+      "titleSize": 52,
+      "elements": [
+        { "type": "text", "x": 150, "y": 66, "w": 70, "text": "05", "fontSize": 28, "fontWeight": 750, "color": "#879B82", "letterSpacing": 2, "maxLines": 1 },
+        { "type": "text", "x": 100, "y": 230, "w": 880, "text": "成绩、努力和天赋不能孤立看待。", "fontSize": 33, "fontWeight": 820, "color": "#252724", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 80, "y": 314, "w": 126, "text": "第一步", "fontSize": 28, "fontWeight": 820, "color": "#879B82", "maxLines": 1 },
+        { "type": "text", "x": 218, "y": 300, "w": 760, "text": "从成绩发现问题", "fontSize": 35, "fontWeight": 880, "color": "#53644F", "maxLines": 1 },
+        { "type": "text", "x": 218, "y": 360, "w": 760, "text": "分析具体知识、能力和学习环节上的不足。", "fontSize": 29, "fontWeight": 580, "color": "#383B37", "maxLines": 1 },
+        { "type": "line", "x1": 80, "y1": 432, "x2": 1000, "y2": 432, "stroke": "#879B82", "strokeWidth": 2, "opacity": 0.35 },
+        { "type": "text", "x": 80, "y": 482, "w": 126, "text": "第二步", "fontSize": 28, "fontWeight": 820, "color": "#B97855", "maxLines": 1 },
+        { "type": "text", "x": 218, "y": 468, "w": 760, "text": "从努力检查过程", "fontSize": 35, "fontWeight": 880, "color": "#8E5B40", "maxLines": 1 },
+        { "type": "text", "x": 218, "y": 528, "w": 760, "text": "看方法是否合适、练习是否有针对性，\n错误有没有及时发现和修正。", "fontSize": 28, "fontWeight": 580, "lineHeight": 1.43, "color": "#383B37", "maxLines": 2 },
+        { "type": "line", "x1": 80, "y1": 624, "x2": 1000, "y2": 624, "stroke": "#B97855", "strokeWidth": 2, "opacity": 0.35 },
+        { "type": "text", "x": 80, "y": 674, "w": 126, "text": "第三步", "fontSize": 28, "fontWeight": 820, "color": "#718395", "maxLines": 1 },
+        { "type": "text", "x": 218, "y": 660, "w": 760, "text": "从差异调整支持", "fontSize": 35, "fontWeight": 880, "color": "#526779", "maxLines": 1 },
+        { "type": "text", "x": 218, "y": 720, "w": 760, "text": "结合知识基础、学习特点和发展节奏，\n调整目标、难度、时间和指导方式。", "fontSize": 28, "fontWeight": 580, "lineHeight": 1.43, "color": "#383B37", "maxLines": 2 },
+        { "type": "line", "x1": 90, "y1": 824, "x2": 990, "y2": 824, "stroke": "#252724", "strokeWidth": 1.8, "opacity": 0.23 },
+        { "type": "text", "x": 100, "y": 858, "w": 880, "text": "三个对应关系", "fontSize": 30, "fontWeight": 820, "color": "#252724", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 60, "y": 930, "w": 280, "text": "成绩", "fontSize": 34, "fontWeight": 900, "color": "#879B82", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 400, "y": 930, "w": 280, "text": "努力", "fontSize": 34, "fontWeight": 900, "color": "#B97855", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 740, "y": 930, "w": 280, "text": "天赋与差异", "fontSize": 34, "fontWeight": 900, "color": "#718395", "align": "center", "maxLines": 1 },
+        { "type": "arrow", "x1": 200, "y1": 992, "x2": 200, "y2": 1044, "stroke": "#879B82", "strokeWidth": 3 },
+        { "type": "arrow", "x1": 540, "y1": 992, "x2": 540, "y2": 1044, "stroke": "#B97855", "strokeWidth": 3 },
+        { "type": "arrow", "x1": 880, "y1": 992, "x2": 880, "y2": 1044, "stroke": "#718395", "strokeWidth": 3 },
+        { "type": "text", "x": 60, "y": 1060, "w": 280, "text": "发现具体问题", "fontSize": 29, "fontWeight": 780, "color": "#53644F", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 400, "y": 1060, "w": 280, "text": "检查学习过程", "fontSize": 29, "fontWeight": 780, "color": "#8E5B40", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 740, "y": 1060, "w": 280, "text": "调整支持方式", "fontSize": 29, "fontWeight": 780, "color": "#526779", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 150, "y1": 1144, "x2": 930, "y2": 1144, "stroke": "#252724", "strokeWidth": 2, "opacity": 0.3 },
+        { "type": "text", "x": 100, "y": 1182, "w": 880, "text": "不是用这三件事给孩子下结论，\n而是找到更合适的教育方式。", "fontSize": 33, "fontWeight": 860, "lineHeight": 1.45, "color": "#252724", "align": "center", "maxLines": 2 }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "家长应该怎样与孩子谈论这三件事？",
+      "titleSize": 48,
+      "elements": [
+        { "type": "text", "x": 64, "y": 238, "w": 440, "text": "不要轻易说", "fontSize": 34, "fontWeight": 880, "color": "#B97855", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 576, "y": 238, "w": 440, "text": "可以换一种方式", "fontSize": 34, "fontWeight": 880, "color": "#879B82", "align": "center", "maxLines": 1 },
+        { "type": "line", "x1": 540, "y1": 300, "x2": 540, "y2": 940, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.35 },
+        { "type": "text", "x": 78, "y": 320, "w": 412, "text": "你就是不够聪明。", "fontSize": 29, "fontWeight": 720, "color": "#383B37", "align": "center", "maxLines": 1 },
+        { "type": "text", "x": 590, "y": 306, "w": 412, "text": "这次考试，哪些问题\n是我们可以解决的？", "fontSize": 28, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 82, "y1": 424, "x2": 998, "y2": 424, "stroke": "#252724", "strokeWidth": 1.5, "opacity": 0.18 },
+        { "type": "text", "x": 78, "y": 462, "w": 412, "text": "你只要努力，\n就一定能考好。", "fontSize": 28, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 590, "y": 462, "w": 412, "text": "你觉得现在的学习方法\n有效吗？", "fontSize": 28, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 82, "y1": 586, "x2": 998, "y2": 586, "stroke": "#252724", "strokeWidth": 1.5, "opacity": 0.18 },
+        { "type": "text", "x": 78, "y": 624, "w": 412, "text": "别人都能学会，\n你为什么不行？", "fontSize": 28, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 590, "y": 624, "w": 412, "text": "哪些知识还没有\n真正掌握？", "fontSize": 28, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 82, "y1": 748, "x2": 998, "y2": 748, "stroke": "#252724", "strokeWidth": 1.5, "opacity": 0.18 },
+        { "type": "text", "x": 78, "y": 786, "w": 412, "text": "你怎么总是犯\n同样的错误？", "fontSize": 28, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 590, "y": 786, "w": 412, "text": "有没有什么地方\n需要我们一起调整？", "fontSize": 28, "fontWeight": 720, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "line", "x1": 112, "y1": 944, "x2": 968, "y2": 944, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.35 },
+        { "type": "text", "x": 140, "y": 978, "w": 800, "text": "家长真正需要做的", "fontSize": 31, "fontWeight": 850, "color": "#252724", "align": "center", "maxLines": 1 },
+        {
+          "type": "relationRow",
+          "x": 55,
+          "y": 1040,
+          "w": 970,
+          "fontSize": 29,
+          "fontWeight": 850,
+          "lineHeight": 1.35,
+          "items": [
+            { "text": "认识特点", "w": 220, "color": "#879B82" },
+            { "text": "理解过程", "w": 240, "color": "#B97855" },
+            { "text": "找到适合的学习方式", "w": 310, "color": "#718395" }
+          ],
+          "arrows": [
+            { "w": 100, "paddingX": 16, "stroke": "#879B82", "strokeWidth": 3 },
+            { "w": 100, "paddingX": 16, "stroke": "#718395", "strokeWidth": 3 }
+          ]
+        },
+        { "type": "text", "x": 92, "y": 1138, "w": 896, "text": "成绩帮助发现问题，努力帮助积累经验，\n尊重差异让孩子找到适合自己的成长路径。", "fontSize": 28, "fontWeight": 700, "lineHeight": 1.42, "color": "#383B37", "align": "center", "maxLines": 2 },
+        { "type": "text", "x": 92, "y": 1250, "w": 896, "text": "教育不是让所有孩子按同一个标准成长，\n而是帮助每个孩子更好地发展自己。", "fontSize": 28, "fontWeight": 850, "lineHeight": 1.42, "color": "#526779", "align": "center", "maxLines": 2 }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
