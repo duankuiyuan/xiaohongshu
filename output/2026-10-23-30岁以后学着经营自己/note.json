@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "topic": "30岁以后，学着经营自己",
+    "publishTitle": "30岁以后，学着经营自己",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "在承担工作、家庭和琐事的同时，也把自己的需要认真放进往后的安排里"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "30岁以后，学着经营自己",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"image","src":"./assets/four-grid-notebook-seedling.png","x":180,"y":195,"w":720,"h":720,"fit":"contain","opacity":1},
+        {"type":"text","x":48,"y":954,"w":984,"text":"30岁以后，学着经营自己","fontSize":60,"fontWeight":900,"lineHeight":1.25,"align":"center","color":"#252724"},
+        {"type":"line","x1":386,"y1":1044,"x2":694,"y2":1044,"stroke":"#B97855","strokeWidth":2.4,"opacity":0.75},
+        {"type":"text","x":120,"y":1080,"w":840,"text":"把自己的需要，\n认真放进往后的日子里。","fontSize":34,"fontWeight":520,"lineHeight":1.48,"align":"center","color":"#555A54"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "生活里，也要有自己的位置",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":138,"y":65,"w":72,"text":"01","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":72,"y":226,"w":936,"text":"工作有截止时间，家人的事情需要回应，\n别人的请求也有轻重缓急。\n只有自己的事情，总觉得还可以再等等。","fontSize":30,"fontWeight":670,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+
+        {"type":"text","x":58,"y":390,"w":430,"text":"工作 · 家人的事 · 别人的请求","fontSize":29,"fontWeight":860,"align":"center","color":"#879B82"},
+        {"type":"text","x":592,"y":390,"w":430,"text":"想学的东西 · 作息 · 喜欢的事","fontSize":29,"fontWeight":860,"align":"center","color":"#718395"},
+        {"type":"line","x1":273,"y1":444,"x2":273,"y2":494,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"line","x1":807,"y1":444,"x2":807,"y2":494,"stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"8 7"},
+        {"type":"text","x":78,"y":508,"w":390,"text":"有截止时间\n需要及时回应","fontSize":31,"fontWeight":820,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"text","x":612,"y":508,"w":390,"text":"没有明确期限\n总觉得还能再等等","fontSize":31,"fontWeight":820,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":273,"y1":606,"x2":448,"y2":700,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":807,"y1":606,"x2":632,"y2":700,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":300,"y":700,"w":480,"minHeight":84,"paddingX":24,"paddingY":12,"text":"自己的安排，总在最后","fontSize":34,"fontWeight":900,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":28},
+
+        {"type":"text","x":110,"y":830,"w":860,"text":"自己的需要没有明确的期限，\n于是，最容易被一再推迟。","fontSize":31,"fontWeight":720,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":100,"y":944,"w":880,"text":"可如果一直等生活空下来，\n属于自己的安排，就总在最后。","fontSize":31,"fontWeight":780,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"line","x1":170,"y1":1062,"x2":910,"y2":1062,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"text","x":76,"y":1106,"w":928,"text":"经营自己，可以从一件小事开始：\n把“我也需要”，认真算进生活的安排里。","fontSize":36,"fontWeight":920,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "想清楚，什么值得你长期投入",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":138,"y":65,"w":72,"text":"02","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":80,"y":226,"w":920,"text":"我们很容易被身边的生活吸引。\n看到别人转行，开始担心自己的工作；看到别人生活丰富，\n又觉得自己过得单调。","fontSize":29,"fontWeight":670,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":52,"y":386,"w":286,"minHeight":104,"paddingX":18,"paddingY":12,"text":"看到别人转行\n或生活丰富","fontSize":28,"fontWeight":820,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":348,"y1":438,"x2":392,"y2":438,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"textBox","x":397,"y":386,"w":286,"minHeight":104,"paddingX":18,"paddingY":12,"text":"每一种生活\n都想靠近一点","fontSize":28,"fontWeight":820,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":693,"y1":438,"x2":737,"y2":438,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"textBox","x":742,"y":386,"w":286,"minHeight":104,"paddingX":18,"paddingY":12,"text":"自己的方向\n越来越模糊","fontSize":28,"fontWeight":850,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+
+        {"type":"text","x":86,"y":536,"w":908,"text":"可以先问问自己：","fontSize":30,"fontWeight":860,"align":"center","color":"#252724"},
+        {"type":"numberedRow","x":104,"y":598,"w":872,"number":"1","text":"现在的生活里，我最想保留什么？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":820,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":104,"y":686,"w":872,"number":"2","text":"哪些事情正在持续消耗我？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":820,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":104,"y":774,"w":872,"number":"3","text":"未来几年，我最希望改善什么？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":820,"accent":"#B97855","fill":"none"},
+
+        {"type":"line","x1":126,"y1":866,"x2":954,"y2":866,"stroke":"#718395","strokeWidth":2.2},
+        {"type":"text","x":66,"y":910,"w":444,"text":"想要更多职业选择","fontSize":30,"fontWeight":860,"align":"center","color":"#879B82"},
+        {"type":"arrow","x1":288,"y1":956,"x2":288,"y2":1006,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"text","x":66,"y":1020,"w":444,"text":"为能力积累留出时间","fontSize":30,"fontWeight":820,"align":"center","color":"#252724"},
+        {"type":"line","x1":540,"y1":902,"x2":540,"y2":1092,"stroke":"#718395","strokeWidth":2.1,"strokeDasharray":"6 8"},
+        {"type":"text","x":570,"y":910,"w":444,"text":"想要更从容的日常","fontSize":30,"fontWeight":860,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":792,"y1":956,"x2":792,"y2":1006,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"text","x":570,"y":1020,"w":444,"text":"重新考虑眼下\n承担了多少事情","fontSize":29,"fontWeight":820,"lineHeight":1.36,"align":"center","color":"#252724"},
+
+        {"type":"text","x":90,"y":1166,"w":900,"text":"方向清楚一点，\n才知道有限的时间值得花在哪里。","fontSize":38,"fontWeight":920,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "让重要的事，真正分到时间",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":138,"y":65,"w":72,"text":"03","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":86,"y":226,"w":908,"text":"很多愿望一直停在心里，\n是因为它们从来没有进入具体的安排。","fontSize":30,"fontWeight":690,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+
+        {"type":"text","x":68,"y":350,"w":374,"text":"“有空学一学”","fontSize":34,"fontWeight":880,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":450,"y1":375,"x2":628,"y2":375,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":638,"y":350,"w":374,"text":"“每周留一段时间学习”","fontSize":32,"fontWeight":900,"align":"center","color":"#252724"},
+        {"type":"text","x":112,"y":438,"w":856,"text":"从眼下最在意的一件事开始，\n给它留一个可以反复出现的位置。","fontSize":30,"fontWeight":760,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":350,"y":548,"w":380,"minHeight":76,"paddingX":20,"text":"最在意的一件事","fontSize":31,"fontWeight":880,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":26},
+        {"type":"arrow","x1":540,"y1":630,"x2":540,"y2":682,"stroke":"#879B82","strokeWidth":2.9},
+        {"type":"textBox","x":310,"y":692,"w":460,"minHeight":80,"paddingX":20,"text":"留一个反复出现的位置","fontSize":31,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":26},
+        {"type":"arrow","x1":540,"y1":780,"x2":540,"y2":832,"stroke":"#718395","strokeWidth":2.9},
+        {"type":"textBox","x":310,"y":842,"w":460,"minHeight":80,"paddingX":20,"text":"也为有限的精力腾出空间","fontSize":31,"fontWeight":900,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":26},
+
+        {"type":"line","x1":540,"y1":930,"x2":540,"y2":964,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"line","x1":190,"y1":964,"x2":890,"y2":964,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"line","x1":190,"y1":964,"x2":190,"y2":1004,"stroke":"#879B82","strokeWidth":2.6},
+        {"type":"line","x1":540,"y1":964,"x2":540,"y2":1004,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":890,"y1":964,"x2":890,"y2":1004,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"text","x":50,"y":1018,"w":280,"text":"有些事情\n少做一点","fontSize":28,"fontWeight":830,"lineHeight":1.35,"align":"center","color":"#879B82"},
+        {"type":"text","x":400,"y":1018,"w":280,"text":"有些要求\n适当放低","fontSize":28,"fontWeight":830,"lineHeight":1.35,"align":"center","color":"#718395"},
+        {"type":"text","x":750,"y":1018,"w":280,"text":"有些请求\n商量后再答应","fontSize":28,"fontWeight":830,"lineHeight":1.35,"align":"center","color":"#B97855"},
+
+        {"type":"text","x":76,"y":1122,"w":928,"text":"工作和家庭的责任，并不总能自由安排。\n能调整的地方很小，也可以从小处开始。","fontSize":28,"fontWeight":680,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":84,"y":1232,"w":912,"text":"照顾重要的事，\n也需要照顾自己有限的精力。","fontSize":36,"fontWeight":920,"lineHeight":1.38,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "让今天的付出，留下一点长期积累",
+      "titleSize": 44,
+      "elements": [
+        {"type":"text","x":138,"y":65,"w":72,"text":"04","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":88,"y":226,"w":904,"text":"每天忙完之后，可以偶尔回头看看：\n这段经历，给自己留下了什么？","fontSize":31,"fontWeight":760,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":390,"y":354,"w":300,"minHeight":74,"paddingX":20,"text":"一次经历","fontSize":31,"fontWeight":900,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":26},
+        {"type":"line","x1":540,"y1":436,"x2":540,"y2":470,"stroke":"#B97855","strokeWidth":2.7},
+        {"type":"line","x1":282,"y1":470,"x2":798,"y2":470,"stroke":"#B97855","strokeWidth":2.7},
+        {"type":"line","x1":282,"y1":470,"x2":282,"y2":512,"stroke":"#879B82","strokeWidth":2.7},
+        {"type":"line","x1":798,"y1":470,"x2":798,"y2":512,"stroke":"#718395","strokeWidth":2.7},
+        {"type":"text","x":62,"y":522,"w":440,"text":"工作与沟通","fontSize":32,"fontWeight":900,"align":"center","color":"#879B82"},
+        {"type":"text","x":578,"y":522,"w":440,"text":"日常生活","fontSize":32,"fontWeight":900,"align":"center","color":"#718395"},
+
+        {"type":"text","x":62,"y":598,"w":440,"text":"完成一项工作后\n留下一套下次还能使用的方法","fontSize":28,"fontWeight":790,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"line","x1":112,"y1":690,"x2":452,"y2":690,"stroke":"#879B82","strokeWidth":2.1},
+        {"type":"text","x":62,"y":716,"w":440,"text":"经历一次沟通后\n想清判断与表达","fontSize":28,"fontWeight":790,"lineHeight":1.38,"align":"center","color":"#252724"},
+
+        {"type":"list","x":620,"y":600,"w":350,"items":["适合自己的作息","相互支持的关系","愿意持续投入的兴趣"],"fontSize":28,"fontWeight":790,"lineHeight":1.35,"rowGap":24,"bulletColor":"#718395"},
+
+        {"type":"line","x1":282,"y1":840,"x2":450,"y2":920,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"line","x1":798,"y1":840,"x2":630,"y2":920,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"textBox","x":330,"y":920,"w":420,"minHeight":82,"paddingX":22,"text":"留下一点长期积累","fontSize":33,"fontWeight":920,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":28},
+
+        {"type":"text","x":92,"y":1054,"w":896,"text":"这些积累，未必很快就有明显变化。","fontSize":30,"fontWeight":720,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":178,"y1":1118,"x2":902,"y2":1118,"stroke":"#718395","strokeWidth":2.3},
+        {"type":"text","x":78,"y":1160,"w":924,"text":"但它们会逐渐成为你可以依靠的东西，\n帮助以后的自己应对生活。","fontSize":37,"fontWeight":920,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "随着生活变化，重新调整安排",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":138,"y":65,"w":72,"text":"05","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":74,"y":226,"w":932,"text":"过去很想要的东西，现在可能没有那么重要了；\n曾经能够承受的节奏，如今也可能让你感到疲惫。\n经历变了，需要变了，生活的安排也可以跟着调整。","fontSize":29,"fontWeight":670,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":350,"y":384,"w":380,"minHeight":76,"paddingX":20,"text":"经历与需要发生变化","fontSize":31,"fontWeight":900,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":26},
+        {"type":"arrow","x1":540,"y1":468,"x2":540,"y2":516,"stroke":"#879B82","strokeWidth":2.9},
+        {"type":"text","x":140,"y":530,"w":800,"text":"隔一段时间，重新了解现在的自己","fontSize":31,"fontWeight":880,"align":"center","color":"#252724"},
+
+        {"type":"numberedRow","x":104,"y":606,"w":872,"number":"1","text":"哪些投入值得继续？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":820,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":104,"y":694,"w":872,"number":"2","text":"哪些事情可以减少？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":820,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":104,"y":782,"w":872,"number":"3","text":"还有什么需要，一直没有被照顾到？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":820,"accent":"#B97855","fill":"none"},
+        {"type":"arrow","x1":540,"y1":852,"x2":540,"y2":902,"stroke":"#B97855","strokeWidth":2.9},
+        {"type":"textBox","x":360,"y":912,"w":360,"minHeight":76,"paddingX":20,"text":"调整投入与安排","fontSize":31,"fontWeight":900,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":26},
+        {"type":"path","d":"M 356 950 C 116 930, 88 544, 334 426","stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"8 8","fill":"none","opacity":0.75},
+
+        {"type":"text","x":90,"y":1036,"w":900,"text":"曾经认真选择过，\n也可以在了解更多之后重新选择。","fontSize":30,"fontWeight":790,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":86,"y":1136,"w":908,"text":"过去的投入有过价值，\n今天的自己也可以有新的方向。","fontSize":30,"fontWeight":840,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"line","x1":170,"y1":1230,"x2":910,"y2":1230,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"text","x":70,"y":1260,"w":940,"text":"经营自己，也包括持续了解自己，\n让生活更适合当下的你。","fontSize":34,"fontWeight":920,"lineHeight":1.36,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "为自己保留一些单纯的喜欢",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":88,"y":226,"w":904,"text":"生活里，也可以有一些事情，\n只因为喜欢就去做。","fontSize":31,"fontWeight":760,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+
+        {"type":"text","x":48,"y":360,"w":300,"text":"一场期待已久的电影","fontSize":28,"fontWeight":840,"align":"center","color":"#879B82"},
+        {"type":"line","x1":92,"y1":414,"x2":304,"y2":414,"stroke":"#879B82","strokeWidth":2.2},
+        {"type":"text","x":390,"y":360,"w":300,"text":"一盆慢慢长大的植物","fontSize":28,"fontWeight":840,"align":"center","color":"#718395"},
+        {"type":"line","x1":434,"y1":414,"x2":646,"y2":414,"stroke":"#718395","strokeWidth":2.2},
+        {"type":"text","x":732,"y":360,"w":300,"text":"一段没有主题的闲聊","fontSize":28,"fontWeight":840,"align":"center","color":"#B97855"},
+        {"type":"line","x1":776,"y1":414,"x2":988,"y2":414,"stroke":"#B97855","strokeWidth":2.2},
+
+        {"type":"text","x":110,"y":484,"w":860,"text":"这些时刻，\n可以没有计划，也不必留下成果。","fontSize":34,"fontWeight":900,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"line","x1":180,"y1":600,"x2":900,"y2":600,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"7 8"},
+        {"type":"text","x":100,"y":646,"w":880,"text":"有些日子，你没有学到新东西，\n也没有完成额外的任务，\n但睡得踏实，吃得安心，\n觉得今天过得还不错。","fontSize":31,"fontWeight":740,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":110,"y":874,"w":860,"text":"这样的日子，同样值得珍惜。","fontSize":36,"fontWeight":920,"align":"center","color":"#252724"},
+
+        {"type":"text","x":60,"y":996,"w":400,"text":"需要承担的责任","fontSize":30,"fontWeight":860,"align":"center","color":"#879B82"},
+        {"type":"text","x":620,"y":996,"w":400,"text":"自己喜欢的生活","fontSize":30,"fontWeight":860,"align":"center","color":"#718395"},
+        {"type":"line","x1":260,"y1":1048,"x2":464,"y2":1120,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"line","x1":820,"y1":1048,"x2":616,"y2":1120,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"textBox","x":380,"y":1120,"w":320,"minHeight":78,"paddingX":20,"text":"往后的安排","fontSize":32,"fontWeight":920,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":27},
+        {"type":"text","x":80,"y":1240,"w":920,"text":"愿你往后的安排里，\n有需要承担的责任，也有自己喜欢的生活。","fontSize":34,"fontWeight":920,"lineHeight":1.38,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
