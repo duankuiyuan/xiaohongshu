@@ -1,0 +1,466 @@
+{
+  "meta": {
+    "topic": "内向者的表达与成长",
+    "publishTitle": "内向不是缺点，不必假装很外向",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "不要求内向者改变性格，而是讨论如何训练必要的表达、沟通和连接能力"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "内向不是缺点\n不必假装很外向",
+      "titleSize": 62,
+      "elements": [
+        {
+          "type": "text",
+          "x": 98,
+          "y": 410,
+          "w": 884,
+          "text": "你不需要把自己变成另一个人，\n真正要做的，是让自己越来越会表达、会连接、会面对世界。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.5,
+          "color": "#555A54",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-01-cover-trim.png",
+          "x": 100,
+          "y": 540,
+          "w": 880,
+          "h": 780,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很多内向的人，\n累在“假装外向”",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 336,
+          "w": 864,
+          "text": "怕冷场，所以逼自己一直说话。\n怕不合群，所以勉强参加每一次社交。\n怕别人觉得自己无趣，所以努力表现得热情。",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "lineHeight": 1.62,
+          "color": "#252724",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-02-learning-trim.png",
+          "x": 142,
+          "y": 548,
+          "w": 796,
+          "h": 644,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 106,
+          "y": 1126,
+          "w": 868,
+          "minHeight": 144,
+          "paddingX": 38,
+          "paddingY": 24,
+          "text": "问题从来不是内向，\n而是你开始觉得：只有外向才是对的。",
+          "fontSize": 32,
+          "fontWeight": 820,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.92,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "内向 ≠ 不会表达",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 282,
+          "w": 864,
+          "text": "内向更像一种能量偏好。",
+          "fontSize": 40,
+          "fontWeight": 820,
+          "color": "#5F755D",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 362,
+          "w": 864,
+          "text": "有人喜欢边说边想，有人习惯想清楚再说。\n有人从热闹中获得能量，有人需要独处恢复自己。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.55,
+          "color": "#252724",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 140,
+          "y": 492,
+          "w": 800,
+          "minHeight": 116,
+          "paddingX": 36,
+          "paddingY": 22,
+          "text": "不要用一句“我内向，所以我不擅长表达”\n给自己下结论。",
+          "fontSize": 31,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#EEF0F2",
+          "fillOpacity": 0.9,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-03-learning-trim.png",
+          "x": 96,
+          "y": 640,
+          "w": 888,
+          "h": 548,
+          "fit": "contain"
+        },
+        {
+          "type": "pill",
+          "x": 210,
+          "y": 1194,
+          "w": 660,
+          "h": 86,
+          "text": "性格是起点，能力却可以训练",
+          "fontSize": 34,
+          "fontWeight": 850,
+          "fill": "#879B82",
+          "color": "#F4F0E6"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你不需要变外向，\n只需要补能力",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "labelRow",
+          "x": 78,
+          "y": 342,
+          "w": 622,
+          "h": 76,
+          "labelW": 210,
+          "gap": 24,
+          "label": "不会主动开口",
+          "labelFill": "#718395",
+          "text": "主动问一个问题",
+          "labelFontSize": 28,
+          "fontSize": 29,
+          "fontWeight": 800,
+          "maxLines": 1
+        },
+        {
+          "type": "labelRow",
+          "x": 78,
+          "y": 462,
+          "w": 622,
+          "h": 88,
+          "labelW": 210,
+          "gap": 24,
+          "label": "不敢表达观点",
+          "labelFill": "#879B82",
+          "text": "准备一句\n自己的判断",
+          "labelFontSize": 28,
+          "fontSize": 29,
+          "fontWeight": 800,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 78,
+          "y": 594,
+          "w": 622,
+          "h": 88,
+          "labelW": 210,
+          "gap": 24,
+          "label": "害怕陌生社交",
+          "labelFill": "#B97855",
+          "text": "从一对一\n交流开始",
+          "labelFontSize": 28,
+          "fontSize": 29,
+          "fontWeight": 800,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 78,
+          "y": 726,
+          "w": 622,
+          "h": 88,
+          "labelW": 210,
+          "gap": 24,
+          "label": "开会不敢发言",
+          "labelFill": "#718395",
+          "text": "提前写下\n准备说的三句话",
+          "labelFontSize": 28,
+          "fontSize": 29,
+          "fontWeight": 800,
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-04-learning-trim.png",
+          "x": 564,
+          "y": 362,
+          "w": 492,
+          "h": 708,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 104,
+          "y": 1088,
+          "w": 872,
+          "minHeight": 172,
+          "paddingX": 40,
+          "paddingY": 26,
+          "text": "成长不是把自己改造成外向的人，\n而是让原本的自己拥有更多选择。",
+          "fontSize": 32,
+          "fontWeight": 820,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.92,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "别把性格，\n变成能力的上限",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 92,
+          "y": 342,
+          "w": 480,
+          "text": "“我就是内向。”\n\n这句话有时候是在理解自己，\n有时候也可能是在限制自己。",
+          "fontSize": 31,
+          "fontWeight": 680,
+          "lineHeight": 1.48,
+          "color": "#252724",
+          "maxLines": 4
+        },
+        {
+          "type": "textBox",
+          "x": 82,
+          "y": 620,
+          "w": 532,
+          "minHeight": 248,
+          "paddingX": 30,
+          "paddingY": 24,
+          "text": "不会表达，是因为内向；\n不敢争取，是因为内向；\n不愿展示自己，还是因为内向。",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "align": "left",
+          "fill": "#EEF0F2",
+          "fillOpacity": 0.9,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-05-learning-trim.png",
+          "x": 480,
+          "y": 344,
+          "w": 576,
+          "h": 744,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 112,
+          "y": 1064,
+          "w": 856,
+          "minHeight": 190,
+          "paddingX": 42,
+          "paddingY": 28,
+          "text": "性格就从一种特点，变成了一堵墙。\n现在不擅长，不代表永远做不到。",
+          "fontSize": 33,
+          "fontWeight": 830,
+          "lineHeight": 1.48,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.92,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "找到适合内向者的成长方式",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 86,
+          "y": 286,
+          "w": 500,
+          "text": "你不一定要成为\n人群里最热闹的人。",
+          "fontSize": 35,
+          "fontWeight": 820,
+          "lineHeight": 1.45,
+          "color": "#5F755D",
+          "maxLines": 2
+        },
+        {
+          "type": "list",
+          "x": 90,
+          "y": 438,
+          "w": 536,
+          "items": [
+            "用准备，代替临场硬撑",
+            "用深度交流，代替大量社交",
+            "用作品和结果，让别人看见自己",
+            "用倾听和观察，建立自己的优势",
+            "一点点训练表达、沟通和连接"
+          ],
+          "fontSize": 28,
+          "fontWeight": 690,
+          "lineHeight": 1.36,
+          "rowGap": 22,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-06-learning-trim.png",
+          "x": 508,
+          "y": 328,
+          "w": 548,
+          "h": 780,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 102,
+          "y": 1094,
+          "w": 876,
+          "minHeight": 172,
+          "paddingX": 40,
+          "paddingY": 26,
+          "text": "保留自己的节奏，\n同时扩大自己的能力边界。",
+          "fontSize": 36,
+          "fontWeight": 840,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.92,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的成长，\n不是把自己变成别人",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 92,
+          "y": 336,
+          "w": 560,
+          "text": "你依然喜欢安静，\n依然需要独处，\n依然不是人群里最热闹的那一个。",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/illustration-07-thinking-trim.png",
+          "x": 330,
+          "y": 380,
+          "w": 726,
+          "h": 828,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 78,
+          "y": 626,
+          "w": 510,
+          "minHeight": 236,
+          "paddingX": 30,
+          "paddingY": 24,
+          "text": "但你已经可以\n在需要的时候开口，\n在重要的时候表达，\n在机会出现的时候向前一步。",
+          "fontSize": 29,
+          "fontWeight": 760,
+          "lineHeight": 1.43,
+          "align": "left",
+          "fill": "#F4F0E6",
+          "fillOpacity": 0.9,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 4
+        },
+        {
+          "type": "textBox",
+          "x": 126,
+          "y": 1112,
+          "w": 828,
+          "minHeight": 154,
+          "paddingX": 38,
+          "paddingY": 24,
+          "text": "你没有变成另一个人。\n你只是比以前，更有能力做自己。",
+          "fontSize": 35,
+          "fontWeight": 850,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.92,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
