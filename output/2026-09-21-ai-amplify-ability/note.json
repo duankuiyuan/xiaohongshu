@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "topic": "如何使用AI放大自己的能力",
+    "publishTitle": "如何使用AI放大自己的能力",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "说明如何借助AI扩展自身已有能力，而不是让AI替代方向与判断"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何使用AI\n放大自己的能力",
+      "titleSize": 70,
+      "subtitle": "真正值得学的，\n不是让AI替你做事。",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"text","x":104,"y":604,"w":390,"text":"而是借助AI，\n让你原本的能力\n发挥得更远。","fontSize":36,"fontWeight":780,"lineHeight":1.42,"color":"#718395","align":"left"},
+        {"type":"line","x1":104,"y1":768,"x2":430,"y2":768,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"image","src":"./assets/cover-trim.png","x":235,"y":349,"w":780,"h":840,"fit":"contain"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "AI真正放大的是什么？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"很多人使用AI的方式是：","fontSize":30,"fontWeight":580,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":334,"w":864,"text":"我不会  →  让AI替我做","fontSize":43,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":238,"y1":410,"x2":842,"y2":410,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":448,"w":864,"text":"但真正有价值的方式是：","fontSize":30,"fontWeight":580,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":506,"w":864,"text":"我本来会  →  AI帮我做得\n更快、更广、更深","fontSize":42,"fontWeight":820,"lineHeight":1.35,"color":"#879B82","align":"center"},
+        {"type":"line","x1":148,"y1":640,"x2":932,"y2":640,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":132,"y":690,"w":260,"text":"会写作的人","fontSize":33,"fontWeight":790,"color":"#879B82"},
+        {"type":"text","x":420,"y":695,"w":530,"text":"可以更快研究和表达","fontSize":30,"fontWeight":580,"color":"#252724"},
+        {"type":"line","x1":132,"y1":756,"x2":948,"y2":756,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":132,"y":786,"w":260,"text":"会编程的人","fontSize":33,"fontWeight":790,"color":"#718395"},
+        {"type":"text","x":420,"y":791,"w":530,"text":"可以更快把想法变成产品","fontSize":30,"fontWeight":580,"color":"#252724"},
+        {"type":"line","x1":132,"y1":852,"x2":948,"y2":852,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":132,"y":882,"w":260,"text":"懂业务的人","fontSize":33,"fontWeight":790,"color":"#B97855"},
+        {"type":"text","x":420,"y":887,"w":530,"text":"可以更快分析和验证方案","fontSize":30,"fontWeight":580,"color":"#252724"},
+        {"type":"text","x":108,"y":1012,"w":864,"text":"所以AI真正放大的，","fontSize":31,"fontWeight":600,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1075,"w":864,"text":"不是“会不会用工具”，\n而是你原本就拥有的能力。","fontSize":41,"fontWeight":820,"lineHeight":1.36,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一层：放大认知半径",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"一个人能看到的信息始终有限。","fontSize":34,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"text","x":108,"y":338,"w":864,"text":"时间有限  ·  知识有限  ·  经验也有限","fontSize":30,"fontWeight":620,"color":"#718395","align":"center"},
+        {"type":"text","x":118,"y":444,"w":350,"text":"AI可以帮你：","fontSize":31,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":118,"y":502,"w":380,"text":"找资料\n补背景\n比较观点\n寻找反例\n提出遗漏的问题","fontSize":30,"fontWeight":590,"lineHeight":1.48,"color":"#252724"},
+        {"type":"image","src":"./assets/learning-02-trim.png","x":500,"y":410,"w":500,"h":500,"fit":"contain"},
+        {"type":"text","x":108,"y":930,"w":864,"text":"它最大的价值之一，\n就是帮你看到","fontSize":30,"fontWeight":610,"lineHeight":1.4,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1032,"w":864,"text":"原本看不到的东西。","fontSize":43,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":258,"y1":1106,"x2":822,"y2":1106,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":1138,"w":864,"text":"但有一件事不能一起交出去：","fontSize":29,"fontWeight":620,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1193,"w":864,"text":"判断。","fontSize":51,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":108,"y":1262,"w":864,"text":"AI可以扩展信息，但什么值得相信，依然要由你决定。","fontSize":28,"fontWeight":620,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二层：放大执行能力",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"很多时候，限制我们的并不是不会，\n而是一个人能做的事情太有限。","fontSize":31,"fontWeight":640,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":108,"y":390,"w":864,"text":"整理资料 · 写初稿 · 改格式 · 查信息 · 重复修改……","fontSize":28,"fontWeight":560,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":448,"w":864,"text":"大量时间都消耗在执行过程里。","fontSize":31,"fontWeight":670,"color":"#4C504B","align":"center"},
+        {"type":"image","src":"./assets/learning-03-trim.png","x":70,"y":520,"w":940,"h":455,"fit":"contain"},
+        {"type":"text","x":108,"y":990,"w":864,"text":"AI可以压缩这些成本。","fontSize":31,"fontWeight":650,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1050,"w":864,"text":"1件事  →  3件、5件，甚至更多","fontSize":43,"fontWeight":830,"color":"#879B82","align":"center"},
+        {"type":"line","x1":245,"y1":1126,"x2":835,"y2":1126,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":1162,"w":864,"text":"AI不是让你更忙，","fontSize":36,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":108,"y":1222,"w":864,"text":"而是让你的能力作用到更多地方。","fontSize":40,"fontWeight":820,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三层：放大反馈速度",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"AI还有一个容易被忽略的价值：","fontSize":31,"fontWeight":650,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":334,"w":864,"text":"它能缩短“尝试—反馈—修正”的周期。","fontSize":38,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":116,"y":420,"w":150,"text":"过去","fontSize":31,"fontWeight":800,"color":"#718395"},
+        {"type":"text","x":245,"y":418,"w":720,"text":"想到 → 做出来 → 找人讨论 → 修改 → 再尝试","fontSize":29,"fontWeight":600,"color":"#252724"},
+        {"type":"line","x1":116,"y1":474,"x2":964,"y2":474,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":116,"y":500,"w":150,"text":"现在","fontSize":31,"fontWeight":800,"color":"#879B82"},
+        {"type":"text","x":245,"y":498,"w":720,"text":"想到 → 让AI挑战 → 修改 → 再验证","fontSize":31,"fontWeight":650,"color":"#252724"},
+        {"type":"image","src":"./assets/learning-04-trim.png","x":234,"y":566,"w":612,"h":545,"fit":"contain"},
+        {"type":"text","x":108,"y":1118,"w":864,"text":"真正拉开成长速度的，\n往往不是一次做得多好，","fontSize":30,"fontWeight":610,"lineHeight":1.4,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1220,"w":864,"text":"而是：你能多快进入下一轮。","fontSize":41,"fontWeight":830,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "AI也会放大你的问题",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"AI不是一个只会放大优点的工具。","fontSize":34,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"line","x1":156,"y1":362,"x2":924,"y2":362,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":120,"y":410,"w":270,"text":"不会判断","fontSize":36,"fontWeight":820,"color":"#B97855"},
+        {"type":"arrow","x1":398,"y1":434,"x2":470,"y2":434,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"text","x":500,"y":414,"w":450,"text":"更快地产生错误答案","fontSize":33,"fontWeight":680,"color":"#252724"},
+        {"type":"line","x1":120,"y1":494,"x2":960,"y2":494,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":120,"y":542,"w":270,"text":"不会提问","fontSize":36,"fontWeight":820,"color":"#718395"},
+        {"type":"arrow","x1":398,"y1":566,"x2":470,"y2":566,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"text","x":500,"y":546,"w":450,"text":"更快地产生平庸答案","fontSize":33,"fontWeight":680,"color":"#252724"},
+        {"type":"line","x1":120,"y1":626,"x2":960,"y2":626,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":120,"y":674,"w":300,"text":"没有基本知识","fontSize":35,"fontWeight":820,"color":"#879B82"},
+        {"type":"arrow","x1":418,"y1":698,"x2":490,"y2":698,"stroke":"#D9C9A5","strokeWidth":4},
+        {"type":"text","x":520,"y":660,"w":430,"text":"很难发现\nAI到底错在哪里","fontSize":32,"fontWeight":680,"lineHeight":1.38,"color":"#252724"},
+        {"type":"line","x1":156,"y1":792,"x2":924,"y2":792,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":850,"w":864,"text":"所以AI时代有一个很重要的变化：","fontSize":31,"fontWeight":630,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":934,"w":864,"text":"“做出来”越来越容易，","fontSize":43,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":1012,"w":864,"text":"“判断好不好”越来越重要。","fontSize":45,"fontWeight":850,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "怎么真正用AI放大自己？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"每次使用AI之前，先问自己三个问题。","fontSize":33,"fontWeight":670,"color":"#4C504B","align":"center"},
+        {"type":"text","x":118,"y":370,"w":90,"text":"①","fontSize":48,"fontWeight":850,"color":"#879B82"},
+        {"type":"text","x":206,"y":372,"w":740,"text":"这件事真正需要我的什么能力？","fontSize":35,"fontWeight":800,"color":"#252724"},
+        {"type":"text","x":206,"y":432,"w":740,"text":"是判断？表达？分析？创造？还是专业知识？","fontSize":29,"fontWeight":560,"color":"#718395"},
+        {"type":"line","x1":158,"y1":510,"x2":944,"y2":510,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":118,"y":556,"w":90,"text":"②","fontSize":48,"fontWeight":850,"color":"#718395"},
+        {"type":"text","x":206,"y":558,"w":740,"text":"哪些环节可以交给AI扩展？","fontSize":35,"fontWeight":800,"color":"#252724"},
+        {"type":"text","x":206,"y":618,"w":740,"text":"搜索、整理、比较、初稿、模拟、反馈……","fontSize":29,"fontWeight":560,"color":"#718395"},
+        {"type":"line","x1":158,"y1":696,"x2":944,"y2":696,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":118,"y":742,"w":90,"text":"③","fontSize":48,"fontWeight":850,"color":"#B97855"},
+        {"type":"text","x":206,"y":744,"w":740,"text":"哪些事情必须留在自己手里？","fontSize":35,"fontWeight":800,"color":"#252724"},
+        {"type":"text","x":206,"y":804,"w":740,"text":"目标、标准、取舍、判断和最终决策。","fontSize":29,"fontWeight":560,"color":"#718395"},
+        {"type":"line","x1":250,"y1":930,"x2":830,"y2":930,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":974,"w":864,"text":"记住：","fontSize":30,"fontWeight":620,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1044,"w":864,"text":"把执行交给AI，","fontSize":46,"fontWeight":850,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":1122,"w":864,"text":"把方向留给自己。","fontSize":48,"fontWeight":850,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "当“怎么做”越来越容易",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":390,"text":"过去很多工具，\n是在延伸人的体力。","fontSize":30,"fontWeight":620,"lineHeight":1.42,"color":"#4C504B"},
+        {"type":"text","x":562,"y":276,"w":410,"text":"今天的AI，\n开始延伸人的认知能力。","fontSize":32,"fontWeight":720,"lineHeight":1.42,"color":"#718395","align":"right"},
+        {"type":"line","x1":190,"y1":390,"x2":890,"y2":390,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"image","src":"./assets/thinking-trim.png","x":98,"y":420,"w":884,"h":570,"fit":"contain"},
+        {"type":"text","x":108,"y":1000,"w":864,"text":"真正稀缺的，\n可能不再只是执行能力，","fontSize":30,"fontWeight":650,"lineHeight":1.38,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1092,"w":864,"text":"而是知道做什么，\n为什么做，\n以及什么才是好的结果。","fontSize":35,"fontWeight":820,"lineHeight":1.32,"color":"#879B82","align":"center"},
+        {"type":"line","x1":270,"y1":1240,"x2":810,"y2":1240,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":1264,"w":864,"text":"AI越强，人的判断力反而越重要。","fontSize":35,"fontWeight":850,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
