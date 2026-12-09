@@ -1,0 +1,935 @@
+{
+  "meta": {
+    "topic": "在不确定中持续修正决策",
+    "publishTitle": "好的决策，不是保证选对，而是可以持续修正",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "好的决策基于当时的信息作出合理判断，并为后续验证和修正保留空间。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "好的决策，不是保证选对，\n而是可以持续修正",
+      "titleSize": 76,
+      "titleY": 490,
+      "titleAlign": "center",
+      "titleLineHeight": 1.4,
+      "titleLineColors": [
+        "#252724",
+        "#536F58"
+      ],
+      "subtitle": "真正重要的，是在不确定中不断接近更好的答案。",
+      "subtitleSize": 34,
+      "subtitleY": 385,
+      "subtitleAlign": "center",
+      "elements": [
+        {
+          "type": "text",
+          "x": 64,
+          "y": 735,
+          "w": 952,
+          "text": "当时的信息",
+          "fontSize": 32,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "center",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "path",
+          "d": "M 540 789 L 540 809 L 180 809 L 180 835",
+          "stroke": "#596E80",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 180,
+          "y1": 835,
+          "x2": 180,
+          "y2": 859,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 884,
+          "w": 180,
+          "text": "判断",
+          "fontSize": 42,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 330,
+          "y": 884,
+          "w": 180,
+          "text": "行动",
+          "fontSize": 42,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 570,
+          "y": 884,
+          "w": 180,
+          "text": "反馈",
+          "fontSize": 42,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "center",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 810,
+          "y": 884,
+          "w": 180,
+          "text": "修正",
+          "fontSize": 42,
+          "fontWeight": 650,
+          "color": "#536F58",
+          "align": "center",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 282,
+          "y1": 908,
+          "x2": 312,
+          "y2": 908,
+          "stroke": "#536F58",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "arrow",
+          "x1": 522,
+          "y1": 908,
+          "x2": 552,
+          "y2": 908,
+          "stroke": "#536F58",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "arrow",
+          "x1": 762,
+          "y1": 908,
+          "x2": 792,
+          "y2": 908,
+          "stroke": "#536F58",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "path",
+          "d": "M 900 960 L 900 1032 Q 900 1050 882 1050 L 198 1050 Q 180 1050 180 1032 L 180 971",
+          "stroke": "#596E80",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 180,
+          "y1": 979,
+          "x2": 180,
+          "y2": 958,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 330,
+          "y": 1093,
+          "w": 420,
+          "text": "根据新信息，再次判断",
+          "fontSize": 30,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "center",
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "好的决策，不等于好的结果",
+      "elements": [
+        {
+          "type": "text",
+          "x": 64,
+          "y": 230,
+          "w": 952,
+          "text": "换工作怕走错，选择方向怕耽误几年，\n开始一件事又怕努力白费。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 352,
+          "w": 952,
+          "text": "我们总想找到一个足够正确的答案，再放心行动。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 432,
+          "w": 952,
+          "text": "但决策发生时，未来还没有揭晓。",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 575,
+          "w": 430,
+          "text": "即使经过认真分析，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 470,
+          "y1": 599,
+          "x2": 506,
+          "y2": 599,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 542,
+          "y": 550,
+          "w": 474,
+          "text": "也可能因为环境变化\n而失败；",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 707,
+          "w": 430,
+          "text": "一个考虑不充分的决定，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 470,
+          "y1": 731,
+          "x2": 506,
+          "y2": 731,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 542,
+          "y": 707,
+          "w": 474,
+          "text": "也可能因为运气而成功。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 803,
+          "x2": 1016,
+          "y2": 803,
+          "stroke": "#596E80",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 842,
+          "w": 952,
+          "text": "心理学中有个概念叫",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 424,
+          "y": 842,
+          "w": 220,
+          "text": "结果偏差",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 568,
+          "y": 842,
+          "w": 440,
+          "text": "：我们容易根据结果的",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 895,
+          "w": 952,
+          "text": "好坏，倒过来评价当初的决策。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1057,
+          "w": 952,
+          "text": "好的决策，是基于当时的信息，\n作出合理的判断，\n而不是保证未来一定正确。",
+          "fontSize": 42,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "决定之前，也要考虑如何修正",
+      "elements": [
+        {
+          "type": "text",
+          "x": 64,
+          "y": 230,
+          "w": 952,
+          "text": "我们习惯问：哪个选择更好？",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 292,
+          "w": 952,
+          "text": "却很少问：如果判断错了，我该怎么办？",
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 382,
+          "w": 952,
+          "text": "做决定时，还需要考虑三个问题：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 475,
+          "w": 330,
+          "text": "能否发现错误？",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 428,
+          "y": 475,
+          "w": 588,
+          "text": "有没有办法验证最初的判断？",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 570,
+          "x2": 1016,
+          "y2": 570,
+          "stroke": "#596E80",
+          "strokeWidth": 1.3
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 610,
+          "w": 330,
+          "text": "能否调整方向？",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 428,
+          "y": 610,
+          "w": 588,
+          "text": "是否保留了其他选择？",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 705,
+          "x2": 1016,
+          "y2": 705,
+          "stroke": "#596E80",
+          "strokeWidth": 1.3
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 745,
+          "w": 330,
+          "text": "能否承担代价？",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 428,
+          "y": 745,
+          "w": 588,
+          "text": "修正需要付出多少时间、\n金钱和精力？",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 911,
+          "w": 952,
+          "text": "有些决定难以逆转，需要更加慎重。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 975,
+          "w": 952,
+          "text": "有些决定可以调整，\n不必等到掌握所有信息才行动。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1125,
+          "w": 952,
+          "text": "好的决策，不只是选择一个看起来正确的方向，\n也是在不确定中，\n为未来保留调整的空间。",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "让决策在行动中得到验证",
+      "elements": [
+        {
+          "type": "text",
+          "x": 64,
+          "y": 230,
+          "w": 952,
+          "text": "比如，你正在考虑转向一个新的职业领域。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 300,
+          "w": 952,
+          "text": "与其一直纠结该不该辞职，\n不如先验证自己的判断：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 426,
+          "w": 952,
+          "text": "① 明确假设",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 115,
+          "y": 483,
+          "w": 901,
+          "text": "我为什么认为这个方向适合自己？依据是什么？",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 79,
+          "y1": 546,
+          "x2": 79,
+          "y2": 581,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 600,
+          "w": 952,
+          "text": "② 小步验证",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 115,
+          "y": 657,
+          "w": 901,
+          "text": "研究真实岗位要求，尝试完成相关项目，\n获取实际反馈。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 79,
+          "y1": 738,
+          "x2": 79,
+          "y2": 773,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 792,
+          "w": 952,
+          "text": "③ 根据反馈调整",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "path",
+          "d": "M 510 825 L 510 845 L 286 845 L 286 860",
+          "stroke": "#596E80",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 510 845 L 784 845 L 784 860",
+          "stroke": "#596E80",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 286,
+          "y1": 860,
+          "x2": 286,
+          "y2": 875,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "arrow",
+          "x1": 784,
+          "y1": 860,
+          "x2": 784,
+          "y2": 875,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 893,
+          "w": 445,
+          "text": "如果判断得到验证，\n就逐步增加投入；",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 893,
+          "w": 454,
+          "text": "如果发现明显偏差，\n就重新评估。",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1036,
+          "w": 952,
+          "text": "还可以提前设定复盘时间，\n以及继续、调整或停止的条件。",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1154,
+          "w": 952,
+          "text": "决策不一定要在开始时就得到最终答案。",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1225,
+          "w": 952,
+          "text": "我们可以通过行动获取信息，\n让下一次判断比上一次更接近现实。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "修正不是摇摆，坚持也不是固执",
+      "elements": [
+        {
+          "type": "text",
+          "x": 64,
+          "y": 230,
+          "w": 952,
+          "text": "持续修正，不意味着遇到困难就改变方向。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 314,
+          "w": 952,
+          "text": "真正需要区分的是：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 378,
+          "w": 952,
+          "text": "困难是在执行过程中出现的，\n还是最初的判断已经不再成立？",
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "path",
+          "d": "M 540 497 L 540 532 L 286 532 L 286 556",
+          "stroke": "#596E80",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 540 532 L 784 532 L 784 556",
+          "stroke": "#596E80",
+          "strokeWidth": 2,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 286,
+          "y1": 556,
+          "x2": 286,
+          "y2": 576,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "arrow",
+          "x1": 784,
+          "y1": 556,
+          "x2": 784,
+          "y2": 576,
+          "stroke": "#596E80",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 602,
+          "w": 445,
+          "text": "如果目标仍然合理，\n只是方法效果不好，\n可以调整方法，继续尝试。",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 602,
+          "w": 454,
+          "text": "如果新的证据不断推翻\n最初的判断，就需要\n重新考虑方向。",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 784,
+          "x2": 1016,
+          "y2": 784,
+          "stroke": "#596E80",
+          "strokeWidth": 1.3
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 819,
+          "w": 952,
+          "text": "但改变往往很难。",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 886,
+          "w": 952,
+          "text": "我们已经投入了时间、精力，\n甚至把这个选择当成了自己的一部分。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1018,
+          "w": 952,
+          "text": "这也与心理学中的沉没成本效应有关：\n过去的投入，可能让我们更难放弃\n已经不合适的选择。",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1221,
+          "w": 952,
+          "text": "值得坚持的，是那些经过验证仍然成立的理由，\n而不是证明过去的自己没有选错。",
+          "fontSize": 38,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "不必用一生，证明当初没有选错",
+      "elements": [
+        {
+          "type": "text",
+          "x": 64,
+          "y": 238,
+          "w": 952,
+          "text": "有些选择，在当时已经是我们能够作出的\n认真判断。",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.6
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 439,
+          "w": 952,
+          "text": "只是后来经历了更多，\n才发现自己还有别的可能。",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.6
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 640,
+          "w": 952,
+          "text": "成长意味着认知会改变，曾经相信的答案，\n也可能不再适合今天的自己。",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.6
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 831,
+          "x2": 156,
+          "y2": 831,
+          "stroke": "#596E80",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 889,
+          "w": 952,
+          "text": "我们不必永远维护过去的选择，\n才能证明过去的努力有意义。",
+          "fontSize": 48,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1171,
+          "w": 952,
+          "text": "允许自己重新判断，\n也是允许自己继续成长。",
+          "fontSize": 40,
+          "fontWeight": 500,
+          "color": "#596E80",
+          "align": "left",
+          "lineHeight": 1.6
+        }
+      ]
+    }
+  ]
+}
