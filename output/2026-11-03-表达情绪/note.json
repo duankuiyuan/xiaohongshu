@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "topic": "表达情绪",
+    "publishTitle": "学会表达情绪，而不是让情绪替你表达",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "给出一条从觉察情绪到有效沟通的完整表达过程"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学会表达情绪，\n而不是让情绪替你表达",
+      "titleSize": 70,
+      "subtitle": "情绪表达的完整过程：",
+      "subtitleY": 418,
+      "subtitleSize": 32,
+      "elements": [
+        {"type":"numberedRow","x":68,"y":503,"w":258,"number":"1","text":"觉察情绪","diameter":56,"gap":14,"numberFontSize":28,"fontSize":34,"fontWeight":740,"accent":"#879B82","fill":"none"},
+        {"type":"arrow","x1":322,"y1":533,"x2":380,"y2":533,"stroke":"#879B82","strokeWidth":3},
+        {"type":"numberedRow","x":390,"y":503,"w":258,"number":"2","text":"识别情绪","diameter":56,"gap":14,"numberFontSize":28,"fontSize":34,"fontWeight":740,"accent":"#879B82","fill":"none"},
+        {"type":"arrow","x1":644,"y1":533,"x2":702,"y2":533,"stroke":"#879B82","strokeWidth":3},
+        {"type":"numberedRow","x":712,"y":503,"w":300,"number":"3","text":"理解原因","diameter":56,"gap":14,"numberFontSize":28,"fontSize":34,"fontWeight":740,"accent":"#879B82","fill":"none"},
+
+        {"type":"arrow","x1":862,"y1":599,"x2":862,"y2":769,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"numberedRow","x":712,"y":797,"w":300,"number":"4","text":"表达感受","diameter":56,"gap":14,"numberFontSize":28,"fontSize":34,"fontWeight":740,"accent":"#718395","fill":"none"},
+        {"type":"arrow","x1":704,"y1":827,"x2":650,"y2":827,"stroke":"#718395","strokeWidth":3},
+        {"type":"numberedRow","x":390,"y":797,"w":258,"number":"5","text":"说出需要","diameter":56,"gap":14,"numberFontSize":28,"fontSize":34,"fontWeight":740,"accent":"#718395","fill":"none"},
+        {"type":"arrow","x1":382,"y1":827,"x2":328,"y2":827,"stroke":"#B97855","strokeWidth":3},
+        {"type":"numberedRow","x":68,"y":797,"w":258,"number":"6","text":"有效沟通","diameter":56,"gap":14,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#B97855","fill":"none"},
+
+        {"type":"path","d":"M 96 960 C 330 1025, 710 1025, 984 960","stroke":"#D9C9A5","strokeWidth":3,"fill":"none","strokeDasharray":"5 12","opacity":0.9}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们总是表达不好情绪？",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":74,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":64,"y":226,"w":952,"text":"很多时候，我们不是没有表达情绪，\n而是不知道如何正确表达。","fontSize":32,"fontWeight":590,"lineHeight":1.42,"color":"#4F544F"},
+
+        {"type":"text","x":88,"y":348,"w":260,"text":"感受出现","fontSize":29,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"text","x":600,"y":348,"w":350,"text":"被另一种反应代替","fontSize":29,"fontWeight":700,"align":"center","color":"#B97855"},
+
+        {"type":"text","x":96,"y":420,"w":240,"text":"生气时","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":358,"y1":445,"x2":558,"y2":445,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":590,"y":420,"w":390,"text":"用指责代替表达","fontSize":35,"fontWeight":650,"align":"center"},
+
+        {"type":"text","x":96,"y":520,"w":240,"text":"委屈时","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":358,"y1":545,"x2":558,"y2":545,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":590,"y":520,"w":390,"text":"用沉默代替表达","fontSize":35,"fontWeight":650,"align":"center"},
+
+        {"type":"text","x":96,"y":620,"w":240,"text":"失望时","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":358,"y1":645,"x2":558,"y2":645,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":590,"y":620,"w":390,"text":"用冷漠代替表达","fontSize":35,"fontWeight":650,"align":"center"},
+
+        {"type":"text","x":96,"y":720,"w":240,"text":"焦虑时","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":358,"y1":745,"x2":558,"y2":745,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":590,"y":720,"w":390,"text":"用反复追问代替表达","fontSize":34,"fontWeight":650,"align":"center"},
+
+        {"type":"text","x":96,"y":820,"w":240,"text":"受伤时","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":358,"y1":845,"x2":558,"y2":845,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":590,"y":820,"w":390,"text":"用讽刺和反击代替表达","fontSize":34,"fontWeight":650,"align":"center"},
+
+        {"type":"line","x1":70,"y1":930,"x2":1010,"y2":930,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 10","opacity":0.5},
+        {"type":"text","x":76,"y":970,"w":400,"text":"我们以为：\n已经表达了感受","fontSize":32,"fontWeight":650,"lineHeight":1.42,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":490,"y1":1020,"x2":580,"y2":1020,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":600,"y":970,"w":410,"text":"对方可能只听见：\n愤怒、抱怨和攻击","fontSize":32,"fontWeight":650,"lineHeight":1.42,"align":"center","color":"#B97855"},
+
+        {"type":"textBox","x":90,"y":1145,"w":900,"minHeight":126,"paddingX":34,"paddingY":20,"text":"情绪在表达，\n但真正的感受却没有被说出来。","fontSize":37,"fontWeight":760,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":28,"color":"#B97855"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：学会准确识别自己的情绪",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":74,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":70,"y":226,"w":940,"text":"不要只用「不开心」描述所有负面感受。","fontSize":32,"fontWeight":620,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":378,"y":306,"w":324,"minHeight":78,"paddingX":22,"paddingY":10,"text":"「不开心」太笼统","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":28,"color":"#B97855"},
+        {"type":"arrow","x1":540,"y1":395,"x2":540,"y2":462,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":270,"y":472,"w":540,"text":"试着分辨自己究竟经历了什么","fontSize":30,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"line","x1":540,"y1":535,"x2":540,"y2":1014,"stroke":"#D9C9A5","strokeWidth":2,"strokeDasharray":"7 10","opacity":0.8},
+
+        {"type":"text","x":70,"y":552,"w":120,"text":"失望","fontSize":35,"fontWeight":760,"color":"#718395"},
+        {"type":"text","x":182,"y":552,"w":320,"text":"事情没有达到\n自己的期待。","fontSize":29,"fontWeight":520,"lineHeight":1.38},
+        {"type":"text","x":584,"y":552,"w":120,"text":"委屈","fontSize":35,"fontWeight":760,"color":"#718395"},
+        {"type":"text","x":696,"y":552,"w":314,"text":"自己的付出\n没有得到理解。","fontSize":29,"fontWeight":520,"lineHeight":1.38},
+
+        {"type":"text","x":70,"y":716,"w":120,"text":"焦虑","fontSize":35,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":182,"y":716,"w":320,"text":"担心事情朝着\n不好的方向发展。","fontSize":29,"fontWeight":520,"lineHeight":1.38},
+        {"type":"text","x":584,"y":716,"w":120,"text":"挫败","fontSize":35,"fontWeight":760,"color":"#879B82"},
+        {"type":"text","x":696,"y":716,"w":314,"text":"努力之后仍然\n没有取得进展。","fontSize":29,"fontWeight":520,"lineHeight":1.38},
+
+        {"type":"text","x":70,"y":880,"w":120,"text":"失落","fontSize":35,"fontWeight":760,"color":"#B97855"},
+        {"type":"text","x":182,"y":880,"w":320,"text":"期待的事情\n没有发生。","fontSize":29,"fontWeight":520,"lineHeight":1.38},
+        {"type":"text","x":584,"y":880,"w":140,"text":"被忽视","fontSize":35,"fontWeight":760,"color":"#B97855"},
+        {"type":"text","x":724,"y":880,"w":286,"text":"自己的感受和意见\n没有得到回应。","fontSize":28,"fontWeight":520,"lineHeight":1.38},
+
+        {"type":"line","x1":74,"y1":1058,"x2":1006,"y2":1058,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":92,"y":1092,"w":896,"text":"同样是不开心，背后的情绪可能完全不同。\n准确说出感受，更容易找到真正困扰自己的问题。","fontSize":30,"fontWeight":620,"lineHeight":1.45,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":124,"y":1210,"w":832,"minHeight":100,"paddingX":26,"paddingY":16,"text":"说清楚自己怎么了，是表达情绪的第一步。","fontSize":35,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":28,"color":"#596B5B"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：分清事实和自己的判断",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":74,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":70,"y":226,"w":940,"text":"情绪出现时，我们很容易把自己的理解，\n当成已经发生的事实。","fontSize":31,"fontWeight":590,"lineHeight":1.42,"align":"center","color":"#4F544F"},
+
+        {"type":"text","x":86,"y":346,"w":340,"text":"事实｜实际发生的事情","fontSize":29,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"text","x":650,"y":346,"w":340,"text":"判断｜我们对事情的解释","fontSize":29,"fontWeight":720,"align":"center","color":"#B97855"},
+
+        {"type":"text","x":68,"y":430,"w":390,"text":"我说话时，\n对方没有回应。","fontSize":34,"fontWeight":620,"lineHeight":1.4,"align":"center"},
+        {"type":"arrow","x1":472,"y1":480,"x2":608,"y2":480,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":622,"y":450,"w":390,"text":"他根本不在乎我。","fontSize":34,"fontWeight":650,"align":"center"},
+        {"type":"line","x1":82,"y1":570,"x2":998,"y2":570,"stroke":"#D9C9A5","strokeWidth":2,"opacity":0.72},
+
+        {"type":"text","x":68,"y":624,"w":390,"text":"同事在会议上\n打断了我的发言。","fontSize":34,"fontWeight":620,"lineHeight":1.4,"align":"center"},
+        {"type":"arrow","x1":472,"y1":674,"x2":608,"y2":674,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":622,"y":644,"w":390,"text":"他就是看不起我。","fontSize":34,"fontWeight":650,"align":"center"},
+        {"type":"line","x1":82,"y1":764,"x2":998,"y2":764,"stroke":"#D9C9A5","strokeWidth":2,"opacity":0.72},
+
+        {"type":"text","x":68,"y":818,"w":390,"text":"这次努力没有取得\n预期结果。","fontSize":34,"fontWeight":620,"lineHeight":1.4,"align":"center"},
+        {"type":"arrow","x1":472,"y1":868,"x2":608,"y2":868,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":622,"y":838,"w":390,"text":"我做什么都不行。","fontSize":34,"fontWeight":650,"align":"center"},
+
+        {"type":"line","x1":76,"y1":978,"x2":1004,"y2":978,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 10","opacity":0.5},
+        {"type":"text","x":96,"y":1018,"w":888,"text":"如果把判断直接当成事实，\n就很容易让情绪进一步放大。","fontSize":32,"fontWeight":650,"lineHeight":1.44,"align":"center","color":"#B97855"},
+        {"type":"textBox","x":104,"y":1160,"w":872,"minHeight":122,"paddingX":30,"paddingY":18,"text":"先描述发生了什么，\n再理解自己为什么会有这样的感受。","fontSize":35,"fontWeight":750,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":28,"color":"#596B5B"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：学会用恰当的语言表达",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":74,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":64,"y":224,"w":952,"text":"表达情绪，可以尝试一个简单的结构：","fontSize":30,"fontWeight":620,"align":"center","color":"#4F544F"},
+
+        {"type":"textBox","x":50,"y":286,"w":220,"minHeight":76,"paddingX":12,"paddingY":8,"text":"发生了什么","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":274,"y1":324,"x2":304,"y2":324,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":310,"y":286,"w":200,"minHeight":76,"paddingX":12,"paddingY":8,"text":"我的感受","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":514,"y1":324,"x2":544,"y2":324,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":550,"y":286,"w":200,"minHeight":76,"paddingX":12,"paddingY":8,"text":"我的需要","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":754,"y1":324,"x2":784,"y2":324,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":790,"y":286,"w":240,"minHeight":76,"paddingX":12,"paddingY":8,"text":"我的请求","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24},
+
+        {"type":"text","x":70,"y":408,"w":180,"text":"不要说：","fontSize":30,"fontWeight":760,"color":"#B97855"},
+        {"type":"line","x1":72,"y1":462,"x2":72,"y2":526,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":102,"y":450,"w":900,"text":"「你根本不尊重我，\n从来不听我说话！」","fontSize":35,"fontWeight":670,"lineHeight":1.4},
+
+        {"type":"text","x":70,"y":568,"w":250,"text":"可以试着说：","fontSize":30,"fontWeight":760,"color":"#879B82"},
+        {"type":"line","x1":150,"y1":626,"x2":150,"y2":976,"stroke":"#879B82","strokeWidth":3,"opacity":0.7},
+
+        {"type":"text","x":68,"y":626,"w":70,"text":"事实","fontSize":28,"fontWeight":760,"align":"right","color":"#718395"},
+        {"type":"text","x":186,"y":622,"w":820,"text":"刚才我说到一半被打断了，","fontSize":32,"fontWeight":620},
+        {"type":"text","x":68,"y":714,"w":70,"text":"感受","fontSize":28,"fontWeight":760,"align":"right","color":"#718395"},
+        {"type":"text","x":186,"y":710,"w":820,"text":"我有些挫败，","fontSize":32,"fontWeight":620},
+        {"type":"text","x":68,"y":802,"w":70,"text":"需要","fontSize":28,"fontWeight":760,"align":"right","color":"#879B82"},
+        {"type":"text","x":186,"y":790,"w":820,"text":"因为我希望自己的想法\n能够被完整听见。","fontSize":31,"fontWeight":620,"lineHeight":1.4},
+        {"type":"text","x":68,"y":918,"w":70,"text":"请求","fontSize":28,"fontWeight":760,"align":"right","color":"#B97855"},
+        {"type":"text","x":186,"y":906,"w":820,"text":"下次可以先让我说完，\n再一起讨论吗？","fontSize":31,"fontWeight":650,"lineHeight":1.4},
+
+        {"type":"line","x1":72,"y1":1026,"x2":1008,"y2":1026,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":1060,"w":900,"text":"前者是在指责对方，容易让沟通变成争论。\n后者是在描述事实、表达感受、说明需要，并提出具体请求。","fontSize":29,"fontWeight":590,"lineHeight":1.45,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":112,"y":1190,"w":856,"minHeight":100,"paddingX":24,"paddingY":14,"text":"表达不是压抑自己的不满，\n而是让别人真正听懂你的不满。","fontSize":33,"fontWeight":750,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":28,"color":"#8D5F46"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：表达情绪，也要学会沟通",
+      "elements": [
+        {"type":"text","x":158,"y":66,"w":74,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82"},
+        {"type":"text","x":70,"y":226,"w":940,"text":"表达情绪不是单方面地倾诉，还需要学会沟通。","fontSize":31,"fontWeight":620,"align":"center","color":"#4F544F"},
+        {"type":"line","x1":106,"y1":334,"x2":106,"y2":1088,"stroke":"#879B82","strokeWidth":3,"opacity":0.5},
+
+        {"type":"numberedRow","x":76,"y":310,"w":916,"number":"1","text":"选择合适的时机","diameter":60,"gap":28,"numberFontSize":29,"fontSize":36,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":164,"y":386,"w":820,"text":"情绪特别激烈时，不妨先暂停。\n可以说：“我现在有些激动，想先冷静一下，\n等会儿我们再谈。”\n暂停不是逃避，而是避免在冲动中说出伤害彼此的话。","fontSize":29,"fontWeight":540,"lineHeight":1.42,"color":"#4F544F"},
+
+        {"type":"numberedRow","x":76,"y":624,"w":916,"number":"2","text":"说出具体的期待","diameter":60,"gap":28,"numberFontSize":29,"fontSize":36,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":164,"y":700,"w":820,"text":"不要只说“我希望你能理解我”。\n试着说清楚：希望对方做什么，哪些行为让自己不舒服，\n希望事情如何改变。","fontSize":29,"fontWeight":540,"lineHeight":1.42,"color":"#4F544F"},
+
+        {"type":"numberedRow","x":76,"y":884,"w":916,"number":"3","text":"也听听对方的感受","diameter":60,"gap":28,"numberFontSize":29,"fontSize":36,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":164,"y":960,"w":820,"text":"表达自己的同时，也给对方表达的空间。\n沟通不是证明谁对谁错，而是尝试理解彼此的立场，\n寻找可以接受的解决方式。","fontSize":29,"fontWeight":540,"lineHeight":1.42,"color":"#4F544F"},
+
+        {"type":"line","x1":82,"y1":1164,"x2":998,"y2":1164,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 10","opacity":0.55},
+        {"type":"text","x":104,"y":1206,"w":872,"text":"沟通不意味着必须认同对方，\n也不意味着要放弃自己的边界。","fontSize":34,"fontWeight":720,"lineHeight":1.42,"align":"center","color":"#B97855"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "情绪不是需要消灭的东西，\n而是值得被理解的信息。",
+      "elements": [
+        {"type":"text","x":72,"y":297,"w":300,"text":"让情绪替我决定","fontSize":29,"fontWeight":720,"align":"center","color":"#B97855"},
+        {"type":"text","x":440,"y":297,"w":200,"text":"情绪出现","fontSize":29,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"text","x":708,"y":297,"w":300,"text":"我看见并表达","fontSize":29,"fontWeight":720,"align":"center","color":"#879B82"},
+
+        {"type":"text","x":80,"y":433,"w":240,"text":"变成攻击","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":476,"y1":461,"x2":340,"y2":461,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":461,"r":54,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":486,"y":437,"w":108,"text":"生气","fontSize":34,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":604,"y1":461,"x2":740,"y2":461,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":760,"y":433,"w":240,"text":"表达不满","fontSize":35,"fontWeight":680,"align":"center"},
+
+        {"type":"text","x":80,"y":613,"w":240,"text":"变成沉默","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":476,"y1":641,"x2":340,"y2":641,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":641,"r":54,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":486,"y":617,"w":108,"text":"委屈","fontSize":34,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":604,"y1":641,"x2":740,"y2":641,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":760,"y":613,"w":240,"text":"说出难过","fontSize":35,"fontWeight":680,"align":"center"},
+
+        {"type":"text","x":80,"y":793,"w":240,"text":"变成冷漠","fontSize":35,"fontWeight":680,"align":"center"},
+        {"type":"arrow","x1":476,"y1":821,"x2":340,"y2":821,"stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":821,"r":54,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":486,"y":797,"w":108,"text":"失望","fontSize":34,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":604,"y1":821,"x2":740,"y2":821,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":760,"y":779,"w":240,"text":"承认\n“我很失望”","fontSize":32,"fontWeight":680,"lineHeight":1.35,"align":"center"},
+
+        {"type":"line","x1":86,"y1":923,"x2":994,"y2":923,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":102,"y":971,"w":876,"text":"我们需要学习的，不是让自己变得没有情绪，\n而是让情绪不再替我们做决定。","fontSize":34,"fontWeight":700,"lineHeight":1.45,"align":"center","color":"#4F544F"},
+        {"type":"text","x":118,"y":1107,"w":844,"text":"能够看见自己的感受，\n也能够清楚地表达自己。","fontSize":34,"fontWeight":650,"lineHeight":1.45,"align":"center","color":"#718395"},
+        {"type":"textBox","x":142,"y":1219,"w":796,"minHeight":82,"paddingX":24,"paddingY":12,"text":"这或许才是情绪成熟的开始。","fontSize":37,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":28,"color":"#B97855"}
+      ]
+    }
+  ]
+}
