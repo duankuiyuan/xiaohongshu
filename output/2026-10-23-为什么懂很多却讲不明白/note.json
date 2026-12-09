@@ -1,0 +1,179 @@
+{
+  "meta": {
+    "topic": "为什么懂很多却讲不明白",
+    "publishTitle": "为什么懂很多，却讲不明白？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "脑中有内容，不等于已经能够把内容组织成别人可以理解的表达。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么懂很多，\n却讲不明白？",
+      "titleSize": 78,
+      "elements": [
+        {"type":"text","x":64,"y":382,"w":952,"text":"看的时候都懂，脑子里也有很多想法，\n可一开口，却越说越乱。","fontSize":32,"fontWeight":560,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"textBox","x":48,"y":548,"w":250,"minHeight":104,"paddingX":16,"paddingY":14,"text":"脑中知道","fontSize":36,"fontWeight":850,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":312,"y1":600,"x2":399,"y2":600,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":415,"y":548,"w":250,"minHeight":104,"paddingX":16,"paddingY":14,"text":"组织并说出来","fontSize":32,"fontWeight":820,"align":"center","fill":"none","stroke":"#252724","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":679,"y1":600,"x2":767,"y2":600,"stroke":"#B97855","strokeWidth":3.5,"strokeDasharray":"10 9"},
+        {"type":"textBox","x":782,"y":548,"w":250,"minHeight":104,"paddingX":16,"paddingY":14,"text":"别人能够理解","fontSize":32,"fontWeight":820,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"10 9","radius":28},
+        {"type":"text","x":610,"y":682,"w":260,"text":"中间过程还没接上","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"line","x1":148,"y1":790,"x2":932,"y2":790,"stroke":"#252724","strokeWidth":1.5,"opacity":0.2},
+        {"type":"text","x":94,"y":850,"w":892,"text":"把自己知道的内容，\n讲成别人能够理解的过程，\n需要专门练习。","fontSize":42,"fontWeight":850,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":1100,"w":840,"text":"知道了什么，和能解释到哪一步，\n可能存在距离。","fontSize":32,"fontWeight":650,"lineHeight":1.42,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你记住了结论，还没补全理由",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":68,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":72,"y":226,"w":936,"text":"有时，我们对一个观点很熟悉：\n听过它的名字，认同它的结论，也记得几个相关例子。","fontSize":31,"fontWeight":520,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"textBox","x":48,"y":340,"w":288,"minHeight":76,"text":"听过名字","fontSize":30,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":22},
+        {"type":"textBox","x":396,"y":340,"w":288,"minHeight":76,"text":"认同结论","fontSize":30,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":22},
+        {"type":"textBox","x":744,"y":340,"w":288,"minHeight":76,"text":"记得例子","fontSize":30,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":22},
+        {"type":"path","d":"M 192 416 L 192 462 L 540 462 M 540 416 L 540 492 M 888 416 L 888 462 L 540 462","stroke":"#879B82","strokeWidth":2.4,"fill":"none"},
+        {"type":"textBox","x":360,"y":492,"w":360,"minHeight":94,"text":"有人追问：为什么？","fontSize":34,"fontWeight":850,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"9 8","radius":26},
+        {"type":"text","x":90,"y":622,"w":900,"text":"知道了什么，和能解释到哪一步，可能存在距离。","fontSize":34,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"text","x":80,"y":700,"w":920,"text":"准备讲一个观点前，先问自己：","fontSize":31,"fontWeight":650,"color":"#4A4E49"},
+        {"type":"numberedRow","x":104,"y":758,"w":872,"number":"1","text":"它具体是什么意思？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":104,"y":842,"w":872,"number":"2","text":"为什么会这样？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":104,"y":926,"w":872,"number":"3","text":"这个说法需要哪些条件？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"line","x1":150,"y1":1032,"x2":930,"y2":1032,"stroke":"#718395","strokeWidth":1.8,"opacity":0.36},
+        {"type":"text","x":88,"y":1074,"w":904,"text":"哪一步答不上来，就回去补哪一处。\n解释时的停顿，能帮你找到理解中\n还没有连接起来的地方。","fontSize":34,"fontWeight":820,"lineHeight":1.44,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你按想到的顺序说，听者却找不到主线",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":68,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":72,"y":224,"w":936,"text":"一个话题，可能让你同时想到\n概念、经历、例外和补充信息。","fontSize":31,"fontWeight":560,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"path","d":"M 120 410 C 250 314, 322 520, 460 410 S 690 322, 804 430 S 930 484, 978 398","stroke":"#718395","strokeWidth":3,"fill":"none","strokeDasharray":"8 7"},
+        {"type":"textBox","x":48,"y":354,"w":190,"minHeight":72,"text":"概念","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.2,"radius":20},
+        {"type":"textBox","x":288,"y":450,"w":190,"minHeight":72,"text":"经历","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":20},
+        {"type":"textBox","x":554,"y":350,"w":190,"minHeight":72,"text":"例外","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.2,"radius":20},
+        {"type":"textBox","x":816,"y":444,"w":216,"minHeight":72,"text":"补充背景","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":20},
+        {"type":"text","x":86,"y":566,"w":908,"text":"每句话似乎都相关，放在一起却很难听出重点。\n听者需要知道：你正在回答什么问题？内容之间有什么关系？","fontSize":30,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":70,"y":686,"w":940,"text":"“这次表达，我希望对方弄明白 ______。”","fontSize":38,"fontWeight":880,"color":"#252724","align":"center"},
+        {"type":"line","x1":174,"y1":752,"x2":906,"y2":752,"stroke":"#B97855","strokeWidth":2.4},
+        {"type":"text","x":48,"y":806,"w":304,"text":"讲观点","fontSize":31,"fontWeight":850,"color":"#879B82","align":"center"},
+        {"type":"text","x":388,"y":806,"w":304,"text":"讲方法","fontSize":31,"fontWeight":850,"color":"#718395","align":"center"},
+        {"type":"text","x":728,"y":806,"w":304,"text":"讲方案","fontSize":31,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":200,"y1":862,"x2":200,"y2":908,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"arrow","x1":540,"y1":862,"x2":540,"y2":908,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"arrow","x1":880,"y1":862,"x2":880,"y2":908,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"textBox","x":48,"y":924,"w":304,"minHeight":112,"text":"观点\n＋\n理由","fontSize":29,"fontWeight":760,"lineHeight":1.2,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"textBox","x":388,"y":924,"w":304,"minHeight":112,"text":"步骤\n＋\n关键条件","fontSize":29,"fontWeight":760,"lineHeight":1.2,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":24},
+        {"type":"textBox","x":728,"y":924,"w":304,"minHeight":112,"text":"解决什么\n＋\n准备怎么做","fontSize":29,"fontWeight":760,"lineHeight":1.2,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+        {"type":"text","x":88,"y":1110,"w":904,"text":"先让主线清楚，\n再决定哪些细节需要留下。","fontSize":38,"fontWeight":860,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "你省略的那一步，可能正是对方缺的那一步",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":68,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":74,"y":224,"w":932,"text":"你说出一个术语时，脑中已经带着它的定义、背景和使用经验。\n对方听到的，可能只是一个陌生的词。","fontSize":30,"fontWeight":560,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"textBox","x":56,"y":352,"w":344,"minHeight":126,"text":"你脑中的信息\n定义＋背景＋经验","fontSize":31,"fontWeight":800,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":26},
+        {"type":"arrow","x1":416,"y1":415,"x2":664,"y2":415,"stroke":"#B97855","strokeWidth":3.2,"strokeDasharray":"10 9"},
+        {"type":"text","x":448,"y":362,"w":184,"text":"被省略的\n中间步骤","fontSize":28,"fontWeight":750,"lineHeight":1.25,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":680,"y":352,"w":344,"minHeight":126,"text":"对方听到的\n一个术语","fontSize":31,"fontWeight":800,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"9 8","radius":26},
+        {"type":"text","x":84,"y":538,"w":912,"text":"你觉得两句话顺理成章，对方却可能不知道：\n为什么前一句能推到后一句？","fontSize":32,"fontWeight":720,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":82,"y":658,"w":916,"text":"讲之前，检查三个地方：","fontSize":31,"fontWeight":650,"color":"#4A4E49"},
+        {"type":"numberedRow","x":104,"y":724,"w":872,"number":"1","text":"对方已经知道哪些背景？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":33,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":104,"y":816,"w":872,"number":"2","text":"哪些词需要先说明？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":33,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":104,"y":908,"w":872,"number":"3","text":"从这句话到下一句话，\n我省略了什么理由？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":33,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"line","x1":148,"y1":1040,"x2":932,"y2":1040,"stroke":"#718395","strokeWidth":1.8,"opacity":0.35},
+        {"type":"text","x":90,"y":1088,"w":900,"text":"把必要的中间步骤补出来，\n对方才有机会跟上你的思路。","fontSize":39,"fontWeight":860,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "说完抽象词，再往下解释一层",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":68,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":70,"y":224,"w":940,"text":"“表达要有逻辑。”“思考要有深度。”“反馈要具体。”\n这些话容易被认同，也容易停留在模糊的理解里。","fontSize":30,"fontWeight":580,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"textBox","x":280,"y":344,"w":520,"minHeight":86,"text":"反馈要具体","fontSize":36,"fontWeight":880,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"9 8","radius":26},
+        {"type":"arrow","x1":540,"y1":442,"x2":540,"y2":500,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":365,"y":468,"w":350,"text":"它具体意味着什么？","fontSize":29,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":170,"y":520,"w":740,"minHeight":112,"text":"反馈要让对方知道，\n下一步可以怎么改。","fontSize":36,"fontWeight":850,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":70,"y":696,"w":430,"text":"只说","fontSize":28,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":580,"y":696,"w":430,"text":"继续往下说明","fontSize":28,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"line","x1":540,"y1":688,"x2":540,"y2":1002,"stroke":"#718395","strokeWidth":2,"opacity":0.38},
+        {"type":"text","x":70,"y":758,"w":430,"text":"“你的汇报不清楚”","fontSize":32,"fontWeight":820,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":285,"y1":818,"x2":285,"y2":870,"stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"8 7"},
+        {"type":"text","x":70,"y":894,"w":430,"text":"对方仍然不知道\n问题在哪里","fontSize":30,"fontWeight":650,"lineHeight":1.4,"color":"#4A4E49","align":"center"},
+        {"type":"text","x":580,"y":748,"w":430,"text":"“开头先说明需要做什么决定，\n再补充原因和背景。”","fontSize":30,"fontWeight":820,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":795,"y1":850,"x2":795,"y2":902,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"text","x":580,"y":920,"w":430,"text":"对方有了\n可以调整的地方","fontSize":30,"fontWeight":700,"lineHeight":1.4,"color":"#4A4E49","align":"center"},
+        {"type":"line","x1":150,"y1":1042,"x2":930,"y2":1042,"stroke":"#B97855","strokeWidth":2,"opacity":0.48},
+        {"type":"text","x":86,"y":1084,"w":908,"text":"练习时，每说完一个抽象词，\n都可以补问一句：“它具体意味着什么？”\n再用一个对应的情境，把这句话展开。","fontSize":32,"fontWeight":790,"lineHeight":1.44,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "录下一分钟，找到真正卡住的地方",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":68,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+        {"type":"text","x":72,"y":224,"w":936,"text":"选一个自己熟悉的概念，\n尝试用一分钟解释清楚，并把声音录下来。","fontSize":31,"fontWeight":580,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"textBox","x":48,"y":340,"w":280,"minHeight":82,"text":"选一个熟悉概念","fontSize":29,"fontWeight":800,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":23},
+        {"type":"arrow","x1":340,"y1":381,"x2":388,"y2":381,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":400,"y":340,"w":280,"minHeight":82,"text":"讲一分钟并录音","fontSize":29,"fontWeight":800,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":23},
+        {"type":"arrow","x1":692,"y1":381,"x2":740,"y2":381,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":752,"y":340,"w":280,"minHeight":82,"text":"回听","fontSize":31,"fontWeight":820,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":23},
+        {"type":"line","x1":892,"y1":422,"x2":892,"y2":476,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"arrow","x1":892,"y1":476,"x2":690,"y2":476,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"textBox","x":420,"y":444,"w":258,"minHeight":72,"text":"只找一处问题","fontSize":28,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.3,"radius":22},
+        {"type":"arrow","x1":408,"y1":480,"x2":360,"y2":480,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"textBox","x":90,"y":444,"w":258,"minHeight":72,"text":"修改后重新讲","fontSize":28,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.3,"radius":22},
+        {"type":"text","x":82,"y":560,"w":916,"text":"回听时，先检查内容：","fontSize":31,"fontWeight":700,"color":"#252724"},
+        {"type":"numberedRow","x":92,"y":616,"w":896,"number":"1","text":"哪一句，我自己也解释不下去？","diameter":52,"gap":22,"numberFontSize":28,"fontSize":32,"fontWeight":790,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":166,"y":680,"w":822,"text":"理解需要补充：查资料，把缺失的理由弄清楚。","fontSize":28,"fontWeight":560,"color":"#4A4E49"},
+        {"type":"numberedRow","x":92,"y":754,"w":896,"number":"2","text":"哪一段，内容都有却顺序混乱？","diameter":52,"gap":22,"numberFontSize":28,"fontSize":32,"fontWeight":790,"accent":"#718395","fill":"none"},
+        {"type":"text","x":166,"y":818,"w":822,"text":"组织需要调整：重排顺序，删去岔开的内容。","fontSize":28,"fontWeight":560,"color":"#4A4E49"},
+        {"type":"numberedRow","x":92,"y":892,"w":896,"number":"3","text":"哪一步，需要听者自行补背景？","diameter":52,"gap":22,"numberFontSize":28,"fontSize":32,"fontWeight":790,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":166,"y":956,"w":822,"text":"解释需要展开：补上定义、前提或中间过程。","fontSize":28,"fontWeight":560,"color":"#4A4E49"},
+        {"type":"line","x1":150,"y1":1030,"x2":930,"y2":1030,"stroke":"#718395","strokeWidth":1.8,"opacity":0.34},
+        {"type":"text","x":86,"y":1072,"w":908,"text":"有条件时，请对方说说他听到了什么，\n再与自己的原意对照。","fontSize":29,"fontWeight":620,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"text","x":86,"y":1180,"w":908,"text":"一次找到一处问题，修改后重新讲一遍。\n让每次练习，都有一个具体的改进目标。","fontSize":34,"fontWeight":850,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "也要说清自己知道多少",
+      "titleSize": 51,
+      "elements": [
+        {"type":"text","x":74,"y":226,"w":932,"text":"当我们努力把事情讲清楚时，也需要留意：\n有没有把复杂的问题讲得过于确定。","fontSize":31,"fontWeight":600,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"text","x":74,"y":324,"w":932,"text":"有些结论需要条件，有些判断仍然缺少证据，\n有些地方，我们暂时还没弄明白。","fontSize":30,"fontWeight":560,"lineHeight":1.42,"color":"#4A4E49","align":"center"},
+        {"type":"textBox","x":350,"y":438,"w":380,"minHeight":94,"text":"说清自己的判断","fontSize":36,"fontWeight":880,"align":"center","fill":"none","stroke":"#252724","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 540 532 L 540 578 L 200 578 L 200 618 M 540 578 L 540 618 M 540 578 L 880 578 L 880 618","stroke":"#718395","strokeWidth":2.5,"fill":"none"},
+        {"type":"text","x":48,"y":620,"w":304,"text":"依据","fontSize":31,"fontWeight":850,"color":"#879B82","align":"center"},
+        {"type":"text","x":388,"y":620,"w":304,"text":"条件","fontSize":31,"fontWeight":850,"color":"#718395","align":"center"},
+        {"type":"text","x":728,"y":620,"w":304,"text":"疑问","fontSize":31,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":48,"y":682,"w":304,"minHeight":128,"text":"“目前的依据\n支持这个判断。”","fontSize":29,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":388,"y":682,"w":304,"minHeight":128,"text":"“换一个条件，\n结果可能不同。”","fontSize":29,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":728,"y":682,"w":304,"minHeight":128,"text":"“这一步，我还需要\n进一步确认。”","fontSize":29,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"8 7","radius":24},
+        {"type":"text","x":86,"y":884,"w":908,"text":"说清依据、条件和疑问，\n能让别人更准确地理解你的判断。","fontSize":36,"fontWeight":850,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":90,"y":1016,"w":900,"text":"也给彼此留下空间：","fontSize":29,"fontWeight":650,"color":"#4A4E49","align":"center"},
+        {"type":"text","x":80,"y":1094,"w":244,"text":"继续追问","fontSize":31,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":330,"y1":1116,"x2":410,"y2":1116,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":418,"y":1094,"w":244,"text":"补充证据","fontSize":31,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":668,"y1":1116,"x2":748,"y2":1116,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":756,"y":1094,"w":244,"text":"修正认识","fontSize":31,"fontWeight":820,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
