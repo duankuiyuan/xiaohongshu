@@ -1,0 +1,598 @@
+{
+  "meta": {
+    "topic": "选择、能力与努力的作用顺序",
+    "publishTitle": "选择 > 能力 > 努力",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释选择、能力和努力分别决定什么，以及为什么有限的力气需要先放对位置"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "选择 > 能力 > 努力",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 24,
+          "y": 170,
+          "w": 1032,
+          "text": "选择 > 能力 > 努力",
+          "fontSize": 74,
+          "fontWeight": 880,
+          "lineHeight": 1.18,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 390,
+          "y1": 282,
+          "x2": 690,
+          "y2": 282,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 322,
+          "w": 860,
+          "text": "很多时候，\n真正拉开人生差距的，\n不是谁更拼，\n而是谁把力气用在了哪里。",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.42,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/01-cover.png",
+          "x": 32,
+          "y": 510,
+          "w": 1016,
+          "h": 860,
+          "fit": "contain",
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "努力之前，先问自己在走向哪里",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 20,
+          "y": 170,
+          "w": 1040,
+          "text": "努力之前，先问自己在走向哪里",
+          "fontSize": 48,
+          "fontWeight": 850,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 278,
+          "w": 900,
+          "text": "能力不够，所以再学一点；\n结果不好，所以再努力一点。\n\n可有些问题，并不是努力程度的问题。",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "lineHeight": 1.34,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 456,
+          "w": 920,
+          "text": "如果一开始选择的方向就不适合自己，\n越用力，可能只是走得越远。",
+          "fontSize": 35,
+          "fontWeight": 820,
+          "lineHeight": 1.36,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 572,
+          "w": 900,
+          "text": "努力解决的是“走多快”，\n选择决定的却是“往哪里走”。",
+          "fontSize": 31,
+          "fontWeight": 740,
+          "lineHeight": 1.36,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 420,
+          "y1": 678,
+          "x2": 660,
+          "y2": 678,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/02-learning-01.png",
+          "x": 40,
+          "y": 690,
+          "w": 1000,
+          "h": 690,
+          "fit": "contain",
+          "opacity": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "选择，决定了你进入什么样的世界",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 20,
+          "y": 170,
+          "w": 1040,
+          "text": "选择，决定了你进入什么样的世界",
+          "fontSize": 48,
+          "fontWeight": 850,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 278,
+          "w": 880,
+          "text": "选择一份工作，\n不只是选择一个岗位。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 394,
+          "w": 940,
+          "text": "你会积累什么经验，\n认识什么样的人，\n解决什么样的问题，\n几年后拥有什么样的能力。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "lineHeight": 1.38,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 4
+        },
+        {
+          "type": "line",
+          "x1": 420,
+          "y1": 586,
+          "x2": 660,
+          "y2": 586,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 40,
+          "y": 618,
+          "w": 1000,
+          "text": "重要的不只是当下得到什么，\n而是它会把你慢慢变成什么样的人。",
+          "fontSize": 34,
+          "fontWeight": 840,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/03-learning-02.png",
+          "x": 32,
+          "y": 710,
+          "w": 1016,
+          "h": 660,
+          "fit": "contain",
+          "opacity": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "能力，决定你能接住多少机会",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 20,
+          "y": 170,
+          "w": 1040,
+          "text": "能力，决定你能接住多少机会",
+          "fontSize": 48,
+          "fontWeight": 850,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 278,
+          "w": 900,
+          "text": "但选对了，\n并不意味着结果自然会发生。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 398,
+          "w": 960,
+          "text": "有人能看见问题，有人能解决问题；\n有人只能参与，有人能真正创造价值。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "lineHeight": 1.38,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/04-learning-03.png",
+          "x": 100,
+          "y": 500,
+          "w": 880,
+          "h": 570,
+          "fit": "contain",
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x1": 380,
+          "y1": 1078,
+          "x2": 700,
+          "y2": 1078,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 50,
+          "y": 1110,
+          "w": 980,
+          "text": "选择决定机会出现在哪里，\n能力决定机会来到时，你能不能接住。",
+          "fontSize": 34,
+          "fontWeight": 850,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1230,
+          "w": 920,
+          "text": "没有能力支撑的选择，\n很容易停留在“知道应该做什么”。",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "lineHeight": 1.35,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "努力，是最后的放大器",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 20,
+          "y": 170,
+          "w": 1040,
+          "text": "努力，是最后的放大器",
+          "fontSize": 50,
+          "fontWeight": 850,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 280,
+          "w": 880,
+          "text": "努力当然重要。\n只是努力更像一个放大器。",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 76,
+          "y": 448,
+          "w": 334,
+          "text": "方向对，\n能力在增长，\n持续努力，\n优势会不断积累。",
+          "fontSize": 30,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "color": "#5F755D",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "line",
+          "x1": 76,
+          "y1": 672,
+          "x2": 348,
+          "y2": 672,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 76,
+          "y": 708,
+          "w": 334,
+          "text": "方向不对，\n能力没有沉淀，\n努力可能只是\n重复消耗。",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "lineHeight": 1.48,
+          "color": "#718395",
+          "align": "left",
+          "maxLines": 4
+        },
+        {
+          "type": "image",
+          "src": "./assets/05-learning-04.png",
+          "x": 380,
+          "y": 374,
+          "w": 680,
+          "h": 700,
+          "fit": "contain",
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x1": 380,
+          "y1": 1084,
+          "x2": 700,
+          "y2": 1084,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 1114,
+          "w": 900,
+          "text": "真正有效的努力，不是“我已经这么拼了”，\n而是问自己：",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "lineHeight": 1.38,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 30,
+          "y": 1228,
+          "w": 1020,
+          "text": "我的每一份力气，\n是不是正在积累未来仍然有用的东西？",
+          "fontSize": 34,
+          "fontWeight": 850,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "人生真正稀缺的，是有限资源",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 20,
+          "y": 170,
+          "w": 1040,
+          "text": "人生真正稀缺的，是有限资源",
+          "fontSize": 48,
+          "fontWeight": 850,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 278,
+          "w": 900,
+          "text": "我们的时间、精力、注意力，\n其实都非常有限。",
+          "fontSize": 31,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 396,
+          "w": 960,
+          "text": "人生很多时候不是“我要不要努力”，\n而是“什么事情，值得我花几年去努力？”",
+          "fontSize": 34,
+          "fontWeight": 850,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 612,
+          "w": 360,
+          "text": "一旦选择了一个方向，\n你投入的不只是时间，\n\n还包括那些因此\n没有选择的人、事、\n机会和可能性。",
+          "fontSize": 29,
+          "fontWeight": 660,
+          "lineHeight": 1.4,
+          "color": "#4C504B",
+          "align": "left",
+          "maxLines": 6
+        },
+        {
+          "type": "image",
+          "src": "./assets/06-learning-05.png",
+          "x": 392,
+          "y": 522,
+          "w": 648,
+          "h": 650,
+          "fit": "contain",
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x1": 360,
+          "y1": 1172,
+          "x2": 720,
+          "y2": 1172,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1212,
+          "w": 920,
+          "text": "努力很珍贵，\n正因为它珍贵，才不能随便用。",
+          "fontSize": 39,
+          "fontWeight": 880,
+          "lineHeight": 1.38,
+          "color": "#5F755D",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "把有限的人生，投入到真正值得的地方",
+      "titleColor": "transparent",
+      "elements": [
+        {
+          "type": "text",
+          "x": 14,
+          "y": 170,
+          "w": 1052,
+          "text": "把有限的人生，投入到真正值得的地方",
+          "fontSize": 43,
+          "fontWeight": 850,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 282,
+          "w": 860,
+          "text": "选择决定方向，\n能力决定你能走多远，\n努力决定你愿意走多久。",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "color": "#718395",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/07-thinking.png",
+          "x": 70,
+          "y": 438,
+          "w": 940,
+          "h": 670,
+          "fit": "contain",
+          "opacity": 1
+        },
+        {
+          "type": "line",
+          "x1": 370,
+          "y1": 1108,
+          "x2": 710,
+          "y2": 1108,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 1144,
+          "w": 900,
+          "text": "真正成熟，\n不是逼自己在每条路上都拼尽全力，",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "color": "#4C504B",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 44,
+          "y": 1250,
+          "w": 992,
+          "text": "而是逐渐学会把有限的人生，\n投入到真正值得的地方。",
+          "fontSize": 36,
+          "fontWeight": 870,
+          "lineHeight": 1.36,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
