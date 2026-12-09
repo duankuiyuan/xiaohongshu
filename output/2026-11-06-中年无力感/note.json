@@ -1,0 +1,217 @@
+{
+  "meta": {
+    "topic": "如何对抗中年的无力感",
+    "publishTitle": "如何对抗中年的无力感？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "不是逼自己变得更强，而是通过厘清边界、拆解问题、建立反馈和调整目标，重新找回生活的掌控感"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何对抗中年的\n无力感？",
+      "titleSize": 72,
+      "subtitle": "不是逼自己变得更强，而是重新找回生活的掌控感。",
+      "subtitleY": 352,
+      "subtitleSize": 29,
+      "elements": [
+        {"type":"line","x1":70,"y1":452,"x2":332,"y2":452,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":340,"y":431,"w":400,"text":"无力感从哪里来？","fontSize":32,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"line","x1":748,"y1":452,"x2":1010,"y2":452,"stroke":"#D9C9A5","strokeWidth":2.5},
+
+        {"type":"text","x":55,"y":505,"w":220,"text":"责任增多","fontSize":29,"fontWeight":760,"align":"center","color":"#252724"},
+        {"type":"text","x":305,"y":505,"w":220,"text":"控制减少","fontSize":29,"fontWeight":760,"align":"center","color":"#252724"},
+        {"type":"text","x":555,"y":505,"w":220,"text":"经验失效","fontSize":29,"fontWeight":760,"align":"center","color":"#252724"},
+        {"type":"text","x":805,"y":505,"w":220,"text":"长期消耗","fontSize":29,"fontWeight":760,"align":"center","color":"#252724"},
+        {"type":"line","x1":95,"y1":554,"x2":235,"y2":554,"stroke":"#B97855","strokeWidth":2.4},
+        {"type":"line","x1":345,"y1":554,"x2":485,"y2":554,"stroke":"#B97855","strokeWidth":2.4},
+        {"type":"line","x1":595,"y1":554,"x2":735,"y2":554,"stroke":"#B97855","strokeWidth":2.4},
+        {"type":"line","x1":845,"y1":554,"x2":985,"y2":554,"stroke":"#B97855","strokeWidth":2.4},
+        {"type":"line","x1":165,"y1":568,"x2":165,"y2":600,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":415,"y1":568,"x2":415,"y2":600,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":665,"y1":568,"x2":665,"y2":600,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":915,"y1":568,"x2":915,"y2":600,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":165,"y1":600,"x2":915,"y2":600,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"arrow","x1":540,"y1":600,"x2":540,"y2":634,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":170,"y":646,"w":740,"minHeight":92,"text":"责任、现实约束与个人资源之间失去平衡","fontSize":31,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":28},
+
+        {"type":"line","x1":70,"y1":815,"x2":300,"y2":815,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":308,"y":794,"w":464,"text":"怎样重新找回掌控感？","fontSize":32,"fontWeight":780,"align":"center","color":"#879B82"},
+        {"type":"line","x1":780,"y1":815,"x2":1010,"y2":815,"stroke":"#D9C9A5","strokeWidth":2.5},
+
+        {"type":"textBox","x":48,"y":862,"w":225,"minHeight":82,"text":"厘清边界","fontSize":29,"fontWeight":740,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"textBox","x":301,"y":862,"w":225,"minHeight":82,"text":"拆解问题","fontSize":29,"fontWeight":740,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"textBox","x":554,"y":862,"w":225,"minHeight":82,"text":"建立反馈","fontSize":29,"fontWeight":740,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"textBox","x":807,"y":862,"w":225,"minHeight":82,"text":"调整目标","fontSize":29,"fontWeight":740,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"line","x1":160,"y1":952,"x2":160,"y2":995,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"line","x1":413,"y1":952,"x2":413,"y2":995,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"line","x1":666,"y1":952,"x2":666,"y2":995,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"line","x1":919,"y1":952,"x2":919,"y2":995,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"line","x1":160,"y1":995,"x2":919,"y2":995,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"arrow","x1":540,"y1":995,"x2":540,"y2":1045,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"textBox","x":195,"y":1058,"w":690,"minHeight":102,"text":"知道自己仍然可以做些什么","fontSize":37,"fontWeight":800,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么人到中年，\n容易产生无力感？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":275,"w":430,"text":"责任越来越多","fontSize":35,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"text","x":82,"y":329,"w":410,"text":"工作、家庭、父母、子女……\n需要承担的事更多，\n留给自己的时间更少。","fontSize":28,"fontWeight":520,"lineHeight":1.42,"align":"center","color":"#4F554F"},
+
+        {"type":"text","x":578,"y":275,"w":430,"text":"能控制的事情变少","fontSize":34,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":588,"y":329,"w":410,"text":"即使付出努力，\n也未必得到预期结果。\n环境、他人与现实，\n都有自己的限制。","fontSize":28,"fontWeight":520,"lineHeight":1.42,"align":"center","color":"#4F554F"},
+
+        {"type":"line","x1":540,"y1":270,"x2":540,"y2":740,"stroke":"#D9C9A5","strokeWidth":2.2},
+        {"type":"line","x1":88,"y1":515,"x2":992,"y2":515,"stroke":"#D9C9A5","strokeWidth":2.2},
+
+        {"type":"text","x":72,"y":548,"w":430,"text":"过去的经验不再完全适用","fontSize":31,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":82,"y":605,"w":410,"text":"曾经有效的方法，\n未必能解决现在的问题。\n新方法还没建立时，\n容易感到迷茫。","fontSize":28,"fontWeight":520,"lineHeight":1.42,"align":"center","color":"#4F554F"},
+
+        {"type":"text","x":578,"y":548,"w":430,"text":"长期消耗，却缺少恢复","fontSize":32,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"text","x":588,"y":605,"w":410,"text":"不断处理问题、承担责任，\n却很少停下来恢复精力，\n久而久之容易疲惫。","fontSize":28,"fontWeight":520,"lineHeight":1.42,"align":"center","color":"#4F554F"},
+
+        {"type":"line","x1":287,"y1":742,"x2":287,"y2":790,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":793,"y1":742,"x2":793,"y2":790,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":287,"y1":790,"x2":793,"y2":790,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":790,"x2":540,"y2":842,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":80,"y":872,"w":920,"text":"中年的无力感，不一定是能力不足","fontSize":40,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":90,"y":937,"w":900,"text":"也可能是责任、现实约束与个人资源之间\n失去了平衡。","fontSize":34,"fontWeight":650,"lineHeight":1.45,"align":"center","color":"#4F554F"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "分清什么能改变，什么不能改变",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":220,"w":940,"text":"有些事情，本来就不完全由自己决定。","fontSize":31,"fontWeight":560,"align":"center","color":"#4F554F"},
+
+        {"type":"circle","cx":540,"cy":655,"r":350,"fill":"none","stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"9 8"},
+        {"type":"circle","cx":540,"cy":655,"r":245,"fill":"none","stroke":"#879B82","strokeWidth":2.8},
+        {"type":"circle","cx":540,"cy":655,"r":135,"fill":"none","stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":250,"y":326,"w":580,"text":"自己暂时无法改变的","fontSize":30,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":230,"y":374,"w":620,"text":"已经发生的过去、他人的决定\n不可控的外部环境","fontSize":28,"fontWeight":520,"lineHeight":1.35,"align":"center","color":"#586D80"},
+
+        {"type":"text","x":310,"y":449,"w":460,"text":"自己能够影响的","fontSize":30,"fontWeight":780,"align":"center","color":"#879B82"},
+        {"type":"text","x":255,"y":497,"w":570,"text":"沟通、协作、争取、改善关系","fontSize":28,"fontWeight":560,"align":"center","color":"#5F705C"},
+
+        {"type":"text","x":420,"y":592,"w":240,"text":"自己能够决定的","fontSize":28,"fontWeight":800,"align":"center","color":"#B97855"},
+        {"type":"text","x":405,"y":645,"w":270,"text":"行动、选择\n学习、生活习惯","fontSize":28,"fontWeight":600,"lineHeight":1.42,"align":"center","color":"#4F554F"},
+
+        {"type":"arrow","x1":540,"y1":795,"x2":540,"y2":1035,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"text","x":90,"y":1048,"w":900,"text":"把更多精力放在前两类事情上","fontSize":38,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":90,"y":1112,"w":900,"text":"不是对无法改变的事情视而不见，\n而是不再让它们持续消耗自己。","fontSize":31,"fontWeight":560,"lineHeight":1.42,"align":"center","color":"#4F554F"},
+        {"type":"text","x":80,"y":1215,"w":920,"text":"接受现实的边界，才能把精力用在真正有可能改变的地方。","fontSize":31,"fontWeight":700,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要试图一次解决所有问题",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":220,"w":940,"text":"工作、家庭、经济、个人发展彼此交织。\n总想一次解决所有问题，很容易被问题的规模压垮。","fontSize":30,"fontWeight":540,"lineHeight":1.4,"align":"center","color":"#4F554F"},
+
+        {"type":"line","x1":116,"y1":392,"x2":116,"y2":762,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"numberedRow","x":88,"y":350,"w":904,"number":"1","text":"把模糊的压力，转化成具体的问题","diameter":58,"gap":28,"numberFontSize":28,"fontSize":32,"fontWeight":740,"accent":"#B97855","fill":"none"},
+        {"type":"numberedRow","x":88,"y":475,"w":904,"number":"2","text":"找到当前最需要解决的一件事","diameter":58,"gap":28,"numberFontSize":28,"fontSize":32,"fontWeight":740,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":88,"y":600,"w":904,"number":"3","text":"把它拆成几个可以执行的小步骤","diameter":58,"gap":28,"numberFontSize":28,"fontSize":32,"fontWeight":740,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":88,"y":725,"w":904,"number":"4","text":"先完成眼前能够推进的一步","diameter":58,"gap":28,"numberFontSize":28,"fontSize":32,"fontWeight":740,"accent":"#B97855","fill":"none"},
+
+        {"type":"textBox","x":100,"y":830,"w":880,"minHeight":150,"paddingX":28,"paddingY":18,"text":"例如：与其反复焦虑未来的发展，\n不如先明确自己需要补充什么能力，从哪里开始学习。","fontSize":30,"fontWeight":620,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"9 7","radius":28},
+        {"type":"line","x1":190,"y1":1043,"x2":890,"y2":1043,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":90,"y":1080,"w":900,"text":"不要总想着马上改变整个生活。","fontSize":37,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":90,"y":1145,"w":900,"text":"先解决一个具体问题，\n让生活重新出现可以推进的方向。","fontSize":32,"fontWeight":620,"lineHeight":1.42,"align":"center","color":"#4F554F"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "重新建立自己的正向反馈",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":220,"w":940,"text":"做了很多事情，却看不到任何变化，\n时间久了，就容易怀疑努力是否有意义。","fontSize":30,"fontWeight":540,"lineHeight":1.4,"align":"center","color":"#4F554F"},
+
+        {"type":"text","x":65,"y":345,"w":410,"text":"可以从这些小事开始","fontSize":31,"fontWeight":780,"align":"left","color":"#B97855"},
+        {"type":"list","x":72,"y":410,"w":410,"items":["完成一件拖延已久的事情","学会一项新的技能","解决一个长期困扰的问题","坚持一件对自己有价值的事情"],"fontSize":28,"fontWeight":560,"lineHeight":1.36,"rowGap":20,"bulletColor":"#B97855"},
+
+        {"type":"text","x":520,"y":345,"w":495,"text":"让变化被自己看见","fontSize":31,"fontWeight":780,"align":"center","color":"#879B82"},
+        {"type":"textBox","x":665,"y":405,"w":205,"minHeight":80,"text":"行动","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":815,"y":545,"w":205,"minHeight":80,"text":"回顾","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":665,"y":685,"w":205,"minHeight":80,"text":"看见变化","fontSize":28,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":510,"y":545,"w":205,"minHeight":80,"text":"继续行动","fontSize":28,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":850,"y1":482,"x2":918,"y2":538,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":918,"y1":632,"x2":850,"y2":682,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":665,"y1":725,"x2":610,"y2":635,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":625,"y1":545,"x2":700,"y2":490,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"line","x1":90,"y1":830,"x2":990,"y2":830,"stroke":"#D9C9A5","strokeWidth":2.4},
+        {"type":"text","x":70,"y":865,"w":940,"text":"定期回顾","fontSize":31,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"text","x":55,"y":930,"w":310,"text":"解决了\n什么问题？","fontSize":29,"fontWeight":650,"lineHeight":1.35,"align":"center","color":"#252724"},
+        {"type":"line","x1":375,"y1":925,"x2":375,"y2":1015,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":385,"y":930,"w":310,"text":"学会了\n什么东西？","fontSize":29,"fontWeight":650,"lineHeight":1.35,"align":"center","color":"#252724"},
+        {"type":"line","x1":705,"y1":925,"x2":705,"y2":1015,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":715,"y":930,"w":310,"text":"哪些事情\n比以前做得更好？","fontSize":29,"fontWeight":650,"lineHeight":1.35,"align":"center","color":"#252724"},
+
+        {"type":"text","x":85,"y":1080,"w":910,"text":"不要忽视这些细小的变化。","fontSize":36,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":1140,"w":920,"text":"当你看见自己的行动正在带来改变，\n就更容易重新建立对生活的信心。","fontSize":31,"fontWeight":620,"lineHeight":1.42,"align":"center","color":"#4F554F"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "调整目标，不必事事都要做到最好",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":68,"y":220,"w":944,"text":"不要总拿年轻时的自己，作为现在的衡量标准。\n不同阶段，时间、精力、资源和责任都不一样。","fontSize":30,"fontWeight":540,"lineHeight":1.4,"align":"center","color":"#4F554F"},
+
+        {"type":"textBox","x":330,"y":348,"w":420,"minHeight":88,"text":"根据现实重新评估","fontSize":33,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":28},
+        {"type":"line","x1":540,"y1":444,"x2":540,"y2":478,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"line","x1":280,"y1":478,"x2":800,"y2":478,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"line","x1":280,"y1":478,"x2":280,"y2":515,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"line","x1":800,"y1":478,"x2":800,"y2":515,"stroke":"#718395","strokeWidth":2.8},
+
+        {"type":"textBox","x":65,"y":520,"w":450,"minHeight":118,"text":"有些目标\n可以根据现实重新调整","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":26},
+        {"type":"textBox","x":565,"y":520,"w":450,"minHeight":118,"text":"有些事情\n不必再投入过多精力","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":26},
+        {"type":"textBox","x":65,"y":690,"w":450,"minHeight":118,"text":"有些责任\n可以通过沟通和协作共同承担","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":26},
+        {"type":"textBox","x":565,"y":690,"w":450,"minHeight":118,"text":"同时给自己留下\n休息和恢复的空间","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":26},
+
+        {"type":"line","x1":160,"y1":870,"x2":920,"y2":870,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":75,"y":910,"w":930,"text":"承担责任，不意味着必须独自解决所有问题。","fontSize":36,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":988,"w":920,"text":"寻求帮助  ·  适当休息  ·  调整生活节奏","fontSize":31,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"text","x":85,"y":1075,"w":910,"text":"真正成熟的选择，\n不是要求自己永远保持最佳状态，\n而是懂得根据现实调整自己的节奏。","fontSize":34,"fontWeight":700,"lineHeight":1.42,"align":"center","color":"#4F554F"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "重新找回生活的掌控感",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":90,"y":228,"w":900,"text":"人到中年，或许要慢慢接受一件事：","fontSize":31,"fontWeight":560,"align":"center","color":"#586D80"},
+
+        {"type":"circle","cx":292,"cy":600,"r":205,"fill":"none","stroke":"#718395","strokeWidth":2.7,"strokeDasharray":"9 8"},
+        {"type":"circle","cx":788,"cy":600,"r":205,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":125,"y":430,"w":334,"text":"不能完全掌控","fontSize":31,"fontWeight":800,"align":"center","color":"#718395"},
+        {"type":"text","x":130,"y":505,"w":324,"text":"努力是否有结果\n问题是否有答案\n事情是否按期待发展","fontSize":28,"fontWeight":560,"lineHeight":1.55,"align":"center","color":"#4F554F"},
+        {"type":"text","x":621,"y":430,"w":334,"text":"仍然可以选择","fontSize":31,"fontWeight":800,"align":"center","color":"#879B82"},
+        {"type":"text","x":626,"y":505,"w":324,"text":"自己的方向\n自己的节奏\n把精力留给重要的事","fontSize":28,"fontWeight":600,"lineHeight":1.55,"align":"center","color":"#4F554F"},
+        {"type":"arrow","x1":505,"y1":600,"x2":575,"y2":600,"stroke":"#B97855","strokeWidth":3.4},
+
+        {"type":"line","x1":170,"y1":865,"x2":910,"y2":865,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":85,"y":905,"w":910,"text":"这不意味着我们只能被生活推着走。","fontSize":37,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":975,"w":920,"text":"不必要求自己控制一切，\n也不必逼自己无所不能。","fontSize":31,"fontWeight":580,"lineHeight":1.42,"align":"center","color":"#586D80"},
+        {"type":"line","x1":230,"y1":1085,"x2":850,"y2":1085,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"text","x":80,"y":1125,"w":920,"text":"人生的掌控感，不是让一切都按照自己的意愿发生，\n而是在无法掌控一切的时候，\n依然知道自己可以做些什么。","fontSize":33,"fontWeight":760,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
