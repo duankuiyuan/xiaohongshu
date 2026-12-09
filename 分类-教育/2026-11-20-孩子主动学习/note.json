@@ -1,0 +1,269 @@
+{
+  "meta": {
+    "topic": "孩子主动学习",
+    "publishTitle": "孩子不主动学习，家长应该从哪里入手？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助家长识别孩子不主动学习可能卡在哪里，并从观察、胜任感、自主权和自我管理四方面提供支持"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "孩子不主动学习，\n家长应该从哪里入手？",
+      "titleSize": 68,
+      "subtitle": "别急着催孩子，先找到他不主动学习的真正原因。",
+      "subtitleSize": 29,
+      "elements": [
+        {"type":"textBox","x":250,"y":440,"w":580,"minHeight":82,"paddingX":20,"paddingY":12,"text":"孩子不主动学习","fontSize":40,"fontWeight":860,"align":"center","fill":"none","stroke":"#253B58","strokeWidth":3,"radius":0},
+        {"type":"line","x1":540,"y1":522,"x2":540,"y2":570,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":145,"y1":570,"x2":935,"y2":570,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":145,"y1":570,"x2":145,"y2":605,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":405,"y1":570,"x2":405,"y2":605,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":675,"y1":570,"x2":675,"y2":605,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":935,"y1":570,"x2":935,"y2":605,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":45,"y":620,"w":200,"text":"01 不会开始","fontSize":28,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":305,"y":620,"w":200,"text":"02 不会做","fontSize":28,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":575,"y":620,"w":200,"text":"03 不愿参与","fontSize":28,"fontWeight":800,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":835,"y":620,"w":200,"text":"04 不会管理","fontSize":28,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":35,"y":668,"w":220,"text":"任务不清楚","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"text","x":295,"y":668,"w":220,"text":"方法或能力不足","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"text","x":565,"y":668,"w":220,"text":"缺少参与和目标","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"text","x":825,"y":668,"w":220,"text":"易分心和拖延","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":725,"x2":540,"y2":780,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":110,"y":795,"w":860,"text":"先判断卡点，再提供支持","fontSize":39,"fontWeight":880,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":160,"y1":865,"x2":920,"y2":865,"stroke":"#B97855","strokeWidth":2},
+
+        {"type":"text","x":40,"y":905,"w":240,"text":"观察与诊断","fontSize":29,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":285,"y1":895,"x2":285,"y2":965,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":290,"y":905,"w":250,"text":"建立胜任感","fontSize":29,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":545,"y1":895,"x2":545,"y2":965,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":550,"y":905,"w":240,"text":"给予自主权","fontSize":29,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":795,"y1":895,"x2":795,"y2":965,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":800,"y":890,"w":240,"text":"培养\n自我管理","fontSize":28,"fontWeight":780,"lineHeight":1.25,"color":"#647B62","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":995,"x2":540,"y2":1045,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":120,"y1":1080,"x2":960,"y2":1080,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":80,"y":1125,"w":920,"text":"共同管理  →  逐渐独立  →  主动学习","fontSize":37,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":120,"y":1195,"w":840,"text":"从替孩子安排，到帮助孩子学会安排自己","fontSize":29,"fontWeight":620,"color":"#555A54","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先找到孩子不主动学习的原因",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":225,"w":920,"text":"孩子不主动学习，不一定是不自觉，\n也可能是遇到了不同的困难。","fontSize":33,"fontWeight":650,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":340,"x2":120,"y2":930,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"line","x1":120,"y1":380,"x2":165,"y2":380,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":55,"y":350,"w":55,"text":"01","fontSize":28,"fontWeight":820,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"text","x":185,"y":340,"w":790,"text":"不知道从哪里开始","fontSize":35,"fontWeight":830,"color":"#253B58","maxLines":1},
+        {"type":"text","x":185,"y":400,"w":790,"text":"任务很多，不知道先做什么，也不知道怎样安排。","fontSize":29,"fontWeight":540,"color":"#555A54","maxLines":1},
+
+        {"type":"line","x1":120,"y1":540,"x2":165,"y2":540,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":55,"y":510,"w":55,"text":"02","fontSize":28,"fontWeight":820,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"text","x":185,"y":500,"w":790,"text":"不知道应该怎么做","fontSize":35,"fontWeight":830,"color":"#253B58","maxLines":1},
+        {"type":"text","x":185,"y":560,"w":790,"text":"遇到不会的题、理解不了的知识，就容易停下来。","fontSize":29,"fontWeight":540,"color":"#555A54","maxLines":1},
+
+        {"type":"line","x1":120,"y1":700,"x2":165,"y2":700,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":55,"y":670,"w":55,"text":"03","fontSize":28,"fontWeight":820,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"text","x":185,"y":660,"w":790,"text":"缺少学习的主动意愿","fontSize":35,"fontWeight":830,"color":"#253B58","maxLines":1},
+        {"type":"text","x":185,"y":720,"w":790,"text":"学习更多是完成要求，缺少自己的参与感和目标感。","fontSize":29,"fontWeight":540,"color":"#555A54","maxLines":1},
+
+        {"type":"line","x1":120,"y1":860,"x2":165,"y2":860,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":55,"y":830,"w":55,"text":"04","fontSize":28,"fontWeight":820,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"text","x":185,"y":820,"w":790,"text":"不会管理自己的学习","fontSize":35,"fontWeight":830,"color":"#253B58","maxLines":1},
+        {"type":"text","x":185,"y":880,"w":790,"text":"容易分心、拖延，不会安排时间和检查效果。","fontSize":29,"fontWeight":540,"color":"#555A54","maxLines":1},
+
+        {"type":"line","x1":100,"y1":990,"x2":980,"y2":990,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":80,"y":1035,"w":920,"text":"同样是不主动学习，\n背后的原因可能完全不同。","fontSize":36,"fontWeight":800,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":180,"y1":1160,"x2":900,"y2":1160,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":95,"y":1200,"w":890,"text":"先别急着纠正行为，\n先弄清孩子究竟遇到了什么困难。","fontSize":33,"fontWeight":650,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一步，观察孩子的真实学习过程",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":225,"w":920,"text":"不要只看作业有没有完成，\n还要观察孩子是怎样完成学习任务的。","fontSize":32,"fontWeight":650,"lineHeight":1.38,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"line","x1":170,"y1":415,"x2":910,"y2":415,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":300,"y1":415,"x2":405,"y2":415,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":655,"y1":415,"x2":760,"y2":415,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":45,"y":355,"w":250,"text":"开始学习时","fontSize":32,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":415,"y":355,"w":250,"text":"遇到困难时","fontSize":32,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":785,"y":355,"w":250,"text":"完成任务后","fontSize":32,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"line","x1":350,"y1":450,"x2":350,"y2":760,"stroke":"#718395","strokeWidth":1},
+        {"type":"line","x1":730,"y1":450,"x2":730,"y2":760,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":55,"y":465,"w":270,"text":"今天要完成什么？\n从哪里开始？\n是否反复等提醒？","fontSize":28,"fontWeight":560,"lineHeight":1.7,"color":"#555A54","align":"center","maxLines":3},
+        {"type":"text","x":380,"y":465,"w":320,"text":"知识没掌握，\n还是方法不对？\n不知道怎么解决，\n还是害怕出错？\n会不会主动求助？","fontSize":28,"fontWeight":560,"lineHeight":1.46,"color":"#555A54","align":"center","maxLines":5},
+        {"type":"text","x":760,"y":465,"w":270,"text":"哪些地方还没掌握？\n会不会检查和总结？\n下次怎样改进？","fontSize":28,"fontWeight":560,"lineHeight":1.7,"color":"#555A54","align":"center","maxLines":3},
+
+        {"type":"line","x1":80,"y1":790,"x2":1000,"y2":790,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":90,"y":835,"w":400,"text":"少问","fontSize":31,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":895,"w":400,"text":"“你为什么还不开始学习？”","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":500,"y1":930,"x2":580,"y2":930,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":590,"y":835,"w":400,"text":"多问","fontSize":31,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":570,"y":880,"w":440,"text":"“你现在最困难的是哪一步？\n是不知道怎么开始，\n还是遇到了不会解决的问题？”","fontSize":28,"fontWeight":620,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":3},
+
+        {"type":"line","x1":140,"y1":1070,"x2":940,"y2":1070,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":85,"y":1125,"w":910,"text":"观察学习过程，\n才能找到真正需要帮助的地方。","fontSize":39,"fontWeight":840,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二步，帮助孩子建立胜任感",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":75,"y":225,"w":930,"text":"反复遇到挫折后，孩子可能逐渐失去信心。\n总觉得自己学不会，就很难愿意主动尝试。","fontSize":31,"fontWeight":620,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"text","x":55,"y":350,"w":250,"text":"反复受挫","fontSize":32,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":305,"y1":370,"x2":405,"y2":370,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":415,"y":350,"w":250,"text":"觉得学不会","fontSize":32,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":665,"y1":370,"x2":765,"y2":370,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":775,"y":350,"w":250,"text":"不愿再尝试","fontSize":32,"fontWeight":800,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":100,"y1":430,"x2":980,"y2":430,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+
+        {"type":"text","x":55,"y":475,"w":65,"text":"01","fontSize":29,"fontWeight":820,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"line","x1":135,"y1":500,"x2":170,"y2":500,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":190,"y":465,"w":800,"text":"让任务难度与能力相匹配","fontSize":35,"fontWeight":820,"color":"#253B58","maxLines":1},
+        {"type":"text","x":190,"y":525,"w":800,"text":"先从孩子经过努力能够完成的任务开始。","fontSize":29,"fontWeight":560,"color":"#555A54","maxLines":1},
+
+        {"type":"text","x":55,"y":625,"w":65,"text":"02","fontSize":29,"fontWeight":820,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"line","x1":135,"y1":650,"x2":170,"y2":650,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":190,"y":615,"w":800,"text":"把复杂任务拆成小步骤","fontSize":35,"fontWeight":820,"color":"#253B58","maxLines":1},
+        {"type":"text","x":80,"y":690,"w":160,"text":"读题","fontSize":28,"fontWeight":740,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":240,"y1":708,"x2":300,"y2":708,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":310,"y":690,"w":190,"text":"圈出条件","fontSize":28,"fontWeight":740,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":500,"y1":708,"x2":560,"y2":708,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":570,"y":690,"w":190,"text":"尝试解题","fontSize":28,"fontWeight":740,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":760,"y1":708,"x2":820,"y2":708,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":830,"y":690,"w":180,"text":"检查过程","fontSize":28,"fontWeight":740,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"text","x":55,"y":795,"w":65,"text":"03","fontSize":29,"fontWeight":820,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"line","x1":135,"y1":820,"x2":170,"y2":820,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":190,"y":785,"w":800,"text":"关注解决问题的过程","fontSize":35,"fontWeight":820,"color":"#253B58","maxLines":1},
+        {"type":"text","x":190,"y":845,"w":800,"text":"不只看对错，也看孩子有没有找到方法、尝试不同思路。","fontSize":28,"fontWeight":560,"color":"#555A54","maxLines":1},
+        {"type":"textBox","x":150,"y":910,"w":780,"minHeight":95,"paddingX":24,"paddingY":14,"text":"“你刚才通过画图找到了数量关系，\n这个方法很有效。”","fontSize":30,"fontWeight":700,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+
+        {"type":"line","x1":120,"y1":1055,"x2":960,"y2":1055,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1095,"w":900,"text":"孩子需要的不只是鼓励，\n更需要真实的能力提升和成功体验。","fontSize":34,"fontWeight":720,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"text","x":85,"y":1220,"w":910,"text":"发现自己能够解决问题，\n才更愿意面对新的挑战。","fontSize":37,"fontWeight":840,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三步，给孩子适当的自主权",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":225,"w":920,"text":"每一个环节都由家长决定，\n孩子就很少有机会练习自己做决定。","fontSize":32,"fontWeight":650,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"text","x":85,"y":340,"w":910,"text":"什么时候学  ｜  学什么  ｜  怎么学  ｜  学多久","fontSize":31,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":400,"x2":540,"y2":455,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":170,"y":470,"w":740,"text":"久而久之，容易等待家长安排","fontSize":37,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":100,"y1":545,"x2":980,"y2":545,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":100,"y":580,"w":880,"text":"在合理边界内，交还三类决定权","fontSize":35,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":640,"x2":540,"y2":680,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":180,"y1":680,"x2":900,"y2":680,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":180,"y1":680,"x2":180,"y2":715,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":680,"x2":540,"y2":715,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":900,"y1":680,"x2":900,"y2":715,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":50,"y":730,"w":260,"text":"参与制定计划","fontSize":31,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":55,"y":790,"w":250,"text":"有哪些任务？\n先完成哪一项？","fontSize":28,"fontWeight":560,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":410,"y":730,"w":260,"text":"选择学习方式","fontSize":31,"fontWeight":820,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":415,"y":790,"w":250,"text":"先看例题，\n还是先自己尝试？","fontSize":28,"fontWeight":560,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":770,"y":730,"w":260,"text":"安排学习节奏","fontSize":31,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":775,"y":790,"w":250,"text":"安排任务顺序\n和休息时间","fontSize":28,"fontWeight":560,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":110,"y1":910,"x2":970,"y2":910,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":130,"y":950,"w":820,"text":"自主权不等于没有规则","fontSize":37,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":95,"y":1010,"w":890,"text":"家长仍要提供必要的边界和指导，\n只是不要替孩子决定所有事情。","fontSize":31,"fontWeight":620,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"text","x":85,"y":1125,"w":300,"text":"年龄较小\n先提供两个选择","fontSize":29,"fontWeight":720,"lineHeight":1.35,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"arrow","x1":390,"y1":1165,"x2":535,"y2":1165,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":545,"y":1125,"w":440,"text":"能力逐渐提高\n再扩大自主决定的范围","fontSize":29,"fontWeight":720,"lineHeight":1.35,"color":"#A46546","align":"center","maxLines":2},
+        {"type":"line","x1":170,"y1":1250,"x2":910,"y2":1250,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":100,"y":1280,"w":880,"text":"参与自己的学习，才能逐渐建立责任感。","fontSize":32,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第四步，培养孩子自我管理学习的能力",
+      "titleSize": 44,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":225,"w":920,"text":"主动学习不只是愿不愿意学，\n还包括能不能管理自己的学习。","fontSize":32,"fontWeight":650,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"text","x":150,"y":330,"w":780,"text":"自我调节学习的三个重要环节","fontSize":31,"fontWeight":800,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":600,"x2":780,"y2":690,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":780,"y1":920,"x2":300,"y2":920,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":300,"y1":690,"x2":505,"y2":600,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"textBox","x":330,"y":380,"w":420,"minHeight":220,"paddingX":24,"paddingY":16,"text":"01 计划\n知道自己要做什么\n完成哪些任务？\n哪件最重要？\n应该从哪里开始？","fontSize":28,"fontWeight":700,"lineHeight":1.28,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"textBox","x":70,"y":690,"w":360,"minHeight":230,"paddingX":22,"paddingY":16,"text":"03 评价\n知道自己怎样改进\n\n哪些方法有效？\n还有什么问题？\n下次调整什么？","fontSize":28,"fontWeight":700,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"textBox","x":650,"y":690,"w":360,"minHeight":230,"paddingX":22,"paddingY":16,"text":"02 监控\n知道自己的学习进展\n\n现在理解了吗？\n哪里还没掌握？\n困难怎样解决？","fontSize":28,"fontWeight":700,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+
+        {"type":"line","x1":100,"y1":985,"x2":980,"y2":985,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":70,"y":1035,"w":270,"text":"一起完成","fontSize":31,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":340,"y1":1053,"x2":430,"y2":1053,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":430,"y":1035,"w":250,"text":"减少提醒","fontSize":31,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":680,"y1":1053,"x2":770,"y2":1053,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":770,"y":1015,"w":260,"text":"自己计划、检查\n并总结问题","fontSize":29,"fontWeight":800,"lineHeight":1.35,"color":"#A46546","align":"center","maxLines":2},
+
+        {"type":"line","x1":150,"y1":1140,"x2":930,"y2":1140,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":85,"y":1190,"w":910,"text":"真正的自我管理不是天生就会，\n而是在不断练习中逐渐形成的。","fontSize":38,"fontWeight":840,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "主动学习，是孩子逐渐学会为自己负责",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":80,"y":225,"w":920,"text":"培养孩子主动学习，\n家长需要完成一次角色转变。","fontSize":33,"fontWeight":680,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":80,"y1":340,"x2":1000,"y2":340,"stroke":"#718395","strokeWidth":2},
+
+        {"type":"text","x":60,"y":385,"w":360,"text":"替孩子安排学习","fontSize":31,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":430,"y1":405,"x2":540,"y2":405,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":560,"y":370,"w":460,"text":"帮助孩子学会\n安排自己的学习","fontSize":31,"fontWeight":780,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":475,"x2":960,"y2":475,"stroke":"#879B82","strokeWidth":1,"opacity":0.38},
+
+        {"type":"text","x":60,"y":520,"w":360,"text":"不断提醒完成任务","fontSize":31,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":430,"y1":540,"x2":540,"y2":540,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":560,"y":505,"w":460,"text":"引导孩子发现问题、\n解决问题","fontSize":31,"fontWeight":780,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":610,"x2":960,"y2":610,"stroke":"#718395","strokeWidth":1,"opacity":0.38},
+
+        {"type":"text","x":60,"y":655,"w":360,"text":"关注是否按要求完成","fontSize":30,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":430,"y1":675,"x2":540,"y2":675,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":560,"y":640,"w":460,"text":"关注孩子是否具备\n独立学习的能力","fontSize":31,"fontWeight":780,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"line","x1":80,"y1":765,"x2":1000,"y2":765,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":70,"y":810,"w":430,"text":"还没有掌握某种能力时","fontSize":30,"fontWeight":790,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":870,"w":390,"text":"示范 · 陪伴 · 指导","fontSize":31,"fontWeight":720,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":500,"y1":890,"x2":580,"y2":890,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":580,"y":810,"w":430,"text":"逐渐具备能力后","fontSize":30,"fontWeight":790,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":600,"y":870,"w":390,"text":"再慢慢减少干预","fontSize":31,"fontWeight":720,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":150,"y1":970,"x2":930,"y2":970,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":80,"y":1025,"w":920,"text":"教育不是让孩子永远按照别人的安排学习，\n而是帮助他逐渐拥有管理自己、\n发展自己和为自己负责的能力。","fontSize":36,"fontWeight":820,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":3},
+        {"type":"line","x1":230,"y1":1230,"x2":850,"y2":1230,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1265,"w":880,"text":"这才是主动学习真正的意义。","fontSize":36,"fontWeight":850,"color":"#8D5F47","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
