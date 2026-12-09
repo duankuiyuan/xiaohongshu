@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "topic": "如何看到一道题目的背后",
+    "publishTitle": "如何看到一道题目的背后？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "一道题除了答案，还可以从知识、条件、推理和迁移四个方向继续研究"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何看到一道题目的背后？",
+      "titleSize": 1,
+      "titleColor": "transparent",
+      "elements": [
+        {"type":"text","x":150,"y":126,"w":780,"text":"如何看到\n一道题目的背后？","fontSize":72,"fontWeight":800,"lineHeight":1.12,"color":"#252724","align":"center","maxLines":2},
+        {"type":"line","x1":350,"y1":307,"x2":730,"y2":307,"stroke":"#718395","strokeWidth":5},
+
+        {"type":"rect","x":58,"y":348,"w":964,"h":104,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"text","x":86,"y":366,"w":908,"text":"不只关注答案，\n更要看见题目背后的知识、关系、方法与迁移价值。","fontSize":28,"fontWeight":680,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"rect","x":58,"y":482,"w":964,"h":126,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"text","x":82,"y":520,"w":222,"text":"看知识","fontSize":40,"fontWeight":800,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":328,"y1":502,"x2":328,"y2":588,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":362,"y":500,"w":624,"text":"这道题调用了哪些知识？","fontSize":31,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":362,"y":554,"w":624,"text":"识别知识、理解联系、明确作用。","fontSize":28,"fontWeight":430,"color":"#555A54","maxLines":1},
+        {"type":"arrow","x1":540,"y1":610,"x2":540,"y2":638,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"rect","x":58,"y":642,"w":964,"h":126,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"text","x":82,"y":680,"w":222,"text":"看条件","fontSize":40,"fontWeight":800,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":328,"y1":662,"x2":328,"y2":748,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":362,"y":660,"w":624,"text":"题目中的条件有什么关系？","fontSize":31,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":362,"y":714,"w":624,"text":"梳理信息、建立联系、找出关键。","fontSize":28,"fontWeight":430,"color":"#555A54","maxLines":1},
+        {"type":"arrow","x1":540,"y1":770,"x2":540,"y2":798,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":58,"y":802,"w":964,"h":126,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"text","x":82,"y":840,"w":222,"text":"看推理","fontSize":40,"fontWeight":800,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":328,"y1":822,"x2":328,"y2":908,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":362,"y":820,"w":624,"text":"为什么要这样解？","fontSize":31,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":362,"y":874,"w":624,"text":"理解思路、分析依据、比较方法。","fontSize":28,"fontWeight":430,"color":"#555A54","maxLines":1},
+        {"type":"arrow","x1":540,"y1":930,"x2":540,"y2":958,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":58,"y":962,"w":964,"h":126,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"text","x":82,"y":1000,"w":222,"text":"看迁移","fontSize":40,"fontWeight":800,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":328,"y1":982,"x2":328,"y2":1068,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":362,"y":980,"w":624,"text":"能迁移到其他问题吗？","fontSize":31,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":362,"y":1034,"w":624,"text":"比较相似题、分析变化、总结适用条件。","fontSize":28,"fontWeight":430,"color":"#555A54","maxLines":1},
+
+        {"type":"line","x1":104,"y1":1140,"x2":976,"y2":1140,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":104,"y":1170,"w":872,"text":"一道题的价值，不只是一个答案，\n更是理解知识、积累方法、\n提升解决问题能力的过程。","fontSize":31,"fontWeight":700,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":3},
+        {"type":"line","x1":300,"y1":1318,"x2":780,"y2":1318,"stroke":"#718395","strokeWidth":2,"opacity":0.35}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "做完一道题，还能研究什么？",
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"text","x":72,"y":232,"w":936,"text":"很多人做题，主要停在两个结果：","fontSize":34,"fontWeight":520,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"line","x1":110,"y1":320,"x2":450,"y2":320,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":110,"y":352,"w":340,"text":"做对了","fontSize":40,"fontWeight":780,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":110,"y":416,"w":340,"text":"说明自己掌握了","fontSize":30,"fontWeight":430,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":630,"y1":320,"x2":970,"y2":320,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":630,"y":352,"w":340,"text":"做错了","fontSize":40,"fontWeight":780,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":630,"y":416,"w":340,"text":"对照答案，弄懂解析","fontSize":30,"fontWeight":430,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":280,"y1":470,"x2":280,"y2":520,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":800,"y1":470,"x2":800,"y2":520,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":280,"y1":520,"x2":800,"y2":520,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":520,"x2":540,"y2":590,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":390,"y":602,"w":300,"minHeight":74,"text":"答案 / 解析","fontSize":32,"fontWeight":750,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+
+        {"type":"text","x":96,"y":728,"w":888,"text":"一道题做完，还可以继续追问：","fontSize":34,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":86,"y":808,"w":100,"text":"01","fontSize":30,"fontWeight":780,"color":"#B97855","maxLines":1},
+        {"type":"text","x":142,"y":802,"w":340,"text":"调用了哪些知识？","fontSize":32,"fontWeight":560,"maxLines":1},
+        {"type":"text","x":586,"y":808,"w":100,"text":"02","fontSize":30,"fontWeight":780,"color":"#718395","maxLines":1},
+        {"type":"text","x":642,"y":802,"w":350,"text":"条件之间有什么联系？","fontSize":32,"fontWeight":560,"maxLines":1},
+        {"type":"text","x":86,"y":894,"w":100,"text":"03","fontSize":30,"fontWeight":780,"color":"#B97855","maxLines":1},
+        {"type":"text","x":142,"y":888,"w":340,"text":"为什么要这样推理？","fontSize":32,"fontWeight":560,"maxLines":1},
+        {"type":"text","x":586,"y":894,"w":100,"text":"04","fontSize":30,"fontWeight":780,"color":"#718395","maxLines":1},
+        {"type":"text","x":642,"y":888,"w":350,"text":"题目变化后还能用吗？","fontSize":32,"fontWeight":560,"maxLines":1},
+
+        {"type":"textBox","x":92,"y":1015,"w":896,"minHeight":180,"paddingX":30,"paddingY":18,"text":"所谓看到一道题的背后，不是猜测出题人的意图，而是看清它背后的知识结构、条件关系和推理依据。","fontSize":32,"fontWeight":650,"lineHeight":1.5,"align":"left","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24,"maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：看见题目背后的知识",
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"text","x":78,"y":230,"w":924,"text":"不要只关注它属于哪个章节，还要继续追问：\n这道题具体调用了哪些知识？","fontSize":34,"fontWeight":520,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"text","x":60,"y":382,"w":280,"text":"知识识别","fontSize":40,"fontWeight":780,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":100,"y1":446,"x2":300,"y2":446,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":68,"y":480,"w":264,"text":"找到涉及的概念、公式、定理或基本原理","fontSize":29,"fontWeight":430,"lineHeight":1.5,"color":"#50554F","align":"center","maxLines":3},
+
+        {"type":"arrow","x1":345,"y1":424,"x2":397,"y2":424,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":400,"y":382,"w":280,"text":"知识联系","fontSize":40,"fontWeight":780,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":440,"y1":446,"x2":640,"y2":446,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":408,"y":480,"w":264,"text":"看是否需要同时调用多个知识点，它们有什么联系","fontSize":29,"fontWeight":430,"lineHeight":1.5,"color":"#50554F","align":"center","maxLines":3},
+
+        {"type":"arrow","x1":685,"y1":424,"x2":737,"y2":424,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":740,"y":382,"w":280,"text":"知识作用","fontSize":40,"fontWeight":780,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":780,"y1":446,"x2":980,"y2":446,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":748,"y":480,"w":264,"text":"判断各知识点发挥什么作用，哪些是关键","fontSize":29,"fontWeight":430,"lineHeight":1.5,"color":"#50554F","align":"center","maxLines":3},
+
+        {"type":"line","x1":102,"y1":708,"x2":978,"y2":708,"stroke":"#252724","strokeWidth":1,"opacity":0.2},
+        {"type":"text","x":116,"y":752,"w":848,"text":"目的：把一道题与自己学过的知识联系起来","fontSize":36,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"textBox","x":132,"y":844,"w":816,"minHeight":100,"text":"一道题  ↔  已学知识","fontSize":38,"fontWeight":760,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":92,"y":1020,"w":896,"minHeight":160,"paddingX":30,"paddingY":18,"text":"不要只记住一道题对应哪个知识点，还要理解这些知识是怎样共同发挥作用的。","fontSize":34,"fontWeight":680,"lineHeight":1.5,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24,"maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：看见题目背后的条件关系",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"text","x":86,"y":222,"w":908,"text":"题目中的信息并不是简单罗列，\n先分清它们分别提供了什么。","fontSize":34,"fontWeight":520,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"text","x":52,"y":364,"w":286,"text":"已知条件","fontSize":38,"fontWeight":780,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":98,"y1":426,"x2":292,"y2":426,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":72,"y":458,"w":246,"text":"已经明确的信息","fontSize":28,"fontWeight":430,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"text","x":397,"y":364,"w":286,"text":"限制条件","fontSize":38,"fontWeight":780,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":443,"y1":426,"x2":637,"y2":426,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":417,"y":458,"w":246,"text":"题目限定的范围","fontSize":28,"fontWeight":430,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"text","x":742,"y":364,"w":286,"text":"问题目标","fontSize":38,"fontWeight":780,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":788,"y1":426,"x2":982,"y2":426,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":762,"y":458,"w":246,"text":"最终需要回答什么","fontSize":28,"fontWeight":430,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":195,"y1":536,"x2":195,"y2":588,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":536,"x2":540,"y2":588,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":885,"y1":536,"x2":885,"y2":588,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":195,"y1":588,"x2":885,"y2":588,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":588,"x2":540,"y2":644,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":330,"y":656,"w":420,"minHeight":88,"text":"把文字信息转成关系","fontSize":34,"fontWeight":750,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+
+        {"type":"text","x":70,"y":794,"w":940,"text":"数量关系式   ｜   图形   ｜   表格   ｜   逻辑关系","fontSize":31,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":858,"x2":540,"y2":920,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":110,"y":944,"w":860,"text":"找出关键条件，看它们怎样共同指向答案","fontSize":36,"fontWeight":740,"color":"#B97855","align":"center","maxLines":1},
+
+        {"type":"textBox","x":92,"y":1052,"w":896,"minHeight":150,"paddingX":30,"paddingY":18,"text":"看懂题目，不只是读懂每句话，更重要的是理解这些信息之间的关系。","fontSize":34,"fontWeight":680,"lineHeight":1.5,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24,"maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：看见题目背后的推理过程",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"text","x":76,"y":222,"w":928,"text":"看懂答案，不等于理解了解题方法。\n不要只记步骤，还要追问每一步为什么成立。","fontSize":33,"fontWeight":520,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"text","x":58,"y":388,"w":210,"text":"已知条件","fontSize":36,"fontWeight":760,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"arrow","x1":274,"y1":414,"x2":336,"y2":414,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":300,"y":456,"w":110,"text":"从哪里\n开始？","fontSize":28,"fontWeight":520,"lineHeight":1.35,"color":"#718395","align":"center","maxLines":2},
+        {"type":"text","x":342,"y":388,"w":210,"text":"思路起点","fontSize":36,"fontWeight":760,"color":"#718395","align":"center","maxLines":1},
+        {"type":"arrow","x1":558,"y1":414,"x2":620,"y2":414,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":530,"y":456,"w":220,"text":"依据是什么？","fontSize":28,"fontWeight":520,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":626,"y":388,"w":210,"text":"关键一步","fontSize":36,"fontWeight":760,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"arrow","x1":842,"y1":414,"x2":904,"y2":414,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":910,"y":388,"w":112,"text":"结论","fontSize":36,"fontWeight":760,"color":"#879B82","align":"center","maxLines":1},
+
+        {"type":"text","x":90,"y":570,"w":900,"text":"关键推导的依据，可能来自知识、原理或题目条件。","fontSize":34,"fontWeight":650,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":110,"y1":646,"x2":970,"y2":646,"stroke":"#252724","strokeWidth":1,"opacity":0.2},
+        {"type":"text","x":90,"y":690,"w":900,"text":"同一道题，也可能有不同的解决路径","fontSize":34,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"text","x":110,"y":792,"w":120,"text":"路径 A","fontSize":30,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"textBox","x":250,"y":770,"w":210,"minHeight":76,"text":"利用条件 A","fontSize":30,"fontWeight":650,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+        {"type":"arrow","x1":470,"y1":808,"x2":608,"y2":808,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":620,"y":770,"w":250,"minHeight":76,"text":"得到一种解法","fontSize":30,"fontWeight":650,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":20},
+
+        {"type":"text","x":110,"y":910,"w":120,"text":"路径 B","fontSize":30,"fontWeight":760,"color":"#718395","maxLines":1},
+        {"type":"textBox","x":250,"y":888,"w":210,"minHeight":76,"text":"利用条件 B","fontSize":30,"fontWeight":650,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+        {"type":"arrow","x1":470,"y1":926,"x2":608,"y2":926,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":620,"y":888,"w":250,"minHeight":76,"text":"得到另一种解法","fontSize":30,"fontWeight":650,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":20},
+
+        {"type":"textBox","x":92,"y":1050,"w":896,"minHeight":155,"paddingX":30,"paddingY":18,"text":"记住解题步骤，只能帮助我们重现原来的过程；理解推理依据，才能帮助我们独立解决问题。","fontSize":33,"fontWeight":680,"lineHeight":1.5,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24,"maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：看见题目背后的迁移价值",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"text","x":76,"y":222,"w":928,"text":"当题目发生变化时，\n原来的解题思路还能不能使用？","fontSize":34,"fontWeight":560,"lineHeight":1.48,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"text","x":92,"y":356,"w":360,"text":"原题","fontSize":42,"fontWeight":780,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"line","x1":122,"y1":424,"x2":422,"y2":424,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":628,"y":356,"w":360,"text":"相似题 / 变式题","fontSize":42,"fontWeight":780,"color":"#718395","align":"center","maxLines":1},
+        {"type":"line","x1":658,"y1":424,"x2":958,"y2":424,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"text","x":120,"y":486,"w":304,"text":"知识联系","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":656,"y":486,"w":304,"text":"知识联系","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":424,"y1":512,"x2":656,"y2":512,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":450,"y":535,"w":180,"text":"可能相同","fontSize":28,"fontWeight":600,"color":"#879B82","align":"center","maxLines":1},
+
+        {"type":"text","x":120,"y":616,"w":304,"text":"题目条件 A","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":656,"y":616,"w":304,"text":"题目条件 A′","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":424,"y1":642,"x2":656,"y2":642,"stroke":"#718395","strokeWidth":4,"strokeDasharray":"10 8"},
+        {"type":"text","x":450,"y":665,"w":180,"text":"发生变化","fontSize":28,"fontWeight":600,"color":"#718395","align":"center","maxLines":1},
+
+        {"type":"text","x":120,"y":746,"w":304,"text":"原推理依据","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":656,"y":746,"w":304,"text":"是否仍然成立？","fontSize":32,"fontWeight":720,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":424,"y1":772,"x2":656,"y2":772,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"textBox","x":248,"y":874,"w":584,"minHeight":100,"text":"判断：原来的思路还能不能用？","fontSize":34,"fontWeight":750,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":540,"y1":988,"x2":540,"y2":1050,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":120,"y":1074,"w":840,"text":"找到方法真正的适用条件","fontSize":38,"fontWeight":760,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":110,"y":1160,"w":860,"text":"真正有价值的迁移，不是记住一道题的解法，\n而是知道在什么条件下，可以使用相同的思路。","fontSize":32,"fontWeight":620,"lineHeight":1.5,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "做完一道题，可以这样深入分析",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":70,"text":"06","fontSize":28,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"line","x1":118,"y1":250,"x2":118,"y2":1012,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"line","x1":118,"y1":294,"x2":176,"y2":294,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":198,"y":260,"w":260,"text":"看知识","fontSize":40,"fontWeight":780,"color":"#879B82","maxLines":1},
+        {"type":"text","x":198,"y":322,"w":780,"text":"这道题调用了什么知识？\n这些知识之间有什么联系？","fontSize":31,"fontWeight":450,"lineHeight":1.48,"color":"#4F544E","maxLines":2},
+
+        {"type":"line","x1":118,"y1":492,"x2":176,"y2":492,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":198,"y":458,"w":260,"text":"看条件","fontSize":40,"fontWeight":780,"color":"#718395","maxLines":1},
+        {"type":"text","x":198,"y":520,"w":780,"text":"每个条件提供了什么信息？\n它们之间如何构成关系？","fontSize":31,"fontWeight":450,"lineHeight":1.48,"color":"#4F544E","maxLines":2},
+
+        {"type":"line","x1":118,"y1":690,"x2":176,"y2":690,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":198,"y":656,"w":260,"text":"看推理","fontSize":40,"fontWeight":780,"color":"#B97855","maxLines":1},
+        {"type":"text","x":198,"y":718,"w":780,"text":"解题的关键步骤是什么？\n每一步的依据是什么？","fontSize":31,"fontWeight":450,"lineHeight":1.48,"color":"#4F544E","maxLines":2},
+
+        {"type":"line","x1":118,"y1":888,"x2":176,"y2":888,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":198,"y":854,"w":260,"text":"看迁移","fontSize":40,"fontWeight":780,"color":"#879B82","maxLines":1},
+        {"type":"text","x":198,"y":916,"w":780,"text":"相似题有哪些共同点和不同点？\n方法的适用条件是什么？","fontSize":31,"fontWeight":450,"lineHeight":1.48,"color":"#4F544E","maxLines":2},
+
+        {"type":"line","x1":92,"y1":1060,"x2":988,"y2":1060,"stroke":"#252724","strokeWidth":1,"opacity":0.22},
+        {"type":"text","x":100,"y":1100,"w":880,"text":"不需要每道题都完整分析。优先研究：","fontSize":32,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":86,"y":1170,"w":908,"text":"错题  ｜  思路卡住的题\n解法新颖的题  ｜  反复出现的典型题","fontSize":29,"fontWeight":620,"lineHeight":1.5,"color":"#718395","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不要让一道题只留下一个答案",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":78,"y":226,"w":924,"text":"一道题的价值，不应该只用做对还是做错来衡量。","fontSize":34,"fontWeight":560,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"textBox","x":340,"y":342,"w":400,"minHeight":90,"text":"一道题的答案","fontSize":36,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"line","x1":540,"y1":432,"x2":540,"y2":514,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":150,"y1":514,"x2":930,"y2":514,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":150,"y1":514,"x2":150,"y2":566,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":410,"y1":514,"x2":410,"y2":566,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":670,"y1":514,"x2":670,"y2":566,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":930,"y1":514,"x2":930,"y2":566,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":62,"y":594,"w":176,"text":"知识联系","fontSize":32,"fontWeight":720,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":322,"y":594,"w":176,"text":"条件关系","fontSize":32,"fontWeight":720,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":582,"y":594,"w":176,"text":"推理依据","fontSize":32,"fontWeight":720,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":842,"y":594,"w":176,"text":"适用条件","fontSize":32,"fontWeight":720,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":682,"x2":540,"y2":756,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":264,"y":770,"w":552,"minHeight":100,"text":"解决更多问题的经验","fontSize":38,"fontWeight":760,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"line","x1":90,"y1":930,"x2":990,"y2":930,"stroke":"#252724","strokeWidth":1,"opacity":0.22},
+        {"type":"text","x":98,"y":976,"w":360,"text":"做题","fontSize":42,"fontWeight":780,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":98,"y":1044,"w":360,"text":"解决一个具体的问题","fontSize":31,"fontWeight":480,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"line","x1":540,"y1":974,"x2":540,"y2":1112,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":622,"y":976,"w":360,"text":"研究题目","fontSize":42,"fontWeight":780,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":622,"y":1044,"w":360,"text":"理解问题背后的\n知识与规律","fontSize":31,"fontWeight":480,"lineHeight":1.45,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"text","x":92,"y":1170,"w":896,"text":"有时候，认真研究一道题，\n比匆忙做完很多道题更有价值。","fontSize":36,"fontWeight":760,"lineHeight":1.45,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
