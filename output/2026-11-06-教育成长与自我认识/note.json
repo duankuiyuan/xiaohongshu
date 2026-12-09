@@ -1,0 +1,251 @@
+{
+  "meta": {
+    "topic": "教育、成长与自我认识",
+    "publishTitle": "从教育重新认识成长，从成长重新认识自己",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明重新理解教育中的成长，可以怎样帮助我们重新认识自己"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "从教育重新认识成长，\n从成长重新认识自己",
+      "titleSize": 64,
+      "subtitle": "理解一个人的成长，也要重新理解自己。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"textBox","x":50,"y":424,"w":280,"h":84,"text":"教育","fontSize":38,"fontWeight":760,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":42},
+        {"type":"textBox","x":400,"y":424,"w":280,"h":84,"text":"理解成长","fontSize":38,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":42},
+        {"type":"textBox","x":750,"y":424,"w":280,"h":84,"text":"认识自己","fontSize":38,"fontWeight":760,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":42},
+        {"type":"arrow","x1":342,"y1":466,"x2":388,"y2":466,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":692,"y1":466,"x2":738,"y2":466,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"line","x1":78,"y1":508,"x2":78,"y2":786,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":78,"y1":582,"x2":98,"y2":582,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":78,"y1":682,"x2":98,"y2":682,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":78,"y1":782,"x2":98,"y2":782,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"textBox","x":100,"y":546,"w":230,"h":72,"text":"看见差异","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":100,"y":646,"w":230,"h":72,"text":"创造条件","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":100,"y":746,"w":230,"h":72,"text":"不过度替代","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+
+        {"type":"line","x1":428,"y1":508,"x2":428,"y2":786,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":428,"y1":582,"x2":448,"y2":582,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":428,"y1":682,"x2":448,"y2":682,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":428,"y1":782,"x2":448,"y2":782,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"textBox","x":450,"y":546,"w":230,"h":72,"text":"不只看结果","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":450,"y":646,"w":230,"h":72,"text":"关注能力形成","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":450,"y":746,"w":230,"h":72,"text":"发展自主选择","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":26},
+
+        {"type":"line","x1":778,"y1":508,"x2":778,"y2":786,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":778,"y1":582,"x2":798,"y2":582,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":778,"y1":682,"x2":798,"y2":682,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":778,"y1":782,"x2":798,"y2":782,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"textBox","x":800,"y":546,"w":230,"h":72,"text":"重新理解经历","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":800,"y":646,"w":230,"h":72,"text":"摆脱限制标签","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":800,"y":746,"w":230,"h":72,"text":"建立自己的方向","fontSize":28,"fontWeight":680,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":26},
+
+        {"type":"line","x1":215,"y1":818,"x2":215,"y2":858,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":565,"y1":818,"x2":565,"y2":858,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":915,"y1":818,"x2":915,"y2":858,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"circle","cx":215,"cy":878,"r":16,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":565,"cy":878,"r":16,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":915,"cy":878,"r":16,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"path","d":"M 215 896 C 215 960, 300 982, 365 982 L 715 982 C 780 982, 915 960, 915 896","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":540,"y1":982,"x2":540,"y2":1034,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":300,"y":1046,"w":480,"h":104,"text":"育人先育己","fontSize":44,"fontWeight":780,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":52}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "成长不是按照同一个标准前进",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":56,"y":218,"w":968,"text":"我们习惯用成绩、表现和进步速度衡量一个人的成长。","fontSize":30,"fontWeight":620,"color":"#4F544F"},
+        {"type":"text","x":56,"y":278,"w":968,"text":"但每个人都有不同的特点：","fontSize":32,"fontWeight":760,"color":"#718395"},
+
+        {"type":"text","x":56,"y":360,"w":176,"text":"理解节奏","fontSize":30,"fontWeight":700,"color":"#718395"},
+        {"type":"circle","cx":250,"cy":390,"r":10,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":260,"y1":390,"x2":438,"y2":365,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":260,"y1":390,"x2":438,"y2":420,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"circle","cx":450,"cy":365,"r":10,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":450,"cy":420,"r":10,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":490,"y":343,"w":420,"text":"理解得快","fontSize":30,"fontWeight":650},
+        {"type":"text","x":490,"y":398,"w":420,"text":"需要更多时间","fontSize":30,"fontWeight":650},
+
+        {"type":"line","x1":56,"y1":486,"x2":1024,"y2":486,"stroke":"#718395","strokeWidth":1.5,"opacity":0.24},
+        {"type":"text","x":56,"y":526,"w":176,"text":"表达方式","fontSize":30,"fontWeight":700,"color":"#B97855"},
+        {"type":"circle","cx":250,"cy":556,"r":10,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":260,"y1":556,"x2":438,"y2":531,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":260,"y1":556,"x2":438,"y2":586,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"circle","cx":450,"cy":531,"r":10,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"circle","cx":450,"cy":586,"r":10,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":490,"y":509,"w":470,"text":"擅长表达","fontSize":30,"fontWeight":650},
+        {"type":"text","x":490,"y":564,"w":470,"text":"善于观察和思考","fontSize":30,"fontWeight":650},
+
+        {"type":"line","x1":56,"y1":652,"x2":1024,"y2":652,"stroke":"#718395","strokeWidth":1.5,"opacity":0.24},
+        {"type":"text","x":56,"y":692,"w":176,"text":"学习路径","fontSize":30,"fontWeight":700,"color":"#879B82"},
+        {"type":"circle","cx":250,"cy":722,"r":10,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":260,"y1":722,"x2":438,"y2":697,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":260,"y1":722,"x2":438,"y2":752,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"circle","cx":450,"cy":697,"r":10,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":450,"cy":752,"r":10,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":490,"y":675,"w":480,"text":"在实践中学习","fontSize":30,"fontWeight":650},
+        {"type":"text","x":490,"y":730,"w":480,"text":"先建立完整的认知框架","fontSize":28,"fontWeight":650},
+
+        {"type":"textBox","x":70,"y":858,"w":940,"h":154,"text":"成长不是沿着同一条路线前进，\n而是在不同的起点上，逐渐发展自己的能力。","fontSize":34,"fontWeight":780,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":30,"paddingX":34,"paddingY":20},
+        {"type":"text","x":80,"y":1064,"w":920,"text":"教育不应该急着把所有人变成同一种样子，\n而应该看见每个人的差异。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "成长不只是外在表现的变化",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":56,"y":218,"w":968,"text":"外在表现容易被观察，内在能力却需要时间才能形成。","fontSize":31,"fontWeight":720,"color":"#718395","align":"center"},
+        {"type":"line","x1":500,"y1":304,"x2":500,"y2":758,"stroke":"#718395","strokeWidth":2,"opacity":0.38},
+
+        {"type":"text","x":56,"y":312,"w":400,"text":"容易观察的外在表现","fontSize":30,"fontWeight":720,"color":"#718395","align":"center"},
+        {"type":"textBox","x":70,"y":372,"w":372,"h":142,"text":"考了好成绩\n不一定真正理解知识","fontSize":30,"fontWeight":700,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+        {"type":"textBox","x":70,"y":560,"w":372,"h":142,"text":"变得听话\n不一定拥有独立判断能力","fontSize":30,"fontWeight":700,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":26},
+
+        {"type":"text","x":540,"y":312,"w":460,"text":"需要时间形成的内在能力","fontSize":30,"fontWeight":720,"color":"#879B82","align":"center"},
+        {"type":"list","x":550,"y":378,"w":450,"items":["是否开始主动思考？","是否能够独立解决问题？","是否愿意探索未知？","是否能够面对错误并调整自己？","是否逐渐拥有自主选择的能力？"],"fontSize":28,"fontWeight":600,"lineHeight":1.35,"rowGap":22,"bulletColor":"#879B82"},
+        {"type":"text","x":540,"y":688,"w":460,"text":"这些能力需要在过程中逐渐形成","fontSize":28,"fontWeight":680,"color":"#879B82","align":"center"},
+
+        {"type":"textBox","x":82,"y":808,"w":390,"h":94,"text":"做出了什么结果","fontSize":31,"fontWeight":700,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":608,"y":808,"w":390,"h":94,"text":"形成了什么能力","fontSize":31,"fontWeight":700,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":277,"y1":914,"x2":452,"y2":966,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":803,"y1":914,"x2":628,"y2":966,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":70,"y":978,"w":940,"h":150,"text":"教育不能只关注一个人做出了什么结果，\n还要关注他在这个过程中形成了什么能力。","fontSize":34,"fontWeight":780,"lineHeight":1.45,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":30,"paddingX":34,"paddingY":20}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "教育不是安排成长，而是创造成长的条件",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":56,"y":218,"w":968,"text":"教育最容易出现的误区，就是把自己的期待变成另一个人的成长路线。","fontSize":29,"fontWeight":620,"color":"#4F544F","align":"center"},
+        {"type":"text","x":56,"y":274,"w":968,"text":"一个人需要形成的能力，往往无法通过别人代替完成。","fontSize":30,"fontWeight":740,"color":"#B97855","align":"center"},
+        {"type":"text","x":56,"y":344,"w":400,"text":"把期待变成替代","fontSize":30,"fontWeight":720,"color":"#718395","align":"center"},
+        {"type":"text","x":610,"y":344,"w":414,"text":"为成长创造条件","fontSize":30,"fontWeight":720,"color":"#879B82","align":"center"},
+
+        {"type":"textBox","x":56,"y":398,"w":400,"h":128,"text":"希望他少走弯路\n于是替他做决定","fontSize":29,"fontWeight":680,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":472,"y1":462,"x2":594,"y2":462,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":610,"y":398,"w":414,"h":128,"text":"比起直接给出答案\n不如引导他思考","fontSize":29,"fontWeight":680,"lineHeight":1.42,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"textBox","x":56,"y":574,"w":400,"h":128,"text":"担心他犯错\n提前排除所有困难","fontSize":29,"fontWeight":680,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":472,"y1":638,"x2":594,"y2":638,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":610,"y":574,"w":414,"h":128,"text":"比起替他解决问题\n不如给他尝试的机会","fontSize":29,"fontWeight":680,"lineHeight":1.42,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"textBox","x":56,"y":750,"w":400,"h":128,"text":"希望他进步\n不断用外部标准要求他","fontSize":29,"fontWeight":680,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":472,"y1":814,"x2":594,"y2":814,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":610,"y":750,"w":414,"h":128,"text":"比起只评价结果\n不如帮助他理解过程","fontSize":29,"fontWeight":680,"lineHeight":1.42,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"arrow","x1":540,"y1":900,"x2":540,"y2":952,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":70,"y":964,"w":940,"h":154,"text":"好的教育不是替一个人走好每一步，\n而是让他逐渐拥有独立走下去的能力。","fontSize":34,"fontWeight":780,"lineHeight":1.45,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":30,"paddingX":34,"paddingY":20}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要轻易用过去的表现定义自己",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":56,"y":218,"w":968,"text":"重新理解成长，也意味着重新认识自己。","fontSize":30,"fontWeight":620,"color":"#4F544F","align":"center"},
+        {"type":"text","x":56,"y":272,"w":968,"text":"过去的表现，不等于未来的可能。","fontSize":34,"fontWeight":780,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":80,"y":374,"w":330,"text":"成绩不好","fontSize":34,"fontWeight":700,"align":"center"},
+        {"type":"text","x":465,"y":365,"w":150,"text":"≠","fontSize":48,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":670,"y":374,"w":330,"text":"不够聪明","fontSize":34,"fontWeight":700,"align":"center"},
+        {"type":"line","x1":80,"y1":438,"x2":1000,"y2":438,"stroke":"#718395","strokeWidth":1.5,"opacity":0.28},
+
+        {"type":"text","x":80,"y":494,"w":330,"text":"不擅长表达","fontSize":34,"fontWeight":700,"align":"center"},
+        {"type":"text","x":465,"y":485,"w":150,"text":"≠","fontSize":48,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":670,"y":494,"w":330,"text":"缺乏能力","fontSize":34,"fontWeight":700,"align":"center"},
+        {"type":"line","x1":80,"y1":558,"x2":1000,"y2":558,"stroke":"#718395","strokeWidth":1.5,"opacity":0.28},
+
+        {"type":"text","x":60,"y":614,"w":370,"text":"一件事情没做好","fontSize":32,"fontWeight":700,"align":"center"},
+        {"type":"text","x":465,"y":605,"w":150,"text":"≠","fontSize":48,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":630,"y":614,"w":390,"text":"不适合做这类事情","fontSize":32,"fontWeight":700,"align":"center"},
+
+        {"type":"line","x1":80,"y1":696,"x2":1000,"y2":696,"stroke":"#718395","strokeWidth":2,"opacity":0.38},
+        {"type":"text","x":56,"y":730,"w":968,"text":"一次失败，只能说明当时存在不足，并不能完整定义一个人。","fontSize":29,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"textBox","x":50,"y":802,"w":190,"h":96,"text":"一次失败","fontSize":30,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":252,"y1":850,"x2":288,"y2":850,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":300,"y":790,"w":460,"h":120,"text":"说明当时的方法、能力\n或条件存在不足","fontSize":29,"fontWeight":700,"lineHeight":1.42,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":772,"y1":850,"x2":808,"y2":850,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":820,"y":790,"w":210,"h":120,"text":"不能完整\n定义一个人","fontSize":29,"fontWeight":720,"lineHeight":1.42,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"textBox","x":70,"y":970,"w":940,"h":118,"text":"经历可以帮助我们认识自己，\n但不应该成为限制自己的标签。","fontSize":34,"fontWeight":780,"lineHeight":1.45,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":30},
+        {"type":"text","x":80,"y":1142,"w":920,"text":"与其反复证明自己是什么样的人，不如给自己机会，\n看看自己还能发展出什么能力。","fontSize":30,"fontWeight":620,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要让外部标准决定自己的成长方向",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":56,"y":218,"w":968,"text":"我们很容易把别人的标准，当成自己必须实现的目标。","fontSize":31,"fontWeight":720,"color":"#718395","align":"center"},
+
+        {"type":"text","x":56,"y":286,"w":430,"text":"小时候","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":594,"y":286,"w":430,"text":"长大以后","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"textBox","x":56,"y":330,"w":430,"h":102,"text":"父母和老师的期待","fontSize":31,"fontWeight":700,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":594,"y":330,"w":430,"h":118,"text":"社会评价、职业标准\n和别人的生活方式","fontSize":29,"fontWeight":700,"lineHeight":1.42,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":271,"y1":444,"x2":448,"y2":522,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":809,"y1":460,"x2":632,"y2":522,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":360,"y":524,"w":360,"h":82,"text":"外部标准","fontSize":34,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":41},
+
+        {"type":"text","x":56,"y":652,"w":968,"text":"但自我认识，是逐渐弄清楚：","fontSize":31,"fontWeight":740,"color":"#879B82","align":"center"},
+        {"type":"textBox","x":56,"y":716,"w":444,"h":92,"text":"我真正重视什么？","fontSize":30,"fontWeight":680,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":580,"y":716,"w":444,"h":92,"text":"我有哪些特点和局限？","fontSize":30,"fontWeight":680,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":56,"y":846,"w":444,"h":92,"text":"我希望发展哪些能力？","fontSize":30,"fontWeight":680,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":580,"y":846,"w":444,"h":92,"text":"什么样的生活值得自己投入？","fontSize":29,"fontWeight":680,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":278,"y1":950,"x2":454,"y2":1010,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":802,"y1":950,"x2":626,"y2":1010,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":330,"y":1018,"w":420,"h":106,"text":"成长还包括\n逐渐建立自己的判断","fontSize":31,"fontWeight":740,"lineHeight":1.42,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28},
+        {"type":"arrow","x1":540,"y1":1136,"x2":540,"y2":1172,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":70,"y":1188,"w":940,"text":"一个人不仅要学会如何成长，\n还要学会决定自己想要怎样成长。","fontSize":34,"fontWeight":780,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "育人先育己",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":56,"y":218,"w":968,"text":"教育让我们重新理解别人的成长，\n也让我们有机会重新审视自己。","fontSize":31,"fontWeight":680,"lineHeight":1.45,"color":"#4F544F","align":"center"},
+        {"type":"text","x":55,"y":332,"w":360,"text":"我们对孩子的期待","fontSize":29,"fontWeight":720,"color":"#718395","align":"center"},
+        {"type":"text","x":665,"y":332,"w":360,"text":"我们对自己的反思","fontSize":29,"fontWeight":720,"color":"#879B82","align":"center"},
+
+        {"type":"textBox","x":55,"y":390,"w":360,"h":104,"text":"希望孩子\n能够独立思考","fontSize":30,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":428,"y1":442,"x2":652,"y2":442,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":440,"y":402,"w":200,"text":"却不一定","fontSize":28,"fontWeight":680,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":665,"y":390,"w":360,"h":104,"text":"愿意反思\n自己的固有观念","fontSize":30,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"textBox","x":55,"y":556,"w":360,"h":104,"text":"希望孩子\n能够接纳不足","fontSize":30,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":428,"y1":608,"x2":652,"y2":608,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":440,"y":568,"w":200,"text":"却常常","fontSize":28,"fontWeight":680,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":665,"y":556,"w":360,"h":104,"text":"无法接受\n自己的不完美","fontSize":30,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"textBox","x":55,"y":722,"w":360,"h":104,"text":"希望孩子拥有\n自主选择的能力","fontSize":30,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":428,"y1":774,"x2":652,"y2":774,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":440,"y":734,"w":200,"text":"却可能","fontSize":28,"fontWeight":680,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":665,"y":722,"w":360,"h":104,"text":"习惯替他们\n安排一切","fontSize":30,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"line","x1":100,"y1":872,"x2":980,"y2":872,"stroke":"#718395","strokeWidth":2,"opacity":0.36},
+        {"type":"text","x":70,"y":910,"w":940,"text":"育人先育己，并不是要先成为一个完美的人。","fontSize":32,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":80,"y":986,"w":920,"text":"在希望另一个人成长之前，先学会理解成长；\n在引导另一个人认识自己之前，也不停止认识自己。","fontSize":30,"fontWeight":620,"lineHeight":1.48,"align":"center"},
+        {"type":"textBox","x":70,"y":1138,"w":940,"h":134,"text":"教育别人，是一个过程；\n重新认识自己，也是一生的功课。","fontSize":36,"fontWeight":780,"lineHeight":1.45,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":32}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
