@@ -1,0 +1,788 @@
+{
+  "meta": {
+    "topic": "问题不是开端，答案不是终点",
+    "publishTitle": "问题不是开端，答案不是终点",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "讲清提问之前与找到答案之后各有什么值得留意",
+    "visualRules": "所有框内无填色；细线边框；实线主关系，虚线回看补充"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "问题不是开端\n答案不是终点",
+      "titleSize": 90,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 480,
+          "w": 840,
+          "text": "问题之前",
+          "fontSize": 34,
+          "fontWeight": 600,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 548,
+          "w": 840,
+          "text": "发生了什么？",
+          "fontSize": 62,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 706,
+          "x2": 972,
+          "y2": 706,
+          "stroke": "#378D89",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 774,
+          "w": 840,
+          "text": "答案之后",
+          "fontSize": 34,
+          "fontWeight": 600,
+          "color": "#C17B48",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 842,
+          "w": 840,
+          "text": "试过怎么样？",
+          "fontSize": 62,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "问出问题之前，发生了什么？",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 270,
+          "w": 864,
+          "text": "以读书为例",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#60685F",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "rect",
+          "x": 132,
+          "y": 344,
+          "w": 816,
+          "h": 164,
+          "fill": "none",
+          "stroke": "#378D89",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "text",
+          "x": 172,
+          "y": 369,
+          "w": 736,
+          "text": "发生的事",
+          "fontSize": 29,
+          "fontWeight": 600,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 172,
+          "y": 422,
+          "w": 736,
+          "text": "读完一本书，却说不出多少内容。",
+          "fontSize": 38,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 510,
+          "x2": 540,
+          "y2": 569,
+          "stroke": "#378D89",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "rect",
+          "x": 132,
+          "y": 576,
+          "w": 816,
+          "h": 164,
+          "fill": "none",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "text",
+          "x": 172,
+          "y": 601,
+          "w": 736,
+          "text": "我的期待",
+          "fontSize": 29,
+          "fontWeight": 600,
+          "color": "#C17B48",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 172,
+          "y": 654,
+          "w": 736,
+          "text": "希望读过的东西，能留在脑子里。",
+          "fontSize": 38,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 742,
+          "x2": 540,
+          "y2": 801,
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "rect",
+          "x": 132,
+          "y": 808,
+          "w": 816,
+          "h": 164,
+          "fill": "none",
+          "stroke": "#378D89",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "text",
+          "x": 172,
+          "y": 833,
+          "w": 736,
+          "text": "问出的问题",
+          "fontSize": 29,
+          "fontWeight": 600,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 172,
+          "y": 886,
+          "w": 736,
+          "text": "怎样才能记得更牢？",
+          "fontSize": 42,
+          "fontWeight": 600,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 1060,
+          "w": 816,
+          "text": "这句问题里，已经带着阅读后的感受，\n也带着对这次阅读的期待。",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先说清楚，你想解决什么",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 180,
+          "y": 270,
+          "w": 720,
+          "minHeight": 156,
+          "text": "读完一本书，\n却觉得没留下什么。",
+          "fontSize": 40,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "paddingX": 24,
+          "paddingY": 22,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#378D89",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 426,
+          "x2": 540,
+          "y2": 474,
+          "stroke": "#378D89",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 324,
+          "y1": 474,
+          "x2": 540,
+          "y2": 474,
+          "stroke": "#378D89",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 474,
+          "x2": 756,
+          "y2": 474,
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 324,
+          "y1": 474,
+          "x2": 324,
+          "y2": 529,
+          "stroke": "#378D89",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 756,
+          "y1": 474,
+          "x2": 756,
+          "y2": 529,
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "rect",
+          "x": 108,
+          "y": 536,
+          "w": 400,
+          "h": 300,
+          "fill": "none",
+          "stroke": "#378D89",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "rect",
+          "x": 572,
+          "y": 536,
+          "w": 400,
+          "h": 300,
+          "fill": "none",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 570,
+          "w": 352,
+          "text": "准备考试",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#378D89",
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 596,
+          "y": 570,
+          "w": 352,
+          "text": "解决具体困难",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "color": "#C17B48",
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 140,
+          "y1": 637,
+          "x2": 476,
+          "y2": 637,
+          "stroke": "#378D89",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 604,
+          "y1": 637,
+          "x2": 940,
+          "y2": 637,
+          "stroke": "#C17B48",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 685,
+          "w": 336,
+          "text": "需要记住的重点，\n我能准确回忆吗？",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 604,
+          "y": 685,
+          "w": 336,
+          "text": "书里的方法，\n能用在这件事上吗？",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 916,
+          "w": 816,
+          "text": "先确定这次阅读的目的，\n再决定要解决哪个问题。",
+          "fontSize": 40,
+          "fontWeight": 600,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 1086,
+          "w": 816,
+          "text": "记住知识和使用方法都重要，\n具体看这次阅读需要什么。",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#60685F",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "找到方法后，还要试一试",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 270,
+          "w": 864,
+          "text": "假设找到的建议是",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 320,
+          "w": 864,
+          "text": "“读完后，用自己的话讲出来。”",
+          "fontSize": 38,
+          "fontWeight": 550,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 410,
+          "w": 536,
+          "minHeight": 140,
+          "text": "选一小段，\n用自己的话讲出来",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "paddingX": 24,
+          "paddingY": 22,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#378D89",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "arrow",
+          "x1": 376,
+          "y1": 552,
+          "x2": 376,
+          "y2": 632,
+          "stroke": "#378D89",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 640,
+          "w": 536,
+          "minHeight": 140,
+          "text": "看看哪里能讲清，\n哪里还卡住",
+          "fontSize": 36,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "paddingX": 24,
+          "paddingY": 22,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#378D89",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "path",
+          "d": "M 646 710 L 654 710 M 663 710 L 671 710 M 680 710 L 688 710 M 697 710 L 705 710 ",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 697 703 L 706 710 L 697 717",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "textBox",
+          "x": 712,
+          "y": 640,
+          "w": 260,
+          "minHeight": 140,
+          "text": "回看材料\n补充例子",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "paddingX": 24,
+          "paddingY": 22,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "radius": 5
+        },
+        {
+          "type": "text",
+          "x": 712,
+          "y": 582,
+          "w": 260,
+          "text": "卡住的部分",
+          "fontSize": 28,
+          "fontWeight": 500,
+          "color": "#C17B48",
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 950 638 L 950 630 M 950 621 L 950 613 M 950 604 L 950 596 M 950 587 L 950 579 M 950 570 L 950 562 M 950 553 L 950 545 M 950 536 L 950 528 M 950 519 L 950 511 M 950 502 L 950 494 M 950 485 L 950 480 ",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 950 480 L 942 480 M 933 480 L 925 480 M 916 480 L 908 480 M 899 480 L 891 480 M 882 480 L 874 480 M 865 480 L 857 480 M 848 480 L 840 480 M 831 480 L 823 480 M 814 480 L 806 480 M 797 480 L 789 480 M 780 480 L 772 480 M 763 480 L 755 480 M 746 480 L 738 480 M 729 480 L 721 480 M 712 480 L 704 480 M 695 480 L 687 480 M 678 480 L 670 480 M 661 480 L 653 480 ",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 656 473 L 647 480 L 656 487",
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 704,
+          "y": 426,
+          "w": 268,
+          "text": "补充后再讲",
+          "fontSize": 28,
+          "fontWeight": 500,
+          "color": "#C17B48",
+          "lineHeight": 1.5,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 888,
+          "x2": 972,
+          "y2": 888,
+          "stroke": "#378D89",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 942,
+          "w": 864,
+          "text": "如果目的是解决实际困难",
+          "fontSize": 36,
+          "fontWeight": 600,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1010,
+          "w": 864,
+          "text": "还要找一件适合的小事试用，\n看看方法是否有帮助。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1156,
+          "w": 864,
+          "text": "看实际结果，再决定继续用还是调整。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "下次卡住时，先看这四句",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 270,
+          "w": 864,
+          "text": "带着一件正在困扰你的事来回答。",
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#60685F",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 390,
+          "w": 864,
+          "text": "提问前",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 464,
+          "w": 72,
+          "text": "01",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 192,
+          "y": 456,
+          "w": 780,
+          "text": "我具体遇到了什么？",
+          "fontSize": 43,
+          "fontWeight": 550,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 584,
+          "w": 72,
+          "text": "02",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 192,
+          "y": 576,
+          "w": 780,
+          "text": "我希望什么发生变化？",
+          "fontSize": 43,
+          "fontWeight": 550,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 724,
+          "x2": 972,
+          "y2": 724,
+          "stroke": "#378D89",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 790,
+          "w": 864,
+          "text": "得到答案后",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#C17B48",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 868,
+          "w": 72,
+          "text": "03",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#C17B48",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 192,
+          "y": 860,
+          "w": 780,
+          "text": "可以拿哪件小事试一试？",
+          "fontSize": 42,
+          "fontWeight": 550,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 996,
+          "w": 72,
+          "text": "04",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "color": "#C17B48",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "x": 192,
+          "y": 988,
+          "w": 780,
+          "text": "出现什么结果，\n说明有帮助或需要调整？",
+          "fontSize": 42,
+          "fontWeight": 550,
+          "color": "#252724",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "问题解决了，可以先停下来",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 108,
+          "y": 272,
+          "w": 864,
+          "text": "具体疑问已经弄清楚，\n事情也能继续往前做，\n就可以先用眼前的答案。",
+          "fontSize": 42,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.7
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 568,
+          "w": 864,
+          "text": "不必为了继续追问，\n让自己迟迟不行动。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#60685F",
+          "lineHeight": 1.6
+        },
+        {
+          "type": "line",
+          "x1": 108,
+          "y1": 770,
+          "x2": 972,
+          "y2": 770,
+          "stroke": "#C17B48",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 838,
+          "w": 864,
+          "text": "以后遇到新的情况，\n再回来检查、调整。",
+          "fontSize": 40,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.6
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 1064,
+          "w": 864,
+          "text": "此刻可以行动，\n以后也可以修正。",
+          "fontSize": 46,
+          "fontWeight": 600,
+          "color": "#378D89",
+          "lineHeight": 1.5
+        }
+      ]
+    }
+  ]
+}
