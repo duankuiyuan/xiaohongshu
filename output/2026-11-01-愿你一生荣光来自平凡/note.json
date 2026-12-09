@@ -1,0 +1,519 @@
+{
+  "meta": {
+    "topic": "愿你一生荣光来自平凡",
+    "publishTitle": "愿你一生荣光来自平凡",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "普通的人生不必成为传奇，也可以被认真生活，并拥有属于自己的光"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "愿你一生荣光，\n来自平凡",
+      "titleSize": 76,
+      "titleColor": "rgba(0,0,0,0)",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/01.png",
+          "x": 60,
+          "y": 260,
+          "w": 1020,
+          "h": 1140,
+          "fit": "contain",
+          "opacity": 0.98
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 180,
+          "w": 900,
+          "text": "愿你一生荣光，",
+          "fontSize": 66,
+          "fontWeight": 760,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 270,
+          "w": 720,
+          "text": "来自平凡",
+          "fontSize": 86,
+          "fontWeight": 840,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 88,
+          "y": 400,
+          "w": 650,
+          "text": "不必活成传奇，\n也能把普通的日子过出光。",
+          "fontSize": 32,
+          "fontWeight": 480,
+          "lineHeight": 1.5,
+          "color": "#555A54",
+          "maxLines": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "平凡，才是人生的常态",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/02.png",
+          "x": 340,
+          "y": 350,
+          "w": 740,
+          "h": 950,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 72,
+          "text": "01",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 226,
+          "w": 912,
+          "text": "我们总以为，人生应该有一些耀眼的时刻。\n\n一份令人羡慕的事业，\n一段轰轰烈烈的经历，\n一个足以证明自己的成就。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 500,
+          "w": 912,
+          "text": "可实际上，人生的大部分时间，\n都是由普通的日子组成的。\n\n上班、吃饭、休息，\n处理琐碎的事情，\n应对生活中的各种变化。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 860,
+          "w": 530,
+          "text": "平凡不是人生的意外，\n而是人生最真实的底色。",
+          "fontSize": 40,
+          "fontWeight": 820,
+          "lineHeight": 1.35,
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不必耀眼，也值得肯定",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/03.png",
+          "x": 400,
+          "y": 500,
+          "w": 680,
+          "h": 850,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 72,
+          "text": "02",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 226,
+          "w": 912,
+          "text": "不是只有取得成绩，\n才值得为自己感到骄傲。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 350,
+          "w": 912,
+          "text": "认真做好手头的工作，\n是对责任的尊重。\n\n在困难面前没有轻易放弃，\n是内心的坚韧。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 586,
+          "w": 912,
+          "text": "没有掌声的时候，\n依然坚持自己认为正确的事情，\n也是一种难得的品质。\n\n很多值得肯定的事情，\n并不一定有人看见。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 930,
+          "w": 570,
+          "text": "一个人的价值，\n不应该只由外界的掌声来定义。",
+          "fontSize": 38,
+          "fontWeight": 820,
+          "lineHeight": 1.36,
+          "color": "#B97855",
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把普通的日子，过得有滋有味",
+      "titleSize": 47,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/04.png",
+          "x": 350,
+          "y": 440,
+          "w": 730,
+          "h": 910,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 72,
+          "text": "03",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 226,
+          "w": 912,
+          "text": "生活的美好，\n不一定藏在遥远的地方。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 350,
+          "w": 912,
+          "text": "可能是一顿认真准备的饭菜，\n一本让自己有所收获的书，\n一次与朋友坦诚的交谈，\n也可能是忙碌一天后，\n终于拥有的一段独处时光。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 590,
+          "w": 912,
+          "text": "不要总想着等到以后，\n才开始好好生活。\n\n工作之外，也要有自己的生活；\n追求目标的同时，也别忘了感受当下。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 880,
+          "w": 520,
+          "text": "生活不是抵达某个地方之后才开始，\n而是每一天都在发生。",
+          "fontSize": 36,
+          "fontWeight": 820,
+          "lineHeight": 1.36,
+          "color": "#B97855",
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "在平凡中，也别放弃成长",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/05.png",
+          "x": 350,
+          "y": 420,
+          "w": 730,
+          "h": 920,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 72,
+          "text": "04",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 226,
+          "w": 912,
+          "text": "接纳平凡，\n不意味着停止追求。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 350,
+          "w": 912,
+          "text": "依然可以学习新的知识，\n培养新的能力，\n尝试没有做过的事情，\n去看看更大的世界。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 4
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 554,
+          "w": 912,
+          "text": "不一定为了超越谁，\n也不一定为了证明什么。\n\n只是希望多年以后，\n自己依然有选择生活的能力，\n依然有探索世界的好奇心。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 940,
+          "w": 430,
+          "text": "既能安于当下，\n也有能力奔赴远方。",
+          "fontSize": 40,
+          "fontWeight": 820,
+          "lineHeight": 1.36,
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "允许人生有遗憾和不完美",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/06.png",
+          "x": 350,
+          "y": 390,
+          "w": 730,
+          "h": 950,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 151,
+          "y": 65,
+          "w": 72,
+          "text": "05",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 226,
+          "w": 912,
+          "text": "人生不会事事如愿。\n\n有些期待会落空，\n有些努力未必有结果，\n有些梦想可能永远无法实现。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 460,
+          "w": 912,
+          "text": "我们无法让每一个选择都正确，\n也无法让每一段经历都圆满。\n\n但这并不意味着，\n人生因此失去了意义。",
+          "fontSize": 31,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 5
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 704,
+          "w": 650,
+          "text": "不必因为一次失误否定自己，\n也不必因为暂时没有抵达理想的地方，\n就觉得自己的人生不够好。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 930,
+          "w": 500,
+          "text": "人生的完整，\n从来不意味着没有遗憾。",
+          "fontSize": 40,
+          "fontWeight": 820,
+          "lineHeight": 1.36,
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "让平凡开出自己的花",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/07.png",
+          "x": 420,
+          "y": 420,
+          "w": 660,
+          "h": 880,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 226,
+          "w": 912,
+          "text": "人生只有一次，\n不必执着于成为别人眼中多么了不起的人。",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 350,
+          "w": 650,
+          "text": "认真工作，认真生活，\n保留热爱，保持成长，\n珍惜拥有，也接纳失去。",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 510,
+          "w": 650,
+          "text": "可以有自己的理想，\n也可以享受眼前的生活。\n\n可以努力向远方走去，\n也可以在某个普通的日子里，\n感受到内心的安宁。",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "lineHeight": 1.4,
+          "color": "#383B37",
+          "maxLines": 6
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 800,
+          "w": 520,
+          "text": "愿你一生荣光来自平凡。",
+          "fontSize": 42,
+          "fontWeight": 840,
+          "lineHeight": 1.34,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 900,
+          "w": 520,
+          "text": "愿你走过漫长岁月，\n回头看时，不觉得辜负了生活；\n\n没有轰轰烈烈，\n却也把自己的一生，\n过成了值得珍惜的模样。",
+          "fontSize": 29,
+          "fontWeight": 590,
+          "lineHeight": 1.42,
+          "color": "#383B37",
+          "maxLines": 6
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
