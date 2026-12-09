@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "topic": "被指出问题时先解释",
+    "publishTitle": "被指出问题时，为什么我们总想先解释自己？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "展示被指出问题后的本能防御与主动反思两条路径，以及注意力方向如何影响能否看见并改进问题"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "被指出问题时，\n为什么我们总想先解释自己？",
+      "titleSize": 62,
+      "subtitle": "有时候，我们急着解释的不是事情，\n而是那个不想被否定的自己。",
+      "subtitleSize": 28,
+      "subtitleY": 324,
+      "elements": [
+        {"type":"textBox","x":350,"y":420,"w":380,"minHeight":76,"text":"被指出问题","fontSize":34,"fontWeight":840,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":540,"y1":502,"x2":540,"y2":540,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":220,"y":548,"w":640,"text":"面对同一个反馈，出现两种反应","fontSize":28,"fontWeight":680,"align":"center","color":"#555A54"},
+        {"type":"line","x1":540,"y1":604,"x2":540,"y2":624,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":624,"x2":810,"y2":624,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":270,"y1":624,"x2":270,"y2":658,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"arrow","x1":810,"y1":624,"x2":810,"y2":658,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":58,"y":666,"w":424,"text":"本能防御","fontSize":32,"fontWeight":840,"align":"center","color":"#B97855"},
+        {"type":"text","x":598,"y":666,"w":424,"text":"主动反思","fontSize":32,"fontWeight":840,"align":"center","color":"#596E56"},
+        {"type":"textBox","x":58,"y":724,"w":424,"minHeight":68,"text":"自我评价受到威胁","fontSize":28,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28},
+        {"type":"textBox","x":598,"y":724,"w":424,"minHeight":68,"text":"暂停本能反应","fontSize":28,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"arrow","x1":270,"y1":796,"x2":270,"y2":820,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":810,"y1":796,"x2":810,"y2":820,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":58,"y":824,"w":424,"minHeight":68,"text":"急于解释","fontSize":30,"fontWeight":800,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28},
+        {"type":"textBox","x":598,"y":824,"w":424,"minHeight":68,"text":"听清反馈","fontSize":30,"fontWeight":800,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"arrow","x1":270,"y1":896,"x2":270,"y2":920,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":810,"y1":896,"x2":810,"y2":920,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":58,"y":924,"w":424,"minHeight":68,"text":"维护自己的立场","fontSize":28,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28},
+        {"type":"textBox","x":598,"y":924,"w":424,"minHeight":68,"text":"区分事实与影响","fontSize":28,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"arrow","x1":270,"y1":996,"x2":270,"y2":1022,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":810,"y1":996,"x2":810,"y2":1022,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":58,"y":1030,"w":424,"text":"忽略问题本身","fontSize":31,"fontWeight":840,"align":"center","color":"#B97855"},
+        {"type":"text","x":598,"y":1030,"w":424,"text":"发现问题并改进","fontSize":31,"fontWeight":840,"align":"center","color":"#596E56"},
+        {"type":"line","x1":108,"y1":1102,"x2":972,"y2":1102,"stroke":"#718395","strokeWidth":2,"opacity":0.35},
+        {"type":"text","x":116,"y":1136,"w":848,"text":"面对问题，注意力的方向决定了\n我们能否从中成长。","fontSize":31,"fontWeight":780,"lineHeight":1.4,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们总想先解释？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":72,"y":220,"w":936,"text":"别人指出问题时，我们往往不是先想问题出在哪里，\n而是立刻开始解释。","fontSize":32,"fontWeight":620,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"arrow","x1":306,"y1":390,"x2":398,"y2":390,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":682,"y1":390,"x2":774,"y2":390,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":48,"y":336,"w":258,"minHeight":108,"text":"被指出问题","fontSize":31,"fontWeight":800,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":46},
+        {"type":"textBox","x":398,"y":336,"w":284,"minHeight":108,"text":"先说明处境","fontSize":31,"fontWeight":800,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":46},
+        {"type":"textBox","x":774,"y":336,"w":258,"minHeight":108,"text":"证明自己没错","fontSize":29,"fontWeight":800,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":46},
+        {"type":"text","x":90,"y":500,"w":900,"text":"我们常说：","fontSize":29,"fontWeight":760,"color":"#596E56"},
+        {"type":"list","x":112,"y":560,"w":856,"items":["我当时其实是考虑过的。","这件事不能完全怪我。","如果不是因为某些客观原因，结果不会这样。"],"fontSize":32,"fontWeight":600,"lineHeight":1.42,"rowGap":28,"bulletColor":"#879B82"},
+        {"type":"line","x1":112,"y1":810,"x2":968,"y2":810,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"text","x":110,"y":858,"w":860,"text":"对方还没说完，我们就已经开始\n组织反驳的语言。","fontSize":37,"fontWeight":780,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"path","d":"M 342 1050 C 420 1094, 660 1094, 738 1050","stroke":"#B97855","strokeWidth":3.5,"fill":"none"},
+        {"type":"text","x":110,"y":1110,"w":860,"text":"为什么我们会如此急于解释自己？","fontSize":43,"fontWeight":840,"align":"center","color":"#B97855"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们容易把问题理解成\n对自己的否定",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"textBox","x":128,"y":284,"w":824,"minHeight":92,"text":"“你这次考虑得不够周全。”","fontSize":37,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":44},
+        {"type":"line","x1":540,"y1":382,"x2":540,"y2":442,"stroke":"#718395","strokeWidth":3},
+        {"type":"path","d":"M 540 442 C 430 454, 330 474, 270 508","stroke":"#879B82","strokeWidth":3.5,"fill":"none"},
+        {"type":"path","d":"M 540 442 C 650 454, 750 474, 810 508","stroke":"#B97855","strokeWidth":3.5,"fill":"none","strokeDasharray":"9 7"},
+        {"type":"text","x":60,"y":496,"w":420,"text":"事情层面的评价","fontSize":30,"fontWeight":800,"align":"center","color":"#596E56"},
+        {"type":"textBox","x":78,"y":560,"w":384,"minHeight":128,"text":"这一次\n考虑得不够周全","fontSize":33,"fontWeight":760,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":46},
+        {"type":"text","x":584,"y":496,"w":420,"text":"我们进一步联想到","fontSize":30,"fontWeight":800,"align":"center","color":"#B97855"},
+        {"type":"list","x":610,"y":568,"w":390,"items":["是不是能力不够？","是不是做事不认真？","是不是不值得信任？"],"fontSize":29,"fontWeight":650,"lineHeight":1.38,"rowGap":24,"bulletColor":"#B97855"},
+        {"type":"line","x1":104,"y1":790,"x2":976,"y2":790,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"text","x":100,"y":830,"w":880,"text":"于是，我们同时在维护两件事：","fontSize":31,"fontWeight":700,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":82,"y":916,"w":410,"minHeight":112,"text":"证明这件事有原因","fontSize":31,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":48},
+        {"type":"textBox","x":588,"y":916,"w":410,"minHeight":112,"text":"证明自己依然不错","fontSize":31,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":48},
+        {"type":"text","x":84,"y":1090,"w":912,"text":"承认一件事做得不好，有时会让我们感觉：\n自己这个人也不够好。","fontSize":38,"fontWeight":840,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们更容易看见自己的原因，\n却忽略事情的结果",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":92,"y":284,"w":896,"text":"假设一项工作没有按时完成。","fontSize":32,"fontWeight":680,"align":"center","color":"#4F544F"},
+        {"type":"text","x":48,"y":364,"w":304,"text":"我们看到\n为什么发生","fontSize":31,"fontWeight":820,"lineHeight":1.35,"align":"center","color":"#596E56"},
+        {"type":"line","x1":96,"y1":456,"x2":304,"y2":456,"stroke":"#879B82","strokeWidth":3},
+        {"type":"list","x":60,"y":500,"w":300,"items":["任务临时增加了","中途出现了意外","其他环节没有及时配合"],"fontSize":28,"fontWeight":620,"lineHeight":1.38,"rowGap":25,"bulletColor":"#879B82","bulletAlign":"block"},
+        {"type":"textBox","x":390,"y":492,"w":300,"minHeight":160,"text":"工作\n没有按时完成","fontSize":34,"fontWeight":820,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3.5,"radius":52},
+        {"type":"text","x":728,"y":364,"w":304,"text":"对方看到\n造成什么影响","fontSize":31,"fontWeight":820,"lineHeight":1.35,"align":"center","color":"#718395"},
+        {"type":"line","x1":776,"y1":456,"x2":984,"y2":456,"stroke":"#718395","strokeWidth":3},
+        {"type":"list","x":724,"y":500,"w":308,"items":["工作没有按时完成","后续安排受到影响","原本计划需要重新调整"],"fontSize":28,"fontWeight":620,"lineHeight":1.38,"rowGap":25,"bulletColor":"#718395","bulletAlign":"block"},
+        {"type":"arrow","x1":356,"y1":572,"x2":382,"y2":572,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":698,"y1":572,"x2":724,"y2":572,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":92,"y1":786,"x2":988,"y2":786,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"text","x":74,"y":832,"w":932,"text":"我们关注事情为什么发生，\n别人可能更关注事情造成了什么影响。","fontSize":37,"fontWeight":800,"lineHeight":1.45,"align":"center","color":"#252724"},
+        {"type":"text","x":118,"y":1010,"w":844,"text":"自己的出发点值得解释，\n实际产生的结果也需要面对。","fontSize":33,"fontWeight":650,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":126,"y":1144,"w":828,"minHeight":102,"text":"原因帮助理解问题  ≠  自动消除问题的影响","fontSize":33,"fontWeight":820,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":46}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "过度解释，容易让我们\n错过真正的问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":84,"y":284,"w":912,"text":"当我们急于证明自己没有错时，\n注意力也会发生变化。","fontSize":32,"fontWeight":650,"lineHeight":1.45,"align":"center","color":"#4F544F"},
+        {"type":"text","x":52,"y":420,"w":414,"text":"原本应该思考","fontSize":32,"fontWeight":820,"align":"center","color":"#596E56"},
+        {"type":"line","x1":120,"y1":474,"x2":398,"y2":474,"stroke":"#879B82","strokeWidth":3},
+        {"type":"list","x":70,"y":520,"w":408,"items":["问题究竟出在哪里？","哪个环节出现了偏差？","有没有更好的解决办法？"],"fontSize":29,"fontWeight":640,"lineHeight":1.42,"rowGap":30,"bulletColor":"#879B82","bulletAlign":"block"},
+        {"type":"text","x":614,"y":420,"w":414,"text":"现在却变成了","fontSize":32,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"line","x1":682,"y1":474,"x2":960,"y2":474,"stroke":"#B97855","strokeWidth":3},
+        {"type":"list","x":614,"y":520,"w":420,"items":["怎样证明自己没错？","对方是不是误解我了？","还有什么理由没说清楚？"],"fontSize":29,"fontWeight":640,"lineHeight":1.42,"rowGap":30,"bulletColor":"#B97855","bulletAlign":"block"},
+        {"type":"arrow","x1":462,"y1":660,"x2":608,"y2":660,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":456,"y":604,"w":168,"text":"注意力转移","fontSize":28,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"line","x1":98,"y1":824,"x2":982,"y2":824,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"text","x":98,"y":872,"w":884,"text":"大量注意力用来维护立场，\n事情本身反而没有被真正分析。","fontSize":35,"fontWeight":760,"lineHeight":1.46,"align":"center","color":"#252724"},
+        {"type":"textBox","x":66,"y":1052,"w":278,"minHeight":96,"text":"证明自己","fontSize":30,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":44},
+        {"type":"arrow","x1":348,"y1":1100,"x2":400,"y2":1100,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":402,"y":1052,"w":278,"minHeight":96,"text":"解释成习惯","fontSize":30,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":44},
+        {"type":"arrow","x1":684,"y1":1100,"x2":736,"y2":1100,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"textBox","x":738,"y":1052,"w":278,"minHeight":96,"text":"反思越来越少","fontSize":30,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":44},
+        {"type":"text","x":94,"y":1208,"w":892,"text":"也就很难从问题中获得真正的成长。","fontSize":35,"fontWeight":820,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "被指出问题时，可以尝试\n改变回应顺序",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":72,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":86,"y":284,"w":908,"text":"不是不能解释自己，而是可以换一种顺序。","fontSize":32,"fontWeight":680,"align":"center","color":"#4F544F"},
+        {"type":"line","x1":108,"y1":376,"x2":108,"y2":1056,"stroke":"#718395","strokeWidth":3,"opacity":0.42},
+        {"type":"numberedRow","x":80,"y":348,"w":920,"number":"01","text":"先停下来","diameter":58,"gap":28,"numberFontSize":28,"fontSize":34,"fontWeight":820,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":166,"y":418,"w":820,"text":"不要急着反驳，先听清楚对方究竟在说什么。","fontSize":29,"fontWeight":560,"lineHeight":1.42,"color":"#4F544F"},
+        {"type":"numberedRow","x":80,"y":522,"w":920,"number":"02","text":"弄清具体问题","diameter":58,"gap":28,"numberFontSize":28,"fontSize":34,"fontWeight":820,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":166,"y":592,"w":820,"text":"具体是哪个行为、哪个环节出现了问题？","fontSize":29,"fontWeight":560,"lineHeight":1.42,"color":"#4F544F"},
+        {"type":"numberedRow","x":80,"y":696,"w":920,"number":"03","text":"区分事实与判断","diameter":58,"gap":28,"numberFontSize":28,"fontSize":34,"fontWeight":820,"accent":"#718395","fill":"none"},
+        {"type":"text","x":166,"y":766,"w":820,"text":"哪些是客观事实？哪些是主观感受？\n哪些确实是自己需要改进的地方？","fontSize":29,"fontWeight":560,"lineHeight":1.42,"color":"#4F544F"},
+        {"type":"numberedRow","x":80,"y":906,"w":920,"number":"04","text":"再解释和反思","diameter":58,"gap":28,"numberFontSize":28,"fontSize":34,"fontWeight":820,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":166,"y":976,"w":820,"text":"存在信息差，就补充背景；\n确实有不足，就思考如何改进。","fontSize":29,"fontWeight":560,"lineHeight":1.42,"color":"#4F544F"},
+        {"type":"line","x1":116,"y1":1122,"x2":964,"y2":1122,"stroke":"#718395","strokeWidth":2,"opacity":0.34},
+        {"type":"text","x":94,"y":1162,"w":892,"text":"不需要放弃自己的立场，\n也不必为了维护立场而拒绝认识问题。","fontSize":34,"fontWeight":800,"lineHeight":1.44,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的成长，不是永远证明自己没有错，\n而是能够坦然面对自己的不足。",
+      "titleSize": 43,
+      "elements": [
+        {"type":"text","x":80,"y":286,"w":920,"text":"我们当然可以有自己的理由，也可以为自己澄清。\n但不要因为害怕被否定，就急着否认所有批评。","fontSize":31,"fontWeight":620,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":74,"y":478,"w":400,"minHeight":142,"text":"有些问题\n解释清楚就够了","fontSize":34,"fontWeight":790,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":56},
+        {"type":"textBox","x":606,"y":478,"w":400,"minHeight":142,"text":"有些问题\n值得认真反思","fontSize":34,"fontWeight":790,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":56},
+        {"type":"path","d":"M 274 628 C 310 706, 414 738, 486 776","stroke":"#879B82","strokeWidth":4,"fill":"none"},
+        {"type":"arrow","x1":458,"y1":764,"x2":494,"y2":782,"stroke":"#879B82","strokeWidth":4},
+        {"type":"path","d":"M 806 628 C 770 706, 666 738, 594 776","stroke":"#718395","strokeWidth":4,"fill":"none"},
+        {"type":"arrow","x1":622,"y1":764,"x2":586,"y2":782,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":154,"y":798,"w":772,"text":"一个人真正的成熟，或许不是越来越擅长为自己辩护，\n而是越来越有能力：","fontSize":31,"fontWeight":650,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":150,"y":966,"w":780,"minHeight":162,"text":"既不轻易否定自己，\n也不急于否定别人。","fontSize":43,"fontWeight":850,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":66},
+        {"type":"text","x":138,"y":1182,"w":804,"text":"解释原因和认识问题，并不矛盾。","fontSize":33,"fontWeight":760,"align":"center","color":"#718395"}
+      ]
+    }
+  ]
+}
