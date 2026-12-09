@@ -1,0 +1,135 @@
+{
+  "meta": {
+    "topic": "职场晋升与未来胜任力",
+    "publishTitle": "职场晋升不是奖励过去，而是下注未来",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "过去的成绩证明已经完成的事，晋升还要判断能否承担未来更大的责任"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "职场晋升不是奖励过去，而是下注未来",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "subtitle": "过去证明你做成过什么，\n未来决定别人敢不敢把更大的责任交给你。",
+      "subtitleSize": 29,
+      "subtitleY": 446,
+      "elements": [
+        {"type":"text","x":96,"y":220,"w":900,"text":"职场晋升","fontSize":69,"fontWeight":750,"lineHeight":1.25,"color":"#252724"},
+        {"type":"text","x":96,"y":318,"w":984,"text":"不是奖励过去，而是下注未来","fontSize":69,"fontWeight":750,"lineHeight":1.25,"color":"#252724"},
+        {"type":"line","x1":96,"y1":575,"x2":984,"y2":575,"stroke":"#B97855","strokeWidth":4},
+        {"type":"image","src":"./assets/cover-trim.png","x":46,"y":600,"w":988,"h":650,"fit":"contain"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "做得好，不等于适合晋升",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":108,"y":278,"w":864,"text":"职场里很容易产生一种想法：\n我业绩不错，事情做得多，项目也完成得很好，\n所以我应该晋升。","fontSize":30,"fontWeight":560,"lineHeight":1.42,"color":"#4C504B"},
+        {"type":"text","x":108,"y":430,"w":864,"text":"但这里其实混淆了两件事。","fontSize":35,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"line","x1":108,"y1":500,"x2":972,"y2":500,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":540,"w":370,"text":"绩效","fontSize":48,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":612,"w":370,"text":"评价你现在\n做得怎么样","fontSize":32,"fontWeight":650,"lineHeight":1.4,"color":"#252724","align":"center"},
+        {"type":"line","x1":540,"y1":530,"x2":540,"y2":744,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":602,"y":540,"w":370,"text":"晋升","fontSize":48,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":602,"y":612,"w":370,"text":"判断你能不能承担\n下一层级的工作","fontSize":32,"fontWeight":650,"lineHeight":1.4,"color":"#252724","align":"center"},
+        {"type":"line","x1":108,"y1":784,"x2":972,"y2":784,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":830,"w":864,"text":"过去做得好很重要，\n但它并不会自动推导出：","fontSize":32,"fontWeight":600,"lineHeight":1.45,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":960,"w":864,"text":"你一定适合\n更高一级的位置。","fontSize":50,"fontWeight":820,"lineHeight":1.32,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "更高一级，意味着解决不同的问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":274,"w":864,"text":"晋升通常不是：","fontSize":29,"fontWeight":600,"color":"#4C504B"},
+        {"type":"text","x":108,"y":322,"w":864,"text":"把原来的工作做得更多一点。","fontSize":38,"fontWeight":780,"color":"#718395"},
+        {"type":"text","x":108,"y":391,"w":864,"text":"而是：","fontSize":29,"fontWeight":600,"color":"#4C504B"},
+        {"type":"text","x":108,"y":439,"w":864,"text":"你要开始解决不同的问题。","fontSize":44,"fontWeight":820,"color":"#B97855"},
+        {"type":"line","x1":108,"y1":522,"x2":972,"y2":522,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":554,"w":864,"text":"以前：把自己的任务做好。","fontSize":29,"fontWeight":650,"color":"#879B82"},
+        {"type":"text","x":108,"y":608,"w":864,"text":"再往上一层：判断优先级、协调资源、推动别人，\n处理冲突，承担更大的结果。","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#252724"},
+        {"type":"text","x":108,"y":704,"w":864,"text":"职位变化之后：","fontSize":28,"fontWeight":600,"color":"#4C504B"},
+        {"type":"text","x":108,"y":750,"w":864,"text":"工作的难度不只是增加，\n工作的性质也可能已经改变。","fontSize":34,"fontWeight":780,"lineHeight":1.35,"color":"#718395"},
+        {"type":"image","src":"./assets/learning-02-trim.png","x":72,"y":842,"w":936,"h":450,"fit":"contain"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "晋升看的是“未来胜任力”",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":108,"y":274,"w":864,"text":"组织真正要判断的，往往不是：","fontSize":29,"fontWeight":600,"color":"#4C504B"},
+        {"type":"text","x":108,"y":327,"w":864,"text":"“这个人过去够不够辛苦？”","fontSize":37,"fontWeight":780,"color":"#718395"},
+        {"type":"text","x":108,"y":399,"w":864,"text":"而是：","fontSize":29,"fontWeight":600,"color":"#4C504B"},
+        {"type":"text","x":108,"y":447,"w":864,"text":"“把更大的责任交给他，\n他能不能接住？”","fontSize":43,"fontWeight":820,"lineHeight":1.34,"color":"#B97855"},
+        {"type":"line","x1":108,"y1":582,"x2":972,"y2":582,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":610,"w":864,"text":"过去的成绩，更像一份信用记录。\n它能证明你可靠、能交付、有能力。","fontSize":29,"fontWeight":580,"lineHeight":1.42,"color":"#252724"},
+        {"type":"text","x":108,"y":700,"w":864,"text":"能力能不能迁移　｜　责任边界能不能扩大\n面对更复杂的问题，还能不能做判断","fontSize":28,"fontWeight":700,"lineHeight":1.45,"color":"#879B82","align":"center"},
+        {"type":"image","src":"./assets/learning-03-trim.png","x":86,"y":778,"w":908,"h":450,"fit":"contain"},
+        {"type":"text","x":108,"y":1250,"w":864,"text":"晋升，本质上是一场关于未来的判断。","fontSize":32,"fontWeight":800,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "最容易踩的坑：\n只证明自己适合现在",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"很多认真工作的人，会不断把当前岗位做得更好。\n效率更高，执行更稳，承担更多任务。\n这些当然有价值。","fontSize":29,"fontWeight":560,"lineHeight":1.42,"color":"#4C504B"},
+        {"type":"line","x1":108,"y1":500,"x2":972,"y2":500,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":545,"w":370,"text":"长期只证明","fontSize":29,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":605,"w":370,"text":"“我非常适合\n现在这个岗位。”","fontSize":39,"fontWeight":800,"lineHeight":1.36,"color":"#252724","align":"center"},
+        {"type":"line","x1":540,"y1":540,"x2":540,"y2":810,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":602,"y":545,"w":370,"text":"还需要证明","fontSize":29,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"text","x":602,"y":605,"w":370,"text":"“我准备好了\n去下一个岗位。”","fontSize":39,"fontWeight":800,"lineHeight":1.36,"color":"#252724","align":"center"},
+        {"type":"text","x":108,"y":865,"w":864,"text":"真正影响晋升的，往往不是\n你把旧角色重复了多少遍，","fontSize":31,"fontWeight":620,"lineHeight":1.45,"color":"#4C504B","align":"center"},
+        {"type":"line","x1":260,"y1":990,"x2":820,"y2":990,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":108,"y":1030,"w":864,"text":"而是你有没有开始出现：","fontSize":33,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":108,"y":1108,"w":864,"text":"下一层级需要的能力。","fontSize":50,"fontWeight":820,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "提前积累“下一岗位的证据”",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":274,"w":864,"text":"如果想为晋升做准备，不要只问：","fontSize":28,"fontWeight":600,"color":"#4C504B"},
+        {"type":"text","x":108,"y":323,"w":864,"text":"“我怎样把现在的工作做得更好？”","fontSize":36,"fontWeight":780,"color":"#718395"},
+        {"type":"text","x":108,"y":391,"w":864,"text":"还可以多问一句：","fontSize":28,"fontWeight":600,"color":"#4C504B"},
+        {"type":"text","x":108,"y":439,"w":864,"text":"“下一个岗位，需要我解决什么问题？”","fontSize":38,"fontWeight":820,"color":"#B97855"},
+        {"type":"line","x1":108,"y1":520,"x2":972,"y2":520,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":560,"w":360,"text":"第一，职责变了什么。","fontSize":30,"fontWeight":780,"color":"#879B82"},
+        {"type":"text","x":108,"y":610,"w":360,"text":"下一层级到底\n多了哪些责任？","fontSize":28,"fontWeight":560,"lineHeight":1.4,"color":"#252724"},
+        {"type":"text","x":108,"y":742,"w":360,"text":"第二，我还缺什么。","fontSize":30,"fontWeight":780,"color":"#718395"},
+        {"type":"text","x":108,"y":792,"w":360,"text":"判断力、协调能力、\n业务理解，还是\n带人的能力？","fontSize":28,"fontWeight":560,"lineHeight":1.4,"color":"#252724"},
+        {"type":"text","x":108,"y":966,"w":360,"text":"第三，我能不能提前证明。","fontSize":29,"fontWeight":780,"color":"#B97855"},
+        {"type":"text","x":108,"y":1016,"w":360,"text":"在真实工作里，主动承担\n更复杂、更完整的责任。","fontSize":28,"fontWeight":560,"lineHeight":1.4,"color":"#252724"},
+        {"type":"image","src":"./assets/learning-05-trim.png","x":456,"y":548,"w":600,"h":590,"fit":"contain"},
+        {"type":"line","x1":108,"y1":1148,"x2":972,"y2":1148,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":108,"y":1172,"w":864,"text":"不是为了“表现”，而是让别人逐渐看到：","fontSize":28,"fontWeight":600,"color":"#4C504B","align":"center"},
+        {"type":"text","x":108,"y":1216,"w":864,"text":"你已经不只是在完成现在的工作，\n你开始能够承担下一步的工作。","fontSize":31,"fontWeight":800,"lineHeight":1.35,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "别只积累过去的功劳，也要积累未来的证据。",
+      "titleSize": 1,
+      "titleColor": "#F4F0E6",
+      "elements": [
+        {"type":"text","x":118,"y":220,"w":820,"text":"别只积累过去的功劳，","fontSize":55,"fontWeight":780,"lineHeight":1.28,"color":"#252724"},
+        {"type":"text","x":250,"y":330,"w":760,"text":"也要积累未来的证据。","fontSize":55,"fontWeight":780,"lineHeight":1.28,"color":"#252724"},
+        {"type":"line","x1":250,"y1":426,"x2":972,"y2":426,"stroke":"#B97855","strokeWidth":5},
+        {"type":"image","src":"./assets/thinking-trim.png","x":110,"y":460,"w":860,"h":790,"fit":"contain"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
