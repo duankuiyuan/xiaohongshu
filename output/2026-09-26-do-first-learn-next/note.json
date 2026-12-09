@@ -1,0 +1,1168 @@
+{
+  "meta": {
+    "topic": "先做，再学：让“不会”决定你学什么",
+    "publishTitle": "先做，再学：让“不会”决定你学什么",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "通过真实任务暴露具体卡点，帮助读者明确下一步学什么。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "先做，再学：让“不会”决定你学什么",
+      "titleSize": 74,
+      "customTitle": true,
+      "elements": [
+        {
+          "type": "text",
+          "text": "先做，再学：",
+          "x": 64,
+          "y": 220,
+          "w": 952,
+          "fontSize": 104,
+          "fontWeight": 750,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "让“不会”",
+          "x": 64,
+          "y": 390,
+          "w": 952,
+          "fontSize": 82,
+          "fontWeight": 750,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "决定你学什么",
+          "x": 64,
+          "y": 504,
+          "w": 952,
+          "fontSize": 82,
+          "fontWeight": 750,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "先把问题做出来，\n再决定下一步学什么。",
+          "x": 68,
+          "y": 667,
+          "w": 944,
+          "fontSize": 43,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "text": "做一点",
+          "x": 68,
+          "y": 998,
+          "w": 172,
+          "fontSize": 41,
+          "fontWeight": 650,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 244,
+          "y1": 1020,
+          "x2": 300,
+          "y2": 1020,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "暴露问题",
+          "x": 320,
+          "y": 998,
+          "w": 196,
+          "fontSize": 41,
+          "fontWeight": 650,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 508,
+          "y1": 1020,
+          "x2": 562,
+          "y2": 1020,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "学一点",
+          "x": 584,
+          "y": 998,
+          "w": 158,
+          "fontSize": 41,
+          "fontWeight": 650,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 734,
+          "y1": 1020,
+          "x2": 790,
+          "y2": 1020,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "再做一点",
+          "x": 813,
+          "y": 998,
+          "w": 203,
+          "fontSize": 41,
+          "fontWeight": 650,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "number": "01",
+      "title": "很多时候，\n你不是学得不够",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "而是根本不知道：",
+          "x": 64,
+          "y": 295,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "自己到底不会什么。",
+          "x": 64,
+          "y": 359,
+          "w": 952,
+          "fontSize": 50,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "“我不会写作。”",
+          "x": 72,
+          "y": 488,
+          "w": 535,
+          "fontSize": 39,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "“我不会数据分析。”",
+          "x": 72,
+          "y": 560,
+          "w": 535,
+          "fontSize": 39,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "“我不会做汇报。”",
+          "x": 72,
+          "y": 632,
+          "w": 535,
+          "fontSize": 39,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "path",
+          "d": "M 600 486 L 620 486 L 620 680 L 600 680",
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "line",
+          "x1": 620,
+          "y1": 583,
+          "x2": 663,
+          "y2": 583,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "这些都\n太模糊了。",
+          "x": 699,
+          "y": 535,
+          "w": 300,
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#49664F",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "text": "只要问题还是一句笼统的“我不会”，\n你就很难知道下一步应该学什么。",
+          "x": 64,
+          "y": 752,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.6
+        },
+        {
+          "type": "text",
+          "text": "于是很容易变成：",
+          "x": 64,
+          "y": 932,
+          "w": 952,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "继续看书、继续听课、\n继续收藏资料。",
+          "x": 64,
+          "y": 997,
+          "w": 952,
+          "fontSize": 43,
+          "fontWeight": 650,
+          "color": "#49664F",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "text": "学了很多，问题却没有变具体。",
+          "x": 64,
+          "y": 1190,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "number": "02",
+      "title": "先做的价值，\n是把“不会”暴露出来",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "先尝试做一次，不是为了证明自己会。",
+          "x": 64,
+          "y": 295,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "而是为了发现：",
+          "x": 64,
+          "y": 366,
+          "w": 952,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "我究竟卡在哪里？",
+          "x": 64,
+          "y": 428,
+          "w": 952,
+          "fontSize": 49,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "真正开始写一篇文章，你可能才发现：",
+          "x": 64,
+          "y": 548,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 82,
+          "y1": 615,
+          "x2": 82,
+          "y2": 670,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "不是“不懂写作”，",
+          "x": 122,
+          "y": 613,
+          "w": 866,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "而是找不到论点。",
+          "x": 122,
+          "y": 678,
+          "w": 866,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 772,
+          "x2": 1016,
+          "y2": 772,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "真正做一次汇报，你可能才发现：",
+          "x": 64,
+          "y": 816,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 82,
+          "y1": 883,
+          "x2": 82,
+          "y2": 938,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "不是“不懂汇报”，",
+          "x": 122,
+          "y": 881,
+          "w": 866,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "而是不知道哪些信息最重要。",
+          "x": 122,
+          "y": 946,
+          "w": 866,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "真实任务，会把模糊的不会，\n变成一个个具体的问题。",
+          "x": 64,
+          "y": 1132,
+          "w": 952,
+          "fontSize": 41,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.6
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "number": "03",
+      "title": "“具体怎么不会”，\n决定“接下来学什么”",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "text": "卡住以后，不要立刻去搜一整套课程。",
+          "x": 64,
+          "y": 289,
+          "w": 952,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "先问自己：",
+          "x": 64,
+          "y": 350,
+          "w": 952,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "我是缺知识，还是不会使用？",
+          "x": 64,
+          "y": 408,
+          "w": 952,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "比如：",
+          "x": 64,
+          "y": 483,
+          "w": 952,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "完全不知道是什么",
+          "x": 64,
+          "y": 549,
+          "w": 952,
+          "fontSize": 39,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 69,
+          "y1": 623,
+          "x2": 107,
+          "y2": 623,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "先补基本概念。",
+          "x": 128,
+          "y": 599,
+          "w": 884,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 667,
+          "x2": 1016,
+          "y2": 667,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "看懂了，但自己讲不清楚",
+          "x": 64,
+          "y": 697,
+          "w": 952,
+          "fontSize": 39,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 69,
+          "y1": 771,
+          "x2": 107,
+          "y2": 771,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "重新理解，尝试用自己的话解释。",
+          "x": 128,
+          "y": 747,
+          "w": 884,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 815,
+          "x2": 1016,
+          "y2": 815,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "跟着别人会做，独立就不会",
+          "x": 64,
+          "y": 845,
+          "w": 952,
+          "fontSize": 39,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 69,
+          "y1": 919,
+          "x2": 107,
+          "y2": 919,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "少看步骤，开始独立练习。",
+          "x": 128,
+          "y": 895,
+          "w": 884,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 963,
+          "x2": 1016,
+          "y2": 963,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "能做出来，但总是不知道怎么判断",
+          "x": 64,
+          "y": 993,
+          "w": 952,
+          "fontSize": 39,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 69,
+          "y1": 1067,
+          "x2": 107,
+          "y2": 1067,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "去看案例、反馈和错误，建立判断标准。",
+          "x": 128,
+          "y": 1043,
+          "w": 884,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "学习开始由问题决定，\n而不是由“还有什么课没学”决定。",
+          "x": 64,
+          "y": 1194,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "number": "04",
+      "title": "所以，输出\n不只是展示结果",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "我们常把“输出”理解成：",
+          "x": 64,
+          "y": 295,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "写文章、做题、做项目、讲给别人听。",
+          "x": 64,
+          "y": 357,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "但输出还有一个经常被忽略的作用：",
+          "x": 64,
+          "y": 468,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "诊断。",
+          "x": 64,
+          "y": 528,
+          "w": 952,
+          "fontSize": 72,
+          "fontWeight": 750,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "你一旦开始输出，就必须把知识调动出来。",
+          "x": 64,
+          "y": 666,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "这时候才会发现：",
+          "x": 64,
+          "y": 732,
+          "w": 952,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "path",
+          "d": "M 92 803 L 92 1051",
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 826,
+          "x2": 139,
+          "y2": 826,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "哪里记不住，",
+          "x": 162,
+          "y": 803,
+          "w": 834,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 902,
+          "x2": 139,
+          "y2": 902,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "哪里说不清，",
+          "x": 162,
+          "y": 879,
+          "w": 834,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 978,
+          "x2": 139,
+          "y2": 978,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "哪里不会用，",
+          "x": 162,
+          "y": 955,
+          "w": 834,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 1051,
+          "x2": 139,
+          "y2": 1051,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "哪里只是“看起来懂了”。",
+          "x": 162,
+          "y": 1028,
+          "w": 834,
+          "fontSize": 38,
+          "fontWeight": 650,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "输出不是学习的终点，\n它也可以是下一轮学习的起点。",
+          "x": 64,
+          "y": 1180,
+          "w": 952,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#252724",
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "number": "05",
+      "title": "把学习变成一个循环",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "以后学一个东西，可以试试：",
+          "x": 64,
+          "y": 225,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "① 先选一个真实任务",
+          "x": 64,
+          "y": 313,
+          "w": 890,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "不要只定“我要学Python”，\n而是定“我要用Python处理这份数据”。",
+          "x": 115,
+          "y": 382,
+          "w": 820,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "arrow",
+          "x1": 83,
+          "y1": 485,
+          "x2": 83,
+          "y2": 517,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "② 先独立做一遍",
+          "x": 64,
+          "y": 545,
+          "w": 890,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "不要急着查答案。",
+          "x": 115,
+          "y": 614,
+          "w": 820,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 83,
+          "y1": 675,
+          "x2": 83,
+          "y2": 703,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "③ 记录具体卡点",
+          "x": 64,
+          "y": 725,
+          "w": 890,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "把“不会”写成一个可以回答的问题。",
+          "x": 115,
+          "y": 794,
+          "w": 820,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 83,
+          "y1": 851,
+          "x2": 83,
+          "y2": 877,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "④ 只补当前缺口需要的知识",
+          "x": 64,
+          "y": 899,
+          "w": 905,
+          "fontSize": 42,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 83,
+          "y1": 963,
+          "x2": 83,
+          "y2": 991,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "⑤ 回到原任务，再做一次",
+          "x": 64,
+          "y": 1010,
+          "w": 890,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "path",
+          "d": "M 930 1040 L 997 1040 L 997 751 L 966 751",
+          "stroke": "#49664F",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 966,
+          "y1": 751,
+          "x2": 855,
+          "y2": 751,
+          "stroke": "#49664F",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "然后继续发现新的问题。",
+          "x": 115,
+          "y": 1081,
+          "w": 800,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 1150,
+          "x2": 1016,
+          "y2": 1150,
+          "stroke": "#A8B3A4",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "学习就会从：",
+          "x": 64,
+          "y": 1180,
+          "w": 236,
+          "fontSize": 30,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "学很多，再等机会使用",
+          "x": 294,
+          "y": 1176,
+          "w": 722,
+          "fontSize": 36,
+          "fontWeight": 500,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "变成：",
+          "x": 64,
+          "y": 1246,
+          "w": 145,
+          "fontSize": 30,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "做一点 → 暴露问题 → 学一点 → 再做一点。",
+          "x": 178,
+          "y": 1244,
+          "w": 838,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "color": "#49664F",
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正重要的，\n是让未知越来越具体",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "学习最难处理的，\n往往不是“我知道自己不会”。",
+          "x": 64,
+          "y": 295,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "text": "而是：",
+          "x": 64,
+          "y": 424,
+          "w": 952,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "我甚至不知道自己哪里不会。",
+          "x": 64,
+          "y": 483,
+          "w": 952,
+          "fontSize": 47,
+          "fontWeight": 700,
+          "color": "#526F83",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "所以学习能力的提升，\n不只是让自己知道得越来越多。\n还有一个过程：",
+          "x": 64,
+          "y": 592,
+          "w": 952,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.5
+        },
+        {
+          "type": "text",
+          "text": "从——",
+          "x": 64,
+          "y": 814,
+          "w": 218,
+          "fontSize": 32,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "我不会这个。",
+          "x": 295,
+          "y": 803,
+          "w": 715,
+          "fontSize": 44,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 320,
+          "y1": 867,
+          "x2": 320,
+          "y2": 907,
+          "stroke": "#526F83",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "慢慢变成——",
+          "x": 64,
+          "y": 941,
+          "w": 232,
+          "fontSize": 32,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "我不会其中这一部分。",
+          "x": 295,
+          "y": 930,
+          "w": 715,
+          "fontSize": 44,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "arrow",
+          "x1": 320,
+          "y1": 994,
+          "x2": 320,
+          "y2": 1034,
+          "stroke": "#526F83",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "text": "再变成——",
+          "x": 64,
+          "y": 1067,
+          "w": 232,
+          "fontSize": 32,
+          "fontWeight": 400,
+          "color": "#555B55",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "我知道下一步该去解决什么。",
+          "x": 295,
+          "y": 1058,
+          "w": 721,
+          "fontSize": 43,
+          "fontWeight": 700,
+          "color": "#526F83",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "text": "当“不会”越来越具体，\n学习也就越来越有方向。",
+          "x": 64,
+          "y": 1198,
+          "w": 952,
+          "fontSize": 40,
+          "fontWeight": 650,
+          "color": "#252724",
+          "lineHeight": 1.5
+        }
+      ]
+    }
+  ]
+}

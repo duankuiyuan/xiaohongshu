@@ -1,0 +1,37 @@
+{
+  "textAudit": [
+    {
+      "page": 1,
+      "exactTextPreserved": true
+    },
+    {
+      "page": 2,
+      "exactTextPreserved": true
+    },
+    {
+      "page": 3,
+      "exactTextPreserved": true
+    },
+    {
+      "page": 4,
+      "exactTextPreserved": true
+    },
+    {
+      "page": 5,
+      "exactTextPreserved": true
+    },
+    {
+      "page": 6,
+      "exactTextPreserved": true
+    }
+  ],
+  "noFilledContentBlocks": true,
+  "pages": 7,
+  "dimensions": "1080x1440",
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "coverSelected": "A：标题主导，缩略图焦点更集中；B 的循环关系与第 05 页重复。"
+}
