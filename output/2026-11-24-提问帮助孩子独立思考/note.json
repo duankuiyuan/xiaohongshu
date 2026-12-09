@@ -1,0 +1,520 @@
+{
+  "meta": {
+    "topic": "提问帮助孩子独立思考",
+    "publishTitle": "怎样通过提问帮助孩子独立思考？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让读者看懂家长如何通过提问，引导孩子经历完整思考过程，并逐渐学会向自己提问"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "怎样通过提问\n帮助孩子独立思考？",
+      "titleSize": 68,
+      "elements": [
+        {"type":"line","x1":100,"y1":360,"x2":980,"y2":360,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":100,"y":390,"w":880,"text":"提问不是替孩子找答案","fontSize":30,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"text","x":80,"y":432,"w":920,"text":"而是引导孩子逐渐学会自己思考","fontSize":34,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":478,"x2":540,"y2":512,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":220,"y":522,"w":640,"text":"孩子遇到问题","fontSize":32,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":563,"x2":540,"y2":595,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":120,"y":605,"w":840,"text":"家长通过提问，引导孩子思考","fontSize":32,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":646,"x2":540,"y2":678,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":120,"y":684,"w":840,"text":"五个环节，形成完整的思考过程","fontSize":31,"fontWeight":800,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"rect","x":120,"y":730,"w":840,"h":86,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":138,"y":747,"w":72,"text":"01","fontSize":29,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":222,"y1":742,"x2":222,"y2":804,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":246,"y":747,"w":270,"text":"观察与发现","fontSize":30,"fontWeight":850,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":738,"w":420,"text":"你注意到了什么？\n哪些信息重要？","fontSize":28,"fontWeight":560,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":816,"x2":540,"y2":828,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":120,"y":828,"w":840,"h":86,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":138,"y":845,"w":72,"text":"02","fontSize":29,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":222,"y1":840,"x2":222,"y2":902,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":246,"y":845,"w":270,"text":"明确问题","fontSize":30,"fontWeight":850,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":836,"w":420,"text":"真正要解决什么？\n困难在哪里？","fontSize":28,"fontWeight":560,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":914,"x2":540,"y2":926,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":120,"y":926,"w":840,"h":86,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":138,"y":943,"w":72,"text":"03","fontSize":29,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":222,"y1":938,"x2":222,"y2":1000,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":246,"y":943,"w":270,"text":"分析与推理","fontSize":30,"fontWeight":850,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":934,"w":420,"text":"为什么这样认为？\n依据是什么？","fontSize":28,"fontWeight":560,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":1012,"x2":540,"y2":1024,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":120,"y":1024,"w":840,"h":86,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":138,"y":1041,"w":72,"text":"04","fontSize":29,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":222,"y1":1036,"x2":222,"y2":1098,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":246,"y":1041,"w":270,"text":"比较与选择","fontSize":30,"fontWeight":850,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":1032,"w":420,"text":"还有其他办法吗？\n哪种更合适？","fontSize":28,"fontWeight":560,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":1110,"x2":540,"y2":1122,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":120,"y":1122,"w":840,"h":86,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":138,"y":1139,"w":72,"text":"05","fontSize":29,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":222,"y1":1134,"x2":222,"y2":1196,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":246,"y":1139,"w":270,"text":"验证与反思","fontSize":30,"fontWeight":850,"color":"#253B58","maxLines":1},
+        {"type":"text","x":520,"y":1130,"w":420,"text":"怎样验证结果？\n下次怎样调整？","fontSize":28,"fontWeight":560,"lineHeight":1.22,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":1208,"x2":540,"y2":1220,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":120,"y":1228,"w":840,"text":"从回答家长的问题\n逐渐学会向自己提问","fontSize":31,"fontWeight":860,"lineHeight":1.2,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"text","x":120,"y":1308,"w":840,"text":"形成独立思考与解决问题的能力","fontSize":28,"fontWeight":600,"color":"#A46546","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不要急着告诉孩子答案",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":90,"y":230,"w":900,"text":"孩子遇到问题时，很多家长习惯直接告诉孩子应该怎么做。","fontSize":31,"fontWeight":650,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"rect","x":100,"y":320,"w":880,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":14},
+        {"type":"text","x":130,"y":340,"w":270,"text":"孩子不会做题","fontSize":30,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":420,"y1":332,"x2":420,"y2":386,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":450,"y":340,"w":500,"text":"家长讲解步骤","fontSize":30,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"rect","x":100,"y":420,"w":880,"h":78,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":14},
+        {"type":"text","x":130,"y":440,"w":270,"text":"孩子遇到困难","fontSize":30,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":420,"y1":432,"x2":420,"y2":486,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":450,"y":440,"w":500,"text":"家长帮忙想办法","fontSize":30,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"rect","x":100,"y":520,"w":880,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":14},
+        {"type":"text","x":130,"y":540,"w":270,"text":"孩子做出选择","fontSize":30,"fontWeight":800,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":420,"y1":532,"x2":420,"y2":586,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":450,"y":540,"w":500,"text":"家长直接给出建议","fontSize":30,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":610,"x2":540,"y2":655,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":265,"y":670,"w":550,"minHeight":82,"paddingX":20,"paddingY":12,"text":"解决了眼前的问题","fontSize":32,"fontWeight":820,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":14},
+        {"type":"arrow","x1":540,"y1":752,"x2":540,"y2":800,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":120,"y":815,"w":840,"text":"却容易让孩子习惯等待别人提供答案","fontSize":33,"fontWeight":800,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":100,"y1":900,"x2":980,"y2":900,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"rect","x":80,"y":950,"w":400,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":110,"y":975,"w":340,"text":"替孩子思考","fontSize":34,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":140,"y1":1024,"x2":420,"y2":1024,"stroke":"#B97855","strokeWidth":1},
+        {"type":"text","x":110,"y":1040,"w":340,"text":"直接给出做法和答案","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":495,"y1":1025,"x2":585,"y2":1025,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":600,"y":950,"w":400,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":18},
+        {"type":"text","x":630,"y":975,"w":340,"text":"引导孩子思考","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":660,"y1":1024,"x2":940,"y2":1024,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":630,"y":1040,"w":340,"text":"通过提问让孩子自己想","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":170,"y1":1150,"x2":910,"y2":1150,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1190,"w":880,"text":"从替孩子思考，转变为引导孩子思考。\n提问，就是一种重要的引导方式。","fontSize":35,"fontWeight":840,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "独立思考，需要经历哪些过程？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":90,"y":225,"w":900,"text":"独立思考不只是表达观点，也不只是独立完成一道题。\n它需要经历一个相对完整的过程。","fontSize":30,"fontWeight":620,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"rect","x":100,"y":340,"w":880,"h":118,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":370,"w":250,"text":"观察信息","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":400,"y1":354,"x2":400,"y2":444,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":430,"y":365,"w":510,"text":"我看到了什么？\n哪些信息已经出现？","fontSize":29,"fontWeight":580,"lineHeight":1.32,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":458,"x2":540,"y2":488,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":100,"y":488,"w":880,"h":118,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":518,"w":250,"text":"发现问题","fontSize":34,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":400,"y1":502,"x2":400,"y2":592,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":430,"y":513,"w":510,"text":"我真正需要解决什么？\n困难具体在哪里？","fontSize":29,"fontWeight":580,"lineHeight":1.32,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":606,"x2":540,"y2":636,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":100,"y":636,"w":880,"h":118,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":666,"w":250,"text":"分析原因","fontSize":34,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":400,"y1":650,"x2":400,"y2":740,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":430,"y":661,"w":510,"text":"为什么会出现这个问题？\n我的判断依据是什么？","fontSize":29,"fontWeight":580,"lineHeight":1.32,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":754,"x2":540,"y2":784,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":100,"y":784,"w":880,"h":118,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":814,"w":250,"text":"比较判断","fontSize":34,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":400,"y1":798,"x2":400,"y2":888,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":430,"y":809,"w":510,"text":"还有哪些可能？\n哪一种更合适？","fontSize":29,"fontWeight":580,"lineHeight":1.32,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":902,"x2":540,"y2":932,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":100,"y":932,"w":880,"h":118,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":962,"w":250,"text":"验证结果","fontSize":34,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":400,"y1":946,"x2":400,"y2":1036,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":430,"y":957,"w":510,"text":"我的判断是否正确？\n还有什么需要改进？","fontSize":29,"fontWeight":580,"lineHeight":1.32,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":155,"y1":1105,"x2":925,"y2":1105,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1150,"w":880,"text":"家长的提问，就是帮助孩子逐步经历这些思考环节。","fontSize":36,"fontWeight":850,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一类提问：引导孩子观察和发现",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"03","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":100,"y":225,"w":880,"text":"先看清楚，再急着下结论。","fontSize":36,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":95,"y":285,"w":890,"text":"提问可以帮助孩子暂时放下第一印象，先收集信息。","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"textBox","x":320,"y":365,"w":440,"minHeight":80,"paddingX":20,"paddingY":12,"text":"面对一道题或一件事","fontSize":33,"fontWeight":820,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"line","x1":540,"y1":445,"x2":540,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":302,"y1":485,"x2":778,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":302,"y1":485,"x2":302,"y2":520,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":778,"y1":485,"x2":778,"y2":520,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":80,"y":520,"w":445,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":105,"y":540,"w":395,"text":"观察","fontSize":30,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":140,"y1":580,"x2":465,"y2":580,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":105,"y":595,"w":395,"text":"你注意到了什么？","fontSize":29,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":555,"y":520,"w":445,"h":130,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":580,"y":540,"w":395,"text":"筛选","fontSize":30,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":615,"y1":580,"x2":940,"y2":580,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":580,"y":595,"w":395,"text":"哪些信息重要？","fontSize":29,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":540,"y1":485,"x2":540,"y2":680,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":302,"y1":680,"x2":778,"y2":680,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":302,"y1":680,"x2":302,"y2":710,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":778,"y1":680,"x2":778,"y2":710,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":80,"y":710,"w":445,"h":135,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":105,"y":730,"w":395,"text":"区分","fontSize":30,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":140,"y1":770,"x2":465,"y2":770,"stroke":"#B97855","strokeWidth":1},
+        {"type":"text","x":105,"y":785,"w":395,"text":"哪些已经知道？\n哪些还不清楚？","fontSize":28,"fontWeight":580,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"rect","x":555,"y":710,"w":445,"h":135,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":580,"y":730,"w":395,"text":"描述","fontSize":30,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":615,"y1":770,"x2":940,"y2":770,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":580,"y":785,"w":395,"text":"你能把事情经过\n描述一下吗？","fontSize":28,"fontWeight":580,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"rect","x":100,"y":900,"w":880,"h":170,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":925,"w":820,"text":"数学题例子","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":170,"y1":970,"x2":910,"y2":970,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":130,"y":990,"w":820,"text":"先不要急着问应该用什么公式。\n可以问：题目给了哪些条件？要求解决什么问题？","fontSize":29,"fontWeight":580,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":160,"y1":1130,"x2":920,"y2":1130,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1175,"w":880,"text":"培养的能力：观察能力、信息提取能力","fontSize":35,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二类提问：引导孩子明确问题",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"04","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":100,"y":225,"w":880,"text":"先弄清楚问题，再寻找解决办法。","fontSize":36,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":285,"w":900,"text":"孩子有时不是没有能力，而是还没弄清楚究竟要解决什么。","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"rect","x":70,"y":390,"w":450,"h":112,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":95,"y":410,"w":400,"text":"目标","fontSize":29,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":95,"y":452,"w":400,"text":"你现在最想解决的是什么？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":560,"y":390,"w":450,"h":112,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":585,"y":410,"w":400,"text":"卡点","fontSize":29,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":585,"y":452,"w":400,"text":"你觉得困难具体在哪里？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":70,"y":530,"w":450,"h":112,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":95,"y":550,"w":400,"text":"已知","fontSize":29,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":95,"y":592,"w":400,"text":"哪些地方已经弄明白了？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":560,"y":530,"w":450,"h":112,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":585,"y":550,"w":400,"text":"未知","fontSize":29,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":585,"y":592,"w":400,"text":"哪个环节还不理解？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":660,"x2":540,"y2":705,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":270,"y":715,"w":540,"minHeight":82,"paddingX":20,"paddingY":12,"text":"先把“不会”说具体","fontSize":33,"fontWeight":840,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"line","x1":540,"y1":797,"x2":540,"y2":835,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":290,"y1":835,"x2":790,"y2":835,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":290,"y1":835,"x2":290,"y2":875,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":790,"y1":835,"x2":790,"y2":875,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":80,"y":875,"w":420,"h":155,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":105,"y":900,"w":370,"text":"没有看懂题目","fontSize":32,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":140,"y1":945,"x2":440,"y2":945,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":105,"y":965,"w":370,"text":"需要重新理解题意\n和已知条件","fontSize":28,"fontWeight":560,"lineHeight":1.3,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"rect","x":580,"y":875,"w":420,"h":155,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":605,"y":900,"w":370,"text":"不知道用什么方法","fontSize":32,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":640,"y1":945,"x2":940,"y2":945,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":605,"y":965,"w":370,"text":"需要比较方法\n和适用条件","fontSize":28,"fontWeight":560,"lineHeight":1.3,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"text","x":100,"y":1075,"w":880,"text":"两个问题看起来相似，实际上需要完全不同的帮助。","fontSize":31,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"line","x1":160,"y1":1145,"x2":920,"y2":1145,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1190,"w":880,"text":"培养的能力：问题识别能力、问题分析能力","fontSize":35,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三类提问：引导孩子分析和推理",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"05","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":100,"y":225,"w":880,"text":"不仅要知道答案，还要知道为什么。","fontSize":36,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":285,"w":900,"text":"独立思考还意味着：能够解释自己的判断。","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":60,"y":365,"w":270,"h":145,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":85,"y":390,"w":220,"text":"题目信息","fontSize":31,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":105,"y1":435,"x2":285,"y2":435,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":85,"y":452,"w":220,"text":"看到了哪些条件","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":340,"y1":438,"x2":395,"y2":438,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":405,"y":365,"w":270,"h":145,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":430,"y":390,"w":220,"text":"理由与依据","fontSize":31,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":450,"y1":435,"x2":630,"y2":435,"stroke":"#B97855","strokeWidth":1},
+        {"type":"text","x":430,"y":452,"w":220,"text":"为什么这样判断","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":685,"y1":438,"x2":740,"y2":438,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":750,"y":365,"w":270,"h":145,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":775,"y":390,"w":220,"text":"判断或结论","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":795,"y1":435,"x2":975,"y2":435,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":775,"y":452,"w":220,"text":"能否说清依据","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":120,"y1":575,"x2":185,"y2":575,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":215,"y":555,"w":750,"text":"你为什么这样认为？","fontSize":31,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"line","x1":120,"y1":655,"x2":185,"y2":655,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":215,"y":635,"w":750,"text":"你是根据什么得出这个结论的？","fontSize":31,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"line","x1":120,"y1":735,"x2":185,"y2":735,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":215,"y":715,"w":750,"text":"哪些信息能够支持你的想法？","fontSize":31,"fontWeight":720,"color":"#252724","maxLines":1},
+        {"type":"line","x1":120,"y1":815,"x2":185,"y2":815,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":215,"y":795,"w":750,"text":"如果换一种情况，你的判断还成立吗？","fontSize":31,"fontWeight":720,"color":"#252724","maxLines":1},
+
+        {"type":"rect","x":100,"y":875,"w":880,"h":180,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":900,"w":820,"text":"数学题例子","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":170,"y1":945,"x2":910,"y2":945,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":130,"y":965,"w":820,"text":"孩子认为应该使用乘法。\n可以问：为什么用乘法？哪些条件支持这个判断？","fontSize":29,"fontWeight":580,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":140,"y1":1125,"x2":940,"y2":1125,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":85,"y":1170,"w":910,"text":"培养的能力：逻辑推理、分析能力、证据意识","fontSize":35,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第四类提问：引导孩子比较和选择",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"06","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":90,"y":225,"w":900,"text":"不要只寻找一种答案，学会比较不同的可能。","fontSize":35,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":95,"y":285,"w":890,"text":"很多现实问题不止一种解决办法。","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"textBox","x":340,"y":365,"w":400,"minHeight":82,"paddingX":20,"paddingY":12,"text":"已经想到一个办法","fontSize":33,"fontWeight":830,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"line","x1":540,"y1":447,"x2":540,"y2":495,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":185,"y1":495,"x2":895,"y2":495,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":185,"y1":495,"x2":185,"y2":535,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":495,"x2":540,"y2":535,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":895,"y1":495,"x2":895,"y2":535,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":70,"y":535,"w":230,"h":125,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":90,"y":560,"w":190,"text":"办法 A","fontSize":31,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":610,"w":190,"text":"保留原方案","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":425,"y":535,"w":230,"h":125,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":445,"y":560,"w":190,"text":"办法 B","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":445,"y":610,"w":190,"text":"换一种方式","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":780,"y":535,"w":230,"h":125,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":800,"y":560,"w":190,"text":"其他可能","fontSize":31,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":800,"y":610,"w":190,"text":"继续寻找办法","fontSize":28,"fontWeight":560,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":80,"y":720,"w":920,"h":230,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"line","x1":386,"y1":735,"x2":386,"y2":935,"stroke":"#718395","strokeWidth":1},
+        {"type":"line","x1":693,"y1":735,"x2":693,"y2":935,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":105,"y":755,"w":256,"text":"比较差异","fontSize":31,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":105,"y":815,"w":256,"text":"不同的方法\n有什么区别？","fontSize":28,"fontWeight":580,"lineHeight":1.35,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":411,"y":755,"w":256,"text":"预想结果","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":411,"y":815,"w":256,"text":"选择另一种方式\n可能发生什么？","fontSize":28,"fontWeight":580,"lineHeight":1.35,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":718,"y":755,"w":256,"text":"判断适合度","fontSize":31,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":718,"y":815,"w":256,"text":"哪种更合适？\n为什么？","fontSize":28,"fontWeight":580,"lineHeight":1.35,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"rect","x":100,"y":1000,"w":880,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":1025,"w":820,"text":"学习时间安排","fontSize":31,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":170,"y1":1070,"x2":910,"y2":1070,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":130,"y":1090,"w":820,"text":"不必直接替孩子安排，可以让他比较不同安排的优缺点。","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":130,"y1":1190,"x2":950,"y2":1190,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":70,"y":1230,"w":940,"text":"培养的能力：多角度思考、比较判断、决策能力","fontSize":34,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第五类提问：引导孩子验证和反思",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"07","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":90,"y":225,"w":900,"text":"找到答案不是思考的终点。","fontSize":36,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":285,"w":880,"text":"一个想法是否正确，还需要通过结果进行验证。","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"rect","x":210,"y":365,"w":620,"h":92,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":235,"y":382,"w":190,"text":"判断或结果","fontSize":30,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":378,"x2":445,"y2":444,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":470,"y":382,"w":330,"text":"怎么知道它是正确的？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":520,"y1":457,"x2":520,"y2":487,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":210,"y":487,"w":620,"h":92,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":235,"y":504,"w":190,"text":"选择验证方法","fontSize":30,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":500,"x2":445,"y2":566,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":470,"y":504,"w":330,"text":"有没有办法验证？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":520,"y1":579,"x2":520,"y2":609,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":210,"y":609,"w":620,"h":92,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":235,"y":626,"w":190,"text":"对照预想","fontSize":30,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":622,"x2":445,"y2":688,"stroke":"#B97855","strokeWidth":1},
+        {"type":"text","x":470,"y":626,"w":330,"text":"结果和预想一样吗？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":520,"y1":701,"x2":520,"y2":731,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":210,"y":731,"w":620,"h":92,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":235,"y":748,"w":190,"text":"寻找问题","fontSize":30,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":744,"x2":445,"y2":810,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":470,"y":748,"w":330,"text":"错误出在哪里？","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":520,"y1":823,"x2":520,"y2":853,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":210,"y":853,"w":620,"h":92,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":235,"y":870,"w":190,"text":"重新调整","fontSize":30,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":866,"x2":445,"y2":932,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":470,"y":862,"w":330,"text":"重新来一次，\n可以调整什么？","fontSize":28,"fontWeight":580,"lineHeight":1.25,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":830,"y1":899,"x2":900,"y2":899,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":900,"y1":899,"x2":900,"y2":411,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":900,"y1":411,"x2":842,"y2":411,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":905,"y":630,"w":110,"text":"再\n验\n证","fontSize":28,"fontWeight":800,"lineHeight":1.3,"color":"#A46546","align":"center","maxLines":3},
+
+        {"type":"rect","x":100,"y":1005,"w":880,"h":145,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":130,"y":1025,"w":820,"text":"做完数学题后","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":170,"y1":1068,"x2":910,"y2":1068,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":130,"y":1085,"w":820,"text":"除了检查答案，还可以检查单位、估算结果是否合理。","fontSize":28,"fontWeight":580,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"line","x1":120,"y1":1190,"x2":960,"y2":1190,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":60,"y":1230,"w":960,"text":"培养的能力：验证、自我监控、反思能力","fontSize":34,"fontWeight":840,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "实际案例：孩子遇到一道不会做的数学题",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"08","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":75,"y":225,"w":930,"text":"同样是辅导孩子做题，不同的引导方式会带来不同的学习体验。","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":2},
+
+        {"type":"rect","x":55,"y":315,"w":470,"h":690,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":80,"y":340,"w":420,"text":"方式一｜直接告诉孩子怎么做","fontSize":30,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":385,"x2":485,"y2":385,"stroke":"#B97855","strokeWidth":1},
+        {"type":"text","x":80,"y":420,"w":75,"text":"家长","fontSize":28,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"text","x":155,"y":412,"w":330,"text":"这道题应该用这个公式，\n把条件代进去就行了。","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#555A54","maxLines":2},
+        {"type":"text","x":80,"y":535,"w":75,"text":"孩子","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":155,"y":535,"w":330,"text":"哦，知道了。","fontSize":28,"fontWeight":560,"color":"#555A54","maxLines":1},
+        {"type":"arrow","x1":290,"y1":605,"x2":290,"y2":660,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":690,"w":400,"text":"孩子可能完成了这道题，\n却不一定真正理解\n为什么这样做。","fontSize":30,"fontWeight":760,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":3},
+
+        {"type":"rect","x":555,"y":315,"w":470,"h":690,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":580,"y":340,"w":420,"text":"方式二｜通过提问引导思考","fontSize":30,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":595,"y1":385,"x2":985,"y2":385,"stroke":"#879B82","strokeWidth":1},
+
+        {"type":"text","x":580,"y":405,"w":80,"text":"家长","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":660,"y":405,"w":330,"text":"这道题要求求什么？","fontSize":28,"fontWeight":560,"color":"#555A54","maxLines":1},
+        {"type":"text","x":580,"y":455,"w":80,"text":"孩子","fontSize":28,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":660,"y":455,"w":330,"text":"求长方形的面积。","fontSize":28,"fontWeight":560,"color":"#555A54","maxLines":1},
+
+        {"type":"text","x":580,"y":520,"w":80,"text":"家长","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":660,"y":520,"w":330,"text":"题目给了哪些条件？","fontSize":28,"fontWeight":560,"color":"#555A54","maxLines":1},
+        {"type":"text","x":580,"y":570,"w":80,"text":"孩子","fontSize":28,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":660,"y":570,"w":330,"text":"长和宽。","fontSize":28,"fontWeight":560,"color":"#555A54","maxLines":1},
+
+        {"type":"text","x":580,"y":635,"w":80,"text":"家长","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":660,"y":627,"w":330,"text":"应该用什么方法？\n为什么？","fontSize":28,"fontWeight":560,"lineHeight":1.3,"color":"#555A54","maxLines":2},
+        {"type":"text","x":580,"y":715,"w":80,"text":"孩子","fontSize":28,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":660,"y":707,"w":330,"text":"长乘宽，因为长方形\n面积就是长乘宽。","fontSize":28,"fontWeight":560,"lineHeight":1.3,"color":"#555A54","maxLines":2},
+
+        {"type":"text","x":580,"y":795,"w":80,"text":"家长","fontSize":28,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"text","x":660,"y":787,"w":330,"text":"算完后，怎么判断\n结果是否合理？","fontSize":28,"fontWeight":560,"lineHeight":1.3,"color":"#555A54","maxLines":2},
+        {"type":"text","x":580,"y":875,"w":80,"text":"孩子","fontSize":28,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":660,"y":867,"w":330,"text":"检查单位，\n也可以估算一下。","fontSize":28,"fontWeight":560,"lineHeight":1.3,"color":"#555A54","maxLines":2},
+
+        {"type":"text","x":70,"y":1055,"w":260,"text":"理解问题","fontSize":32,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":330,"y1":1075,"x2":410,"y2":1075,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":410,"y":1055,"w":260,"text":"选择方法","fontSize":32,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":670,"y1":1075,"x2":750,"y2":1075,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":750,"y":1055,"w":260,"text":"验证结果","fontSize":32,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"line","x1":120,"y1":1145,"x2":960,"y2":1145,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":80,"y":1185,"w":920,"text":"家长没有替孩子完成思考，\n而是在帮助孩子学会思考。","fontSize":37,"fontWeight":850,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "家长提问时，容易出现的三个误区",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"09","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+
+        {"type":"rect","x":70,"y":245,"w":940,"h":300,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":105,"y":270,"w":870,"text":"误区一｜把提问变成连续盘问","fontSize":33,"fontWeight":850,"color":"#647B62","maxLines":1},
+        {"type":"line","x1":105,"y1":320,"x2":975,"y2":320,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":105,"y":340,"w":870,"text":"孩子刚回答一个问题，家长马上抛出下一个。\n孩子还没整理好思路，就被新的问题打断。","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#555A54","maxLines":2},
+        {"type":"text","x":105,"y":445,"w":150,"text":"正确做法","fontSize":29,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"text","x":265,"y":445,"w":710,"text":"一次问一个问题，给孩子足够的思考时间。","fontSize":29,"fontWeight":650,"color":"#252724","maxLines":1},
+
+        {"type":"rect","x":70,"y":575,"w":940,"h":300,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":105,"y":600,"w":870,"text":"误区二｜提问时已经预设了答案","fontSize":33,"fontWeight":850,"color":"#5F7182","maxLines":1},
+        {"type":"line","x1":105,"y1":650,"x2":975,"y2":650,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":105,"y":668,"w":870,"text":"“你是不是应该用乘法？”“你难道没有发现条件吗？”\n看似在提问，实际上是在暗示孩子接受家长的判断。","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#555A54","maxLines":2},
+        {"type":"text","x":105,"y":775,"w":150,"text":"正确做法","fontSize":29,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"text","x":265,"y":775,"w":710,"text":"尽量提出开放性问题，让孩子表达自己的思路。","fontSize":29,"fontWeight":650,"color":"#252724","maxLines":1},
+
+        {"type":"rect","x":70,"y":905,"w":940,"h":300,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":16},
+        {"type":"text","x":105,"y":930,"w":870,"text":"误区三｜孩子答不上来，就直接给答案","fontSize":33,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"line","x1":105,"y1":980,"x2":975,"y2":980,"stroke":"#B97855","strokeWidth":1},
+        {"type":"text","x":105,"y":998,"w":870,"text":"独立思考不等于在没有帮助时解决所有问题。\n孩子确实不知道时，可以提示或示范思考过程。","fontSize":28,"fontWeight":560,"lineHeight":1.38,"color":"#555A54","maxLines":2},
+        {"type":"text","x":105,"y":1105,"w":150,"text":"正确做法","fontSize":29,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"text","x":265,"y":1105,"w":710,"text":"先提供思考支架，再随着能力提高逐渐减少帮助。","fontSize":29,"fontWeight":650,"color":"#252724","maxLines":1},
+
+        {"type":"text","x":90,"y":1250,"w":900,"text":"提问不是盘问，也不是把答案藏在问题里让孩子猜。","fontSize":33,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "让孩子逐渐学会向自己提问",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":70,"text":"10","fontSize":28,"fontWeight":760,"color":"#718395","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":90,"y":225,"w":900,"text":"重要的不是记住多少提问句式，\n而是让这些问题逐渐变成孩子自己的思考习惯。","fontSize":31,"fontWeight":650,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"rect","x":150,"y":345,"w":780,"h":105,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":16},
+        {"type":"text","x":170,"y":365,"w":310,"text":"最初｜家长引导","fontSize":31,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":500,"y1":360,"x2":500,"y2":435,"stroke":"#879B82","strokeWidth":1},
+        {"type":"text","x":520,"y":365,"w":380,"text":"帮助孩子观察、分析和判断","fontSize":29,"fontWeight":580,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":450,"x2":540,"y2":490,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":150,"y":490,"w":780,"h":105,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":16},
+        {"type":"text","x":170,"y":510,"w":310,"text":"慢慢｜主动思考","fontSize":31,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":500,"y1":505,"x2":500,"y2":580,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":520,"y":500,"w":380,"text":"寻找信息、分析原因、\n比较不同方法","fontSize":29,"fontWeight":580,"lineHeight":1.35,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":595,"x2":540,"y2":635,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":110,"y":635,"w":860,"h":385,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":18},
+        {"type":"text","x":140,"y":660,"w":800,"text":"再往后｜主动向自己提问","fontSize":34,"fontWeight":860,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":170,"y1":710,"x2":910,"y2":710,"stroke":"#B97855","strokeWidth":1},
+        {"type":"text","x":180,"y":735,"w":720,"text":"我现在面对的是什么问题？","fontSize":30,"fontWeight":650,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":270,"y1":782,"x2":810,"y2":782,"stroke":"#D9C9A5","strokeWidth":1},
+        {"type":"text","x":180,"y":795,"w":720,"text":"我已经知道哪些信息？","fontSize":30,"fontWeight":650,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":270,"y1":842,"x2":810,"y2":842,"stroke":"#D9C9A5","strokeWidth":1},
+        {"type":"text","x":180,"y":855,"w":720,"text":"我的判断有什么依据？","fontSize":30,"fontWeight":650,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":270,"y1":902,"x2":810,"y2":902,"stroke":"#D9C9A5","strokeWidth":1},
+        {"type":"text","x":180,"y":915,"w":720,"text":"有没有其他可能？","fontSize":30,"fontWeight":650,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":270,"y1":962,"x2":810,"y2":962,"stroke":"#D9C9A5","strokeWidth":1},
+        {"type":"text","x":180,"y":975,"w":720,"text":"怎样验证自己的想法？","fontSize":30,"fontWeight":650,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":540,"y1":1020,"x2":540,"y2":1060,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":1080,"w":900,"text":"家长提问的最终目的，不是让孩子越来越依赖提问，\n而是让孩子逐渐拥有独立思考的能力。","fontSize":34,"fontWeight":840,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":160,"y1":1200,"x2":920,"y2":1200,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":100,"y":1240,"w":880,"text":"好的教育，不是替孩子找到所有答案，\n而是帮助孩子建立寻找答案的能力。","fontSize":32,"fontWeight":760,"lineHeight":1.38,"color":"#4E534D","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
