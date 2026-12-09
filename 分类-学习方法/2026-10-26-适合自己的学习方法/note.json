@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "topic": "如何找到适合自己的学习方法",
+    "publishTitle": "如何找到适合自己的学习方法？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "适合自己的学习方法，不是一个固定标签，而是把学习目标、实际卡点、匹配方法和学习效果连起来，并根据结果继续调整。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何找到适合自己的\n学习方法？",
+      "titleSize": 72,
+      "subtitle": "目标、卡点、方法、效果，要连起来看。",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"rect","x":292,"y":458,"w":496,"h":132,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":324,"y":480,"w":432,"text":"01  明确学习目标","fontSize":34,"fontWeight":760,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":324,"y":530,"w":432,"text":"学完后，能独立完成什么？","fontSize":28,"fontWeight":600,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"rect","x":656,"y":650,"w":360,"h":194,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":678,"y":678,"w":316,"text":"02  识别实际卡点","fontSize":32,"fontWeight":760,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":682,"y":730,"w":308,"text":"看不懂・记不住\n做不出・不会迁移","fontSize":28,"fontWeight":600,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"rect","x":292,"y":904,"w":496,"h":136,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"text","x":324,"y":926,"w":432,"text":"03  匹配学习方法","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":324,"y":978,"w":432,"text":"让方法对准当前问题","fontSize":28,"fontWeight":600,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"rect","x":64,"y":650,"w":360,"h":194,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":86,"y":678,"w":316,"text":"04  检验学习效果","fontSize":32,"fontWeight":760,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":88,"y":730,"w":312,"text":"合上资料，检验能否\n回忆、解释或应用","fontSize":28,"fontWeight":600,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":714,"y1":594,"x2":792,"y2":638,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":792,"y1":856,"x2":714,"y2":896,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":366,"y1":896,"x2":288,"y2":856,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":288,"y1":638,"x2":366,"y2":594,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"circle","cx":540,"cy":748,"r":92,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":456,"y":702,"w":168,"text":"根据结果\n继续调整","fontSize":31,"fontWeight":760,"lineHeight":1.35,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"line","x1":220,"y1":1090,"x2":860,"y2":1090,"stroke":"#252724","strokeWidth":2,"opacity":0.16},
+        {"type":"text","x":90,"y":1128,"w":900,"text":"适合自己的方法，\n是在实践中不断调整出来的","fontSize":40,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先弄清楚，你要学会什么",
+      "elements": [
+        {"type":"text","x":174,"y":66,"w":64,"text":"01","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":48,"y":225,"w":984,"text":"同样是学习，目标不同，需要的方法也不同。","fontSize":32,"fontWeight":500,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"text","x":190,"y":298,"w":700,"text":"我希望学完以后，能够……","fontSize":38,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":358,"x2":540,"y2":400,"stroke":"#B97855","strokeWidth":4},
+        {"type":"line","x1":170,"y1":400,"x2":910,"y2":400,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":170,"y1":400,"x2":170,"y2":468,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":410,"y1":400,"x2":410,"y2":468,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":650,"y1":400,"x2":650,"y2":468,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":910,"y1":400,"x2":910,"y2":468,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":70,"y":490,"w":200,"text":"记住知识","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":310,"y":490,"w":200,"text":"真正理解","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":550,"y":490,"w":200,"text":"掌握技能","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":800,"y":490,"w":220,"text":"灵活运用","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":170,"y1":548,"x2":170,"y2":598,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":410,"y1":548,"x2":410,"y2":598,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":650,"y1":548,"x2":650,"y2":598,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":910,"y1":548,"x2":910,"y2":598,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":58,"y":618,"w":224,"text":"练习主动回忆","fontSize":30,"fontWeight":600,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"text","x":298,"y":618,"w":224,"text":"用自己的话解释","fontSize":30,"fontWeight":600,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"text","x":538,"y":618,"w":224,"text":"自己动手练习","fontSize":30,"fontWeight":600,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"text","x":788,"y":618,"w":244,"text":"换到不同情境使用","fontSize":30,"fontWeight":600,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"line","x1":116,"y1":752,"x2":964,"y2":752,"stroke":"#252724","strokeWidth":2,"opacity":0.18},
+        {"type":"text","x":88,"y":800,"w":904,"text":"记住、理解、做到、用得上，是不同的学习目标。","fontSize":39,"fontWeight":760,"lineHeight":1.35,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":120,"y":942,"w":840,"text":"在寻找学习方法之前，先问问自己：","fontSize":30,"fontWeight":600,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":1004,"w":880,"text":"我希望学完之后，能够独立完成什么？","fontSize":43,"fontWeight":760,"lineHeight":1.35,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":128,"y":1132,"w":824,"text":"目标越清楚，越容易找到合适的方法。","fontSize":32,"fontWeight":600,"color":"#718395","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "找到自己真正的学习卡点",
+      "elements": [
+        {"type":"text","x":174,"y":66,"w":64,"text":"02","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":225,"w":940,"text":"很多时候，我们不是不够努力，而是没有找到问题出在哪里。","fontSize":32,"fontWeight":500,"lineHeight":1.4,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"circle","cx":540,"cy":728,"r":78,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":470,"y":690,"w":140,"text":"我卡在\n哪里？","fontSize":31,"fontWeight":760,"lineHeight":1.25,"color":"#252724","align":"center","maxLines":2},
+        {"type":"path","d":"M 486 672 C 420 590, 370 510, 336 452","stroke":"#879B82","strokeWidth":3,"fill":"none","strokeDasharray":"8 6"},
+        {"type":"path","d":"M 594 672 C 660 590, 710 510, 744 452","stroke":"#718395","strokeWidth":3,"fill":"none","strokeDasharray":"8 6"},
+        {"type":"path","d":"M 486 784 C 420 866, 370 946, 336 1004","stroke":"#B97855","strokeWidth":3,"fill":"none","strokeDasharray":"8 6"},
+        {"type":"path","d":"M 594 784 C 660 866, 710 946, 744 1004","stroke":"#879B82","strokeWidth":3,"fill":"none","strokeDasharray":"8 6"},
+        {"type":"text","x":62,"y":330,"w":420,"text":"看不懂","fontSize":35,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"text","x":62,"y":388,"w":420,"text":"可能是前置知识不足。\n先补基础，或把复杂概念拆开理解。","fontSize":29,"fontWeight":500,"lineHeight":1.45,"color":"#252724","maxLines":3},
+        {"type":"text","x":598,"y":330,"w":420,"text":"看懂了，却记不住","fontSize":35,"fontWeight":760,"color":"#718395","maxLines":1},
+        {"type":"text","x":598,"y":388,"w":420,"text":"尝试主动回忆、间隔复习，\n而不是一遍遍重复阅读。","fontSize":29,"fontWeight":500,"lineHeight":1.45,"color":"#252724","maxLines":3},
+        {"type":"text","x":62,"y":926,"w":430,"text":"听懂了，却做不出来","fontSize":35,"fontWeight":760,"color":"#B97855","maxLines":1},
+        {"type":"text","x":62,"y":984,"w":430,"text":"减少被动观看，增加独立练习，\n并通过反馈发现错误。","fontSize":29,"fontWeight":500,"lineHeight":1.45,"color":"#252724","maxLines":3},
+        {"type":"text","x":598,"y":906,"w":420,"text":"熟悉的题会做，\n换一种情况就不会","fontSize":33,"fontWeight":760,"lineHeight":1.35,"color":"#879B82","maxLines":2},
+        {"type":"text","x":598,"y":1002,"w":420,"text":"尝试不同类型的问题，\n练习把知识迁移到新情境。","fontSize":29,"fontWeight":500,"lineHeight":1.45,"color":"#252724","maxLines":3},
+        {"type":"text","x":70,"y":1166,"w":940,"text":"这些困难看起来都像是“学得不好”，背后的原因却不一样。","fontSize":31,"fontWeight":600,"lineHeight":1.4,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"text","x":120,"y":1272,"w":840,"text":"先分清问题，再决定怎么解决。","fontSize":39,"fontWeight":760,"color":"#252724","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "让学习方法对准问题",
+      "elements": [
+        {"type":"text","x":174,"y":66,"w":64,"text":"03","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":225,"w":940,"text":"找到卡点之后，不必一下子尝试很多方法。\n先选择一种能够解决当前问题的方式。","fontSize":31,"fontWeight":500,"lineHeight":1.4,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"text","x":60,"y":348,"w":240,"text":"容易遗忘","fontSize":33,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"arrow","x1":286,"y1":370,"x2":392,"y2":370,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":430,"y":342,"w":590,"text":"合上书回忆，再通过间隔复习巩固","fontSize":31,"fontWeight":600,"color":"#252724","maxLines":2},
+        {"type":"text","x":60,"y":458,"w":240,"text":"理解不透","fontSize":33,"fontWeight":760,"color":"#718395","maxLines":1},
+        {"type":"arrow","x1":286,"y1":480,"x2":392,"y2":480,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":430,"y":452,"w":590,"text":"用自己的话解释，比较相似概念的区别","fontSize":31,"fontWeight":600,"color":"#252724","maxLines":2},
+        {"type":"text","x":60,"y":568,"w":240,"text":"不会独立完成","fontSize":33,"fontWeight":760,"color":"#B97855","maxLines":1},
+        {"type":"arrow","x1":286,"y1":590,"x2":392,"y2":590,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":430,"y":562,"w":590,"text":"动手练习，记录错误并改进薄弱环节","fontSize":31,"fontWeight":600,"color":"#252724","maxLines":2},
+        {"type":"text","x":60,"y":678,"w":240,"text":"不能灵活应用","fontSize":33,"fontWeight":760,"color":"#879B82","maxLines":1},
+        {"type":"arrow","x1":286,"y1":700,"x2":392,"y2":700,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":430,"y":672,"w":590,"text":"变换问题条件，在不同情境中使用所学","fontSize":31,"fontWeight":600,"color":"#252724","maxLines":2},
+        {"type":"line","x1":86,"y1":790,"x2":994,"y2":790,"stroke":"#252724","strokeWidth":2,"opacity":0.18},
+        {"type":"text","x":70,"y":826,"w":940,"text":"这里有一个重要的区别","fontSize":29,"fontWeight":700,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":900,"w":400,"text":"看书・听课・做笔记","fontSize":33,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":956,"w":400,"text":"帮助我们接触和整理信息","fontSize":29,"fontWeight":500,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"arrow","x1":472,"y1":950,"x2":608,"y2":950,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":620,"y":900,"w":400,"text":"回忆・解释・练习・应用","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":620,"y":956,"w":400,"text":"进一步检验是否真正掌握","fontSize":29,"fontWeight":500,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"text","x":94,"y":1085,"w":892,"text":"学习不只是把信息放进脑子里，\n还要让自己能够提取、理解和使用它。","fontSize":40,"fontWeight":760,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用学习效果检验方法",
+      "elements": [
+        {"type":"text","x":174,"y":66,"w":64,"text":"04","fontSize":28,"fontWeight":700,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":68,"y":225,"w":944,"text":"一种方法适不适合自己，不能只看学的时候是否轻松，\n还要看它能不能帮助你达到目标。","fontSize":31,"fontWeight":500,"lineHeight":1.4,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"textBox","x":62,"y":352,"w":386,"minHeight":164,"paddingX":22,"paddingY":16,"text":"第一步｜设定一个小目标\n明确要记住、解释或独立完成什么","fontSize":30,"fontWeight":680,"lineHeight":1.42,"align":"left","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26,"maxLines":3},
+        {"type":"textBox","x":632,"y":352,"w":386,"minHeight":164,"paddingX":22,"paddingY":16,"text":"第二步｜选择一种方法\n先针对当前问题实际练习","fontSize":30,"fontWeight":680,"lineHeight":1.42,"align":"left","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26,"maxLines":3},
+        {"type":"textBox","x":632,"y":700,"w":386,"minHeight":186,"paddingX":22,"paddingY":16,"text":"第三步｜合上资料检验\n隔一段时间，再看能否回忆、解释或应用","fontSize":30,"fontWeight":680,"lineHeight":1.42,"align":"left","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":26,"maxLines":4},
+        {"type":"textBox","x":62,"y":700,"w":386,"minHeight":186,"paddingX":22,"paddingY":16,"text":"第四步｜根据结果调整\n是基础没懂、练习不够，还是缺少反馈？","fontSize":30,"fontWeight":680,"lineHeight":1.42,"align":"left","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26,"maxLines":4},
+        {"type":"arrow","x1":470,"y1":434,"x2":610,"y2":434,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":825,"y1":538,"x2":825,"y2":676,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":610,"y1":793,"x2":470,"y2":793,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":255,"y1":676,"x2":255,"y2":538,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":452,"y":565,"w":176,"text":"用效果\n检验方法","fontSize":34,"fontWeight":760,"lineHeight":1.25,"color":"#252724","align":"center","maxLines":2},
+        {"type":"list","x":116,"y":965,"w":848,"items":["不要因为暂时没有效果，就急着否定自己","也不要因为学起来很舒服，就认定已经掌握"],"fontSize":30,"fontWeight":560,"lineHeight":1.4,"rowGap":24,"bulletColor":"#B97855"},
+        {"type":"text","x":100,"y":1180,"w":880,"text":"让学习结果告诉你，\n下一步应该怎么做。","fontSize":43,"fontWeight":760,"lineHeight":1.35,"color":"#252724","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正适合你的方法，是能够不断调整的方法",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":80,"y":226,"w":920,"text":"我们总希望找到一种简单、高效、可以一直使用的方法。","fontSize":30,"fontWeight":500,"color":"#565A55","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":292,"w":880,"text":"但学习的内容、目标和困难都在变化。","fontSize":38,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":54,"y":408,"w":280,"text":"学习内容在变","fontSize":31,"fontWeight":700,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":400,"y":408,"w":280,"text":"学习目标在变","fontSize":31,"fontWeight":700,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":746,"y":408,"w":280,"text":"遇到的困难在变","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"arrow","x1":194,"y1":464,"x2":454,"y2":586,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":464,"x2":540,"y2":570,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":886,"y1":464,"x2":626,"y2":586,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":338,"y":602,"w":404,"text":"方法也需要调整","fontSize":40,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":698,"w":880,"text":"不同阶段，学习重点可能不同","fontSize":28,"fontWeight":600,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":56,"y":764,"w":266,"text":"补充基础知识","fontSize":31,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":322,"y1":786,"x2":390,"y2":786,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":390,"y":764,"w":300,"text":"借助资料理解","fontSize":31,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":690,"y1":786,"x2":758,"y2":786,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":758,"y":764,"w":266,"text":"独立解决问题","fontSize":31,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":868,"w":880,"text":"因此，不必急着给自己贴上某种标签，\n也不必认定自己只能用某一种方式学习。","fontSize":31,"fontWeight":500,"lineHeight":1.45,"color":"#565A55","align":"center","maxLines":2},
+        {"type":"text","x":78,"y":1008,"w":924,"text":"比找到一种固定的方法更重要的，\n是培养判断和调整方法的能力。","fontSize":40,"fontWeight":760,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":84,"y":1142,"w":912,"text":"知道自己为什么学，清楚自己卡在哪里，\n再根据实际效果做出调整。","fontSize":29,"fontWeight":600,"lineHeight":1.4,"color":"#718395","align":"center","maxLines":2},
+        {"type":"text","x":120,"y":1232,"w":840,"text":"慢慢地，你会越来越懂得如何学习。","fontSize":28,"fontWeight":600,"color":"#565A55","align":"center","maxLines":1}
+      ]
+    }
+  ]
+}
