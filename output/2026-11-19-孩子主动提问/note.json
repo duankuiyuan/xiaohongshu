@@ -1,0 +1,291 @@
+{
+  "meta": {
+    "topic": "孩子主动提问",
+    "publishTitle": "孩子为什么需要学会主动提问？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明主动提问如何帮助孩子发现问题、说清困惑、主动寻找并检验答案，以及家长可以怎样支持"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "孩子为什么需要学会\n主动提问？",
+      "titleSize": 74,
+      "subtitle": "提问的价值，不在问得多，\n而在推动理解和探索。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":90,"y":495,"w":900,"text":"主动提问带来的四个关键变化","fontSize":31,"fontWeight":800,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":250,"y1":548,"x2":830,"y2":548,"stroke":"#D3A52E","strokeWidth":3},
+
+        {"type":"text","x":70,"y":585,"w":70,"text":"01","fontSize":28,"fontWeight":820,"color":"#647B62","maxLines":1},
+        {"type":"line","x1":70,"y1":625,"x2":135,"y2":625,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":150,"y":578,"w":320,"text":"发现问题","fontSize":43,"fontWeight":860,"color":"#647B62","maxLines":1},
+        {"type":"text","x":70,"y":655,"w":400,"text":"从接受别人提出的问题\n到发现自己不知道什么","fontSize":29,"fontWeight":560,"lineHeight":1.4,"color":"#555A54","maxLines":2},
+
+        {"type":"arrow","x1":475,"y1":635,"x2":600,"y2":635,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"text","x":610,"y":585,"w":70,"text":"02","fontSize":28,"fontWeight":820,"color":"#5F7182","maxLines":1},
+        {"type":"line","x1":610,"y1":625,"x2":675,"y2":625,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":690,"y":578,"w":320,"text":"说清困惑","fontSize":43,"fontWeight":860,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":610,"y":655,"w":400,"text":"从“我不会”\n到“我究竟哪里不懂？”","fontSize":29,"fontWeight":560,"lineHeight":1.4,"color":"#555A54","maxLines":2},
+
+        {"type":"line","x1":820,"y1":755,"x2":820,"y2":800,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":820,"y1":800,"x2":260,"y2":800,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":260,"y1":800,"x2":260,"y2":845,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"text","x":70,"y":850,"w":70,"text":"03","fontSize":28,"fontWeight":820,"color":"#A46546","maxLines":1},
+        {"type":"line","x1":70,"y1":890,"x2":135,"y2":890,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":150,"y":843,"w":320,"text":"主动探索","fontSize":43,"fontWeight":860,"color":"#A46546","maxLines":1},
+        {"type":"text","x":70,"y":920,"w":400,"text":"阅读 · 观察 · 请教 · 验证\n让问题带着学习继续向前","fontSize":29,"fontWeight":560,"lineHeight":1.4,"color":"#555A54","maxLines":2},
+
+        {"type":"arrow","x1":475,"y1":900,"x2":600,"y2":900,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"text","x":610,"y":850,"w":70,"text":"04","fontSize":28,"fontWeight":820,"color":"#5F7182","maxLines":1},
+        {"type":"line","x1":610,"y1":890,"x2":675,"y2":890,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":690,"y":843,"w":320,"text":"检验答案","fontSize":43,"fontWeight":860,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":610,"y":920,"w":400,"text":"追问依据 · 条件 · 其他解释\n判断答案是否仍然可靠","fontSize":29,"fontWeight":560,"lineHeight":1.4,"color":"#555A54","maxLines":2},
+
+        {"type":"line","x1":120,"y1":1055,"x2":960,"y2":1055,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":100,"y":1095,"w":880,"text":"问题让学习有了方向","fontSize":42,"fontWeight":860,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":1160,"w":880,"text":"也让知识获取从被动接收，转向主动探索","fontSize":31,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"line","x1":170,"y1":1240,"x2":910,"y2":1240,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":70,"y":1275,"w":280,"text":"看见未知","fontSize":31,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":360,"y1":1270,"x2":360,"y2":1320,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":400,"y":1275,"w":280,"text":"主动学习","fontSize":31,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":720,"y1":1270,"x2":720,"y2":1320,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":750,"y":1275,"w":260,"text":"独立判断","fontSize":31,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "从接受问题，到发现问题",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":235,"w":940,"text":"在传统学习中，问题经常由别人提出","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":120,"y1":300,"x2":960,"y2":300,"stroke":"#B97855","strokeWidth":2},
+
+        {"type":"text","x":70,"y":336,"w":280,"text":"老师提问","fontSize":31,"fontWeight":680,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":365,"y1":330,"x2":365,"y2":390,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":400,"y":336,"w":280,"text":"课本出题","fontSize":31,"fontWeight":680,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":695,"y1":330,"x2":695,"y2":390,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":730,"y":336,"w":280,"text":"考试给题","fontSize":31,"fontWeight":680,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":210,"y1":398,"x2":870,"y2":398,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":210,"y1":380,"x2":210,"y2":398,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":540,"y1":380,"x2":540,"y2":438,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":870,"y1":380,"x2":870,"y2":398,"stroke":"#718395","strokeWidth":2},
+        {"type":"arrow","x1":540,"y1":438,"x2":540,"y2":482,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":220,"y":500,"w":640,"text":"理解问题，并找到答案","fontSize":36,"fontWeight":800,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":100,"y1":575,"x2":980,"y2":575,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":90,"y":610,"w":900,"text":"但当没有人提出问题时，\n孩子能不能主动发现自己想知道什么？","fontSize":34,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"text","x":80,"y":735,"w":280,"text":"学习一个新概念","fontSize":30,"fontWeight":700,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"arrow","x1":390,"y1":753,"x2":470,"y2":753,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":510,"y":735,"w":480,"text":"会不会追问：它有什么用？","fontSize":30,"fontWeight":620,"color":"#252724","maxLines":1},
+        {"type":"line","x1":100,"y1":795,"x2":980,"y2":795,"stroke":"#879B82","strokeWidth":1,"opacity":0.36},
+
+        {"type":"text","x":80,"y":830,"w":280,"text":"看到一种自然现象","fontSize":30,"fontWeight":700,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"arrow","x1":390,"y1":848,"x2":470,"y2":848,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":510,"y":830,"w":480,"text":"会不会思考：为什么发生？","fontSize":30,"fontWeight":620,"color":"#252724","maxLines":1},
+        {"type":"line","x1":100,"y1":890,"x2":980,"y2":890,"stroke":"#718395","strokeWidth":1,"opacity":0.36},
+
+        {"type":"text","x":80,"y":925,"w":280,"text":"遇到不理解的观点","fontSize":30,"fontWeight":700,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"arrow","x1":390,"y1":943,"x2":470,"y2":943,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":510,"y":925,"w":480,"text":"会不会发现：哪里值得探究？","fontSize":30,"fontWeight":620,"color":"#252724","maxLines":1},
+
+        {"type":"line","x1":120,"y1":1035,"x2":960,"y2":1035,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1085,"w":900,"text":"孩子不再只是等待别人安排学习内容，\n而是开始主动关注未知。","fontSize":33,"fontWeight":650,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"text","x":90,"y":1210,"w":900,"text":"主动提问，是从被动接受知识\n走向主动探索的第一步。","fontSize":38,"fontWeight":820,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从模糊困惑，到准确表达",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":60,"y":240,"w":300,"text":"“我不会。”","fontSize":32,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":375,"y1":235,"x2":375,"y2":300,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":390,"y":240,"w":300,"text":"“我不懂。”","fontSize":32,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":705,"y1":235,"x2":705,"y2":300,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":720,"y":240,"w":300,"text":"“这道题太难了。”","fontSize":31,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":120,"y1":325,"x2":960,"y2":325,"stroke":"#252724","strokeWidth":1,"opacity":0.32},
+        {"type":"text","x":100,"y":360,"w":880,"text":"这些话表达了困难，却没有指出问题在哪里","fontSize":32,"fontWeight":620,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":415,"x2":540,"y2":465,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":130,"y":480,"w":820,"text":"我究竟哪里不懂？什么地方出现了问题？","fontSize":38,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"line","x1":60,"y1":560,"x2":1020,"y2":560,"stroke":"#252724","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":70,"y":595,"w":250,"text":"数学题不会做","fontSize":31,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":330,"y1":613,"x2":405,"y2":613,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":430,"y":580,"w":250,"text":"不理解题意","fontSize":30,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":700,"y1":578,"x2":700,"y2":650,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":730,"y":580,"w":280,"text":"不知道用哪个公式","fontSize":30,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":60,"y1":680,"x2":1020,"y2":680,"stroke":"#879B82","strokeWidth":1,"opacity":0.35},
+
+        {"type":"text","x":70,"y":720,"w":250,"text":"英语单词记不住","fontSize":31,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":330,"y1":738,"x2":405,"y2":738,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":430,"y":705,"w":250,"text":"发音不熟悉","fontSize":30,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":700,"y1":703,"x2":700,"y2":775,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":730,"y":690,"w":280,"text":"分不清\n相似词义","fontSize":30,"fontWeight":620,"lineHeight":1.3,"color":"#252724","align":"center","maxLines":2},
+        {"type":"line","x1":60,"y1":805,"x2":1020,"y2":805,"stroke":"#718395","strokeWidth":1,"opacity":0.35},
+
+        {"type":"text","x":70,"y":845,"w":250,"text":"文章读不懂","fontSize":31,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":330,"y1":863,"x2":405,"y2":863,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":430,"y":830,"w":250,"text":"不理解某个概念","fontSize":30,"fontWeight":620,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":700,"y1":828,"x2":700,"y2":900,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":730,"y":815,"w":280,"text":"没理清\n上下文关系","fontSize":30,"fontWeight":620,"lineHeight":1.3,"color":"#252724","align":"center","maxLines":2},
+        {"type":"line","x1":60,"y1":930,"x2":1020,"y2":930,"stroke":"#252724","strokeWidth":2,"opacity":0.52},
+
+        {"type":"text","x":90,"y":995,"w":900,"text":"当困惑被说具体，\n问题才逐渐变得可以分析、可以解决。","fontSize":36,"fontWeight":790,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":180,"y1":1125,"x2":900,"y2":1125,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1175,"w":880,"text":"这不仅帮助孩子寻找学习困难的原因，\n也在训练分析和表达问题的能力。","fontSize":34,"fontWeight":650,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从等待答案，到主动寻找答案",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":235,"w":920,"text":"面对同一个问题，孩子可能有两种不同的反应","fontSize":33,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":385,"x2":540,"y2":820,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":280,"y":330,"w":520,"text":"遇到不懂的地方","fontSize":36,"fontWeight":820,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":385,"x2":270,"y2":430,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":385,"x2":810,"y2":430,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":60,"y":440,"w":430,"text":"等待答案","fontSize":36,"fontWeight":820,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":120,"y1":500,"x2":430,"y2":500,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":80,"y":535,"w":390,"text":"等老师讲解","fontSize":31,"fontWeight":650,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":275,"y1":585,"x2":275,"y2":625,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":80,"y":642,"w":390,"text":"等家长解释","fontSize":31,"fontWeight":650,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":275,"y1":692,"x2":275,"y2":732,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":80,"y":748,"w":390,"text":"记住别人给出的结论","fontSize":31,"fontWeight":700,"color":"#40566E","align":"center","maxLines":1},
+
+        {"type":"text","x":590,"y":440,"w":430,"text":"主动探索","fontSize":36,"fontWeight":820,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":650,"y1":500,"x2":960,"y2":500,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":610,"y":525,"w":390,"text":"阅读资料 → 观察现象","fontSize":30,"fontWeight":650,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":805,"y1":575,"x2":805,"y2":625,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":610,"y":642,"w":390,"text":"请教别人 → 比较解释","fontSize":30,"fontWeight":650,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":805,"y1":692,"x2":805,"y2":732,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":610,"y":748,"w":390,"text":"通过实验验证猜想","fontSize":31,"fontWeight":700,"color":"#8D5F47","align":"center","maxLines":1},
+
+        {"type":"line","x1":80,"y1":850,"x2":1000,"y2":850,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":90,"y":885,"w":900,"text":"例如：孩子想知道为什么冰块会融化","fontSize":32,"fontWeight":760,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":65,"y":955,"w":430,"text":"直接记住\n“温度升高，冰会融化”","fontSize":30,"fontWeight":620,"lineHeight":1.38,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":540,"y1":940,"x2":540,"y2":1050,"stroke":"#718395","strokeWidth":1},
+        {"type":"text","x":585,"y":955,"w":430,"text":"观察不同环境下的变化，\n寻找其中的原因","fontSize":30,"fontWeight":620,"lineHeight":1.38,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":1075,"x2":960,"y2":1075,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1125,"w":900,"text":"区别不只在于有没有获得答案，\n还在于孩子是否主动参与了知识获取过程。","fontSize":35,"fontWeight":760,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":100,"y":1260,"w":880,"text":"问题让学习有了方向，也让知识获取从被动接收变成主动探索。","fontSize":31,"fontWeight":650,"color":"#8D5F47","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从接受答案，到检验答案",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"textBox","x":350,"y":235,"w":380,"minHeight":76,"paddingX":20,"paddingY":12,"text":"得到一个答案","fontSize":35,"fontWeight":820,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"line","x1":540,"y1":311,"x2":540,"y2":720,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"line","x1":540,"y1":370,"x2":160,"y2":370,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":70,"y":335,"w":430,"text":"这个答案有什么依据？","fontSize":32,"fontWeight":720,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":470,"x2":930,"y2":470,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":585,"y":435,"w":425,"text":"为什么会得出这样的结论？","fontSize":32,"fontWeight":720,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":570,"x2":160,"y2":570,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":70,"y":535,"w":430,"text":"有没有其他可能的解释？","fontSize":32,"fontWeight":720,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":710,"x2":930,"y2":710,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":585,"y":615,"w":425,"text":"如果条件发生变化，\n答案还成立吗？","fontSize":32,"fontWeight":720,"lineHeight":1.35,"color":"#647B62","align":"center","maxLines":2},
+
+        {"type":"line","x1":90,"y1":775,"x2":990,"y2":775,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":70,"y":805,"w":940,"text":"例如，有人告诉孩子：","fontSize":29,"fontWeight":600,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"textBox","x":190,"y":860,"w":700,"minHeight":82,"paddingX":22,"paddingY":12,"text":"“只要努力，就一定能取得好成绩。”","fontSize":34,"fontWeight":800,"align":"center","fill":"none","stroke":"#253B58","strokeWidth":2,"radius":0},
+
+        {"type":"text","x":80,"y":985,"w":320,"text":"努力具体指什么？","fontSize":30,"fontWeight":700,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"arrow","x1":425,"y1":1003,"x2":500,"y2":1003,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":535,"y":985,"w":465,"text":"只是增加学习时间吗？","fontSize":30,"fontWeight":620,"color":"#252724","maxLines":1},
+        {"type":"line","x1":120,"y1":1045,"x2":960,"y2":1045,"stroke":"#879B82","strokeWidth":1,"opacity":0.35},
+
+        {"type":"text","x":80,"y":1075,"w":320,"text":"方法是否影响结果？","fontSize":30,"fontWeight":700,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"arrow","x1":425,"y1":1093,"x2":500,"y2":1093,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":535,"y":1062,"w":465,"text":"方法不合适，\n只增加时间有用吗？","fontSize":30,"fontWeight":620,"lineHeight":1.32,"color":"#252724","maxLines":2},
+
+        {"type":"line","x1":120,"y1":1165,"x2":960,"y2":1165,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":85,"y":1205,"w":910,"text":"真正有价值的提问，不只是寻找答案，\n还要学会检验答案。","fontSize":37,"fontWeight":820,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "家长如何培养孩子主动提问？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":166,"y":65,"w":60,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":75,"y":235,"w":930,"text":"主动提问不是要求孩子不停地问，\n而是需要在日常生活中逐渐培养。","fontSize":33,"fontWeight":650,"lineHeight":1.4,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":90,"y1":340,"x2":990,"y2":340,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+
+        {"type":"text","x":60,"y":385,"w":80,"text":"01","fontSize":34,"fontWeight":820,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"line","x1":75,"y1":435,"x2":135,"y2":435,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":170,"y":380,"w":830,"text":"不要急着替孩子回答","fontSize":36,"fontWeight":820,"color":"#252724","maxLines":1},
+        {"type":"text","x":170,"y":445,"w":830,"text":"孩子提出问题时，先听听他的想法。\n可以问：“你觉得可能是什么原因？”","fontSize":30,"fontWeight":530,"lineHeight":1.45,"color":"#555A54","maxLines":2},
+        {"type":"text","x":170,"y":555,"w":830,"text":"让孩子先尝试思考，而不是习惯等待现成答案。","fontSize":29,"fontWeight":680,"color":"#8D5F47","maxLines":1},
+        {"type":"line","x1":170,"y1":610,"x2":1000,"y2":610,"stroke":"#879B82","strokeWidth":1,"opacity":0.38},
+
+        {"type":"text","x":60,"y":655,"w":80,"text":"02","fontSize":34,"fontWeight":820,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"line","x1":75,"y1":705,"x2":135,"y2":705,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":170,"y":650,"w":830,"text":"帮助孩子把问题问具体","fontSize":36,"fontWeight":820,"color":"#252724","maxLines":1},
+        {"type":"text","x":170,"y":715,"w":830,"text":"当孩子说“我不懂”时，可以问：\n“是概念不理解，还是不知道怎么运用？”","fontSize":30,"fontWeight":530,"lineHeight":1.45,"color":"#555A54","maxLines":2},
+        {"type":"text","x":170,"y":825,"w":830,"text":"帮助孩子准确描述自己的困惑。","fontSize":29,"fontWeight":680,"color":"#5F7182","maxLines":1},
+        {"type":"line","x1":170,"y1":880,"x2":1000,"y2":880,"stroke":"#718395","strokeWidth":1,"opacity":0.38},
+
+        {"type":"text","x":60,"y":925,"w":80,"text":"03","fontSize":34,"fontWeight":820,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"line","x1":75,"y1":975,"x2":135,"y2":975,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":170,"y":920,"w":830,"text":"和孩子一起寻找答案","fontSize":36,"fontWeight":820,"color":"#252724","maxLines":1},
+        {"type":"text","x":170,"y":985,"w":830,"text":"遇到不知道的问题，不必总给出标准答案。\n可以一起阅读、观察、查资料、动手验证。","fontSize":30,"fontWeight":530,"lineHeight":1.45,"color":"#555A54","maxLines":2},
+        {"type":"text","x":170,"y":1095,"w":830,"text":"让孩子参与寻找答案的过程。","fontSize":29,"fontWeight":680,"color":"#8D5F47","maxLines":1},
+
+        {"type":"line","x1":120,"y1":1175,"x2":960,"y2":1175,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1215,"w":900,"text":"不知道并不可怕，\n重要的是愿意主动寻找答案。","fontSize":38,"fontWeight":820,"lineHeight":1.38,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "教育不只是教会孩子回答问题",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":80,"y":235,"w":920,"text":"我们可以教给孩子很多知识，\n也可以帮助孩子解决眼前的很多问题。","fontSize":32,"fontWeight":620,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":340,"x2":960,"y2":340,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":80,"y":375,"w":920,"text":"但未来会有许多没有学过、\n也没有标准答案的问题。","fontSize":36,"fontWeight":800,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2},
+
+        {"type":"textBox","x":180,"y":500,"w":720,"minHeight":100,"paddingX":24,"paddingY":14,"text":"当没有老师给题、课本给思路，\n也没有人直接告诉他答案时","fontSize":31,"fontWeight":730,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"line","x1":540,"y1":600,"x2":540,"y2":660,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":155,"y1":660,"x2":925,"y2":660,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":155,"y1":660,"x2":155,"y2":710,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":410,"y1":660,"x2":410,"y2":710,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":670,"y1":660,"x2":670,"y2":710,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":925,"y1":660,"x2":925,"y2":710,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":50,"y":710,"w":210,"h":125,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":65,"y":738,"w":180,"text":"能不能\n发现问题？","fontSize":30,"fontWeight":760,"lineHeight":1.35,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"rect","x":305,"y":710,"w":210,"h":125,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":320,"y":720,"w":180,"text":"能不能提出\n有价值问题？","fontSize":29,"fontWeight":760,"lineHeight":1.35,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"rect","x":565,"y":710,"w":210,"h":125,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":580,"y":720,"w":180,"text":"能不能主动\n寻找答案？","fontSize":29,"fontWeight":760,"lineHeight":1.35,"color":"#A46546","align":"center","maxLines":2},
+        {"type":"rect","x":820,"y":710,"w":210,"h":125,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":835,"y":720,"w":180,"text":"能不能判断\n答案可靠吗？","fontSize":29,"fontWeight":760,"lineHeight":1.35,"color":"#647B62","align":"center","maxLines":2},
+
+        {"type":"line","x1":120,"y1":905,"x2":960,"y2":905,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":80,"y":950,"w":920,"text":"教育不仅要让孩子学会回答问题，\n更要让孩子拥有发现问题、\n探索未知的能力。","fontSize":40,"fontWeight":820,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":3},
+        {"type":"line","x1":180,"y1":1160,"x2":900,"y2":1160,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":95,"y":1200,"w":890,"text":"知识可以不断更新，\n但主动思考和探索的能力，能够陪伴孩子走得更远。","fontSize":32,"fontWeight":650,"lineHeight":1.42,"color":"#4E534D","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
