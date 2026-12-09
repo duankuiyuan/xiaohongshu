@@ -1,0 +1,844 @@
+{
+  "meta": {
+    "topic": "成功中的能力、环境与偶然",
+    "publishTitle": "有些成功，是因为被命运选中",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "这篇不是否定个人能力，而是在讨论成功中经常被忽略的环境与偶然因素。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "有些成功，\n是因为被命运选中",
+      "titleSize": 78,
+      "subtitle": "别把所有结果，都解释成个人能力。",
+      "subtitleSize": 34,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-illustration.png",
+          "x": 0,
+          "y": 330,
+          "w": 1080,
+          "h": 1080,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们很容易倒着解释成功",
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 270,
+          "w": 820,
+          "text": "一个人成功以后，我们总能找到很多理由。",
+          "fontSize": 36,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 760,
+          "y": 378,
+          "w": 190,
+          "text": "先看见结果",
+          "fontSize": 28,
+          "fontWeight": 600,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 750,
+          "y": 420,
+          "w": 210,
+          "text": "成功",
+          "fontSize": 62,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 315,
+          "y": 462,
+          "w": 360,
+          "text": "再倒回去寻找原因",
+          "fontSize": 30,
+          "fontWeight": 560,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 820,
+          "y1": 525,
+          "x2": 170,
+          "y2": 525,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 566,
+          "w": 190,
+          "text": "足够努力",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 325,
+          "y": 566,
+          "w": 160,
+          "text": "足够聪明",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 520,
+          "y": 566,
+          "w": 160,
+          "text": "长期坚持",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 566,
+          "w": 190,
+          "text": "做对了选择",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 672,
+          "w": 850,
+          "text": "这些可能都是真的。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 748,
+          "w": 850,
+          "text": "但我们很少看见：",
+          "fontSize": 34,
+          "fontWeight": 600,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 812,
+          "w": 850,
+          "text": "那些同样努力、同样优秀，\n却没有得到相同结果的人。",
+          "fontSize": 40,
+          "fontWeight": 740,
+          "lineHeight": 1.38,
+          "color": "#B97855"
+        },
+        { "type": "line", "x1": 112, "y1": 946, "x2": 190, "y2": 946, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.55 },
+        { "type": "line", "x1": 215, "y1": 946, "x2": 293, "y2": 946, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.45 },
+        { "type": "line", "x1": 318, "y1": 946, "x2": 396, "y2": 946, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.35 },
+        { "type": "line", "x1": 421, "y1": 946, "x2": 499, "y2": 946, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.28 },
+        { "type": "line", "x1": 524, "y1": 946, "x2": 602, "y2": 946, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.22 },
+        { "type": "line", "x1": 627, "y1": 946, "x2": 705, "y2": 946, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.16 },
+        { "type": "line", "x1": 730, "y1": 946, "x2": 808, "y2": 946, "stroke": "#718395", "strokeWidth": 2, "opacity": 0.1 },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1000,
+          "w": 850,
+          "text": "成功发生以后，人很容易反过来\n把结果解释成能力。",
+          "fontSize": 36,
+          "fontWeight": 520,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1155,
+          "w": 850,
+          "text": "可现实从来没有这么简单。",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#252724"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "成功，从来不只属于个人",
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 270,
+          "w": 850,
+          "text": "同样的能力，放在不同的时代、行业和环境里，\n结果可能完全不同。",
+          "fontSize": 36,
+          "fontWeight": 560,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 430,
+          "w": 330,
+          "text": "环境",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 492,
+          "w": 400,
+          "text": "时代 · 行业 · 平台红利\n愿意给机会的人\n真实需求",
+          "fontSize": 28,
+          "fontWeight": 480,
+          "lineHeight": 1.5,
+          "color": "#4C504B"
+        },
+        {
+          "type": "text",
+          "x": 700,
+          "y": 430,
+          "w": 260,
+          "text": "能力",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#718395",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 650,
+          "y": 492,
+          "w": 310,
+          "text": "能力决定你\n能不能接住机会",
+          "fontSize": 28,
+          "fontWeight": 480,
+          "lineHeight": 1.5,
+          "color": "#4C504B",
+          "align": "right"
+        },
+        {
+          "type": "circle",
+          "cx": 330,
+          "cy": 685,
+          "r": 78,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 245,
+          "y": 652,
+          "w": 170,
+          "text": "机会出现",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 750,
+          "cy": 685,
+          "r": 78,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 665,
+          "y": 652,
+          "w": 170,
+          "text": "接住机会",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "color": "#718395",
+          "align": "center"
+        },
+        { "type": "arrow", "x1": 395, "y1": 735, "x2": 485, "y2": 820, "stroke": "#879B82", "strokeWidth": 3 },
+        { "type": "arrow", "x1": 685, "y1": 735, "x2": 595, "y2": 820, "stroke": "#718395", "strokeWidth": 3 },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 865,
+          "r": 76,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 455,
+          "y": 830,
+          "w": 170,
+          "text": "结果",
+          "fontSize": 46,
+          "fontWeight": 780,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 988,
+          "w": 850,
+          "text": "很多成功背后，不只有“我做对了什么”，\n还有：",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1090,
+          "w": 850,
+          "text": "世界刚好发生了什么。",
+          "fontSize": 46,
+          "fontWeight": 760,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1194,
+          "w": 850,
+          "text": "能力决定你能不能接住机会，\n环境决定机会会不会出现。",
+          "fontSize": 32,
+          "fontWeight": 620,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "命运常常从很小的差异开始",
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 270,
+          "w": 850,
+          "text": "很多人的差距，一开始并没有那么大。",
+          "fontSize": 36,
+          "fontWeight": 560,
+          "color": "#252724"
+        },
+        { "type": "circle", "cx": 155, "cy": 425, "r": 14, "fill": "none", "stroke": "#B97855", "strokeWidth": 4 },
+        { "type": "arrow", "x1": 155, "y1": 445, "x2": 155, "y2": 520, "stroke": "#D9C9A5", "strokeWidth": 3 },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 386,
+          "w": 700,
+          "text": "一次偶然的机会",
+          "fontSize": 38,
+          "fontWeight": 740,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 440,
+          "w": 700,
+          "text": "可能带来更多资源",
+          "fontSize": 30,
+          "fontWeight": 480,
+          "color": "#4C504B"
+        },
+        { "type": "circle", "cx": 155, "cy": 560, "r": 20, "fill": "none", "stroke": "#879B82", "strokeWidth": 4 },
+        { "type": "arrow", "x1": 155, "y1": 586, "x2": 155, "y2": 655, "stroke": "#D9C9A5", "strokeWidth": 3 },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 524,
+          "w": 700,
+          "text": "更多资源",
+          "fontSize": 38,
+          "fontWeight": 740,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 578,
+          "w": 700,
+          "text": "让能力被更多人看见",
+          "fontSize": 30,
+          "fontWeight": 480,
+          "color": "#4C504B"
+        },
+        { "type": "circle", "cx": 155, "cy": 700, "r": 28, "fill": "none", "stroke": "#718395", "strokeWidth": 4 },
+        { "type": "arrow", "x1": 155, "y1": 734, "x2": 155, "y2": 800, "stroke": "#D9C9A5", "strokeWidth": 3 },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 662,
+          "w": 700,
+          "text": "被更多人看见",
+          "fontSize": 38,
+          "fontWeight": 740,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 716,
+          "w": 700,
+          "text": "又会出现新的机会",
+          "fontSize": 30,
+          "fontWeight": 480,
+          "color": "#4C504B"
+        },
+        { "type": "circle", "cx": 155, "cy": 850, "r": 38, "fill": "none", "stroke": "#B97855", "strokeWidth": 4 },
+        { "type": "arrow", "x1": 155, "y1": 894, "x2": 155, "y2": 970, "stroke": "#D9C9A5", "strokeWidth": 3 },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 814,
+          "w": 700,
+          "text": "新的机会",
+          "fontSize": 38,
+          "fontWeight": 740,
+          "color": "#B97855"
+        },
+        { "type": "circle", "cx": 155, "cy": 1025, "r": 52, "fill": "none", "stroke": "#879B82", "strokeWidth": 5 },
+        {
+          "type": "text",
+          "x": 240,
+          "y": 968,
+          "w": 710,
+          "text": "原本很小的一点差别，\n慢慢变成很大的结果差距。",
+          "fontSize": 40,
+          "fontWeight": 740,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1140,
+          "w": 850,
+          "text": "未必来自巨大的能力差距，\n也可能来自一次偶然，被后来不断放大。",
+          "fontSize": 36,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "color": "#B97855"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要用结果倒推一个人的价值",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 268,
+          "w": 850,
+          "text": "结果 ≠ 一个人的价值",
+          "fontSize": 58,
+          "fontWeight": 780,
+          "color": "#B97855",
+          "align": "center"
+        },
+        { "type": "line", "x1": 540, "y1": 402, "x2": 540, "y2": 598, "stroke": "#D9C9A5", "strokeWidth": 2 },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 410,
+          "w": 350,
+          "text": "成功的人",
+          "fontSize": 38,
+          "fontWeight": 740,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 474,
+          "w": 350,
+          "text": "不一定每一步\n都更聪明。",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 610,
+          "y": 410,
+          "w": 350,
+          "text": "暂时没有成功的人",
+          "fontSize": 38,
+          "fontWeight": 740,
+          "color": "#718395",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 610,
+          "y": 474,
+          "w": 350,
+          "text": "也不一定是\n不够努力。",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.42,
+          "color": "#252724",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 670,
+          "w": 850,
+          "text": "因为一个结果里，往往同时存在两部分：",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 115,
+          "y": 774,
+          "w": 330,
+          "text": "你做了什么",
+          "fontSize": 42,
+          "fontWeight": 740,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 490,
+          "y": 774,
+          "w": 100,
+          "text": "＋",
+          "fontSize": 46,
+          "fontWeight": 520,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 635,
+          "y": 750,
+          "w": 330,
+          "text": "世界恰好发生了什么",
+          "fontSize": 42,
+          "fontWeight": 740,
+          "lineHeight": 1.35,
+          "color": "#718395",
+          "align": "center"
+        },
+        { "type": "line", "x1": 280, "y1": 858, "x2": 490, "y2": 915, "stroke": "#879B82", "strokeWidth": 3 },
+        { "type": "line", "x1": 800, "y1": 858, "x2": 590, "y2": 915, "stroke": "#718395", "strokeWidth": 3 },
+        {
+          "type": "text",
+          "x": 440,
+          "y": 906,
+          "w": 200,
+          "text": "结果",
+          "fontSize": 50,
+          "fontWeight": 780,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1018,
+          "w": 850,
+          "text": "看见这一点，不是为了否定努力。",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1100,
+          "w": 850,
+          "text": "而是为了少一点对赢家的神化，\n也少一点对自己的苛责。",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "知道命运存在以后，我们还能做什么？",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 270,
+          "w": 850,
+          "text": "命运不可控，\n但这并不意味着什么都做不了。",
+          "fontSize": 36,
+          "fontWeight": 600,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "align": "center"
+        },
+        { "type": "line", "x1": 374, "y1": 440, "x2": 374, "y2": 664, "stroke": "#D9C9A5", "strokeWidth": 2 },
+        { "type": "line", "x1": 704, "y1": 440, "x2": 704, "y2": 664, "stroke": "#D9C9A5", "strokeWidth": 2 },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 440,
+          "w": 250,
+          "text": "提高能力",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#879B82",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 96,
+          "y": 514,
+          "w": 250,
+          "text": "让机会出现时，\n你有能力接住。",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#4C504B",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 416,
+          "y": 440,
+          "w": 250,
+          "text": "增加尝试",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 416,
+          "y": 514,
+          "w": 250,
+          "text": "很多机会，\n本来就藏在行动里。",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#4C504B",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 736,
+          "y": 440,
+          "w": 250,
+          "text": "扩大暴露面",
+          "fontSize": 42,
+          "fontWeight": 760,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 736,
+          "y": 514,
+          "w": 250,
+          "text": "进入更多环境，\n认识更多人，\n尝试更多事情。",
+          "fontSize": 30,
+          "fontWeight": 500,
+          "lineHeight": 1.42,
+          "color": "#4C504B",
+          "align": "center"
+        },
+        { "type": "path", "d": "M 220 658 C 280 710, 410 730, 528 752", "stroke": "#879B82", "strokeWidth": 3, "fill": "none" },
+        { "type": "path", "d": "M 540 658 C 540 700, 540 720, 540 752", "stroke": "#B97855", "strokeWidth": 3, "fill": "none" },
+        { "type": "path", "d": "M 860 658 C 800 710, 670 730, 552 752", "stroke": "#718395", "strokeWidth": 3, "fill": "none" },
+        { "type": "circle", "cx": 540, "cy": 760, "r": 10, "fill": "#B97855", "stroke": "#F4F0E6", "strokeWidth": 4 },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 818,
+          "w": 850,
+          "text": "我们无法决定，哪一次机会最终会改变人生。",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 912,
+          "w": 850,
+          "text": "但可以让自己：",
+          "fontSize": 32,
+          "fontWeight": 560,
+          "color": "#718395",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 980,
+          "w": 850,
+          "text": "更多次出现在\n“可能发生”的地方。",
+          "fontSize": 50,
+          "fontWeight": 780,
+          "lineHeight": 1.35,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "命运真正复杂的地方",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/thinking-illustration-trimmed.png",
+          "x": 838,
+          "y": 10,
+          "w": 242,
+          "h": 800,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 270,
+          "w": 440,
+          "text": "命运很少是一条\n清楚的因果链。",
+          "fontSize": 36,
+          "fontWeight": 740,
+          "lineHeight": 1.38,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 405,
+          "w": 440,
+          "text": "一次相遇，\n可能改变一个选择；",
+          "fontSize": 32,
+          "fontWeight": 520,
+          "lineHeight": 1.45,
+          "color": "#4C504B"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 520,
+          "w": 440,
+          "text": "一个选择，\n可能进入另一种环境；",
+          "fontSize": 32,
+          "fontWeight": 520,
+          "lineHeight": 1.45,
+          "color": "#4C504B"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 635,
+          "w": 440,
+          "text": "环境又会改变\n后来遇见的人、看见的信息，\n甚至理解世界的方式。",
+          "fontSize": 32,
+          "fontWeight": 520,
+          "lineHeight": 1.42,
+          "color": "#4C504B"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 850,
+          "w": 850,
+          "text": "多年以后再回头看，\n我们总喜欢把一切整理成一句：",
+          "fontSize": 32,
+          "fontWeight": 520,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 960,
+          "w": 850,
+          "text": "“因为我当时做对了。”",
+          "fontSize": 44,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1042,
+          "w": 850,
+          "text": "可真正的人生，往往是能力、选择、时代、关系、偶然\n彼此交织之后的结果。",
+          "fontSize": 32,
+          "fontWeight": 520,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 110,
+          "y": 1150,
+          "w": 850,
+          "text": "命运真正复杂的地方，\n不是它不可解释，\n而是任何一个结果，\n都很难只归因于一个原因。",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "lineHeight": 1.35,
+          "color": "#252724"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
