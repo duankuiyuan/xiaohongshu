@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "topic": "间隔复习安排",
+    "publishTitle": "复习总拖到考前，怎样安排间隔复习",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让读者看清复习为什么拖到考前，以及怎样用时间点、检查任务和动态调整建立复习节奏"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "复习总拖到考前，\n怎样安排间隔复习？",
+      "titleSize": 58,
+      "elements": [
+        {"type":"rect","x":58,"y":338,"w":190,"h":118,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":76,"y":356,"w":154,"text":"为什么总是\n拖到考前？","fontSize":29,"fontWeight":900,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"relationRow","x":280,"y":345,"w":720,"fontSize":28,"fontWeight":820,"lineHeight":1.32,"items":[{"text":"刚学完\n觉得会了","w":180,"color":"#647B62"},{"text":"过几天\n细节模糊","w":180,"color":"#5F7182"},{"text":"临近考试\n集中补救","w":180,"color":"#A46546"}],"arrows":[{"w":90,"paddingX":12,"stroke":"#879B82","strokeWidth":3},{"w":90,"paddingX":12,"stroke":"#718395","strokeWidth":3}]},
+        {"type":"arrow","x1":540,"y1":468,"x2":540,"y2":497,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"textBox","x":120,"y":505,"w":840,"minHeight":98,"paddingX":24,"paddingY":14,"text":"把复习分散到不同时间点\n形成固定的复习节奏","fontSize":34,"fontWeight":920,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"arrow","x1":540,"y1":608,"x2":540,"y2":640,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"rect","x":55,"y":650,"w":170,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":65,"y":664,"w":150,"text":"学习当天","fontSize":28,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":75,"y1":704,"x2":205,"y2":704,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":65,"y":718,"w":150,"text":"回忆\n当天所学","fontSize":28,"fontWeight":700,"lineHeight":1.3,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":225,"y1":715,"x2":250,"y2":715,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":255,"y":650,"w":170,"h":130,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":265,"y":664,"w":150,"text":"第1天","fontSize":28,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":275,"y1":704,"x2":405,"y2":704,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":265,"y":718,"w":150,"text":"独立回忆\n主要知识","fontSize":28,"fontWeight":700,"lineHeight":1.3,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":425,"y1":715,"x2":450,"y2":715,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":455,"y":650,"w":170,"h":130,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":465,"y":664,"w":150,"text":"第3天","fontSize":28,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":475,"y1":704,"x2":605,"y2":704,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":465,"y":718,"w":150,"text":"做典型题\n检查运用","fontSize":28,"fontWeight":700,"lineHeight":1.3,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":625,"y1":715,"x2":650,"y2":715,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":655,"y":650,"w":170,"h":130,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":665,"y":664,"w":150,"text":"第7天","fontSize":28,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":675,"y1":704,"x2":805,"y2":704,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":665,"y":718,"w":150,"text":"联系知识\n综合练习","fontSize":28,"fontWeight":700,"lineHeight":1.3,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":825,"y1":715,"x2":850,"y2":715,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":855,"y":650,"w":170,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":865,"y":664,"w":150,"text":"第14天","fontSize":28,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":875,"y1":704,"x2":1005,"y2":704,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":865,"y":718,"w":150,"text":"再次检测\n查漏补缺","fontSize":28,"fontWeight":700,"lineHeight":1.3,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":58,"y":835,"w":190,"h":166,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":76,"y":867,"w":154,"text":"根据结果\n调整间隔","fontSize":29,"fontWeight":900,"lineHeight":1.36,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":540,"y1":785,"x2":540,"y2":828,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":390,"y1":828,"x2":880,"y2":828,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":390,"y1":828,"x2":390,"y2":856,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":635,"y1":828,"x2":635,"y2":856,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":880,"y1":828,"x2":880,"y2":856,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":280,"y":858,"w":220,"h":66,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":295,"y":875,"w":190,"text":"掌握较好","fontSize":29,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":280,"y":941,"w":220,"text":"能回忆、会运用\n延长间隔","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"rect","x":525,"y":858,"w":220,"h":66,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":540,"y":875,"w":190,"text":"掌握不牢","fontSize":29,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":525,"y":941,"w":220,"text":"有遗漏、易犹豫\n补充并缩短间隔","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"rect","x":770,"y":858,"w":220,"h":66,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":20},
+        {"type":"text","x":785,"y":875,"w":190,"text":"尚未掌握","fontSize":29,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":770,"y":941,"w":220,"text":"想不起、做不出\n重新理解再检查","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"arrow","x1":540,"y1":1015,"x2":540,"y2":1058,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"rect","x":58,"y":1075,"w":190,"h":124,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":76,"y":1092,"w":154,"text":"考前一周\n怎么复习？","fontSize":29,"fontWeight":900,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"relationRow","x":280,"y":1085,"w":720,"fontSize":32,"fontWeight":920,"items":[{"text":"检查","w":150,"color":"#647B62"},{"text":"补缺","w":150,"color":"#A46546"},{"text":"验证","w":150,"color":"#5F7182"}],"arrows":[{"w":135,"paddingX":18,"stroke":"#879B82","strokeWidth":3.5},{"w":135,"paddingX":18,"stroke":"#B97855","strokeWidth":3.5}]},
+        {"type":"text","x":255,"y":1160,"w":200,"text":"找出薄弱点","fontSize":28,"fontWeight":650,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"text","x":540,"y":1160,"w":200,"text":"解决反复问题","fontSize":28,"fontWeight":650,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"text","x":825,"y":1160,"w":200,"text":"综合练习检验","fontSize":28,"fontWeight":650,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"textBox","x":110,"y":1238,"w":860,"minHeight":108,"paddingX":24,"paddingY":16,"text":"把复习融入日常学习\n不再把所有任务留到考前","fontSize":34,"fontWeight":920,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么总是拖到考前才复习？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":110,"text":"1/6","fontSize":28,"fontWeight":800,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":225,"w":940,"text":"很多孩子的复习，会沿着这条路径一步步向后集中：","fontSize":31,"fontWeight":700,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"relationRow","x":55,"y":310,"w":970,"fontSize":32,"fontWeight":900,"lineHeight":1.34,"items":[{"text":"刚学完\n觉得自己会了","w":240,"color":"#647B62"},{"text":"过了几天\n细节逐渐模糊","w":240,"color":"#5F7182"},{"text":"临近考试\n集中重新捡起","w":250,"color":"#A46546"}],"arrows":[{"w":120,"paddingX":18,"stroke":"#879B82","strokeWidth":3.5},{"w":120,"paddingX":18,"stroke":"#718395","strokeWidth":3.5}]},
+        {"type":"line","x1":110,"y1":455,"x2":970,"y2":455,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":505,"w":920,"text":"这通常不只是时间不够","fontSize":38,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":95,"y":565,"w":890,"text":"而是平时缺少固定的复习安排。","fontSize":31,"fontWeight":680,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"relationRow","x":60,"y":655,"w":960,"fontSize":31,"fontWeight":880,"lineHeight":1.34,"items":[{"text":"平时没有\n固定安排","w":220,"color":"#647B62"},{"text":"复习依赖考试\n带来的紧迫感","w":250,"color":"#5F7182"},{"text":"任务集中到\n最后几天","w":220,"color":"#A46546"}],"arrows":[{"w":135,"paddingX":18,"stroke":"#879B82","strokeWidth":3},{"w":135,"paddingX":18,"stroke":"#B97855","strokeWidth":3}]},
+        {"type":"line","x1":120,"y1":810,"x2":960,"y2":810,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":90,"y":855,"w":900,"text":"要改变的，不是简单增加复习时间","fontSize":35,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":925,"x2":540,"y2":968,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":105,"y":985,"w":870,"minHeight":155,"paddingX":32,"paddingY":22,"text":"而是把复习分散到\n学习之后的不同时间点","fontSize":42,"fontWeight":920,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"text","x":100,"y":1190,"w":880,"text":"让复习成为日常学习的一部分，\n而不是等考试临近才开始。","fontSize":31,"fontWeight":720,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学完之后，什么时候复习？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":110,"text":"2/6","fontSize":28,"fontWeight":800,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"可以先尝试一套简单的间隔复习安排：","fontSize":32,"fontWeight":760,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"line","x1":300,"y1":305,"x2":300,"y2":865,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":70,"y":304,"w":190,"text":"学习当天","fontSize":34,"fontWeight":920,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"line","x1":270,"y1":326,"x2":330,"y2":326,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":360,"y":300,"w":630,"text":"合上书，回忆今天学了什么","fontSize":32,"fontWeight":760,"color":"#253B58","maxLines":1},
+
+        {"type":"text","x":70,"y":424,"w":190,"text":"第1天","fontSize":34,"fontWeight":920,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"line","x1":270,"y1":446,"x2":330,"y2":446,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":360,"y":420,"w":630,"text":"检查能否独立回忆主要知识","fontSize":32,"fontWeight":760,"color":"#253B58","maxLines":1},
+
+        {"type":"text","x":70,"y":544,"w":190,"text":"第3天","fontSize":34,"fontWeight":920,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"line","x1":270,"y1":566,"x2":330,"y2":566,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":360,"y":540,"w":630,"text":"通过典型题目检查知识运用","fontSize":32,"fontWeight":760,"color":"#253B58","maxLines":1},
+
+        {"type":"text","x":70,"y":664,"w":190,"text":"第7天","fontSize":34,"fontWeight":920,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"line","x1":270,"y1":686,"x2":330,"y2":686,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":360,"y":660,"w":630,"text":"把相关知识放在一起进行练习","fontSize":32,"fontWeight":760,"color":"#253B58","maxLines":1},
+
+        {"type":"text","x":70,"y":784,"w":190,"text":"第14天","fontSize":34,"fontWeight":920,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"line","x1":270,"y1":806,"x2":330,"y2":806,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":360,"y":766,"w":630,"text":"再次检测，找出遗忘和\n薄弱内容","fontSize":32,"fontWeight":760,"lineHeight":1.35,"color":"#253B58","maxLines":2},
+
+        {"type":"line","x1":100,"y1":910,"x2":980,"y2":910,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":940,"w":920,"text":"例如：周一学习了一个新知识点","fontSize":30,"fontWeight":850,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"relationRow","x":70,"y":1000,"w":940,"fontSize":28,"fontWeight":880,"items":[{"text":"周一\n当天","w":120,"color":"#647B62"},{"text":"周二","w":100,"color":"#5F7182"},{"text":"周四","w":100,"color":"#A46546"},{"text":"下周一","w":120,"color":"#5F7182"},{"text":"再过一周","w":150,"color":"#647B62"}],"arrows":[{"w":88,"paddingX":12,"stroke":"#879B82","strokeWidth":3},{"w":88,"paddingX":12,"stroke":"#718395","strokeWidth":3},{"w":88,"paddingX":12,"stroke":"#B97855","strokeWidth":3},{"w":86,"paddingX":12,"stroke":"#718395","strokeWidth":3}]},
+        {"type":"textBox","x":90,"y":1100,"w":900,"minHeight":176,"paddingX":30,"paddingY":20,"text":"这是一套便于开始执行的参考安排，\n不是固定的最佳复习公式。\n具体间隔还要根据知识难度、掌握情况和考试日期调整。","fontSize":29,"fontWeight":720,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"8 6","radius":26}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "每次复习，究竟应该复习什么？",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":110,"text":"3/6","fontSize":28,"fontWeight":800,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"间隔复习不是每隔几天就把课本重新看一遍。\n每一次复习，都应该承担不同的检查任务。","fontSize":30,"fontWeight":720,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":82,"y":340,"w":108,"h":66,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":12},
+        {"type":"text","x":82,"y":357,"w":108,"text":"第一次","fontSize":29,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":225,"y":328,"w":440,"text":"尝试回忆","fontSize":37,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":225,"y":375,"w":470,"text":"合上书，说出定义、原理、\n公式和关键步骤。","fontSize":29,"fontWeight":620,"lineHeight":1.34,"color":"#4F544E","maxLines":2},
+        {"type":"text","x":735,"y":350,"w":270,"text":"检查：\n还记得多少","fontSize":29,"fontWeight":820,"lineHeight":1.35,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"arrow","x1":136,"y1":410,"x2":136,"y2":520,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"line","x1":220,"y1":475,"x2":1000,"y2":475,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":82,"y":525,"w":108,"h":66,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":12},
+        {"type":"text","x":82,"y":542,"w":108,"text":"第二次","fontSize":29,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":225,"y":513,"w":440,"text":"独立运用","fontSize":37,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":225,"y":568,"w":470,"text":"不看例题，自己完成几道典型题目。","fontSize":29,"fontWeight":620,"color":"#4F544E","maxLines":1},
+        {"type":"text","x":735,"y":535,"w":270,"text":"检查：\n能不能用出来","fontSize":29,"fontWeight":820,"lineHeight":1.35,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"arrow","x1":136,"y1":595,"x2":136,"y2":705,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"line","x1":220,"y1":660,"x2":1000,"y2":660,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":82,"y":710,"w":108,"h":66,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":12},
+        {"type":"text","x":82,"y":727,"w":108,"text":"第三次","fontSize":29,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":225,"y":698,"w":440,"text":"联系和辨析","fontSize":37,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":225,"y":753,"w":480,"text":"联系相关知识，解决综合问题，\n比较容易混淆的知识点。","fontSize":29,"fontWeight":620,"lineHeight":1.35,"color":"#4F544E","maxLines":2},
+        {"type":"text","x":735,"y":720,"w":270,"text":"检查：\n能不能灵活运用","fontSize":29,"fontWeight":820,"lineHeight":1.35,"color":"#A46546","align":"center","maxLines":2},
+
+        {"type":"line","x1":100,"y1":900,"x2":980,"y2":900,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":80,"y":930,"w":920,"text":"一次函数示例","fontSize":32,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"relationRow","x":55,"y":995,"w":970,"fontSize":28,"fontWeight":820,"lineHeight":1.34,"items":[{"text":"回忆表达式、\n图像和性质","w":230,"color":"#647B62"},{"text":"独立完成\n典型题目","w":210,"color":"#5F7182"},{"text":"解决与方程、\n不等式结合的问题","w":300,"color":"#A46546"}],"arrows":[{"w":115,"paddingX":15,"stroke":"#879B82","strokeWidth":3},{"w":115,"paddingX":15,"stroke":"#718395","strokeWidth":3}]},
+        {"type":"textBox","x":95,"y":1125,"w":890,"minHeight":140,"paddingX":28,"paddingY":18,"text":"每次复习都应该有一个明确的检查目标，\n而不是简单地重复阅读。","fontSize":35,"fontWeight":900,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "复习时发现忘了，\n下一次该怎么安排？",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":110,"text":"4/6","fontSize":28,"fontWeight":800,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":270,"w":940,"text":"间隔复习不是机械地按照日期执行，\n而是要根据每次检查的结果调整。","fontSize":30,"fontWeight":720,"lineHeight":1.4,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":340,"y":365,"w":400,"text":"这次检查结果如何？","fontSize":34,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":418,"x2":540,"y2":448,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":205,"y1":448,"x2":875,"y2":448,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":205,"y1":448,"x2":205,"y2":480,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":448,"x2":540,"y2":480,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":875,"y1":448,"x2":875,"y2":480,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":75,"y":485,"w":260,"h":70,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":90,"y":503,"w":230,"text":"掌握较好","fontSize":32,"fontWeight":920,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":80,"y":580,"w":250,"text":"能独立回忆，\n也能正确运用","fontSize":29,"fontWeight":650,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":205,"y1":670,"x2":205,"y2":715,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":80,"y":735,"w":250,"text":"适当延长间隔","fontSize":32,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":80,"y":790,"w":250,"text":"不必反复检查\n已经熟练的内容","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":410,"y":485,"w":260,"h":70,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":425,"y":503,"w":230,"text":"掌握不牢","fontSize":32,"fontWeight":920,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":415,"y":580,"w":250,"text":"能回忆主要内容，\n但有遗漏或易犹豫","fontSize":29,"fontWeight":650,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":670,"x2":540,"y2":715,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":415,"y":735,"w":250,"text":"补充并缩短间隔","fontSize":32,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":415,"y":790,"w":250,"text":"补上遗漏内容，\n尽快再次检查","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":745,"y":485,"w":260,"h":70,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":760,"y":503,"w":230,"text":"尚未掌握","fontSize":32,"fontWeight":920,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":750,"y":580,"w":250,"text":"基本想不起来，\n也无法独立做题","fontSize":29,"fontWeight":650,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":875,"y1":670,"x2":875,"y2":715,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":750,"y":735,"w":250,"text":"先重新理解知识","fontSize":32,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":750,"y":790,"w":250,"text":"找到问题，再通过\n练习检查是否掌握","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"line","x1":120,"y1":930,"x2":960,"y2":930,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":970,"w":900,"text":"尚未掌握时，不能只把复习安排得更频繁。","fontSize":31,"fontWeight":760,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"textBox","x":95,"y":1055,"w":890,"minHeight":175,"paddingX":30,"paddingY":22,"text":"遗忘不是复习计划失败，\n而是在提醒我们：\n哪些知识还需要巩固。","fontSize":36,"fontWeight":920,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "考前一周，应该怎样安排复习？",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":110,"text":"5/6","fontSize":28,"fontWeight":800,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"如果平时已经进行了间隔复习，\n考前一周就不需要把所有知识重新学一遍。","fontSize":30,"fontWeight":720,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":75,"y":350,"w":145,"h":70,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":18},
+        {"type":"text","x":85,"y":368,"w":125,"text":"第一步","fontSize":30,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":265,"y":338,"w":660,"text":"全面检查","fontSize":39,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":265,"y":395,"w":690,"text":"通过知识回忆、章节练习或模拟测试，\n找出已经掌握和仍然模糊的内容。","fontSize":29,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","maxLines":2},
+        {"type":"arrow","x1":148,"y1":425,"x2":148,"y2":545,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"line","x1":260,"y1":505,"x2":990,"y2":505,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":75,"y":550,"w":145,"h":70,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":18},
+        {"type":"text","x":85,"y":568,"w":125,"text":"第二步","fontSize":30,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":265,"y":538,"w":660,"text":"集中补缺","fontSize":39,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":265,"y":595,"w":690,"text":"优先解决反复出错、容易混淆、\n还不能独立运用的知识点。","fontSize":29,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","maxLines":2},
+        {"type":"text","x":265,"y":675,"w":690,"text":"不要把大量时间花在已经熟练的内容上。","fontSize":29,"fontWeight":850,"color":"#A46546","maxLines":1},
+        {"type":"arrow","x1":148,"y1":625,"x2":148,"y2":775,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"line","x1":260,"y1":735,"x2":990,"y2":735,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":75,"y":780,"w":145,"h":70,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":18},
+        {"type":"text","x":85,"y":798,"w":125,"text":"第三步","fontSize":30,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":265,"y":768,"w":660,"text":"综合验证","fontSize":39,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":265,"y":825,"w":690,"text":"通过综合练习，检查不同知识点能否建立联系，\n能否在新的题目中正确运用。","fontSize":29,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","maxLines":2},
+
+        {"type":"line","x1":120,"y1":970,"x2":960,"y2":970,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":100,"y":1010,"w":880,"text":"考前复习的重点是检查和补缺","fontSize":36,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"textBox","x":95,"y":1090,"w":890,"minHeight":160,"paddingX":30,"paddingY":22,"text":"不是重新过一遍所有内容，\n而是确认哪些问题还没有解决。","fontSize":37,"fontWeight":920,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "怎样让间隔复习真正坚持下来？",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":110,"text":"6/6","fontSize":28,"fontWeight":800,"letterSpacing":1,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"计划如果太复杂，很容易半途而废。\n可以从三个简单的习惯开始：","fontSize":30,"fontWeight":720,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"relationRow","x":55,"y":330,"w":970,"fontSize":30,"fontWeight":900,"lineHeight":1.34,"items":[{"text":"新知识及时\n加入清单","w":230,"color":"#647B62"},{"text":"每周固定\n安排复习时间","w":250,"color":"#5F7182"},{"text":"根据检查结果\n更新计划","w":250,"color":"#A46546"}],"arrows":[{"w":120,"paddingX":16,"stroke":"#879B82","strokeWidth":3.5},{"w":120,"paddingX":16,"stroke":"#718395","strokeWidth":3.5}]},
+        {"type":"text","x":60,"y":435,"w":280,"text":"只记要复习的知识点，\n不必列整本书。","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":400,"y":435,"w":280,"text":"例如周日整理下一周\n需要检查的内容。","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":740,"y":435,"w":280,"text":"熟练的延长间隔，\n薄弱的针对性练习。","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"line","x1":900,"y1":525,"x2":900,"y2":590,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":900,"y1":590,"x2":180,"y2":590,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":180,"y1":590,"x2":180,"y2":525,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":270,"y":610,"w":540,"text":"检查结果继续更新下一轮安排","fontSize":29,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"text","x":80,"y":680,"w":920,"text":"可以用一张简单的表记录","fontSize":32,"fontWeight":920,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"rect","x":80,"y":730,"w":920,"h":330,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":14},
+        {"type":"line","x1":80,"y1":805,"x2":1000,"y2":805,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":80,"y1":890,"x2":1000,"y2":890,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":80,"y1":975,"x2":1000,"y2":975,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":320,"y1":730,"x2":320,"y2":1060,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":470,"y1":730,"x2":470,"y2":1060,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":620,"y1":730,"x2":620,"y2":1060,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":770,"y1":730,"x2":770,"y2":1060,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":95,"y":752,"w":210,"text":"知识点","fontSize":29,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":330,"y":752,"w":130,"text":"第1次","fontSize":29,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":480,"y":752,"w":130,"text":"第2次","fontSize":29,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":630,"y":752,"w":130,"text":"第3次","fontSize":29,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":785,"y":752,"w":200,"text":"当前情况","fontSize":29,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"text","x":95,"y":827,"w":210,"text":"知识点A","fontSize":29,"fontWeight":760,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"text","x":330,"y":820,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":480,"y":820,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":630,"y":820,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":785,"y":827,"w":200,"text":"待检查","fontSize":28,"fontWeight":720,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"text","x":95,"y":912,"w":210,"text":"知识点B","fontSize":29,"fontWeight":760,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"text","x":330,"y":905,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":480,"y":905,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":630,"y":905,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":785,"y":912,"w":200,"text":"待检查","fontSize":28,"fontWeight":720,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"text","x":95,"y":997,"w":210,"text":"知识点C","fontSize":29,"fontWeight":760,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"text","x":330,"y":990,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":480,"y":990,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":630,"y":990,"w":130,"text":"□","fontSize":34,"fontWeight":700,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":785,"y":997,"w":200,"text":"待检查","fontSize":28,"fontWeight":720,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"line","x1":120,"y1":1110,"x2":960,"y2":1110,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":90,"y":1150,"w":900,"text":"不需要追求每天完成多少项，\n关键是让每个重要知识点都有后续检查。","fontSize":34,"fontWeight":900,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "复习不是等到忘了才开始",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":70,"y":220,"w":940,"text":"复习不是隔一段时间后，\n再把以前的内容重新看一遍。","fontSize":31,"fontWeight":720,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"rect","x":75,"y":360,"w":215,"h":70,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":20},
+        {"type":"text","x":90,"y":378,"w":185,"text":"趁还有印象","fontSize":30,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":345,"y":348,"w":330,"text":"先回忆一次","fontSize":38,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":690,"y":352,"w":310,"text":"检查还能说出\n多少内容","fontSize":28,"fontWeight":650,"lineHeight":1.36,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":182,"y1":435,"x2":182,"y2":540,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"line","x1":340,"y1":480,"x2":990,"y2":480,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":75,"y":545,"w":215,"h":70,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":20},
+        {"type":"text","x":90,"y":563,"w":185,"text":"过几天","fontSize":30,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":345,"y":533,"w":330,"text":"检查独立运用","fontSize":38,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":690,"y":537,"w":310,"text":"看看能不能把\n知识用出来","fontSize":28,"fontWeight":650,"lineHeight":1.36,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"arrow","x1":182,"y1":620,"x2":182,"y2":725,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"line","x1":340,"y1":665,"x2":990,"y2":665,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":75,"y":730,"w":215,"h":70,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":20},
+        {"type":"text","x":90,"y":748,"w":185,"text":"再过一段时间","fontSize":28,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":345,"y":718,"w":330,"text":"尝试联系知识","fontSize":38,"fontWeight":920,"color":"#253B58","maxLines":1},
+        {"type":"text","x":690,"y":722,"w":310,"text":"检查能否与其他\n知识建立联系","fontSize":28,"fontWeight":650,"lineHeight":1.36,"color":"#4F544E","align":"center","maxLines":2},
+
+        {"type":"line","x1":120,"y1":890,"x2":960,"y2":890,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":90,"y":935,"w":900,"minHeight":210,"paddingX":38,"paddingY":26,"text":"复习的价值，\n不在于重复了多少遍，\n而在于每一次检查，都能让我们更清楚\n自己究竟掌握了什么。","fontSize":34,"fontWeight":920,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":32},
+        {"type":"text","x":100,"y":1195,"w":880,"text":"与其把复习全部留给考前，\n不如从每次学习结束时，\n就为下一次复习留出一个位置。","fontSize":31,"fontWeight":760,"lineHeight":1.42,"color":"#4F544E","align":"center","maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
