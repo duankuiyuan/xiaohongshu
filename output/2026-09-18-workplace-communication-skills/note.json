@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "topic": "职场中如何积累自己的沟通能力",
+    "publishTitle": "职场中如何积累自己的沟通能力",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "这是一篇讲职场沟通能力如何在一次次具体沟通中积累的笔记。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "职场中如何积累\n自己的沟通能力",
+      "titleSize": 68,
+      "subtitle": "真正的沟通能力，是一次次把事情说清楚、\n听明白、推进下去。",
+      "subtitleSize": 29,
+      "elements": [
+        {"type":"image","src":"./assets/cover.png","x":20,"y":555,"w":1040,"h":650,"fit":"contain","opacity":1},
+        {"type":"line","x1":110,"y1":1190,"x2":970,"y2":1190,"stroke":"#B97855","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":110,"y":1224,"w":860,"text":"说清楚  ·  听明白  ·  推进下去","fontSize":31,"fontWeight":700,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "沟通能力，不是“会说话”",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"很多人把沟通能力理解成：\n表达流畅、情商高、会活跃气氛。","fontSize":32,"fontWeight":560,"lineHeight":1.48,"align":"left"},
+        {"type":"line","x1":108,"y1":410,"x2":972,"y2":410,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":108,"y":452,"w":864,"text":"但职场真正需要的沟通，是：","fontSize":31,"fontWeight":620,"color":"#555A54"},
+        {"type":"text","x":108,"y":520,"w":864,"text":"让信息准确地抵达，\n让双方形成共识，让事情继续往前走。","fontSize":38,"fontWeight":800,"lineHeight":1.48,"color":"#879B82"},
+        {"type":"text","x":108,"y":700,"w":864,"text":"所以判断一次沟通好不好，不是看你说得漂不漂亮，\n而是看：","fontSize":31,"fontWeight":560,"lineHeight":1.48,"align":"left"},
+        {"type":"line","x1":120,"y1":854,"x2":960,"y2":854,"stroke":"#718395","strokeWidth":3,"opacity":0.42},
+        {"type":"circle","cx":238,"cy":854,"r":9,"fill":"#B97855"},
+        {"type":"circle","cx":540,"cy":854,"r":9,"fill":"#879B82"},
+        {"type":"circle","cx":842,"cy":854,"r":9,"fill":"#718395"},
+        {"type":"text","x":118,"y":902,"w":240,"text":"听懂","fontSize":43,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":420,"y":902,"w":240,"text":"对齐","fontSize":43,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":722,"y":902,"w":240,"text":"推进","fontSize":43,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":118,"y":984,"w":240,"text":"对方有没有\n听懂","fontSize":29,"fontWeight":600,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":420,"y":984,"w":240,"text":"彼此有没有\n对齐","fontSize":29,"fontWeight":600,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":722,"y":984,"w":240,"text":"事情有没有\n推进","fontSize":29,"fontWeight":600,"lineHeight":1.42,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "先练的不是表达，而是“想清楚”",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"很多沟通问题，其实发生在开口之前。\n你自己都没想清楚：","fontSize":31,"fontWeight":600,"lineHeight":1.45},
+        {"type":"list","x":120,"y":390,"w":840,"items":["我为什么找他？","我到底想解决什么问题？","我希望对方最后做什么？"],"fontSize":30,"fontWeight":650,"lineHeight":1.35,"rowGap":12,"bulletColor":"#B97855"},
+        {"type":"image","src":"./assets/learning-02.png","x":55,"y":530,"w":970,"h":430,"fit":"contain","opacity":1},
+        {"type":"text","x":108,"y":956,"w":864,"text":"说得越多，信息反而越乱。","fontSize":30,"fontWeight":560,"color":"#555A54","align":"center"},
+        {"type":"line","x1":130,"y1":1024,"x2":950,"y2":1024,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":120,"y":1058,"w":840,"text":"每次重要沟通前，先写下一句话：","fontSize":30,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"text","x":120,"y":1122,"w":840,"text":"“这次沟通结束后，\n我希望得到什么结果？”","fontSize":38,"fontWeight":820,"lineHeight":1.42,"color":"#B97855","align":"center"},
+        {"type":"text","x":120,"y":1250,"w":840,"text":"目标清楚，表达才会开始变得清楚。","fontSize":31,"fontWeight":700,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：练习减少信息损耗",
+      "titleSize": 51,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"同一件事，说的人觉得很清楚，\n听的人却可能接收到完全不同的版本。","fontSize":31,"fontWeight":560,"lineHeight":1.45},
+        {"type":"text","x":108,"y":390,"w":864,"text":"成熟的表达，核心不是“说完整”，而是降低理解成本。","fontSize":32,"fontWeight":720,"color":"#879B82"},
+        {"type":"image","src":"./assets/learning-03.png","x":45,"y":430,"w":990,"h":420,"fit":"contain","opacity":1},
+        {"type":"text","x":98,"y":850,"w":884,"text":"结论  →  原因  →  关键信息  →  下一步","fontSize":34,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"line","x1":120,"y1":920,"x2":960,"y2":920,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":120,"y":956,"w":840,"text":"不要先说：\n“这个需求最近有几个地方可能有问题……”","fontSize":29,"fontWeight":540,"lineHeight":1.42,"color":"#555A54","align":"center"},
+        {"type":"text","x":120,"y":1068,"w":840,"text":"先说：\n“这个需求目前不建议周五上线。”","fontSize":36,"fontWeight":820,"lineHeight":1.42,"color":"#B97855","align":"center"},
+        {"type":"text","x":120,"y":1190,"w":840,"text":"再解释原因、风险和解决方案。\n越重要的信息，越应该早点出现。","fontSize":30,"fontWeight":680,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：学会听出“话背后的问题”",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"真正拉开沟通差距的，往往不是说，而是听。","fontSize":31,"fontWeight":650},
+        {"type":"text","x":108,"y":344,"w":864,"text":"“这个方案是不是再考虑一下？”","fontSize":38,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"image","src":"./assets/learning-04.png","x":40,"y":410,"w":1000,"h":500,"fit":"contain","opacity":1},
+        {"type":"text","x":110,"y":910,"w":860,"text":"表面在讨论方案，背后可能是在担心：","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center"},
+        {"type":"text","x":110,"y":976,"w":860,"text":"成本  ·  风险  ·  时间  ·  关键信息","fontSize":35,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"line","x1":150,"y1":1040,"x2":930,"y2":1040,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":110,"y":1072,"w":860,"text":"不要只回答字面问题。多问一句：","fontSize":29,"fontWeight":620,"align":"center"},
+        {"type":"text","x":110,"y":1130,"w":860,"text":"“你最担心的是哪一部分？”","fontSize":39,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":116,"y":1215,"w":848,"text":"很多无效沟通，都是因为双方一直在回答不同的问题。","fontSize":29,"fontWeight":620,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：养成“确认与闭环”的习惯",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"职场里最危险的一句话之一：","fontSize":30,"fontWeight":620,"color":"#555A54"},
+        {"type":"text","x":108,"y":334,"w":864,"text":"“我以为你知道。”","fontSize":43,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":108,"y":420,"w":864,"text":"沟通结束，不等于沟通完成。","fontSize":35,"fontWeight":760},
+        {"type":"text","x":108,"y":494,"w":864,"text":"重要事项最好确认四件事：","fontSize":30,"fontWeight":620,"color":"#718395"},
+        {"type":"text","x":120,"y":566,"w":820,"text":"结论是什么？","fontSize":36,"fontWeight":780},
+        {"type":"line","x1":120,"y1":622,"x2":940,"y2":622,"stroke":"#879B82","strokeWidth":3,"opacity":0.48},
+        {"type":"text","x":120,"y":674,"w":820,"text":"谁来做？","fontSize":36,"fontWeight":780},
+        {"type":"line","x1":120,"y1":730,"x2":940,"y2":730,"stroke":"#718395","strokeWidth":3,"opacity":0.44},
+        {"type":"text","x":120,"y":782,"w":820,"text":"什么时候完成？","fontSize":36,"fontWeight":780},
+        {"type":"line","x1":120,"y1":838,"x2":940,"y2":838,"stroke":"#879B82","strokeWidth":3,"opacity":0.48},
+        {"type":"text","x":120,"y":890,"w":820,"text":"还有没有分歧？","fontSize":36,"fontWeight":780},
+        {"type":"line","x1":120,"y1":946,"x2":940,"y2":946,"stroke":"#B97855","strokeWidth":3,"opacity":0.46},
+        {"type":"text","x":120,"y":1000,"w":840,"text":"会议结束后的一句话总结，\n任务开始前的一次确认，\n出现变化后的一次同步。","fontSize":30,"fontWeight":560,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":120,"y":1166,"w":840,"text":"这些看起来不起眼，\n却是在一点点建立别人对你的信任。","fontSize":33,"fontWeight":760,"lineHeight":1.45,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "沟通能力，是靠“复盘错误”\n积累出来的",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"真正有效的训练，不是每天逼自己多说话。\n而是每次沟通不顺之后，留下一个问题：","fontSize":30,"fontWeight":560,"lineHeight":1.45},
+        {"type":"text","x":108,"y":450,"w":864,"text":"到底是哪一步出了问题？","fontSize":38,"fontWeight":820,"color":"#B97855"},
+        {"type":"line","x1":154,"y1":570,"x2":154,"y2":976,"stroke":"#718395","strokeWidth":3,"opacity":0.42},
+        {"type":"circle","cx":154,"cy":580,"r":9,"fill":"#B97855"},
+        {"type":"circle","cx":154,"cy":676,"r":9,"fill":"#879B82"},
+        {"type":"circle","cx":154,"cy":772,"r":9,"fill":"#718395"},
+        {"type":"circle","cx":154,"cy":868,"r":9,"fill":"#879B82"},
+        {"type":"circle","cx":154,"cy":964,"r":9,"fill":"#B97855"},
+        {"type":"text","x":198,"y":550,"w":760,"text":"目标没想清楚？","fontSize":32,"fontWeight":680},
+        {"type":"text","x":198,"y":646,"w":760,"text":"信息太多？","fontSize":32,"fontWeight":680},
+        {"type":"text","x":198,"y":742,"w":760,"text":"没有先说结论？","fontSize":32,"fontWeight":680},
+        {"type":"text","x":198,"y":838,"w":760,"text":"没听懂对方真正的顾虑？","fontSize":32,"fontWeight":680},
+        {"type":"text","x":198,"y":934,"w":760,"text":"双方根本没有确认下一步？","fontSize":32,"fontWeight":680},
+        {"type":"text","x":120,"y":1025,"w":840,"text":"久而久之，你会拥有一本属于自己的：","fontSize":29,"fontWeight":560,"align":"center"},
+        {"type":"text","x":120,"y":1082,"w":840,"text":"“沟通错误手册”","fontSize":40,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":120,"y":1160,"w":840,"text":"而所谓经验，很多时候就是：","fontSize":29,"fontWeight":560,"align":"center"},
+        {"type":"text","x":120,"y":1218,"w":840,"text":"犯过的错，没有白犯。","fontSize":39,"fontWeight":820,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "沟通能力不是一种性格",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":108,"y":276,"w":864,"text":"沟通能力，是一套可以不断修正的能力。\n你不需要突然变得能说会道，\n只需要在一次次真实沟通里：","fontSize":31,"fontWeight":560,"lineHeight":1.45,"align":"center"},
+        {"type":"image","src":"./assets/thinking.png","x":105,"y":430,"w":870,"h":350,"fit":"contain","opacity":1},
+        {"type":"text","x":110,"y":790,"w":400,"text":"少一点误解，","fontSize":36,"fontWeight":800,"color":"#B97855","align":"right"},
+        {"type":"text","x":570,"y":790,"w":400,"text":"多一点理解；","fontSize":36,"fontWeight":800,"color":"#879B82","align":"left"},
+        {"type":"text","x":110,"y":858,"w":400,"text":"少一点模糊，","fontSize":36,"fontWeight":800,"color":"#B97855","align":"right"},
+        {"type":"text","x":570,"y":858,"w":400,"text":"多一点确认。","fontSize":36,"fontWeight":800,"color":"#718395","align":"left"},
+        {"type":"line","x1":540,"y1":792,"x2":540,"y2":910,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":126,"y":966,"w":828,"text":"人与人之间最远的距离，\n很多时候不是观点不同，\n而是——","fontSize":32,"fontWeight":560,"lineHeight":1.48,"align":"center"},
+        {"type":"text","x":120,"y":1138,"w":840,"text":"我们都以为，\n对方已经听懂了。","fontSize":43,"fontWeight":820,"lineHeight":1.42,"color":"#718395","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
