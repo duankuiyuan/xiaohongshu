@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "topic": "沉没成本与重大决策",
+    "publishTitle": "别让沉没成本参与重大决策",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "过去已经投入的成本不应替未来做决定；重大决策应重新评估未来收益、继续成本、风险与其他机会。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "别让沉没成本参与重大决策",
+      "titleSize": 72,
+      "subtitle": "过去投入的，不该替未来做决定。",
+      "subtitleSize": 34,
+      "elements": [
+        {"type":"text","x":60,"y":365,"w":420,"text":"已经发生｜无法收回","fontSize":29,"fontWeight":650,"color":"#B97855","align":"center"},
+        {"type":"circle","cx":240,"cy":570,"r":112,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":145,"y":516,"w":190,"text":"过去\n投入","fontSize":43,"fontWeight":780,"lineHeight":1.28,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":360,"y1":570,"x2":476,"y2":570,"stroke":"#B97855","strokeWidth":4,"strokeDasharray":"10 9"},
+        {"type":"line","x1":520,"y1":486,"x2":520,"y2":654,"stroke":"#718395","strokeWidth":5},
+        {"type":"line","x1":496,"y1":532,"x2":544,"y2":580,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":544,"y1":532,"x2":496,"y2":580,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":418,"y":674,"w":204,"text":"不直接参与","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"circle","cx":840,"cy":570,"r":120,"fill":"none","stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":738,"y":516,"w":204,"text":"重大\n决策","fontSize":43,"fontWeight":780,"lineHeight":1.28,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":815,"w":840,"text":"从现在开始，重新评估","fontSize":36,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"textBox","x":80,"y":900,"w":760,"minHeight":112,"paddingX":24,"paddingY":16,"text":"未来收益 · 继续成本 · 风险 · 其他机会","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":32,"maxLines":1},
+        {"type":"arrow","x1":836,"y1":918,"x2":828,"y2":700,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":150,"y1":1110,"x2":930,"y2":1110,"stroke":"#252724","strokeWidth":1,"opacity":0.22},
+        {"type":"text","x":105,"y":1158,"w":870,"text":"过去可以留下经验，\n但不能替未来作答。","fontSize":39,"fontWeight":780,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "什么是沉没成本？",
+      "titleSize": 56,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":232,"w":920,"text":"有些事情明明已经不值得继续，我们却还是不愿停下。\n不是看不到问题，而是已经投入了太多。","fontSize":32,"fontWeight":540,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"text","x":70,"y":420,"w":210,"text":"时间","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":310,"y":420,"w":210,"text":"金钱","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":550,"y":420,"w":210,"text":"精力","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":790,"y":420,"w":210,"text":"期待","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"line","x1":175,"y1":470,"x2":405,"y2":560,"stroke":"#B97855","strokeWidth":2},
+        {"type":"line","x1":415,"y1":470,"x2":490,"y2":550,"stroke":"#B97855","strokeWidth":2},
+        {"type":"line","x1":655,"y1":470,"x2":590,"y2":550,"stroke":"#B97855","strokeWidth":2},
+        {"type":"line","x1":895,"y1":470,"x2":675,"y2":560,"stroke":"#B97855","strokeWidth":2},
+        {"type":"textBox","x":300,"y":548,"w":480,"minHeight":116,"paddingX":26,"paddingY":16,"text":"已经发生、无法收回的成本","fontSize":34,"fontWeight":740,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":676,"x2":540,"y2":760,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":345,"y":774,"w":390,"minHeight":104,"paddingX":22,"paddingY":14,"text":"所以必须继续？","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7","radius":28},
+        {"type":"line","x1":500,"y1":800,"x2":580,"y2":852,"stroke":"#B97855","strokeWidth":4},
+        {"type":"line","x1":580,"y1":800,"x2":500,"y2":852,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":100,"y":930,"w":880,"text":"真正的问题不是过去投入了多少，\n而是我们会不会因为这些投入，便认为自己必须继续。","fontSize":32,"fontWeight":560,"lineHeight":1.52,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":150,"y1":1095,"x2":930,"y2":1095,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":100,"y":1150,"w":880,"text":"过去付出过，\n不代表未来还值得付出。","fontSize":42,"fontWeight":800,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们难以放手？",
+      "titleSize": 56,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":84,"y":232,"w":912,"text":"让人难以放手的，往往不只是已经付出的成本，\n还有我们赋予这些付出的意义。","fontSize":32,"fontWeight":550,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":108,"y1":385,"x2":108,"y2":1012,"stroke":"#879B82","strokeWidth":2,"strokeDasharray":"6 8","opacity":0.6},
+        {"type":"numberedRow","x":78,"y":350,"w":924,"number":"01","text":"不甘心","diameter":60,"gap":28,"numberFontSize":28,"fontSize":36,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":166,"y":430,"w":810,"text":"投入了这么多，现在停下来，好像之前的努力都白费了。\n但继续投入，也未必能得到想要的结果。","fontSize":29,"fontWeight":480,"lineHeight":1.48,"color":"#555A54"},
+        {"type":"numberedRow","x":78,"y":620,"w":924,"number":"02","text":"不愿承认判断可能有误","diameter":60,"gap":28,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":166,"y":700,"w":810,"text":"改变决定，意味着重新审视过去的判断。\n相比承认可能选错了，我们更容易为原来的选择寻找理由。","fontSize":29,"fontWeight":480,"lineHeight":1.48,"color":"#555A54"},
+        {"type":"numberedRow","x":78,"y":890,"w":924,"number":"03","text":"期待下一次就能扭转局面","diameter":60,"gap":28,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":166,"y":970,"w":810,"text":"也许再坚持一下，情况就会好起来。\n但事情真的有变好的可能吗？","fontSize":29,"fontWeight":480,"lineHeight":1.48,"color":"#555A54"},
+        {"type":"text","x":92,"y":1110,"w":896,"text":"这些心理，都可能让人把过去的投入，\n当成继续前进的理由。","fontSize":31,"fontWeight":580,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"text","x":90,"y":1230,"w":900,"text":"过去付出得越多，\n并不意味着未来的成功概率就越高。","fontSize":37,"fontWeight":790,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "别再为过去寻找继续的理由",
+      "titleSize": 54,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":230,"w":920,"text":"面对一个已经投入很多的选择，\n我们很容易把注意力放在无法改变的过去。","fontSize":31,"fontWeight":540,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"text","x":120,"y":345,"w":840,"text":"原来的问题","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":120,"y":395,"w":840,"minHeight":126,"paddingX":32,"paddingY":18,"text":"“我都付出了这么多，\n现在放弃是不是太可惜了？”","fontSize":37,"fontWeight":740,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":535,"x2":540,"y2":620,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":595,"y":553,"w":360,"text":"把判断依据移向未来","fontSize":28,"fontWeight":600,"color":"#718395"},
+        {"type":"text","x":120,"y":640,"w":840,"text":"换一个问题","fontSize":28,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"textBox","x":120,"y":690,"w":840,"minHeight":116,"paddingX":32,"paddingY":18,"text":"“从现在开始，继续投入，还值得吗？”","fontSize":39,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"line","x1":540,"y1":865,"x2":540,"y2":1090,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":80,"y":870,"w":400,"text":"关注过去","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":600,"y":870,"w":400,"text":"关注未来","fontSize":34,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":80,"y":945,"w":400,"text":"已经付出了多少\n放弃是不是可惜","fontSize":30,"fontWeight":520,"lineHeight":1.55,"color":"#555A54","align":"center"},
+        {"type":"text","x":600,"y":945,"w":400,"text":"可能获得什么\n还要承担什么代价","fontSize":30,"fontWeight":520,"lineHeight":1.55,"color":"#555A54","align":"center"},
+        {"type":"line","x1":150,"y1":1125,"x2":930,"y2":1125,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":95,"y":1175,"w":890,"text":"重要的不是证明过去没有选错，\n而是判断：从现在开始，怎样选择才更合理。","fontSize":36,"fontWeight":780,"lineHeight":1.48,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "重大决策前，问自己三个问题",
+      "titleSize": 54,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":82,"y":230,"w":916,"text":"当你因为舍不得过去的付出，而迟迟无法决定时，\n可以试着问自己三个问题。","fontSize":31,"fontWeight":540,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":109,"y1":368,"x2":109,"y2":1032,"stroke":"#879B82","strokeWidth":2,"strokeDasharray":"6 8","opacity":0.6},
+        {"type":"numberedRow","x":78,"y":330,"w":924,"number":"01","text":"如果没有过去的投入，我今天还会做同样的选择吗？","diameter":62,"gap":28,"numberFontSize":28,"fontSize":33,"fontWeight":760,"accent":"#879B82","fill":"none","maxLines":2},
+        {"type":"text","x":168,"y":430,"w":810,"text":"暂时把已经付出的时间、金钱和精力放到一边。\n只看现在的情况，你还愿意继续吗？","fontSize":29,"fontWeight":480,"lineHeight":1.47,"color":"#555A54"},
+        {"type":"numberedRow","x":78,"y":610,"w":924,"number":"02","text":"从现在开始，继续下去还需要付出什么？","diameter":62,"gap":28,"numberFontSize":28,"fontSize":33,"fontWeight":760,"accent":"#718395","fill":"none","maxLines":2},
+        {"type":"text","x":168,"y":710,"w":810,"text":"评估未来需要投入的时间、精力和金钱，\n以及可能获得的收益和需要承担的风险。","fontSize":29,"fontWeight":480,"lineHeight":1.47,"color":"#555A54"},
+        {"type":"numberedRow","x":78,"y":890,"w":924,"number":"03","text":"如果继续下去，我会失去哪些其他机会？","diameter":62,"gap":28,"numberFontSize":28,"fontSize":33,"fontWeight":760,"accent":"#B97855","fill":"none","maxLines":2},
+        {"type":"text","x":168,"y":990,"w":810,"text":"继续投入更多资源，也意味着暂时放弃其他可能。\n还要看这件事是否值得占用未来的资源。","fontSize":29,"fontWeight":480,"lineHeight":1.47,"color":"#555A54"},
+        {"type":"line","x1":150,"y1":1130,"x2":930,"y2":1130,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":90,"y":1178,"w":900,"text":"目的不是让你轻易放弃，\n而是重新审视：这个选择本身是否值得继续。","fontSize":36,"fontWeight":780,"lineHeight":1.46,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "止损，不等于否定过去",
+      "titleSize": 56,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":153,"y":65,"w":70,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":82,"y":232,"w":916,"text":"理解沉没成本，并不是让我们忽略过去的一切。\n过去留下的经验、能力和信息，都值得保留。","fontSize":31,"fontWeight":540,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":100,"y1":382,"x2":260,"y2":382,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":820,"y1":382,"x2":980,"y2":382,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":280,"y":346,"w":520,"text":"止损  ≠  否定过去","fontSize":40,"fontWeight":800,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":470,"x2":540,"y2":850,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":70,"y":485,"w":400,"text":"可以保留","fontSize":34,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":610,"y":485,"w":400,"text":"需要警惕","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"list","x":105,"y":570,"w":340,"items":["积累的经验","获得的能力","判断未来的信息"],"fontSize":31,"fontWeight":620,"lineHeight":1.45,"rowGap":42,"bulletColor":"#879B82"},
+        {"type":"list","x":620,"y":565,"w":370,"items":["因为已经投入，\n所以不允许自己改变","为了证明没错，\n继续追加成本","期待过去得到补偿，\n拒绝重新评估现实"],"fontSize":28,"fontWeight":560,"lineHeight":1.4,"rowGap":24,"bulletColor":"#B97855","bulletAlign":"block"},
+        {"type":"line","x1":140,"y1":895,"x2":940,"y2":895,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"4 8","opacity":0.72},
+        {"type":"text","x":100,"y":940,"w":880,"text":"一件事情暂时没有结果，\n并不代表它一定不值得坚持。","fontSize":35,"fontWeight":740,"lineHeight":1.48,"color":"#252724","align":"center"},
+        {"type":"text","x":105,"y":1065,"w":870,"text":"如果困难只是阶段性的，未来收益仍然合理，\n并且有足够的理由继续，继续投入也可能是正确选择。","fontSize":30,"fontWeight":520,"lineHeight":1.5,"color":"#555A54","align":"center"},
+        {"type":"line","x1":160,"y1":1195,"x2":920,"y2":1195,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":90,"y":1235,"w":900,"text":"保留过去带来的经验，\n重新评估未来的选择。","fontSize":39,"fontWeight":800,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "过去的付出，不需要用未来偿还",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":82,"y":232,"w":916,"text":"我们总希望认真做过的事情能够有结果。\n于是，继续坚持有时会变成证明当初没有选错的方式。","fontSize":31,"fontWeight":540,"lineHeight":1.5,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":150,"y1":590,"x2":920,"y2":590,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":920,"y1":590,"x2":965,"y2":590,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":220,"cy":590,"r":72,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":154,"y":548,"w":132,"text":"过去的\n投入","fontSize":30,"fontWeight":730,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":590,"r":64,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":484,"y":566,"w":112,"text":"今天","fontSize":32,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"circle","cx":860,"cy":590,"r":72,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":794,"y":548,"w":132,"text":"重新\n选择","fontSize":30,"fontWeight":730,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"path","d":"M 220 666 C 220 725, 255 745, 300 770","stroke":"#B97855","strokeWidth":3,"fill":"none"},
+        {"type":"textBox","x":95,"y":778,"w":330,"minHeight":112,"paddingX":24,"paddingY":16,"text":"留下经验、能力\n与重要信息","fontSize":31,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 540 656 C 540 720, 530 740, 500 775","stroke":"#718395","strokeWidth":3,"fill":"none","strokeDasharray":"8 7"},
+        {"type":"textBox","x":455,"y":778,"w":330,"minHeight":112,"paddingX":24,"paddingY":16,"text":"看清需要，\n修正原来的判断","fontSize":31,"fontWeight":700,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7","radius":28},
+        {"type":"line","x1":145,"y1":960,"x2":935,"y2":960,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":88,"y":1005,"w":904,"text":"过去的付出，可以成为经验，\n但不必成为未来的负担。","fontSize":41,"fontWeight":800,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":96,"y":1150,"w":888,"text":"不必为了证明当初没有选错，让今天的自己继续承担代价。\n成熟的决策，是在看清现实之后，依然有能力重新选择。","fontSize":31,"fontWeight":540,"lineHeight":1.52,"color":"#4F544F","align":"center"}
+      ]
+    }
+  ]
+}
