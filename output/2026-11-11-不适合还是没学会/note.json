@@ -1,0 +1,286 @@
+{
+  "meta": {
+    "topic": "不适合还是还没学会",
+    "publishTitle": "不适合，还是还没学会？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "做不好不能直接证明不适合；先从学习条件、进步轨迹和个人匹配三方面收集持续证据，再决定继续学习还是调整方向。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "不适合，还是还没学会？",
+      "titleSize": 70,
+      "subtitle": "一次做不好，不等于不适合。\n也可能只是还没学会。",
+      "subtitleY": 265,
+      "subtitleSize": 28,
+      "elements": [
+        {"type":"textBox","x":310,"y":390,"w":460,"minHeight":78,"paddingX":24,"paddingY":12,"text":"暂时做不好","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":540,"y1":478,"x2":540,"y2":525,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":300,"y":520,"w":480,"text":"先收集三类证据","fontSize":32,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":194,"y1":590,"x2":886,"y2":590,"stroke":"#A7AAA5","strokeWidth":2},
+        {"type":"line","x1":194,"y1":590,"x2":194,"y2":610,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":575,"x2":540,"y2":610,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":886,"y1":590,"x2":886,"y2":610,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":48,"y":610,"w":292,"h":225,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":72,"y":637,"w":244,"text":"学习条件","fontSize":32,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"line","x1":82,"y1":690,"x2":306,"y2":690,"stroke":"#718395","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":72,"y":712,"w":244,"text":"基础是否扎实\n方法是否合适\n反馈是否及时","fontSize":28,"fontWeight":560,"lineHeight":1.45,"align":"center"},
+
+        {"type":"rect","x":394,"y":610,"w":292,"h":225,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"text","x":418,"y":637,"w":244,"text":"进步轨迹","fontSize":32,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":428,"y1":690,"x2":652,"y2":690,"stroke":"#B97855","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":418,"y":712,"w":244,"text":"理解是否更快\n错误是否减少\n能否独立应用","fontSize":28,"fontWeight":560,"lineHeight":1.45,"align":"center"},
+
+        {"type":"rect","x":740,"y":610,"w":292,"h":225,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":764,"y":637,"w":244,"text":"个人匹配","fontSize":32,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"line","x1":774,"y1":690,"x2":998,"y2":690,"stroke":"#879B82","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":764,"y":712,"w":244,"text":"是否愿意投入\n优势是否匹配\n价值与环境匹配吗","fontSize":28,"fontWeight":560,"lineHeight":1.45,"align":"center"},
+
+        {"type":"line","x1":194,"y1":835,"x2":194,"y2":870,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":540,"y1":835,"x2":540,"y2":870,"stroke":"#B97855","strokeWidth":2},
+        {"type":"line","x1":886,"y1":835,"x2":886,"y2":870,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":194,"y1":870,"x2":886,"y2":870,"stroke":"#A7AAA5","strokeWidth":2},
+        {"type":"arrow","x1":540,"y1":870,"x2":540,"y2":910,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":290,"y":910,"w":500,"minHeight":78,"paddingX":24,"paddingY":12,"text":"依据持续证据判断","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"line","x1":540,"y1":998,"x2":540,"y2":1020,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":1020,"x2":810,"y2":1020,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":270,"y1":1020,"x2":270,"y2":1045,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":810,"y1":1020,"x2":810,"y2":1045,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":70,"y":1045,"w":400,"h":190,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"text","x":98,"y":1072,"w":344,"text":"还没学会","fontSize":36,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":110,"y1":1125,"x2":430,"y2":1125,"stroke":"#718395","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":98,"y":1144,"w":344,"text":"有进步，或条件可以调整","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"text","x":98,"y":1190,"w":344,"text":"继续学习 / 调整方法","fontSize":30,"fontWeight":760,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":610,"y":1045,"w":400,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"text","x":638,"y":1072,"w":344,"text":"可能不适合","fontSize":36,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":650,"y1":1125,"x2":970,"y2":1125,"stroke":"#879B82","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":638,"y":1144,"w":344,"text":"合理尝试后仍长期不匹配","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"text","x":638,"y":1190,"w":344,"text":"考虑调整方向","fontSize":30,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":90,"y":1280,"w":900,"text":"用持续证据判断，不凭一次表现下结论","fontSize":30,"fontWeight":650,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先弄清楚：自己究竟哪里做不好？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":142,"y":68,"w":72,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":230,"w":940,"text":"“不适合表达”，常常是一个过于笼统的判断。","fontSize":34,"fontWeight":560,"align":"center"},
+
+        {"type":"line","x1":475,"y1":535,"x2":215,"y2":410,"stroke":"#9AA59A","strokeWidth":3},
+        {"type":"line","x1":605,"y1":535,"x2":865,"y2":410,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":450,"y1":620,"x2":215,"y2":680,"stroke":"#9AA59A","strokeWidth":3},
+        {"type":"line","x1":630,"y1":620,"x2":865,"y2":680,"stroke":"#9AA59A","strokeWidth":3},
+        {"type":"line","x1":540,"y1":700,"x2":540,"y2":830,"stroke":"#9AA59A","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":610,"r":90,"fill":"none","stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":460,"y":580,"w":160,"text":"表达能力","fontSize":34,"fontWeight":780,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":70,"y":350,"w":290,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":92,"y":370,"w":246,"text":"信息理解","fontSize":31,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":92,"y":416,"w":246,"text":"理解对方的问题","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"rect","x":720,"y":350,"w":290,"h":120,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":742,"y":370,"w":246,"text":"逻辑组织","fontSize":31,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":742,"y":416,"w":246,"text":"把想法整理清楚","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"rect","x":70,"y":620,"w":290,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":92,"y":640,"w":246,"text":"语言组织","fontSize":31,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":92,"y":686,"w":246,"text":"准确表达意思","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"rect","x":720,"y":620,"w":290,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":742,"y":640,"w":246,"text":"临场反应","fontSize":31,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":742,"y":686,"w":246,"text":"及时回应变化","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"rect","x":395,"y":830,"w":290,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":417,"y":850,"w":246,"text":"沟通互动","fontSize":31,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":417,"y":896,"w":246,"text":"理解对方的反馈","fontSize":28,"fontWeight":520,"align":"center"},
+
+        {"type":"textBox","x":120,"y":995,"w":840,"minHeight":92,"paddingX":28,"paddingY":16,"text":"如果只是逻辑组织不足  →  针对训练结构化思考","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"text","x":70,"y":1130,"w":940,"text":"局部能力的不足，不等于整体能力的缺失。","fontSize":38,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":90,"y":1210,"w":900,"text":"先找到真正的问题，才知道应该从哪里开始改变。","fontSize":32,"fontWeight":560,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "再检查：自己真的掌握了正确的方法吗？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":142,"y":68,"w":72,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":230,"w":940,"text":"低效努力的问题，不是没有重复，而是没有反馈和调整。","fontSize":34,"fontWeight":560,"align":"center"},
+        {"type":"text","x":70,"y":315,"w":940,"text":"看起来一直在练习","fontSize":31,"fontWeight":760,"color":"#718395","align":"center"},
+
+        {"type":"textBox","x":55,"y":370,"w":280,"minHeight":96,"text":"想到哪里\n说到哪里","fontSize":29,"fontWeight":650,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6","radius":24},
+        {"type":"arrow","x1":335,"y1":418,"x2":390,"y2":418,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":390,"y":370,"w":300,"minHeight":96,"text":"说完之后\n不分析问题","fontSize":29,"fontWeight":650,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6","radius":24},
+        {"type":"arrow","x1":690,"y1":418,"x2":745,"y2":418,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":745,"y":370,"w":280,"minHeight":96,"text":"下次依然\n采用原方式","fontSize":29,"fontWeight":650,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6","radius":24},
+        {"type":"path","d":"M 885 466 C 885 535, 195 535, 195 466","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6","fill":"none"},
+        {"type":"arrow","x1":195,"y1":492,"x2":195,"y2":466,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":250,"y":520,"w":580,"text":"看似练习，实际上只是在重复","fontSize":30,"fontWeight":650,"color":"#718395","align":"center"},
+
+        {"type":"line","x1":110,"y1":600,"x2":970,"y2":600,"stroke":"#A7AAA5","strokeWidth":2,"opacity":0.6},
+        {"type":"text","x":70,"y":630,"w":940,"text":"真正有效的学习","fontSize":32,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"textBox","x":48,"y":695,"w":220,"minHeight":88,"text":"明确目标","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":268,"y1":739,"x2":288,"y2":739,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":288,"y":695,"w":220,"minHeight":88,"text":"针对性练习","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":508,"y1":739,"x2":528,"y2":739,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":528,"y":695,"w":220,"minHeight":88,"text":"获取反馈","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":748,"y1":739,"x2":768,"y2":739,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":768,"y":695,"w":264,"minHeight":88,"text":"调整方法","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"path","d":"M 900 783 C 900 860, 158 860, 158 783","stroke":"#879B82","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":158,"y1":815,"x2":158,"y2":783,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":280,"y":820,"w":520,"text":"反馈让下一次练习发生变化","fontSize":28,"fontWeight":620,"color":"#879B82","align":"center"},
+
+        {"type":"text","x":70,"y":915,"w":940,"text":"表达练习：先说结论 → 再讲理由 → 最后补充案例","fontSize":32,"fontWeight":700,"align":"center"},
+        {"type":"text","x":90,"y":980,"w":900,"text":"练习后再观察：别人是否更容易理解自己的意思？","fontSize":30,"fontWeight":520,"color":"#555A54","align":"center"},
+        {"type":"text","x":90,"y":1085,"w":900,"text":"学习不是简单地重复，而是通过反馈不断修正自己的不足。","fontSize":33,"fontWeight":650,"align":"center"},
+        {"type":"text","x":90,"y":1190,"w":900,"text":"没有经过有效训练，\n就很难凭当前表现判断自己是否适合。","fontSize":37,"fontWeight":800,"lineHeight":1.35,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不只看结果，更要观察进步轨迹",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":142,"y":68,"w":72,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":230,"w":940,"text":"刚开始表现不好很正常，更值得关注的是变化有没有发生。","fontSize":34,"fontWeight":560,"align":"center"},
+
+        {"type":"text","x":70,"y":325,"w":150,"text":"观察什么","fontSize":29,"fontWeight":760,"color":"#718395"},
+        {"type":"text","x":255,"y":325,"w":285,"text":"最初","fontSize":29,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":610,"y":325,"w":400,"text":"现在","fontSize":29,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"line","x1":70,"y1":370,"x2":1010,"y2":370,"stroke":"#718395","strokeWidth":2,"opacity":0.65},
+
+        {"type":"text","x":70,"y":395,"w":160,"text":"理解问题","fontSize":30,"fontWeight":700},
+        {"type":"text","x":250,"y":395,"w":290,"text":"需要更多时间","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"arrow","x1":545,"y1":415,"x2":600,"y2":415,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":610,"y":395,"w":400,"text":"是否比以前更快？","fontSize":30,"fontWeight":620,"align":"center"},
+        {"type":"line","x1":70,"y1":470,"x2":1010,"y2":470,"stroke":"#A7AAA5","strokeWidth":1},
+
+        {"type":"text","x":70,"y":495,"w":160,"text":"发现问题","fontSize":30,"fontWeight":700},
+        {"type":"text","x":250,"y":495,"w":290,"text":"常常察觉不到","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"arrow","x1":545,"y1":515,"x2":600,"y2":515,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":610,"y":495,"w":400,"text":"能否主动察觉？","fontSize":30,"fontWeight":620,"align":"center"},
+        {"type":"line","x1":70,"y1":570,"x2":1010,"y2":570,"stroke":"#A7AAA5","strokeWidth":1},
+
+        {"type":"text","x":70,"y":595,"w":160,"text":"重复错误","fontSize":30,"fontWeight":700},
+        {"type":"text","x":250,"y":595,"w":290,"text":"曾经反复出现","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"arrow","x1":545,"y1":615,"x2":600,"y2":615,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":610,"y":595,"w":400,"text":"是否逐渐减少？","fontSize":30,"fontWeight":620,"align":"center"},
+        {"type":"line","x1":70,"y1":670,"x2":1010,"y2":670,"stroke":"#A7AAA5","strokeWidth":1},
+
+        {"type":"text","x":70,"y":695,"w":160,"text":"完成任务","fontSize":30,"fontWeight":700},
+        {"type":"text","x":250,"y":695,"w":290,"text":"需要别人帮助","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"arrow","x1":545,"y1":715,"x2":600,"y2":715,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":610,"y":695,"w":400,"text":"能否独立完成？","fontSize":30,"fontWeight":620,"align":"center"},
+        {"type":"line","x1":70,"y1":770,"x2":1010,"y2":770,"stroke":"#A7AAA5","strokeWidth":1},
+
+        {"type":"text","x":70,"y":795,"w":160,"text":"应用方法","fontSize":30,"fontWeight":700},
+        {"type":"text","x":250,"y":795,"w":290,"text":"只会原有场景","fontSize":28,"fontWeight":520,"align":"center"},
+        {"type":"arrow","x1":545,"y1":815,"x2":600,"y2":815,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":610,"y":795,"w":400,"text":"能否用到新场景？","fontSize":30,"fontWeight":620,"align":"center"},
+        {"type":"line","x1":70,"y1":870,"x2":1010,"y2":870,"stroke":"#718395","strokeWidth":2,"opacity":0.65},
+
+        {"type":"text","x":80,"y":920,"w":920,"text":"练习表达一段时间后，也许还不能出口成章，但你已经能够：","fontSize":30,"fontWeight":560,"align":"center"},
+        {"type":"text","x":70,"y":995,"w":940,"text":"提前整理思路  ·  发现逻辑漏洞  ·  更准确说明观点","fontSize":32,"fontWeight":720,"color":"#879B82","align":"center"},
+        {"type":"text","x":70,"y":1065,"w":940,"text":"这就是进步。","fontSize":34,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":80,"y":1165,"w":920,"text":"不要只看自己距离优秀还有多远，\n也要看看自己距离最初的起点走了多远。","fontSize":37,"fontWeight":800,"lineHeight":1.4,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "除了能力，还要考虑自己是否匹配",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":142,"y":68,"w":72,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"textBox","x":70,"y":245,"w":400,"minHeight":92,"text":"能不能学会","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":492,"y":265,"w":96,"text":"≠","fontSize":44,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":610,"y":245,"w":400,"minHeight":92,"text":"适不适合长期做","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":280,"y":365,"w":520,"text":"这是两个不同的问题","fontSize":30,"fontWeight":650,"color":"#555A54","align":"center"},
+
+        {"type":"line","x1":470,"y1":635,"x2":415,"y2":570,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":610,"y1":635,"x2":665,"y2":570,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":470,"y1":755,"x2":415,"y2":820,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":610,"y1":755,"x2":665,"y2":820,"stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":695,"r":88,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":460,"y":665,"w":160,"text":"长期匹配","fontSize":34,"fontWeight":780,"color":"#B97855","align":"center"},
+
+        {"type":"rect","x":60,"y":480,"w":360,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":82,"y":502,"w":316,"text":"兴趣","fontSize":32,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":82,"y":548,"w":316,"text":"愿意持续了解和探索\n而不只是喜欢结果","fontSize":28,"fontWeight":520,"lineHeight":1.35,"align":"center"},
+
+        {"type":"rect","x":660,"y":480,"w":360,"h":150,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":682,"y":502,"w":316,"text":"能力","fontSize":32,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":682,"y":548,"w":316,"text":"自己的优势\n是否匹配核心要求","fontSize":28,"fontWeight":520,"lineHeight":1.35,"align":"center"},
+
+        {"type":"rect","x":60,"y":760,"w":360,"h":150,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":82,"y":782,"w":316,"text":"价值观","fontSize":32,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":82,"y":828,"w":316,"text":"是否符合自己\n真正看重的东西","fontSize":28,"fontWeight":520,"lineHeight":1.35,"align":"center"},
+
+        {"type":"rect","x":660,"y":760,"w":360,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":682,"y":782,"w":316,"text":"环境","fontSize":32,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":682,"y":828,"w":316,"text":"资源、条件和工作方式\n是否支持自己做好它","fontSize":28,"fontWeight":520,"lineHeight":1.35,"align":"center"},
+
+        {"type":"text","x":120,"y":970,"w":260,"text":"方法不对","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":390,"y1":990,"x2":620,"y2":990,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":650,"y":970,"w":310,"text":"调整方法","fontSize":30,"fontWeight":700,"color":"#718395","align":"center"},
+
+        {"type":"text","x":120,"y":1055,"w":260,"text":"资源不足","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":390,"y1":1075,"x2":620,"y2":1075,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":650,"y":1055,"w":310,"text":"改善条件","fontSize":30,"fontWeight":700,"color":"#879B82","align":"center"},
+
+        {"type":"text","x":120,"y":1140,"w":260,"text":"长期不匹配","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":390,"y1":1160,"x2":620,"y2":1160,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":650,"y":1140,"w":310,"text":"考虑其他方向","fontSize":30,"fontWeight":700,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":80,"y":1235,"w":920,"text":"认识自己的特点，不是限制自己，\n而是为了更合理地发挥自己的能力。","fontSize":34,"fontWeight":800,"lineHeight":1.35,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的成长，也包括学会判断",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":70,"y":230,"w":940,"text":"既不轻易放弃，也不盲目坚持。给自己一次有依据的验证。","fontSize":34,"fontWeight":560,"align":"center"},
+
+        {"type":"textBox","x":65,"y":340,"w":170,"minHeight":92,"text":"找到\n具体不足","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":235,"y1":386,"x2":260,"y2":386,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":260,"y":340,"w":170,"minHeight":92,"text":"选择\n合适方法","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":430,"y1":386,"x2":455,"y2":386,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":455,"y":340,"w":170,"minHeight":92,"text":"进行\n针对练习","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":625,"y1":386,"x2":650,"y2":386,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":650,"y":340,"w":170,"minHeight":92,"text":"主动\n获取反馈","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"arrow","x1":820,"y1":386,"x2":845,"y2":386,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":845,"y":340,"w":170,"minHeight":92,"text":"观察\n变化","fontSize":28,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"path","d":"M 930 432 L 930 505 L 540 505","stroke":"#B97855","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":540,"y1":505,"x2":540,"y2":565,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"circle","cx":540,"cy":650,"r":85,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":455,"y":620,"w":170,"text":"有进步吗？","fontSize":33,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"path","d":"M 480 710 L 270 770","stroke":"#879B82","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":270,"y1":770,"x2":270,"y2":800,"stroke":"#879B82","strokeWidth":3},
+        {"type":"path","d":"M 600 710 L 810 770","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":810,"y1":770,"x2":810,"y2":800,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":70,"y":800,"w":400,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":95,"y":826,"w":350,"text":"有进步","fontSize":33,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":115,"y1":875,"x2":425,"y2":875,"stroke":"#879B82","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":95,"y":892,"w":350,"text":"继续探索自己的潜力","fontSize":29,"fontWeight":600,"align":"center"},
+
+        {"type":"rect","x":610,"y":800,"w":400,"h":150,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":635,"y":826,"w":350,"text":"没有进步","fontSize":33,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":655,"y1":875,"x2":965,"y2":875,"stroke":"#718395","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":635,"y":892,"w":350,"text":"先检查方法和条件","fontSize":29,"fontWeight":600,"align":"center"},
+        {"type":"arrow","x1":810,"y1":950,"x2":810,"y2":985,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":610,"y":985,"w":400,"minHeight":82,"text":"调整后，再次验证","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6","radius":26},
+
+        {"type":"arrow","x1":810,"y1":1077,"x2":810,"y2":1110,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":140,"y":1110,"w":800,"minHeight":88,"paddingX":30,"paddingY":16,"text":"多轮合理尝试后，仍长期不匹配  →  坦然调整方向","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"text","x":70,"y":1230,"w":940,"text":"成长不只是不断突破自己的能力边界，也包括逐渐认识自己的特点。\n既要有相信自己能够改变的勇气，也要有承认不匹配、重新选择的清醒。\n人生不是为了证明自己什么都能做好，而是为了找到真正值得投入的方向。","fontSize":28,"fontWeight":650,"lineHeight":1.35,"color":"#555A54","align":"center"}
+      ]
+    }
+  ]
+}
