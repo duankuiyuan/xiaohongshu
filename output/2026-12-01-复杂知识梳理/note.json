@@ -1,0 +1,264 @@
+{
+  "meta": {
+    "topic": "复杂知识梳理",
+    "publishTitle": "面对一个复杂的知识点，如何将其理清楚？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明复杂知识为什么会显得混乱，并展示从找到核心问题到建立关系、检验理解的完整梳理过程。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "面对一个复杂的知识点，\n如何将其理清楚？",
+      "titleSize": 63,
+      "subtitle": "不是记得更多，而是理清关系",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"textBox","x":180,"y":430,"w":720,"minHeight":78,"text":"复杂知识","fontSize":38,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":540,"y1":508,"x2":540,"y2":552,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"image","src":"./cover-colored-lines.png","x":0,"y":0,"w":1080,"h":1440,"fit":"contain","radius":0},
+        {"type":"arrow","x1":540,"y1":625,"x2":540,"y2":662,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":170,"y":680,"w":740,"minHeight":82,"text":"找到核心问题","fontSize":37,"fontWeight":900,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":540,"y1":762,"x2":540,"y2":804,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"line","x1":170,"y1":842,"x2":350,"y2":842,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":350,"y":815,"w":380,"text":"识别信息组成","fontSize":36,"fontWeight":880,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":730,"y1":842,"x2":910,"y2":842,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":875,"x2":540,"y2":910,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":190,"y":928,"w":700,"minHeight":82,"text":"建立逻辑关系","fontSize":37,"fontWeight":900,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":540,"y1":1010,"x2":540,"y2":1050,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"arrow","x1":540,"y1":1120,"x2":540,"y2":1152,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"relationRow","x":80,"y":1175,"w":920,"fontSize":32,"fontWeight":900,"lineHeight":1.3,"items":[{"text":"零散知识","w":230,"color":"#718395"},{"text":"清晰结构","w":240,"color":"#879B82"},{"text":"理解并运用","w":260,"color":"#B97855"}],"arrows":[{"w":95,"paddingX":18,"stroke":"#879B82","strokeWidth":3.5},{"w":95,"paddingX":18,"stroke":"#B97855","strokeWidth":3.5}]}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么知识点单独看懂了，放在一起却很乱？",
+      "titleSize": 47,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":268,"w":940,"text":"学习复杂知识时，常见的困难不是某一项完全不懂：","fontSize":30,"fontWeight":620,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"line","x1":78,"y1":350,"x2":78,"y2":452,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":105,"y":344,"w":400,"text":"定义能记住\n却不知道它和其他概念的关系","fontSize":29,"fontWeight":690,"lineHeight":1.42,"color":"#252724","maxLines":2},
+        {"type":"line","x1":568,"y1":350,"x2":568,"y2":452,"stroke":"#718395","strokeWidth":5},
+        {"type":"text","x":595,"y":344,"w":400,"text":"公式会背\n却不知道它是怎样推导出来的","fontSize":29,"fontWeight":690,"lineHeight":1.42,"color":"#252724","maxLines":2},
+        {"type":"line","x1":78,"y1":500,"x2":78,"y2":602,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":105,"y":494,"w":400,"text":"每个性质都能理解\n遇到综合题却不会运用","fontSize":29,"fontWeight":690,"lineHeight":1.42,"color":"#252724","maxLines":2},
+        {"type":"line","x1":568,"y1":500,"x2":568,"y2":602,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":595,"y":494,"w":400,"text":"听老师讲时很清楚\n自己重新梳理却无从下手","fontSize":29,"fontWeight":690,"lineHeight":1.42,"color":"#252724","maxLines":2},
+        {"type":"arrow","x1":540,"y1":635,"x2":540,"y2":680,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":145,"y":700,"w":790,"minHeight":90,"text":"共同缺口：还没有建立知识内部的逻辑关系","fontSize":34,"fontWeight":880,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":90,"y":835,"w":900,"text":"真正理清一个知识点，要能回答四个问题","fontSize":33,"fontWeight":850,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":910,"x2":540,"y2":1195,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":105,"y1":1050,"x2":975,"y2":1050,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":920,"w":90,"text":"01","fontSize":42,"fontWeight":920,"color":"#879B82","maxLines":1},
+        {"type":"text","x":175,"y":922,"w":320,"text":"它要解决\n什么问题？","fontSize":31,"fontWeight":820,"lineHeight":1.35,"color":"#252724","maxLines":2},
+        {"type":"text","x":575,"y":920,"w":90,"text":"02","fontSize":42,"fontWeight":920,"color":"#718395","maxLines":1},
+        {"type":"text","x":660,"y":922,"w":320,"text":"它由哪些\n内容组成？","fontSize":31,"fontWeight":820,"lineHeight":1.35,"color":"#252724","maxLines":2},
+        {"type":"text","x":90,"y":1080,"w":90,"text":"03","fontSize":42,"fontWeight":920,"color":"#B97855","maxLines":1},
+        {"type":"text","x":175,"y":1082,"w":320,"text":"这些内容之间\n有什么关系？","fontSize":31,"fontWeight":820,"lineHeight":1.35,"color":"#252724","maxLines":2},
+        {"type":"text","x":575,"y":1080,"w":90,"text":"04","fontSize":42,"fontWeight":920,"color":"#879B82","maxLines":1},
+        {"type":"text","x":660,"y":1082,"w":320,"text":"它们如何共同\n解决实际问题？","fontSize":31,"fontWeight":820,"lineHeight":1.35,"color":"#252724","maxLines":2},
+        {"type":"text","x":90,"y":1240,"w":900,"text":"不是把所有内容都记下来，而是看清组成、关系与用途。","fontSize":31,"fontWeight":820,"color":"#555A54","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：找到知识点要解决的核心问题",
+      "titleSize": 48,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":80,"y":222,"w":920,"text":"面对复杂知识，不要一开始就急着背定义、记公式。","fontSize":31,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"text","x":65,"y":305,"w":950,"text":"一般式  ｜  顶点式  ｜  对称轴  ｜  最值  ｜  图像性质","fontSize":30,"fontWeight":780,"color":"#718395","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":365,"x2":540,"y2":405,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":110,"y":420,"w":860,"text":"先问自己：","fontSize":29,"fontWeight":780,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"textBox","x":90,"y":475,"w":900,"minHeight":175,"paddingX":34,"paddingY":20,"text":"给定一个二次函数，如何判断它的图像特征、变化规律和最值？\n又如何利用它解决实际问题？","fontSize":34,"fontWeight":880,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":540,"y1":650,"x2":540,"y2":705,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":90,"y":720,"w":900,"text":"核心问题，为后面的概念、公式和性质提供共同方向","fontSize":31,"fontWeight":800,"color":"#252724","align":"center","maxLines":1},
+        {"type":"relationRow","x":90,"y":805,"w":900,"fontSize":29,"fontWeight":850,"lineHeight":1.32,"items":[{"text":"概念｜公式｜性质","w":270,"color":"#718395"},{"text":"共同回答","w":150,"color":"#879B82"},{"text":"图像特征｜变化规律\n最值｜实际问题","w":320,"color":"#B97855"}],"arrows":[{"w":80,"paddingX":12,"stroke":"#879B82","strokeWidth":3.5},{"w":80,"paddingX":12,"stroke":"#B97855","strokeWidth":3.5}]},
+        {"type":"line","x1":120,"y1":980,"x2":960,"y2":980,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":100,"y":1025,"w":880,"text":"各种内容不再互不相关，\n而是在共同回答同一个问题。","fontSize":35,"fontWeight":850,"lineHeight":1.42,"color":"#B97855","align":"center","maxLines":2},
+        {"type":"relationRow","x":100,"y":1170,"w":880,"fontSize":31,"fontWeight":860,"items":[{"text":"内容多而杂","w":210,"color":"#718395"},{"text":"方向明确","w":190,"color":"#879B82"},{"text":"彼此相关","w":210,"color":"#B97855"}],"arrows":[{"w":135,"paddingX":22,"stroke":"#879B82","strokeWidth":3.5},{"w":135,"paddingX":22,"stroke":"#B97855","strokeWidth":3.5}]}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：识别知识中的不同信息",
+      "titleSize": 49,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"03","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":220,"w":940,"text":"找到核心问题后，把混在一起的信息区分清楚。","fontSize":30,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+
+        {"type":"text","x":72,"y":300,"w":82,"text":"01","fontSize":43,"fontWeight":930,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":175,"y":292,"w":300,"text":"概念与定义","fontSize":34,"fontWeight":900,"color":"#252724","maxLines":1},
+        {"type":"text","x":520,"y":296,"w":460,"text":"它是什么？","fontSize":30,"fontWeight":800,"color":"#879B82","align":"right","maxLines":1},
+        {"type":"text","x":175,"y":345,"w":805,"text":"明确研究对象的含义、定义和适用条件。","fontSize":28,"fontWeight":600,"color":"#555A54","maxLines":1},
+        {"type":"line","x1":175,"y1":395,"x2":980,"y2":395,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":72,"y":450,"w":82,"text":"02","fontSize":43,"fontWeight":930,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":175,"y":442,"w":300,"text":"条件与前提","fontSize":34,"fontWeight":900,"color":"#252724","maxLines":1},
+        {"type":"text","x":520,"y":446,"w":460,"text":"在什么情况下成立？","fontSize":30,"fontWeight":800,"color":"#718395","align":"right","maxLines":1},
+        {"type":"text","x":175,"y":495,"w":805,"text":"明确结论需要满足哪些条件，哪些条件不能改变。","fontSize":28,"fontWeight":600,"color":"#555A54","maxLines":1},
+        {"type":"line","x1":175,"y1":545,"x2":980,"y2":545,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":72,"y":600,"w":82,"text":"03","fontSize":43,"fontWeight":930,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":175,"y":592,"w":300,"text":"原理与机制","fontSize":34,"fontWeight":900,"color":"#252724","maxLines":1},
+        {"type":"text","x":520,"y":596,"w":460,"text":"为什么会这样？","fontSize":30,"fontWeight":800,"color":"#B97855","align":"right","maxLines":1},
+        {"type":"text","x":175,"y":645,"w":805,"text":"找到现象或结论背后的原因，理解它如何产生。","fontSize":28,"fontWeight":600,"color":"#555A54","maxLines":1},
+        {"type":"line","x1":175,"y1":695,"x2":980,"y2":695,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":72,"y":750,"w":82,"text":"04","fontSize":43,"fontWeight":930,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":175,"y":742,"w":300,"text":"规律与结论","fontSize":34,"fontWeight":900,"color":"#252724","maxLines":1},
+        {"type":"text","x":520,"y":746,"w":460,"text":"能够得到什么？","fontSize":30,"fontWeight":800,"color":"#879B82","align":"right","maxLines":1},
+        {"type":"text","x":175,"y":795,"w":805,"text":"梳理从原理中推导出来的性质、公式和规律。","fontSize":28,"fontWeight":600,"color":"#555A54","maxLines":1},
+        {"type":"line","x1":175,"y1":845,"x2":980,"y2":845,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":72,"y":900,"w":82,"text":"05","fontSize":43,"fontWeight":930,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":175,"y":892,"w":300,"text":"应用与限制","fontSize":34,"fontWeight":900,"color":"#252724","maxLines":1},
+        {"type":"text","x":520,"y":896,"w":460,"text":"能够解决什么问题？","fontSize":30,"fontWeight":800,"color":"#718395","align":"right","maxLines":1},
+        {"type":"text","x":175,"y":945,"w":805,"text":"明确使用场景，以及它不能直接解决哪些问题。","fontSize":28,"fontWeight":600,"color":"#555A54","maxLines":1},
+
+        {"type":"textBox","x":95,"y":1055,"w":890,"minHeight":175,"paddingX":30,"paddingY":20,"text":"不是每个知识点都必须机械地包含这五类内容。\n要根据具体知识的特点进行识别。","fontSize":31,"fontWeight":780,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"8 6","radius":26},
+        {"type":"text","x":100,"y":1260,"w":880,"text":"目的：把混在一起的信息区分清楚。","fontSize":32,"fontWeight":880,"color":"#B97855","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：建立知识之间的逻辑关系",
+      "titleSize": 48,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"04","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"line","x1":62,"y1":228,"x2":282,"y2":228,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":62,"y":248,"w":220,"text":"前提关系","fontSize":30,"fontWeight":900,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":62,"y":300,"w":220,"text":"哪些条件决定\n结论能否成立？","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":310,"y1":228,"x2":530,"y2":228,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":310,"y":248,"w":220,"text":"因果关系","fontSize":30,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":310,"y":300,"w":220,"text":"为什么会产生\n这样的结果？","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":558,"y1":228,"x2":778,"y2":228,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":558,"y":248,"w":220,"text":"推导关系","fontSize":30,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":558,"y":300,"w":220,"text":"结论怎样从\n前面推导出来？","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":806,"y1":228,"x2":1026,"y2":228,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":806,"y":248,"w":220,"text":"应用关系","fontSize":30,"fontWeight":900,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":806,"y":300,"w":220,"text":"这个知识能帮助\n解决什么问题？","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":80,"y1":420,"x2":1000,"y2":420,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"textBox","x":250,"y":465,"w":580,"minHeight":88,"text":"一般式  y=ax²+bx+c（a≠0）","fontSize":34,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":540,"y1":553,"x2":540,"y2":607,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"line","x1":285,"y1":625,"x2":795,"y2":625,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":285,"y1":625,"x2":285,"y2":698,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"arrow","x1":795,"y1":625,"x2":795,"y2":698,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":75,"y":645,"w":420,"text":"配方变形","fontSize":29,"fontWeight":820,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":585,"y":645,"w":420,"text":"令 y=0","fontSize":29,"fontWeight":820,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"textBox","x":70,"y":715,"w":430,"minHeight":86,"text":"顶点式  y=a(x-h)²+k","fontSize":31,"fontWeight":880,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"textBox","x":580,"y":715,"w":430,"minHeight":86,"text":"一元二次方程","fontSize":31,"fontWeight":880,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":85,"y":835,"w":400,"text":"a 决定开口方向\n（h，k）决定顶点位置\nx=h 是对称轴\n结合开口方向和定义域判断最值","fontSize":28,"fontWeight":680,"lineHeight":1.48,"color":"#555A54","align":"center","maxLines":4},
+        {"type":"arrow","x1":795,"y1":801,"x2":795,"y2":842,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":645,"y":860,"w":300,"minHeight":72,"text":"求出方程的根","fontSize":29,"fontWeight":820,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":20},
+        {"type":"arrow","x1":795,"y1":932,"x2":795,"y2":973,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"textBox","x":620,"y":990,"w":350,"minHeight":78,"text":"得到与 x 轴的交点","fontSize":29,"fontWeight":820,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":20},
+        {"type":"line","x1":100,"y1":1135,"x2":980,"y2":1135,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":1175,"w":900,"text":"两条关系从同一个一般式出发：\n一条看图像性质，一条连接方程与交点。","fontSize":32,"fontWeight":760,"lineHeight":1.42,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":90,"y":1280,"w":900,"text":"公式 ｜ 图像 ｜ 性质 ｜ 方程，由此形成联系","fontSize":33,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用一个具体例子，把知识真正理清楚",
+      "titleSize": 48,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"05","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":225,"w":940,"text":"第一步：改变表达形式","fontSize":31,"fontWeight":880,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"relationRow","x":90,"y":295,"w":900,"fontSize":31,"fontWeight":900,"lineHeight":1.3,"items":[{"text":"y=x²-4x+3","w":230,"color":"#252724"},{"text":"配方","w":145,"color":"#879B82"},{"text":"y=(x-2)²-1","w":260,"color":"#B97855"}],"arrows":[{"w":132,"paddingX":20,"stroke":"#879B82","strokeWidth":3.5},{"w":133,"paddingX":20,"stroke":"#B97855","strokeWidth":3.5}]},
+        {"type":"text","x":100,"y":390,"w":880,"text":"不是单纯变形，而是为了看清函数的图像特征。","fontSize":29,"fontWeight":650,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"line","x1":110,"y1":450,"x2":970,"y2":450,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":480,"w":940,"text":"第二步：从顶点式得到图像性质","fontSize":31,"fontWeight":880,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":100,"y":540,"w":880,"text":"观察  y=(x-2)²-1","fontSize":36,"fontWeight":920,"color":"#252724","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":610,"x2":540,"y2":790,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":115,"y1":700,"x2":965,"y2":700,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":95,"y":620,"w":390,"text":"开口向上\n二次项系数大于0","fontSize":29,"fontWeight":760,"lineHeight":1.38,"color":"#879B82","align":"center","maxLines":2},
+        {"type":"text","x":595,"y":620,"w":390,"text":"顶点\n（2，-1）","fontSize":29,"fontWeight":760,"lineHeight":1.38,"color":"#718395","align":"center","maxLines":2},
+        {"type":"text","x":95,"y":720,"w":390,"text":"对称轴\nx=2","fontSize":29,"fontWeight":760,"lineHeight":1.38,"color":"#B97855","align":"center","maxLines":2},
+        {"type":"text","x":595,"y":720,"w":390,"text":"实数范围内\n最小值是 -1","fontSize":29,"fontWeight":760,"lineHeight":1.38,"color":"#879B82","align":"center","maxLines":2},
+        {"type":"line","x1":110,"y1":825,"x2":970,"y2":825,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":855,"w":940,"text":"第三步：把函数与方程联系起来","fontSize":31,"fontWeight":880,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"relationRow","x":90,"y":930,"w":900,"fontSize":28,"fontWeight":850,"lineHeight":1.34,"items":[{"text":"令 y=0\nx²-4x+3=0","w":155,"color":"#252724"},{"text":"(x-1)(x-3)=0","w":210,"color":"#879B82"},{"text":"x₁=1\nx₂=3","w":150,"color":"#718395"},{"text":"交点（1，0）\n（3，0）","w":220,"color":"#B97855"}],"arrows":[{"w":55,"paddingX":8,"stroke":"#879B82","strokeWidth":3},{"w":55,"paddingX":8,"stroke":"#718395","strokeWidth":3},{"w":55,"paddingX":8,"stroke":"#B97855","strokeWidth":3}]},
+        {"type":"text","x":95,"y":1060,"w":890,"text":"这些性质不必分别死记，\n它们可以从同一个表达式中得到。","fontSize":31,"fontWeight":720,"lineHeight":1.42,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"textBox","x":100,"y":1175,"w":880,"minHeight":120,"paddingX":28,"paddingY":16,"text":"表达式变形看清图像性质；\n令函数值为零，连接一元二次方程。","fontSize":33,"fontWeight":880,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：用三个问题检验自己是否真的理清楚",
+      "titleSize": 46,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"06","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"line","x1":370,"y1":300,"x2":370,"y2":540,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":710,"y1":300,"x2":710,"y2":540,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":55,"y":282,"w":300,"text":"01  能不能\n解释？","fontSize":31,"fontWeight":900,"lineHeight":1.3,"color":"#879B82","align":"center","maxLines":2},
+        {"type":"text","x":70,"y":380,"w":270,"text":"不看书，能否从核心问题出发，讲清组成和关系？","fontSize":28,"fontWeight":620,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":3},
+        {"type":"text","x":390,"y":282,"w":300,"text":"02  能不能\n推导？","fontSize":31,"fontWeight":900,"lineHeight":1.3,"color":"#718395","align":"center","maxLines":2},
+        {"type":"text","x":405,"y":380,"w":270,"text":"不直接背结论，能否重新推导公式和性质？","fontSize":28,"fontWeight":620,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":3},
+        {"type":"text","x":730,"y":282,"w":300,"text":"03  能不能\n判断变化？","fontSize":30,"fontWeight":900,"lineHeight":1.3,"color":"#B97855","align":"center","maxLines":2},
+        {"type":"text","x":745,"y":380,"w":270,"text":"改变某个条件，原来的结论是否还成立？","fontSize":28,"fontWeight":620,"lineHeight":1.45,"color":"#555A54","align":"center","maxLines":3},
+        {"type":"line","x1":90,"y1":575,"x2":990,"y2":575,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":605,"w":920,"text":"把函数中的常数改成 m：","fontSize":30,"fontWeight":780,"color":"#252724","align":"center","maxLines":1},
+        {"type":"relationRow","x":90,"y":665,"w":900,"fontSize":31,"fontWeight":900,"lineHeight":1.3,"items":[{"text":"y=x²-4x+m","w":210,"color":"#252724"},{"text":"配方","w":150,"color":"#879B82"},{"text":"y=(x-2)²+m-4","w":280,"color":"#B97855"}],"arrows":[{"w":130,"paddingX":18,"stroke":"#879B82","strokeWidth":3.5},{"w":130,"paddingX":18,"stroke":"#B97855","strokeWidth":3.5}]},
+        {"type":"line","x1":430,"y1":785,"x2":430,"y2":930,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":70,"y":790,"w":330,"text":"始终不变","fontSize":31,"fontWeight":900,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":70,"y":850,"w":330,"text":"对称轴始终是\nx=2","fontSize":31,"fontWeight":760,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":470,"y":790,"w":540,"text":"随 m 改变","fontSize":31,"fontWeight":900,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":470,"y":850,"w":540,"text":"最小值变成 m-4\n与 x 轴的交点数量也随之改变","fontSize":30,"fontWeight":720,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+        {"type":"line","x1":75,"y1":965,"x2":335,"y2":965,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":410,"y1":965,"x2":670,"y2":965,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":745,"y1":965,"x2":1005,"y2":965,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":75,"y":990,"w":260,"text":"m＜4","fontSize":34,"fontWeight":930,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":75,"y":1050,"w":260,"text":"与 x 轴有\n两个交点","fontSize":29,"fontWeight":680,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":410,"y":990,"w":260,"text":"m＝4","fontSize":34,"fontWeight":930,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":410,"y":1050,"w":260,"text":"与 x 轴有\n一个交点","fontSize":29,"fontWeight":680,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"text","x":745,"y":990,"w":260,"text":"m＞4","fontSize":34,"fontWeight":930,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":745,"y":1050,"w":260,"text":"与 x 轴\n没有交点","fontSize":29,"fontWeight":680,"lineHeight":1.38,"color":"#555A54","align":"center","maxLines":2},
+        {"type":"line","x1":120,"y1":1190,"x2":960,"y2":1190,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":1230,"w":900,"text":"不仅知道原来的结论，还能看懂条件变化与结论变化的关系。","fontSize":31,"fontWeight":850,"color":"#B97855","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "理清一个知识点，是看懂它的内部逻辑",
+      "titleSize": 48,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":80,"y":220,"w":920,"text":"面对复杂知识，不要急着把所有内容都记下来。","fontSize":31,"fontWeight":680,"color":"#555A54","align":"center","maxLines":1},
+        {"type":"line","x1":125,"y1":335,"x2":125,"y2":1010,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"text","x":65,"y":315,"w":120,"text":"01","fontSize":48,"fontWeight":940,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":220,"y":310,"w":760,"text":"找到核心问题","fontSize":36,"fontWeight":920,"color":"#252724","maxLines":1},
+        {"type":"text","x":220,"y":370,"w":760,"text":"先弄清楚：这个知识点究竟要解决什么问题？","fontSize":29,"fontWeight":630,"color":"#555A54","maxLines":1},
+        {"type":"arrow","x1":125,"y1":430,"x2":125,"y2":470,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"text","x":65,"y":485,"w":120,"text":"02","fontSize":48,"fontWeight":940,"color":"#718395","align":"center","maxLines":1},
+        {"type":"text","x":220,"y":480,"w":760,"text":"识别信息组成","fontSize":36,"fontWeight":920,"color":"#252724","maxLines":1},
+        {"type":"text","x":220,"y":540,"w":760,"text":"区分概念、条件、原理、结论、应用与限制。","fontSize":29,"fontWeight":630,"color":"#555A54","maxLines":1},
+        {"type":"arrow","x1":125,"y1":600,"x2":125,"y2":640,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"text","x":65,"y":655,"w":120,"text":"03","fontSize":48,"fontWeight":940,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"text","x":220,"y":650,"w":760,"text":"建立知识之间的联系","fontSize":36,"fontWeight":920,"color":"#252724","maxLines":1},
+        {"type":"text","x":220,"y":710,"w":760,"text":"看清前提、因果、推导和应用关系。","fontSize":29,"fontWeight":630,"color":"#555A54","maxLines":1},
+        {"type":"arrow","x1":125,"y1":770,"x2":125,"y2":810,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"text","x":65,"y":825,"w":120,"text":"04","fontSize":48,"fontWeight":940,"color":"#879B82","align":"center","maxLines":1},
+        {"type":"text","x":220,"y":820,"w":760,"text":"检验自己是否理解","fontSize":36,"fontWeight":920,"color":"#252724","maxLines":1},
+        {"type":"text","x":220,"y":880,"w":760,"text":"尝试解释、重新推导，并判断条件改变后的结论。","fontSize":29,"fontWeight":630,"color":"#555A54","maxLines":1},
+
+        {"type":"line","x1":100,"y1":1030,"x2":980,"y2":1030,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"textBox","x":95,"y":1080,"w":890,"minHeight":190,"paddingX":34,"paddingY":22,"text":"理清一个知识点，\n不是把它整理得更漂亮，\n而是让自己真正看懂它的内部逻辑。","fontSize":36,"fontWeight":920,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28}
+      ]
+    }
+  ]
+}
