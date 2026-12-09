@@ -1,0 +1,627 @@
+{
+  "meta": {
+    "topic": "成长型思维的起点：暂时",
+    "publishTitle": "成长型思维的起点：“暂时”",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "理解“暂时”为什么能阻止一次失败过早变成自我定义"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "成长型思维的起点：“暂时”",
+      "subtitle": "困住我们的常常不是失败，\n而是太早认定“我不行”。",
+      "titleSize": 72,
+      "titleColor": "transparent",
+      "subtitleSize": 32,
+      "subtitleY": 340,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-road.png",
+          "x": 10,
+          "y": 445,
+          "w": 1060,
+          "h": 930,
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 220,
+          "w": 990,
+          "text": "成长型思维的起点：“暂时”",
+          "fontSize": 72,
+          "fontWeight": 750,
+          "lineHeight": 1.25,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总在把“现在”，\n误认为“永远”",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 330,
+          "w": 860,
+          "h": 92,
+          "labelW": 322,
+          "gap": 40,
+          "label": "一次考试没考好",
+          "labelFill": "#879B82",
+          "text": "“我就是学不好。”",
+          "labelFontSize": 28,
+          "fontSize": 35,
+          "fontWeight": 760
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 470,
+          "w": 860,
+          "h": 92,
+          "labelW": 322,
+          "gap": 40,
+          "label": "一次表达卡住",
+          "labelFill": "#718395",
+          "text": "“我就是不擅长说话。”",
+          "labelFontSize": 28,
+          "fontSize": 34,
+          "fontWeight": 760
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 610,
+          "w": 860,
+          "h": 92,
+          "labelW": 322,
+          "gap": 40,
+          "label": "一件事情做失败",
+          "labelFill": "#B97855",
+          "text": "“我可能没有这方面的能力。”",
+          "labelFontSize": 28,
+          "fontSize": 32,
+          "fontWeight": 760,
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 770,
+          "w": 820,
+          "text": "事情刚发生，结论已经下完了。",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "align": "center"
+        },
+        {
+          "type": "pill",
+          "x": 105,
+          "y": 885,
+          "w": 235,
+          "h": 68,
+          "text": "一次结果",
+          "fill": "#879B82",
+          "fontSize": 30
+        },
+        {
+          "type": "arrow",
+          "x1": 355,
+          "y1": 919,
+          "x2": 430,
+          "y2": 919,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "pill",
+          "x": 445,
+          "y": 885,
+          "w": 235,
+          "h": 68,
+          "text": "能力判断",
+          "fill": "#718395",
+          "fontSize": 30
+        },
+        {
+          "type": "arrow",
+          "x1": 695,
+          "y1": 919,
+          "x2": 770,
+          "y2": 919,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "pill",
+          "x": 785,
+          "y": 885,
+          "w": 190,
+          "h": 68,
+          "text": "自我定义",
+          "fill": "#B97855",
+          "fontSize": 30
+        },
+        {
+          "type": "textBox",
+          "x": 125,
+          "y": 1040,
+          "w": 830,
+          "minHeight": 150,
+          "paddingX": 44,
+          "paddingY": 26,
+          "text": "一个阶段性的状态，\n慢慢变成了对自己的长期判决。",
+          "fontSize": 38,
+          "fontWeight": 780,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.30,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "“暂时”改变的，是问题的性质",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-02-temporarily.png",
+          "x": 70,
+          "y": 250,
+          "w": 940,
+          "h": 880,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 125,
+          "y": 1150,
+          "w": 830,
+          "minHeight": 112,
+          "paddingX": 40,
+          "paddingY": 22,
+          "text": "一个在定义自己，一个在描述状态。\n而状态，是有可能变化的。",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.92,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "固定型思维最危险的，不是悲观",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 130,
+          "y": 270,
+          "w": 820,
+          "minHeight": 112,
+          "paddingX": 42,
+          "paddingY": 22,
+          "text": "区别往往发生在：\n失败以后，我们怎么解释它。",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.25,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 280,
+          "y": 450,
+          "w": 520,
+          "minHeight": 82,
+          "paddingX": 36,
+          "paddingY": 18,
+          "text": "失败",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 545,
+          "x2": 540,
+          "y2": 592,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 280,
+          "y": 610,
+          "w": 520,
+          "minHeight": 82,
+          "paddingX": 36,
+          "paddingY": 18,
+          "text": "我不擅长",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "align": "center",
+          "fill": "#EEF0F2",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 705,
+          "x2": 540,
+          "y2": 752,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 280,
+          "y": 770,
+          "w": 520,
+          "minHeight": 82,
+          "paddingX": 36,
+          "paddingY": 18,
+          "text": "这是我的能力",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 26
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 865,
+          "x2": 540,
+          "y2": 912,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 280,
+          "y": 930,
+          "w": 520,
+          "minHeight": 82,
+          "paddingX": 36,
+          "paddingY": 18,
+          "text": "停止寻找答案",
+          "fontSize": 38,
+          "fontWeight": 780,
+          "align": "center",
+          "fill": "#B97855",
+          "fillOpacity": 0.18,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 145,
+          "y": 1105,
+          "w": 790,
+          "minHeight": 130,
+          "paddingX": 42,
+          "paddingY": 24,
+          "text": "问题不是悲观。\n而是解释结束得太早了。",
+          "fontSize": 40,
+          "fontWeight": 820,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.32,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "“暂时”，是在重新打开变量",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 100,
+          "y": 280,
+          "w": 305,
+          "text": "还可以继续问：",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "color": "#718395"
+        },
+        {
+          "type": "list",
+          "x": 100,
+          "y": 380,
+          "w": 305,
+          "items": [
+            "是知识不够？",
+            "是方法不对？",
+            "是练习不足？",
+            "是反馈太少？",
+            "是经验还没形成？",
+            "还是环境不合适？"
+          ],
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.35,
+          "rowGap": 30,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/learning-04-variables.png",
+          "x": 400,
+          "y": 315,
+          "w": 650,
+          "h": 650,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 125,
+          "y": 1050,
+          "w": 830,
+          "minHeight": 170,
+          "paddingX": 42,
+          "paddingY": 24,
+          "text": "成长型思维不是相信自己一定能。\n它是在结果不好时，\n继续寻找还能改变的变量。",
+          "fontSize": 34,
+          "fontWeight": 800,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.86,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "成长，不是把“不可能”\n都变成“可能”",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 125,
+          "y": 330,
+          "w": 830,
+          "text": "“暂时”也不是万能的。\n不是所有失败，都只是因为“不够努力”。",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 115,
+          "y": 500,
+          "w": 395,
+          "minHeight": 112,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "哪些可以训练",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 570,
+          "y": 500,
+          "w": 395,
+          "minHeight": 112,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "哪些可以改善",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "align": "center",
+          "fill": "#EEF0F2",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 115,
+          "y": 680,
+          "w": 395,
+          "minHeight": 112,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "哪些需要换方法",
+          "fontSize": 35,
+          "fontWeight": 780,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 570,
+          "y": 680,
+          "w": 395,
+          "minHeight": 112,
+          "paddingX": 30,
+          "paddingY": 22,
+          "text": "哪些应该接受边界",
+          "fontSize": 34,
+          "fontWeight": 780,
+          "align": "center",
+          "fill": "#F4F0E6",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 875,
+          "w": 820,
+          "text": "“暂时”不是自我欺骗。",
+          "fontSize": 40,
+          "fontWeight": 820,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 125,
+          "y": 985,
+          "w": 830,
+          "minHeight": 150,
+          "paddingX": 42,
+          "paddingY": 26,
+          "text": "它只是提醒我们：\n在证据足够之前，不要过早结束对自己的判断。",
+          "fontSize": 36,
+          "fontWeight": 780,
+          "lineHeight": 1.45,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.30,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 30
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "“暂时”真正保留下来的，是行动空间",
+      "titleSize": 46,
+      "elements": [
+        {
+          "type": "text",
+          "x": 120,
+          "y": 270,
+          "w": 840,
+          "text": "一旦认定“我就是这样”，\n后面的选择就会越来越少。",
+          "fontSize": 37,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "comparison",
+          "x": 100,
+          "y": 430,
+          "w": 880,
+          "h": 480,
+          "left": {
+            "title": "我就是这样",
+            "items": ["不再尝试", "不再调整", "不再寻找新方法"]
+          },
+          "right": {
+            "title": "我暂时还不会",
+            "items": ["继续尝试", "调整方法", "保留下一步"]
+          },
+          "leftColor": "#718395",
+          "rightColor": "#879B82",
+          "itemSize": 31
+        },
+        {
+          "type": "textBox",
+          "x": 150,
+          "y": 975,
+          "w": 780,
+          "minHeight": 112,
+          "paddingX": 40,
+          "paddingY": 22,
+          "text": "今天的结果，不必成为明天的身份。",
+          "fontSize": 37,
+          "fontWeight": 820,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 140,
+          "y": 1150,
+          "w": 800,
+          "text": "现在的自己，\n还不足以证明最终的自己。",
+          "fontSize": 42,
+          "fontWeight": 820,
+          "lineHeight": 1.48,
+          "color": "#B97855",
+          "align": "center"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "别把一个阶段，\n误认成自己的一生",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 110,
+          "y": 330,
+          "w": 860,
+          "text": "我们会经历很多“现在还不行”的时刻。\n“暂时”不是美化失败，\n只是在答案出现以前，不急着替自己定论。",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "./assets/thinking-stage-tree.png",
+          "x": 90,
+          "y": 500,
+          "w": 900,
+          "h": 820,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
