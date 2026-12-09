@@ -1,0 +1,330 @@
+{
+  "meta": {
+    "topic": "为什么你总是在解决别人定义的问题？",
+    "publishTitle": "为什么你总是在解决别人定义的问题？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者识别自己是否直接接受了别人给出的问题描述，并用事实、解释和目标重新检查问题定义。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么你总是在\n解决别人定义的问题？",
+      "titleSize": 66,
+      "subtitle": "有时候，我们缺少的不是解决问题的能力，\n而是重新理解问题的能力。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":50,"y":468,"w":440,"text":"被动接受","fontSize":32,"fontWeight":800,"color":"#A15F40","align":"center"},
+        {"type":"text","x":50,"y":510,"w":440,"text":"解决别人定义的问题","fontSize":28,"fontWeight":620,"color":"#4C504B","align":"center"},
+        {"type":"line","x1":70,"y1":550,"x2":470,"y2":550,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":590,"y":468,"w":440,"text":"主动判断","fontSize":32,"fontWeight":800,"color":"#4F6952","align":"center"},
+        {"type":"text","x":590,"y":510,"w":440,"text":"先理解问题，再寻找答案","fontSize":28,"fontWeight":620,"color":"#4C504B","align":"center"},
+        {"type":"line","x1":610,"y1":550,"x2":1010,"y2":550,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":50,"y":565,"w":440,"h":85,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":65,"y":577,"w":410,"text":"别人提出问题","fontSize":29,"fontWeight":760,"color":"#A15F40","align":"center"},
+        {"type":"text","x":65,"y":613,"w":410,"text":"“团队效率不高”","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":270,"y1":650,"x2":270,"y2":675,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":50,"y":675,"w":440,"h":85,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":65,"y":687,"w":410,"text":"直接寻找答案","fontSize":29,"fontWeight":760,"color":"#A15F40","align":"center"},
+        {"type":"text","x":65,"y":723,"w":410,"text":"找工具、改流程、定考核","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":270,"y1":760,"x2":270,"y2":785,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":50,"y":785,"w":440,"h":85,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":65,"y":797,"w":410,"text":"执行既定方案","fontSize":29,"fontWeight":760,"color":"#A15F40","align":"center"},
+        {"type":"text","x":65,"y":833,"w":410,"text":"按要求推进、完成任务","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":270,"y1":870,"x2":270,"y2":895,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":50,"y":895,"w":440,"h":90,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":65,"y":905,"w":410,"text":"可能解决了一个","fontSize":29,"fontWeight":760,"color":"#A15F40","align":"center"},
+        {"type":"text","x":65,"y":943,"w":410,"text":"并不真正重要的问题","fontSize":28,"fontWeight":620,"align":"center"},
+
+        {"type":"rect","x":590,"y":565,"w":440,"h":85,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":605,"y":577,"w":410,"text":"重新审视问题","fontSize":29,"fontWeight":760,"color":"#4F6952","align":"center"},
+        {"type":"text","x":605,"y":613,"w":410,"text":"这个问题真的成立吗？","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":810,"y1":650,"x2":810,"y2":675,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":590,"y":675,"w":440,"h":85,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":605,"y":687,"w":410,"text":"分析现象与原因","fontSize":29,"fontWeight":760,"color":"#4F6952","align":"center"},
+        {"type":"text","x":605,"y":723,"w":410,"text":"发生了什么？为什么会这样？","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":810,"y1":760,"x2":810,"y2":785,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":590,"y":785,"w":440,"h":85,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":605,"y":797,"w":410,"text":"重新定义目标","fontSize":29,"fontWeight":760,"color":"#4F6952","align":"center"},
+        {"type":"text","x":605,"y":833,"w":410,"text":"我们真正想改变什么？","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":810,"y1":870,"x2":810,"y2":895,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":590,"y":895,"w":440,"h":90,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":605,"y":915,"w":410,"text":"找到真正值得解决的问题","fontSize":29,"fontWeight":760,"color":"#4F6952","align":"center"},
+
+        {"type":"text","x":490,"y":725,"w":100,"text":"VS","fontSize":34,"fontWeight":820,"color":"#252724","align":"center"},
+
+        {"type":"text","x":80,"y":1015,"w":920,"text":"问题的三个层次","fontSize":28,"fontWeight":720,"color":"#566B7E","align":"center"},
+        {"type":"rect","x":50,"y":1055,"w":280,"h":86,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":65,"y":1067,"w":250,"text":"事实与现象","fontSize":29,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"text","x":65,"y":1103,"w":250,"text":"发生了什么？","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":330,"y1":1098,"x2":390,"y2":1098,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":390,"y":1055,"w":300,"h":86,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":405,"y":1067,"w":270,"text":"解释与判断","fontSize":29,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"text","x":405,"y":1103,"w":270,"text":"为什么会这样？","fontSize":28,"fontWeight":540,"align":"center"},
+        {"type":"arrow","x1":690,"y1":1098,"x2":750,"y2":1098,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":750,"y":1055,"w":280,"h":86,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":765,"y":1067,"w":250,"text":"目标与方向","fontSize":29,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"text","x":765,"y":1103,"w":250,"text":"真正想改变什么？","fontSize":28,"fontWeight":540,"align":"center"},
+
+        {"type":"line","x1":120,"y1":1180,"x2":960,"y2":1180,"stroke":"#252724","strokeWidth":2,"opacity":0.25},
+        {"type":"text","x":100,"y":1215,"w":880,"text":"在解决之前，\n先判断自己究竟在解决什么。","fontSize":35,"fontWeight":780,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你可能从来没有认真想过：这个问题真的成立吗？",
+      "titleSize": 44,
+      "elements": [
+        {"type":"text","x":198,"y":66,"w":70,"text":"01","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":60,"y":255,"w":960,"text":"领导说：“最近团队效率不高，你想办法提升一下。”","fontSize":30,"fontWeight":620,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":330,"y":320,"w":420,"h":84,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":330,"y":342,"w":420,"text":"“团队效率低”","fontSize":35,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"arrow","x1":540,"y1":404,"x2":540,"y2":450,"stroke":"#B97855","strokeWidth":4},
+        {"type":"line","x1":180,"y1":450,"x2":900,"y2":450,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":180,"y1":450,"x2":180,"y2":485,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":540,"y1":450,"x2":540,"y2":485,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":900,"y1":450,"x2":900,"y2":485,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":50,"y":485,"w":260,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":50,"y":507,"w":260,"text":"寻找效率工具","fontSize":29,"fontWeight":700,"align":"center"},
+        {"type":"rect","x":410,"y":485,"w":260,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":410,"y":507,"w":260,"text":"优化工作流程","fontSize":29,"fontWeight":700,"align":"center"},
+        {"type":"rect","x":770,"y":485,"w":260,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":770,"y":507,"w":260,"text":"制定考核制度","fontSize":29,"fontWeight":700,"align":"center"},
+
+        {"type":"line","x1":120,"y1":615,"x2":960,"y2":615,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"10 8","opacity":0.7},
+        {"type":"text","x":80,"y":645,"w":920,"text":"但这个问题真的成立吗？","fontSize":36,"fontWeight":780,"color":"#4F6952","align":"center"},
+        {"type":"line","x1":75,"y1":715,"x2":75,"y2":795,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":100,"y":710,"w":410,"text":"团队效率真的低吗？\n效率低的表现究竟是什么？","fontSize":28,"fontWeight":560,"lineHeight":1.55,"color":"#4C504B"},
+        {"type":"line","x1":565,"y1":715,"x2":565,"y2":795,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":590,"y":710,"w":410,"text":"是工作方法的问题，\n还是任务优先级混乱？","fontSize":28,"fontWeight":560,"lineHeight":1.55,"color":"#4C504B"},
+        {"type":"text","x":100,"y":805,"w":410,"text":"真正需要改变的，\n究竟是什么？","fontSize":28,"fontWeight":560,"lineHeight":1.55,"color":"#4C504B"},
+        {"type":"text","x":590,"y":805,"w":410,"text":"有没有其他可能的解释？","fontSize":28,"fontWeight":560,"lineHeight":1.55,"color":"#4C504B"},
+
+        {"type":"text","x":80,"y":900,"w":920,"text":"一种可能：问题不在“效率”，而在工作条件","fontSize":30,"fontWeight":720,"color":"#566B7E","align":"center"},
+        {"type":"rect","x":60,"y":955,"w":420,"h":76,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":60,"y":976,"w":420,"text":"需求频繁变更","fontSize":29,"fontWeight":700,"align":"center"},
+        {"type":"rect","x":600,"y":955,"w":420,"h":76,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":600,"y":976,"w":420,"text":"任务安排混乱","fontSize":29,"fontWeight":700,"align":"center"},
+        {"type":"line","x1":270,"y1":1031,"x2":270,"y2":1060,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8"},
+        {"type":"line","x1":810,"y1":1031,"x2":810,"y2":1060,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8"},
+        {"type":"line","x1":270,"y1":1060,"x2":810,"y2":1060,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8"},
+        {"type":"arrow","x1":540,"y1":1060,"x2":540,"y2":1090,"stroke":"#879B82","strokeWidth":4,"strokeDasharray":"10 8"},
+        {"type":"rect","x":330,"y":1090,"w":420,"h":72,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":330,"y":1110,"w":420,"text":"大家不断返工","fontSize":29,"fontWeight":720,"align":"center"},
+
+        {"type":"line","x1":100,"y1":1195,"x2":980,"y2":1195,"stroke":"#252724","strokeWidth":2,"opacity":0.25},
+        {"type":"text","x":80,"y":1225,"w":920,"text":"当你没有弄清楚问题，就急着寻找解决方案时，\n很可能只是在解决别人告诉你的问题。","fontSize":30,"fontWeight":740,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "问题的描述，不等于问题本身",
+      "titleSize": 56,
+      "elements": [
+        {"type":"text","x":198,"y":66,"w":70,"text":"02","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":80,"y":220,"w":920,"text":"我们经常把别人对问题的解释，当成了问题本身。","fontSize":31,"fontWeight":560,"color":"#4C504B","align":"center"},
+        {"type":"text","x":80,"y":270,"w":920,"text":"一个问题，至少需要区分三个层次：","fontSize":30,"fontWeight":720,"color":"#566B7E","align":"center"},
+
+        {"type":"rect","x":60,"y":325,"w":960,"h":174,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"line","x1":335,"y1":325,"x2":335,"y2":499,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":80,"y":360,"w":235,"text":"01 事实与现象","fontSize":32,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"text","x":80,"y":415,"w":235,"text":"发生了什么？","fontSize":28,"fontWeight":620,"align":"center"},
+        {"type":"text","x":375,"y":355,"w":600,"text":"项目延期、学习成绩下降、工作任务积压。\n这是我们能够观察到的现象。","fontSize":29,"fontWeight":520,"lineHeight":1.55,"color":"#4C504B"},
+
+        {"type":"rect","x":60,"y":540,"w":960,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"line","x1":335,"y1":540,"x2":335,"y2":730,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":80,"y":578,"w":235,"text":"02 解释与判断","fontSize":32,"fontWeight":760,"color":"#4F6952","align":"center"},
+        {"type":"text","x":80,"y":635,"w":235,"text":"为什么会这样？","fontSize":28,"fontWeight":620,"align":"center"},
+        {"type":"text","x":375,"y":568,"w":600,"text":"项目延期是因为执行力不足，\n学习成绩下降是因为记忆力不好。\n这些是解释，但不一定是真正的原因。","fontSize":28,"fontWeight":520,"lineHeight":1.48,"color":"#4C504B"},
+
+        {"type":"rect","x":60,"y":770,"w":960,"h":190,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"line","x1":335,"y1":770,"x2":335,"y2":960,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":75,"y":808,"w":250,"text":"03 目标与方向","fontSize":32,"fontWeight":760,"color":"#A15F40","align":"center"},
+        {"type":"text","x":80,"y":865,"w":235,"text":"想改变什么？","fontSize":28,"fontWeight":620,"align":"center"},
+        {"type":"text","x":375,"y":798,"w":600,"text":"减少项目延期、提高知识掌握程度、\n改善工作效率。\n这是需要进一步明确的解决方向。","fontSize":28,"fontWeight":520,"lineHeight":1.48,"color":"#4C504B"},
+
+        {"type":"line","x1":540,"y1":1005,"x2":540,"y2":1160,"stroke":"#718395","strokeWidth":2,"opacity":0.4},
+        {"type":"text","x":70,"y":1015,"w":430,"text":"别人描述的现象，\n不一定代表真实原因","fontSize":31,"fontWeight":720,"lineHeight":1.45,"color":"#566B7E","align":"center"},
+        {"type":"text","x":580,"y":1015,"w":430,"text":"别人给出的解释，\n也不一定是唯一答案","fontSize":31,"fontWeight":720,"lineHeight":1.45,"color":"#4F6952","align":"center"},
+        {"type":"line","x1":120,"y1":1190,"x2":960,"y2":1190,"stroke":"#252724","strokeWidth":2,"opacity":0.25},
+        {"type":"text","x":100,"y":1220,"w":880,"text":"如果把现象直接当成原因，\n就很容易从一开始走错方向。","fontSize":33,"fontWeight":740,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们容易接受别人定义的问题？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":198,"y":66,"w":70,"text":"03","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":80,"y":220,"w":920,"text":"这背后有三个值得注意的原因。","fontSize":31,"fontWeight":560,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":50,"y":300,"w":230,"h":84,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":50,"y":323,"w":230,"text":"权威影响","fontSize":32,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"arrow","x1":280,"y1":342,"x2":350,"y2":342,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":350,"y":300,"w":280,"h":84,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":350,"y":323,"w":280,"text":"默认判断正确","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":630,"y1":342,"x2":700,"y2":342,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":700,"y":300,"w":330,"h":84,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":700,"y":323,"w":330,"text":"只想如何完成","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"text","x":80,"y":410,"w":920,"text":"问题来自领导、老师或专业人士时，我们更容易默认对方正确，\n把注意力放在完成要求，而不是判断要求是否合理。","fontSize":28,"fontWeight":500,"lineHeight":1.48,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":50,"y":550,"w":230,"h":84,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":50,"y":573,"w":230,"text":"思维惯性","fontSize":32,"fontWeight":760,"color":"#4F6952","align":"center"},
+        {"type":"arrow","x1":280,"y1":592,"x2":350,"y2":592,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":350,"y":550,"w":280,"h":84,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":350,"y":573,"w":280,"text":"接受任务找方法","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":630,"y1":592,"x2":700,"y2":592,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":700,"y":550,"w":330,"h":84,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":700,"y":573,"w":330,"text":"很少重新审视","fontSize":30,"fontWeight":700,"align":"center"},
+        {"type":"text","x":80,"y":660,"w":920,"text":"我们习惯接受任务、寻找方法、完成目标。\n久而久之，别人提出问题，我们负责解决问题。","fontSize":28,"fontWeight":500,"lineHeight":1.48,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":50,"y":800,"w":230,"h":84,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":50,"y":823,"w":230,"text":"认知成本","fontSize":32,"fontWeight":760,"color":"#A15F40","align":"center"},
+        {"type":"arrow","x1":280,"y1":842,"x2":350,"y2":842,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":350,"y":800,"w":280,"h":84,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":350,"y":823,"w":280,"text":"直接找答案更简单","fontSize":28,"fontWeight":700,"align":"center"},
+        {"type":"arrow","x1":630,"y1":842,"x2":700,"y2":842,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":700,"y":800,"w":330,"h":84,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":700,"y":812,"w":330,"text":"产生“正在解决”\n的感觉","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":80,"y":910,"w":920,"text":"重新理解问题，需要收集信息、分析原因、比较不同解释；\n而直接寻找答案，往往更简单。","fontSize":28,"fontWeight":500,"lineHeight":1.48,"color":"#4C504B","align":"center"},
+
+        {"type":"line","x1":120,"y1":1085,"x2":960,"y2":1085,"stroke":"#252724","strokeWidth":2,"opacity":0.25},
+        {"type":"text","x":100,"y":1130,"w":880,"text":"于是，我们越来越擅长寻找答案，\n却越来越少思考问题本身。","fontSize":36,"fontWeight":760,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "一直解决别人定义的问题，会发生什么？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":198,"y":66,"w":70,"text":"04","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82"},
+        {"type":"rect","x":300,"y":230,"w":480,"h":82,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":300,"y":252,"w":480,"text":"接受别人对问题的解释","fontSize":32,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"line","x1":540,"y1":312,"x2":540,"y2":1090,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"line","x1":480,"y1":420,"x2":540,"y2":420,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":40,"y":330,"w":440,"h":180,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":65,"y":355,"w":390,"text":"01  容易解决表面问题","fontSize":31,"fontWeight":760,"color":"#566B7E"},
+        {"type":"text","x":65,"y":415,"w":390,"text":"急着消除眼前现象，\n却没找到影响结果的原因。","fontSize":28,"fontWeight":500,"lineHeight":1.42,"color":"#4C504B"},
+
+        {"type":"line","x1":540,"y1":625,"x2":600,"y2":625,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":600,"y":535,"w":440,"h":180,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":625,"y":560,"w":390,"text":"02  容易陷入被动执行","fontSize":31,"fontWeight":760,"color":"#4F6952"},
+        {"type":"text","x":625,"y":620,"w":390,"text":"别人决定做什么、为什么做，\n你只负责思考怎么做。","fontSize":28,"fontWeight":500,"lineHeight":1.42,"color":"#4C504B"},
+
+        {"type":"line","x1":480,"y1":830,"x2":540,"y2":830,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":40,"y":740,"w":440,"h":180,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":65,"y":765,"w":390,"text":"03  容易浪费时间精力","fontSize":31,"fontWeight":760,"color":"#A15F40"},
+        {"type":"text","x":65,"y":825,"w":390,"text":"把一件事情做得很好，\n却没解决重要问题。","fontSize":28,"fontWeight":500,"lineHeight":1.42,"color":"#4C504B"},
+
+        {"type":"line","x1":540,"y1":1035,"x2":600,"y2":1035,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":600,"y":940,"w":440,"h":190,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":625,"y":965,"w":390,"text":"04  逐渐失去自主判断","fontSize":31,"fontWeight":760,"color":"#566B7E"},
+        {"type":"text","x":625,"y":1025,"w":390,"text":"用别人的标准判断取舍，\n不再思考自己要解决什么。","fontSize":28,"fontWeight":500,"lineHeight":1.42,"color":"#4C504B"},
+
+        {"type":"line","x1":120,"y1":1170,"x2":960,"y2":1170,"stroke":"#252724","strokeWidth":2,"opacity":0.25},
+        {"type":"text","x":100,"y":1205,"w":880,"text":"一个人可以非常擅长解决问题，\n却始终没有真正参与问题的定义。","fontSize":34,"fontWeight":760,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "如何避免总是在解决别人定义的问题？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":198,"y":66,"w":70,"text":"05","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82"},
+        {"type":"text","x":80,"y":220,"w":920,"text":"在寻找解决方案之前，先尝试问自己四个问题。","fontSize":31,"fontWeight":560,"color":"#4C504B","align":"center"},
+
+        {"type":"line","x1":100,"y1":300,"x2":100,"y2":910,"stroke":"#879B82","strokeWidth":4},
+        {"type":"line","x1":100,"y1":335,"x2":145,"y2":335,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":55,"y":305,"w":70,"text":"01","fontSize":29,"fontWeight":800,"color":"#4F6952"},
+        {"type":"text","x":155,"y":295,"w":820,"text":"发生了什么？","fontSize":34,"fontWeight":760,"color":"#4F6952"},
+        {"type":"text","x":155,"y":350,"w":820,"text":"先区分事实和判断，不要把别人的描述直接当成事实。","fontSize":28,"fontWeight":500,"color":"#4C504B"},
+
+        {"type":"line","x1":100,"y1":490,"x2":145,"y2":490,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":55,"y":460,"w":70,"text":"02","fontSize":29,"fontWeight":800,"color":"#566B7E"},
+        {"type":"text","x":155,"y":450,"w":820,"text":"为什么这是一个问题？","fontSize":34,"fontWeight":760,"color":"#566B7E"},
+        {"type":"text","x":155,"y":505,"w":820,"text":"它造成了什么影响？影响了谁？真正需要改变的是什么？","fontSize":28,"fontWeight":500,"color":"#4C504B"},
+
+        {"type":"line","x1":100,"y1":645,"x2":145,"y2":645,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":55,"y":615,"w":70,"text":"03","fontSize":29,"fontWeight":800,"color":"#A15F40"},
+        {"type":"text","x":155,"y":605,"w":820,"text":"问题背后的原因是什么？","fontSize":34,"fontWeight":760,"color":"#A15F40"},
+        {"type":"text","x":155,"y":660,"w":820,"text":"寻找其他可能的原因，并用事实验证，不急着接受现成解释。","fontSize":28,"fontWeight":500,"color":"#4C504B"},
+
+        {"type":"line","x1":100,"y1":800,"x2":145,"y2":800,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":55,"y":770,"w":70,"text":"04","fontSize":29,"fontWeight":800,"color":"#4F6952"},
+        {"type":"text","x":155,"y":760,"w":820,"text":"如果换一种方式描述，问题会是什么？","fontSize":34,"fontWeight":760,"color":"#4F6952"},
+        {"type":"text","x":155,"y":815,"w":820,"text":"同一个现象，从不同角度理解，可能得到不同的问题定义。","fontSize":28,"fontWeight":500,"color":"#4C504B"},
+
+        {"type":"text","x":80,"y":925,"w":920,"text":"例如：“我们需要提高工作效率。”","fontSize":30,"fontWeight":720,"color":"#566B7E","align":"center"},
+        {"type":"rect","x":330,"y":975,"w":420,"h":68,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":330,"y":993,"w":420,"text":"重新描述这个问题","fontSize":29,"fontWeight":720,"align":"center"},
+        {"type":"line","x1":540,"y1":1043,"x2":540,"y2":1075,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8"},
+        {"type":"line","x1":190,"y1":1075,"x2":890,"y2":1075,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8"},
+        {"type":"arrow","x1":190,"y1":1075,"x2":190,"y2":1105,"stroke":"#879B82","strokeWidth":4,"strokeDasharray":"10 8"},
+        {"type":"arrow","x1":540,"y1":1075,"x2":540,"y2":1105,"stroke":"#879B82","strokeWidth":4,"strokeDasharray":"10 8"},
+        {"type":"arrow","x1":890,"y1":1075,"x2":890,"y2":1105,"stroke":"#879B82","strokeWidth":4,"strokeDasharray":"10 8"},
+        {"type":"rect","x":50,"y":1105,"w":280,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":60,"y":1118,"w":260,"text":"任务安排\n是否合理？","fontSize":28,"fontWeight":700,"lineHeight":1.32,"align":"center"},
+        {"type":"rect","x":400,"y":1105,"w":280,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":410,"y":1118,"w":260,"text":"沟通审批\n是否耗时？","fontSize":28,"fontWeight":700,"lineHeight":1.32,"align":"center"},
+        {"type":"rect","x":750,"y":1105,"w":280,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":760,"y":1118,"w":260,"text":"需求变化\n是否导致返工？","fontSize":28,"fontWeight":700,"lineHeight":1.32,"align":"center"},
+
+        {"type":"line","x1":120,"y1":1220,"x2":960,"y2":1220,"stroke":"#252724","strokeWidth":2,"opacity":0.25},
+        {"type":"text","x":100,"y":1250,"w":880,"text":"不要急着寻找答案，先确保自己问对了问题。","fontSize":33,"fontWeight":760,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的独立思考，从重新定义问题开始",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":80,"y":220,"w":920,"text":"独立思考，不是凡事质疑，也不是拒绝接受别人的意见。","fontSize":31,"fontWeight":560,"color":"#4C504B","align":"center"},
+
+        {"type":"rect","x":50,"y":315,"w":270,"h":250,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":70,"y":340,"w":230,"text":"外部输入","fontSize":34,"fontWeight":760,"color":"#566B7E","align":"center"},
+        {"type":"line","x1":90,"y1":395,"x2":280,"y2":395,"stroke":"#718395","strokeWidth":2,"opacity":0.5},
+        {"type":"text","x":70,"y":420,"w":230,"text":"发生了什么\n别人的判断\n现成的方案","fontSize":28,"fontWeight":520,"lineHeight":1.5,"align":"center"},
+        {"type":"arrow","x1":320,"y1":420,"x2":400,"y2":420,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":400,"y":315,"w":280,"h":250,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":420,"y":340,"w":240,"text":"自主区分","fontSize":34,"fontWeight":760,"color":"#4F6952","align":"center"},
+        {"type":"line","x1":440,"y1":395,"x2":640,"y2":395,"stroke":"#879B82","strokeWidth":2,"strokeDasharray":"10 8"},
+        {"type":"text","x":420,"y":420,"w":240,"text":"什么是事实\n什么是解释\n什么值得解决","fontSize":28,"fontWeight":520,"lineHeight":1.5,"align":"center"},
+        {"type":"arrow","x1":680,"y1":420,"x2":760,"y2":420,"stroke":"#879B82","strokeWidth":4,"strokeDasharray":"10 8"},
+
+        {"type":"rect","x":760,"y":315,"w":270,"h":250,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":780,"y":340,"w":230,"text":"解决方向","fontSize":34,"fontWeight":760,"color":"#A15F40","align":"center"},
+        {"type":"line","x1":800,"y1":395,"x2":990,"y2":395,"stroke":"#B97855","strokeWidth":2,"opacity":0.5},
+        {"type":"text","x":780,"y":430,"w":230,"text":"重新理解问题\n选择怎样解决","fontSize":28,"fontWeight":520,"lineHeight":1.5,"align":"center"},
+
+        {"type":"text","x":90,"y":600,"w":900,"text":"即使面对一个已经被定义好的问题，\n你依然可以保留重新理解它的能力。","fontSize":33,"fontWeight":700,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":60,"y":735,"w":360,"h":96,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":75,"y":752,"w":330,"text":"只关注\n如何解决问题","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":420,"y1":783,"x2":590,"y2":783,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":590,"y":735,"w":430,"h":96,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":605,"y":752,"w":400,"text":"只能在别人划定的范围里\n寻找答案","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+
+        {"type":"rect","x":60,"y":895,"w":360,"h":96,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":75,"y":912,"w":330,"text":"开始思考\n问题本身","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"arrow","x1":420,"y1":943,"x2":590,"y2":943,"stroke":"#879B82","strokeWidth":4,"strokeDasharray":"10 8"},
+        {"type":"rect","x":590,"y":895,"w":430,"h":96,"fill":"none","stroke":"#879B82","strokeWidth":3,"strokeDasharray":"10 8","radius":0},
+        {"type":"text","x":605,"y":912,"w":400,"text":"才有机会发现\n新的方向","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+
+        {"type":"line","x1":120,"y1":1065,"x2":960,"y2":1065,"stroke":"#252724","strokeWidth":2,"opacity":0.25},
+        {"type":"text","x":100,"y":1105,"w":880,"text":"解决问题很重要。\n但在解决之前，先判断自己究竟在解决什么，同样重要。","fontSize":31,"fontWeight":620,"lineHeight":1.45,"color":"#4C504B","align":"center"},
+        {"type":"text","x":90,"y":1240,"w":900,"text":"不要只做一个擅长寻找答案的人，\n也要做一个能够判断问题的人。","fontSize":34,"fontWeight":780,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
