@@ -1,0 +1,2101 @@
+{
+  "meta": {
+    "topic": "错题订正后的三遍验证",
+    "publishTitle": "错题订正完不算完：三遍验证法",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "改对答案只是订正完成；还要经过当天、间隔、迁移三遍验证，才能判断方法是否基本掌握"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "错题订正完不算完：三遍验证法",
+      "titleSize": 58,
+      "subtitle": "从订正一道错题，到真正掌握一种解题方法",
+      "subtitleSize": 30,
+      "elements": [
+        {
+          "type": "rect",
+          "x": 55,
+          "y": 350,
+          "w": 430,
+          "h": 170,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 370,
+          "w": 390,
+          "text": "常见做法",
+          "fontSize": 32,
+          "fontWeight": 920,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 417,
+          "w": 390,
+          "text": "做错了 → 订正 → 改对答案",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 95,
+          "y1": 462,
+          "x2": 445,
+          "y2": 462,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 478,
+          "w": 390,
+          "text": "容易再次出错",
+          "fontSize": 31,
+          "fontWeight": 900,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "arrow",
+          "x1": 500,
+          "y1": 435,
+          "x2": 575,
+          "y2": 435,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "rect",
+          "x": 595,
+          "y": 350,
+          "w": 430,
+          "h": 170,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 615,
+          "y": 370,
+          "w": 390,
+          "text": "关键改进",
+          "fontSize": 32,
+          "fontWeight": 920,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 615,
+          "y": 417,
+          "w": 390,
+          "text": "在订正后增加三遍验证",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 635,
+          "y1": 462,
+          "x2": 985,
+          "y2": 462,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 615,
+          "y": 478,
+          "w": 390,
+          "text": "检验是否真正掌握",
+          "fontSize": 31,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "rect",
+          "x": 390,
+          "y": 555,
+          "w": 300,
+          "h": 76,
+          "fill": "none",
+          "stroke": "#253B58",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 570,
+          "w": 260,
+          "text": "三遍验证法",
+          "fontSize": 38,
+          "fontWeight": 920,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 631,
+          "x2": 540,
+          "y2": 670,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 190,
+          "y1": 670,
+          "x2": 890,
+          "y2": 670,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 190,
+          "y1": 670,
+          "x2": 190,
+          "y2": 698,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 670,
+          "x2": 540,
+          "y2": 698,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 890,
+          "y1": 670,
+          "x2": 890,
+          "y2": 698,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "rect",
+          "x": 40,
+          "y": 705,
+          "w": 300,
+          "h": 365,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 55,
+          "y": 728,
+          "w": 270,
+          "text": "第一遍：当天验证",
+          "fontSize": 28,
+          "fontWeight": 920,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 780,
+          "x2": 310,
+          "y2": 780,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 60,
+          "y": 800,
+          "w": 260,
+          "h": 60,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 814,
+          "w": 240,
+          "text": "检验是否真正理解",
+          "fontSize": 28,
+          "fontWeight": 850,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 890,
+          "w": 260,
+          "text": "合上答案，独立重做",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 945,
+          "w": 260,
+          "text": "说清楚错在哪里",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 1000,
+          "w": 260,
+          "text": "解释方法为何成立",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "arrow",
+          "x1": 350,
+          "y1": 900,
+          "x2": 382,
+          "y2": 900,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "rect",
+          "x": 390,
+          "y": 705,
+          "w": 300,
+          "h": 365,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 405,
+          "y": 728,
+          "w": 270,
+          "text": "第二遍：间隔验证",
+          "fontSize": 28,
+          "fontWeight": 920,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 420,
+          "y1": 780,
+          "x2": 660,
+          "y2": 780,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 410,
+          "y": 800,
+          "w": 260,
+          "h": 60,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "text",
+          "x": 420,
+          "y": 814,
+          "w": 240,
+          "text": "检验是否记住方法",
+          "fontSize": 28,
+          "fontWeight": 850,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 890,
+          "w": 260,
+          "text": "隔一天或几天再做",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 945,
+          "w": 260,
+          "text": "不看笔记和答案",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 1000,
+          "w": 260,
+          "text": "可做一道同类题",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "arrow",
+          "x1": 700,
+          "y1": 900,
+          "x2": 732,
+          "y2": 900,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "rect",
+          "x": 740,
+          "y": 705,
+          "w": 300,
+          "h": 365,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 755,
+          "y": 728,
+          "w": 270,
+          "text": "第三遍：迁移验证",
+          "fontSize": 28,
+          "fontWeight": 920,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 770,
+          "y1": 780,
+          "x2": 1010,
+          "y2": 780,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "rect",
+          "x": 760,
+          "y": 800,
+          "w": 260,
+          "h": 60,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 22
+        },
+        {
+          "type": "text",
+          "x": 770,
+          "y": 814,
+          "w": 240,
+          "text": "检验能否灵活运用",
+          "fontSize": 28,
+          "fontWeight": 850,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 760,
+          "y": 890,
+          "w": 260,
+          "text": "尝试变化条件的题",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 760,
+          "y": 945,
+          "w": 260,
+          "text": "或与其他知识结合",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 760,
+          "y": 1000,
+          "w": 260,
+          "text": "判断并选择合适方法",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "rect",
+          "x": 70,
+          "y": 1120,
+          "w": 940,
+          "h": 185,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 1144,
+          "w": 900,
+          "text": "三个验证层层递进，形成学习闭环",
+          "fontSize": 34,
+          "fontWeight": 920,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 110,
+          "y1": 1200,
+          "x2": 970,
+          "y2": 1200,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 100,
+          "y": 1220,
+          "w": 880,
+          "fontSize": 28,
+          "fontWeight": 860,
+          "lineHeight": 1.34,
+          "items": [
+            {
+              "text": "理解\n会做原题",
+              "w": 250,
+              "color": "#647B62"
+            },
+            {
+              "text": "记住\n过后还能做",
+              "w": 250,
+              "color": "#5F7182"
+            },
+            {
+              "text": "运用\n变化后也会做",
+              "w": 270,
+              "color": "#A46546"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 55,
+              "paddingX": 8,
+              "stroke": "#879B82",
+              "strokeWidth": 3
+            },
+            {
+              "w": 55,
+              "paddingX": 8,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么订正完，下次还是会错？",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 184,
+          "y": 68,
+          "w": 70,
+          "text": "01",
+          "fontSize": 28,
+          "fontWeight": 780,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 225,
+          "w": 930,
+          "text": "订正时能看懂、能跟着做，\n过几天遇到类似题却仍不知道从哪里入手。",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#4F544E",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 60,
+          "y": 345,
+          "w": 960,
+          "fontSize": 29,
+          "fontWeight": 820,
+          "lineHeight": 1.34,
+          "items": [
+            {
+              "text": "答案和步骤\n摆在眼前",
+              "w": 230,
+              "color": "#5F7182"
+            },
+            {
+              "text": "看懂、跟做\n改对答案",
+              "w": 230,
+              "color": "#647B62"
+            },
+            {
+              "text": "容易产生\n已经学会的感觉",
+              "w": 270,
+              "color": "#A46546"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 115,
+              "paddingX": 16,
+              "stroke": "#718395",
+              "strokeWidth": 3
+            },
+            {
+              "w": 115,
+              "paddingX": 16,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 465,
+          "x2": 990,
+          "y2": 465,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 505,
+          "w": 420,
+          "text": "看懂解题过程",
+          "fontSize": 36,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 475,
+          "y": 493,
+          "w": 130,
+          "text": "≠",
+          "fontSize": 52,
+          "fontWeight": 900,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 505,
+          "w": 420,
+          "text": "能够独立完成",
+          "fontSize": 36,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 565,
+          "w": 420,
+          "text": "能跟上已有步骤",
+          "fontSize": 28,
+          "fontWeight": 600,
+          "color": "#6F655A",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 565,
+          "w": 420,
+          "text": "能从头生成完整过程",
+          "fontSize": 28,
+          "fontWeight": 600,
+          "color": "#4F544E",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 625,
+          "x2": 990,
+          "y2": 625,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 665,
+          "w": 420,
+          "text": "记住一道题答案",
+          "fontSize": 35,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 475,
+          "y": 653,
+          "w": 130,
+          "text": "≠",
+          "fontSize": 52,
+          "fontWeight": 900,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 665,
+          "w": 420,
+          "text": "掌握背后的方法",
+          "fontSize": 35,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 725,
+          "w": 420,
+          "text": "记得这道题怎么做",
+          "fontSize": 28,
+          "fontWeight": 600,
+          "color": "#6F655A",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 725,
+          "w": 420,
+          "text": "面对变化仍知道怎么做",
+          "fontSize": 28,
+          "fontWeight": 600,
+          "color": "#4F544E",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 820,
+          "w": 920,
+          "text": "真正的掌握，需要经过",
+          "fontSize": 34,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "relationRow",
+          "x": 70,
+          "y": 890,
+          "w": 940,
+          "fontSize": 32,
+          "fontWeight": 900,
+          "items": [
+            {
+              "text": "独立回忆",
+              "w": 220,
+              "color": "#647B62"
+            },
+            {
+              "text": "重新运用",
+              "w": 220,
+              "color": "#5F7182"
+            },
+            {
+              "text": "变化检验",
+              "w": 220,
+              "color": "#A46546"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 140,
+              "paddingX": 18,
+              "stroke": "#879B82",
+              "strokeWidth": 3
+            },
+            {
+              "w": 140,
+              "paddingX": 18,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 120,
+          "y1": 1010,
+          "x2": 960,
+          "y2": 1010,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 1050,
+          "w": 900,
+          "text": "错题订正不能只停留在把答案改对，\n还需要进行三遍验证。",
+          "fontSize": 37,
+          "fontWeight": 900,
+          "lineHeight": 1.42,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1190,
+          "w": 880,
+          "text": "答案和步骤拿走以后，能不能独立完成，\n才是接下来需要检查的部分。",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "当天验证",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 184,
+          "y": 68,
+          "w": 70,
+          "text": "02",
+          "fontSize": 28,
+          "fontWeight": 780,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 220,
+          "w": 940,
+          "text": "验证目标：这道题，我真的理解了吗？",
+          "fontSize": 35,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "relationRow",
+          "x": 100,
+          "y": 300,
+          "w": 880,
+          "fontSize": 30,
+          "fontWeight": 880,
+          "items": [
+            {
+              "text": "合上答案",
+              "w": 210,
+              "color": "#647B62"
+            },
+            {
+              "text": "独立重做",
+              "w": 210,
+              "color": "#5F7182"
+            },
+            {
+              "text": "说清原因",
+              "w": 210,
+              "color": "#A46546"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 125,
+              "paddingX": 16,
+              "stroke": "#879B82",
+              "strokeWidth": 3
+            },
+            {
+              "w": 125,
+              "paddingX": 16,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 390,
+          "x2": 990,
+          "y2": 390,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 425,
+          "w": 880,
+          "text": "原题：3(x－2)＝2x＋1",
+          "fontSize": 40,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 495,
+          "x2": 540,
+          "y2": 675,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 515,
+          "w": 440,
+          "text": "原来的错误",
+          "fontSize": 31,
+          "fontWeight": 900,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 570,
+          "w": 440,
+          "text": "3(x－2)＝3x－2",
+          "fontSize": 37,
+          "fontWeight": 880,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 625,
+          "w": 440,
+          "text": "3 没有乘到－2",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 580,
+          "y": 515,
+          "w": 440,
+          "text": "正确过程",
+          "fontSize": 31,
+          "fontWeight": 900,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 580,
+          "y": 565,
+          "w": 440,
+          "text": "3x－6＝2x＋1\nx＝7",
+          "fontSize": 37,
+          "fontWeight": 880,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 110,
+          "y1": 705,
+          "x2": 970,
+          "y2": 705,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 85,
+          "y": 735,
+          "w": 910,
+          "text": "为什么括号外的 3，要分别乘以\n括号内的 x 和－2？",
+          "fontSize": 32,
+          "fontWeight": 850,
+          "lineHeight": 1.4,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 855,
+          "w": 920,
+          "text": "重点检查三个方面",
+          "fontSize": 33,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 915,
+          "w": 90,
+          "text": "01",
+          "fontSize": 29,
+          "fontWeight": 900,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 190,
+          "y": 910,
+          "w": 790,
+          "text": "能不能独立写出完整的解题过程？",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 185,
+          "y1": 958,
+          "x2": 990,
+          "y2": 958,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 985,
+          "w": 90,
+          "text": "02",
+          "fontSize": 29,
+          "fontWeight": 900,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 190,
+          "y": 980,
+          "w": 790,
+          "text": "能不能说清楚原来错在哪里？",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 185,
+          "y1": 1028,
+          "x2": 990,
+          "y2": 1028,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 1055,
+          "w": 90,
+          "text": "03",
+          "fontSize": 29,
+          "fontWeight": 900,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 190,
+          "y": 1050,
+          "w": 790,
+          "text": "能不能解释正确方法为什么成立？",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 120,
+          "y1": 1135,
+          "x2": 960,
+          "y2": 1135,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "relationRow",
+          "x": 100,
+          "y": 1175,
+          "w": 880,
+          "fontSize": 29,
+          "fontWeight": 860,
+          "lineHeight": 1.35,
+          "items": [
+            {
+              "text": "仍需看答案\n才能完成",
+              "w": 300,
+              "color": "#A46546"
+            },
+            {
+              "text": "回到错误原因\n重新分析",
+              "w": 330,
+              "color": "#647B62"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 200,
+              "paddingX": 24,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "间隔验证",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 184,
+          "y": 68,
+          "w": 70,
+          "text": "03",
+          "fontSize": 28,
+          "fontWeight": 780,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 220,
+          "w": 940,
+          "text": "验证目标：过了一段时间，我还会做吗？",
+          "fontSize": 35,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "relationRow",
+          "x": 60,
+          "y": 310,
+          "w": 960,
+          "fontSize": 30,
+          "fontWeight": 880,
+          "lineHeight": 1.35,
+          "items": [
+            {
+              "text": "订正当天",
+              "w": 210,
+              "color": "#647B62"
+            },
+            {
+              "text": "间隔一天\n或几天",
+              "w": 220,
+              "color": "#5F7182"
+            },
+            {
+              "text": "不看订正过程\n独立再做",
+              "w": 270,
+              "color": "#A46546"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 130,
+              "paddingX": 18,
+              "stroke": "#879B82",
+              "strokeWidth": 3
+            },
+            {
+              "w": 130,
+              "paddingX": 18,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 440,
+          "w": 900,
+          "text": "当天能够独立完成，\n不代表过几天还能想起来。",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "color": "#4F544E",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 120,
+          "y1": 545,
+          "x2": 960,
+          "y2": 545,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 585,
+          "w": 900,
+          "text": "同类题：4(x－1)＝2x＋6",
+          "fontSize": 41,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 665,
+          "w": 920,
+          "text": "这一次，检查孩子能不能",
+          "fontSize": 32,
+          "fontWeight": 880,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 730,
+          "w": 90,
+          "text": "01",
+          "fontSize": 29,
+          "fontWeight": 900,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 190,
+          "y": 725,
+          "w": 790,
+          "text": "正确识别括号",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 185,
+          "y1": 775,
+          "x2": 990,
+          "y2": 775,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 805,
+          "w": 90,
+          "text": "02",
+          "fontSize": 29,
+          "fontWeight": 900,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 190,
+          "y": 800,
+          "w": 790,
+          "text": "正确运用去括号法则",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 185,
+          "y1": 850,
+          "x2": 990,
+          "y2": 850,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 880,
+          "w": 90,
+          "text": "03",
+          "fontSize": 29,
+          "fontWeight": 900,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 190,
+          "y": 875,
+          "w": 790,
+          "text": "独立完成后续计算",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 970,
+          "x2": 540,
+          "y2": 1080,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 970,
+          "w": 440,
+          "text": "不是检查",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 1015,
+          "w": 440,
+          "text": "还记不记得答案",
+          "fontSize": 33,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 580,
+          "y": 970,
+          "w": 440,
+          "text": "而是检查",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 580,
+          "y": 1010,
+          "w": 440,
+          "text": "能否重新提取\n并运用方法",
+          "fontSize": 32,
+          "fontWeight": 900,
+          "lineHeight": 1.35,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "line",
+          "x1": 120,
+          "y1": 1125,
+          "x2": 960,
+          "y2": 1125,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "relationRow",
+          "x": 90,
+          "y": 1170,
+          "w": 900,
+          "fontSize": 29,
+          "fontWeight": 850,
+          "lineHeight": 1.36,
+          "items": [
+            {
+              "text": "过一段时间\n就不会做",
+              "w": 300,
+              "color": "#A46546"
+            },
+            {
+              "text": "加强理解\n和提取练习",
+              "w": 320,
+              "color": "#647B62"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 220,
+              "paddingX": 26,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "迁移验证",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 184,
+          "y": 68,
+          "w": 70,
+          "text": "04",
+          "fontSize": 28,
+          "fontWeight": 780,
+          "letterSpacing": 2,
+          "color": "#879B82",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 220,
+          "w": 940,
+          "text": "验证目标：换一种题目，我还能正确运用吗？",
+          "fontSize": 34,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 310,
+          "w": 900,
+          "text": "2(x－3)＝3(x－5)＋4",
+          "fontSize": 45,
+          "fontWeight": 920,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 300,
+          "y1": 380,
+          "x2": 300,
+          "y2": 420,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 780,
+          "y1": 380,
+          "x2": 780,
+          "y2": 420,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 300,
+          "y1": 420,
+          "x2": 780,
+          "y2": 420,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 440,
+          "w": 380,
+          "text": "左边有括号",
+          "fontSize": 29,
+          "fontWeight": 780,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 440,
+          "w": 380,
+          "text": "右边也有括号",
+          "fontSize": 29,
+          "fontWeight": 780,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 530,
+          "w": 920,
+          "text": "让孩子自己判断",
+          "fontSize": 33,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 595,
+          "x2": 540,
+          "y2": 855,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 725,
+          "x2": 990,
+          "y2": 725,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 605,
+          "w": 80,
+          "text": "01",
+          "fontSize": 28,
+          "fontWeight": 900,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 600,
+          "w": 350,
+          "text": "这道题涉及哪些\n已经学过的知识？",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 580,
+          "y": 605,
+          "w": 80,
+          "text": "02",
+          "fontSize": 28,
+          "fontWeight": 900,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 660,
+          "y": 600,
+          "w": 350,
+          "text": "应该先处理\n哪个部分？",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 755,
+          "w": 80,
+          "text": "03",
+          "fontSize": 28,
+          "fontWeight": 900,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 150,
+          "y": 750,
+          "w": 350,
+          "text": "去括号时，哪些地方\n容易出错？",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 580,
+          "y": 755,
+          "w": 80,
+          "text": "04",
+          "fontSize": 28,
+          "fontWeight": 900,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 660,
+          "y": 750,
+          "w": 350,
+          "text": "如何检查\n最终结果？",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "lineHeight": 1.38,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 55,
+          "y": 905,
+          "w": 970,
+          "fontSize": 29,
+          "fontWeight": 880,
+          "lineHeight": 1.34,
+          "items": [
+            {
+              "text": "识别\n去括号要求",
+              "w": 235,
+              "color": "#647B62"
+            },
+            {
+              "text": "正确展开\n两边括号",
+              "w": 235,
+              "color": "#5F7182"
+            },
+            {
+              "text": "完成求解\n并检查结果",
+              "w": 235,
+              "color": "#A46546"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 125,
+              "paddingX": 16,
+              "stroke": "#879B82",
+              "strokeWidth": 3
+            },
+            {
+              "w": 125,
+              "paddingX": 16,
+              "stroke": "#B97855",
+              "strokeWidth": 3
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 120,
+          "y1": 1035,
+          "x2": 960,
+          "y2": 1035,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 85,
+          "y": 1075,
+          "w": 910,
+          "text": "第三遍验证的重点，不是把题目做得更难，\n而是检验孩子能不能把已经掌握的方法，\n迁移到变化后的情境中。",
+          "fontSize": 34,
+          "fontWeight": 880,
+          "lineHeight": 1.42,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1255,
+          "w": 880,
+          "text": "题目变了，方法仍然能够被识别和运用。",
+          "fontSize": 29,
+          "fontWeight": 700,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "一张表，检查错题是否真正掌握",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 90,
+          "y": 225,
+          "w": 300,
+          "text": "验证阶段",
+          "fontSize": 30,
+          "fontWeight": 900,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 225,
+          "w": 600,
+          "text": "检查标准",
+          "fontSize": 30,
+          "fontWeight": 900,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 280,
+          "x2": 990,
+          "y2": 280,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 315,
+          "w": 300,
+          "text": "第一次：当天",
+          "fontSize": 31,
+          "fontWeight": 880,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 315,
+          "w": 600,
+          "text": "原题能否独立做对？",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 370,
+          "x2": 990,
+          "y2": 370,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 405,
+          "w": 300,
+          "text": "第二次：间隔",
+          "fontSize": 31,
+          "fontWeight": 880,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 405,
+          "w": 600,
+          "text": "过几天能否重新做对？",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 460,
+          "x2": 990,
+          "y2": 460,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 495,
+          "w": 300,
+          "text": "第三次：迁移",
+          "fontSize": 31,
+          "fontWeight": 880,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 495,
+          "w": 600,
+          "text": "换一种问法还能正确运用吗？",
+          "fontSize": 30,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 90,
+          "y1": 550,
+          "x2": 990,
+          "y2": 550,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 610,
+          "w": 920,
+          "text": "三个阶段检查完成以后",
+          "fontSize": 33,
+          "fontWeight": 900,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 665,
+          "x2": 540,
+          "y2": 705,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 280,
+          "y1": 705,
+          "x2": 800,
+          "y2": 705,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 280,
+          "y1": 705,
+          "x2": 280,
+          "y2": 750,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 800,
+          "y1": 705,
+          "x2": 800,
+          "y2": 750,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 775,
+          "w": 420,
+          "text": "三个阶段都通过",
+          "fontSize": 32,
+          "fontWeight": 900,
+          "color": "#647B62",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "arrow",
+          "x1": 280,
+          "y1": 830,
+          "x2": 280,
+          "y2": 875,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 895,
+          "w": 420,
+          "text": "知识和方法\n基本掌握",
+          "fontSize": 34,
+          "fontWeight": 900,
+          "lineHeight": 1.35,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 775,
+          "w": 420,
+          "text": "任一阶段未通过",
+          "fontSize": 32,
+          "fontWeight": 900,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "arrow",
+          "x1": 800,
+          "y1": 830,
+          "x2": 800,
+          "y2": 875,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 890,
+          "w": 420,
+          "text": "回到具体错误原因\n重新理解、练习、验证",
+          "fontSize": 31,
+          "fontWeight": 850,
+          "lineHeight": 1.38,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 985,
+          "w": 420,
+          "text": "不要急着反复刷题",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#A46546",
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "line",
+          "x1": 110,
+          "y1": 1045,
+          "x2": 970,
+          "y2": 1045,
+          "stroke": "#D9C9A5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1080,
+          "w": 920,
+          "text": "错题订正的目的，不是让孩子记住一道做错的题，\n而是以后遇到同类问题时，\n知道怎么思考、怎么解决。",
+          "fontSize": 33,
+          "fontWeight": 850,
+          "lineHeight": 1.4,
+          "color": "#253B58",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "line",
+          "x1": 150,
+          "y1": 1250,
+          "x2": 930,
+          "y2": 1250,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1275,
+          "w": 920,
+          "text": "订正是修正错误，验证才是检查学习有没有真正发生。",
+          "fontSize": 30,
+          "fontWeight": 880,
+          "color": "#5F7182",
+          "align": "center",
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
