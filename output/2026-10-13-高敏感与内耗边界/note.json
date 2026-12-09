@@ -1,0 +1,1024 @@
+{
+  "meta": {
+    "topic": "高敏感与内耗边界",
+    "publishTitle": "高敏感的人，如何不被敏感消耗？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助容易感受到很多的人，在感知与承担、行动之间留出判断空间，而不是要求自己消除敏感。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "高敏感的人，如何不被敏感消耗？",
+      "titleSize": 76,
+      "subtitle": "你可以感受到很多，却不必承担所有。",
+      "subtitleSize": 32,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 330,
+          "y": 454,
+          "w": 420,
+          "h": 92,
+          "minHeight": 92,
+          "text": "感受到很多",
+          "fontSize": 40,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 46
+        },
+        {
+          "type": "path",
+          "d": "M 540 546 C 500 604, 342 604, 270 650",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 540 546 C 580 604, 738 604, 810 650",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 650,
+          "w": 400,
+          "text": "立刻解释、推测、承担",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#8C6049",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 608,
+          "y": 650,
+          "w": 400,
+          "text": "先停一下、判断、选择",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "color": "#61765E",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 272,
+          "y1": 714,
+          "x2": 272,
+          "y2": 804,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 808,
+          "y1": 714,
+          "x2": 808,
+          "y2": 804,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 102,
+          "y": 822,
+          "w": 340,
+          "h": 96,
+          "minHeight": 96,
+          "text": "被敏感消耗",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "textBox",
+          "x": 638,
+          "y": 822,
+          "w": 340,
+          "h": 96,
+          "minHeight": 96,
+          "text": "与敏感共处",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 952,
+          "w": 380,
+          "text": "反复回想、担忧，\n不断调整自己",
+          "fontSize": 30,
+          "lineHeight": 1.45,
+          "color": "#66615C",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 618,
+          "y": 952,
+          "w": 380,
+          "text": "保留感受，\n也保留选择的自由",
+          "fontSize": 30,
+          "lineHeight": 1.45,
+          "color": "#566656",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 280,
+          "y1": 1128,
+          "x2": 800,
+          "y2": 1128,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "opacity": 0.45
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1162,
+          "w": 840,
+          "text": "从认识敏感，到学会与敏感共处。",
+          "fontSize": 32,
+          "fontWeight": 600,
+          "color": "#4F5750",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "敏感，不等于脆弱",
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 220,
+          "w": 984,
+          "text": "有些人更容易注意到别人语气里的变化，\n也更容易受到声音、环境和情绪的影响。",
+          "fontSize": 34,
+          "lineHeight": 1.46,
+          "fontWeight": 500
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 540,
+          "r": 92,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 450,
+          "y": 503,
+          "w": 180,
+          "text": "感受到\n更多信息",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.25,
+          "align": "center",
+          "color": "#526851"
+        },
+        {
+          "type": "line",
+          "x1": 467,
+          "y1": 486,
+          "x2": 325,
+          "y2": 414,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 613,
+          "y1": 486,
+          "x2": 755,
+          "y2": 414,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 467,
+          "y1": 594,
+          "x2": 325,
+          "y2": 666,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 613,
+          "y1": 594,
+          "x2": 755,
+          "y2": 666,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 382,
+          "w": 300,
+          "text": "语气变化",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 690,
+          "y": 382,
+          "w": 300,
+          "text": "声音与环境",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 660,
+          "w": 300,
+          "text": "情绪氛围",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 690,
+          "y": 660,
+          "w": 300,
+          "text": "密集社交",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 748,
+          "w": 940,
+          "text": "一次普通的聚会可能让人疲惫；\n一句无心的话，也可能引起许多思考。",
+          "fontSize": 32,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#555A54"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 860,
+          "w": 940,
+          "text": "心理学研究中的“高敏感”，通常用来描述人们\n在感受、加工和回应环境刺激上的个体差异。",
+          "fontSize": 31,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 145,
+          "y": 976,
+          "w": 790,
+          "h": 94,
+          "minHeight": 94,
+          "text": "它是一种个体特质，而不是性格缺陷。",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1110,
+          "w": 920,
+          "text": "感受得多 ≠ 脆弱\n≠ 必然焦虑、讨好或过度思考",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#8A5E48",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1230,
+          "w": 920,
+          "text": "认识敏感的第一步，是不再因为自己感受得多，\n就急着否定自己。",
+          "fontSize": 31,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#4F5750"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么敏感容易变成消耗？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 220,
+          "w": 984,
+          "text": "敏感带来的疲惫，可能有两种不同的来源。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 330,
+          "r": 58,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 480,
+          "y": 307,
+          "w": 120,
+          "text": "疲惫",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 510 380 C 450 412, 330 402, 260 438",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 570 380 C 630 412, 750 402, 820 438",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 430,
+          "w": 430,
+          "h": 82,
+          "minHeight": 82,
+          "text": "① 来自外界的刺激",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 590,
+          "y": 430,
+          "w": 430,
+          "h": 82,
+          "minHeight": 82,
+          "text": "② 来自内心的反复加工",
+          "fontSize": 33,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "list",
+          "x": 100,
+          "y": 552,
+          "w": 350,
+          "items": ["嘈杂的环境", "密集的信息", "频繁的社交"],
+          "fontSize": 32,
+          "rowGap": 25,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "list",
+          "x": 630,
+          "y": 552,
+          "w": 350,
+          "items": ["不断寻找原因", "反复推测最坏可能", {"text": "承担原本不属于\n自己的责任", "maxLines": 2}],
+          "fontSize": 32,
+          "rowGap": 25,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "textBox",
+          "x": 80,
+          "y": 760,
+          "w": 390,
+          "h": 92,
+          "minHeight": 92,
+          "text": "减少刺激，充分休息",
+          "fontSize": 33,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 6",
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 610,
+          "y": 760,
+          "w": 390,
+          "h": 92,
+          "minHeight": 92,
+          "text": "保留判断，停止继续推测",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 6",
+          "radius": 24
+        },
+        {
+          "type": "line",
+          "x1": 200,
+          "y1": 930,
+          "x2": 880,
+          "y2": 930,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "opacity": 0.35
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 968,
+          "w": 900,
+          "text": "消耗我们的，不只是感受本身，\n还有围绕感受展开的思考。",
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1100,
+          "w": 840,
+          "h": 142,
+          "minHeight": 142,
+          "text": "敏感可能让我们接收到更多信息，\n但如何解释和回应这些信息，\n并不完全由敏感决定。",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 28
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一个感受，如何变成一场内耗？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 220,
+          "w": 984,
+          "text": "比如，同事今天回复你的语气比平时冷淡。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 292,
+          "w": 430,
+          "text": "已知：语气发生了变化",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "color": "#61765E",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 570,
+          "y": 292,
+          "w": 430,
+          "text": "未知：原因、是否与我有关",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "color": "#8A5E48",
+          "align": "center"
+        },
+        {
+          "type": "steps",
+          "x": 76,
+          "y": 390,
+          "w": 930,
+          "gap": 145,
+          "fontSize": 34,
+          "color": "#879B82",
+          "direction": "vertical",
+          "items": [
+            {"title": "感知", "body": "她今天似乎不太高兴。"},
+            {"title": "解释", "body": "是不是我说错了什么？"},
+            {"title": "推测", "body": "她会不会对我有意见？"},
+            {"title": "责任", "body": "我是不是应该做点什么，缓和关系？"},
+            {"title": "内耗", "body": "反复回想、担忧，甚至不断调整自己的行为。"}
+          ]
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 1120,
+          "w": 908,
+          "text": "很多内耗，就发生在把感受当作事实、\n把猜测当作结论、把别人的情绪\n当作自己的责任时。",
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.4,
+          "align": "center",
+          "color": "#5A514B"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你能感受到，不代表必须回应",
+      "elements": [
+        {
+          "type": "text",
+          "x": 60,
+          "y": 220,
+          "w": 960,
+          "text": "减少内耗，不是忽略所有感受，\n而是在感知与行动之间，留出判断空间。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 106,
+          "y1": 420,
+          "x2": 106,
+          "y2": 970,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "opacity": 0.5
+        },
+        {
+          "type": "textBox",
+          "x": 70,
+          "y": 380,
+          "w": 72,
+          "h": 72,
+          "minHeight": 72,
+          "paddingX": 0,
+          "paddingY": 0,
+          "text": "1",
+          "fontSize": 32,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 36
+        },
+        {
+          "type": "text",
+          "x": 178,
+          "y": 378,
+          "w": 820,
+          "text": "我知道的是事实，还是猜测？",
+          "fontSize": 36,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 178,
+          "y": 438,
+          "w": 820,
+          "text": "对方语气冷淡是观察；\n认为对方讨厌自己，只是解释。",
+          "fontSize": 31,
+          "lineHeight": 1.45,
+          "color": "#555A54"
+        },
+        {
+          "type": "textBox",
+          "x": 70,
+          "y": 646,
+          "w": 72,
+          "h": 72,
+          "minHeight": 72,
+          "paddingX": 0,
+          "paddingY": 0,
+          "text": "2",
+          "fontSize": 32,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 36
+        },
+        {
+          "type": "text",
+          "x": 178,
+          "y": 644,
+          "w": 820,
+          "text": "这件事真的需要我负责吗？",
+          "fontSize": 36,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 178,
+          "y": 704,
+          "w": 820,
+          "text": "如果确实做错了，可以沟通和修复；\n但别人的每一次不开心，都不必由自己解决。",
+          "fontSize": 31,
+          "lineHeight": 1.45,
+          "color": "#555A54"
+        },
+        {
+          "type": "textBox",
+          "x": 70,
+          "y": 912,
+          "w": 72,
+          "h": 72,
+          "minHeight": 72,
+          "paddingX": 0,
+          "paddingY": 0,
+          "text": "3",
+          "fontSize": 32,
+          "fontWeight": 750,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 36
+        },
+        {
+          "type": "text",
+          "x": 178,
+          "y": 910,
+          "w": 820,
+          "text": "我现在一定要作出反应吗？",
+          "fontSize": 36,
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 178,
+          "y": 970,
+          "w": 820,
+          "text": "不是每个疑问都需要立即解答，\n也不是每种情绪都需要马上处理。",
+          "fontSize": 31,
+          "lineHeight": 1.45,
+          "color": "#555A54"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 1160,
+          "w": 900,
+          "text": "真正的边界，不是拒绝理解别人，\n而是不再把理解变成无条件的承担。",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#5A514B"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不必逼自己变成一个迟钝的人",
+      "elements": [
+        {
+          "type": "text",
+          "x": 60,
+          "y": 220,
+          "w": 960,
+          "text": "与敏感共处，不是消除所有感受，\n而是慢慢找到适合自己的生活方式。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 58,
+          "y": 362,
+          "w": 390,
+          "h": 176,
+          "minHeight": 176,
+          "text": "照顾外界刺激\n允许安静、独处，\n从密集信息和社交中恢复",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 632,
+          "y": 362,
+          "w": 390,
+          "h": 176,
+          "minHeight": 176,
+          "text": "保留内心判断\n允许情绪出现，\n但不急着相信每一个念头",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 660,
+          "r": 104,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 434,
+          "y": 618,
+          "w": 212,
+          "text": "与敏感\n共处",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.25,
+          "align": "center",
+          "color": "#526274"
+        },
+        {
+          "type": "line",
+          "x1": 458,
+          "y1": 596,
+          "x2": 366,
+          "y2": 538,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 622,
+          "y1": 596,
+          "x2": 714,
+          "y2": 538,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 764,
+          "x2": 540,
+          "y2": 814,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 345,
+          "y": 818,
+          "w": 390,
+          "h": 154,
+          "minHeight": 154,
+          "text": "主动选择环境\n寻找更自在的关系、\n节奏和空间。",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1025,
+          "w": 920,
+          "text": "敏感可能让人更容易受到负面刺激影响，\n也可能让人更充分地感受到支持、善意和美好。",
+          "fontSize": 32,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#555A54"
+        },
+        {
+          "type": "text",
+          "x": 85,
+          "y": 1170,
+          "w": 910,
+          "text": "我们不一定能决定自己会感受到什么，\n却可以逐渐学会如何对待这些感受。",
+          "fontSize": 36,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "成长，是学会选择",
+      "elements": [
+        {
+          "type": "text",
+          "x": 80,
+          "y": 220,
+          "w": 920,
+          "text": "你不必为了活得轻松，\n就努力变成一个什么都感觉不到的人。",
+          "fontSize": 40,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 366,
+          "w": 840,
+          "text": "敏感让你察觉世界的细微，\n而成长，是慢慢学会：",
+          "fontSize": 34,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#59636C"
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 720,
+          "r": 92,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 448,
+          "y": 687,
+          "w": 184,
+          "text": "学会\n选择",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.2,
+          "align": "center",
+          "color": "#526274"
+        },
+        {
+          "type": "line",
+          "x1": 470,
+          "y1": 660,
+          "x2": 310,
+          "y2": 548,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 610,
+          "y1": 660,
+          "x2": 770,
+          "y2": 548,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 470,
+          "y1": 780,
+          "x2": 310,
+          "y2": 892,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 610,
+          "y1": 780,
+          "x2": 770,
+          "y2": 892,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 510,
+          "w": 360,
+          "text": "哪些值得在意",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 180,
+          "y1": 566,
+          "x2": 340,
+          "y2": 566,
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 640,
+          "y": 510,
+          "w": 360,
+          "text": "哪些可以放下",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 740,
+          "y1": 566,
+          "x2": 900,
+          "y2": 566,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 882,
+          "w": 360,
+          "text": "哪些需要回应",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 180,
+          "y1": 938,
+          "x2": 340,
+          "y2": 938,
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 640,
+          "y": 882,
+          "w": 360,
+          "text": "哪些不必承担",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 740,
+          "y1": 938,
+          "x2": 900,
+          "y2": 938,
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 75,
+          "y": 1085,
+          "w": 930,
+          "text": "愿你始终保有感受世界的能力，\n也拥有不被所有感受牵着走的自由。",
+          "fontSize": 40,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#4D5863"
+        }
+      ]
+    }
+  ]
+}
