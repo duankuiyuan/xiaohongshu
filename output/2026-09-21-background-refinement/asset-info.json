@@ -1,0 +1,35 @@
+[
+  {
+    "name": "title-page-background.png",
+    "generatedSize": [
+      1086,
+      1448
+    ],
+    "installedSize": [
+      1080,
+      1440
+    ]
+  },
+  {
+    "name": "learning-page-background.png",
+    "generatedSize": [
+      1086,
+      1448
+    ],
+    "installedSize": [
+      1080,
+      1440
+    ]
+  },
+  {
+    "name": "thinking-page-background.png",
+    "generatedSize": [
+      1086,
+      1448
+    ],
+    "installedSize": [
+      1080,
+      1440
+    ]
+  }
+]
