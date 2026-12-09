@@ -1,0 +1,618 @@
+{
+  "meta": {
+    "topic": "系统反馈如何塑造人的行为",
+    "publishTitle": "别急着怪一个人，很多行为都是系统塑造出来的",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "解释为什么一些看似属于个人的问题，可能与环境长期给予的反馈有关"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "别急着怪一个人，",
+      "titleSize": 64,
+      "elements": [
+        {
+          "type": "text",
+          "x": 96,
+          "y": 320,
+          "w": 330,
+          "text": "很多行为都是",
+          "fontSize": 54,
+          "fontWeight": 780,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "circle",
+          "cx": 508,
+          "cy": 346,
+          "r": 84,
+          "fill": "#D9C9A5",
+          "opacity": 0.14
+        },
+        {
+          "type": "path",
+          "d": "M 444 348 C 482 334, 536 334, 574 346",
+          "stroke": "#D9C9A5",
+          "strokeWidth": 70,
+          "fill": "none",
+          "opacity": 0.52
+        },
+        {
+          "type": "text",
+          "x": 450,
+          "y": 313,
+          "w": 140,
+          "text": "系统",
+          "fontSize": 66,
+          "fontWeight": 900,
+          "letterSpacing": 4,
+          "color": "#8E624C",
+          "opacity": 0.28,
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 443,
+          "y": 306,
+          "w": 140,
+          "text": "系统",
+          "fontSize": 66,
+          "fontWeight": 900,
+          "letterSpacing": 4,
+          "color": "#B97855",
+          "maxLines": 1
+        },
+        {
+          "type": "path",
+          "d": "M 443 382 C 480 390, 536 390, 575 378",
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "fill": "none",
+          "opacity": 0.78
+        },
+        {
+          "type": "line",
+          "x1": 580,
+          "y1": 304,
+          "x2": 592,
+          "y2": 290,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.76
+        },
+        {
+          "type": "line",
+          "x1": 590,
+          "y1": 318,
+          "x2": 607,
+          "y2": 312,
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "opacity": 0.76
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 320,
+          "w": 290,
+          "text": "塑造出来的",
+          "fontSize": 54,
+          "fontWeight": 780,
+          "color": "#252724",
+          "maxLines": 1
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 424,
+          "w": 720,
+          "text": "这个系统，一直在奖励他这样做。",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "color": "#59605A",
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/01-cover.png",
+          "x": 20,
+          "y": 472,
+          "w": 1040,
+          "h": 860,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么大家越来越不愿意主动了？",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 116,
+          "y": 276,
+          "w": 848,
+          "text": "做对了，是应该的；\n做错了，要承担责任；\n什么都不做，反而很少犯错。",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "color": "#3F443F",
+          "maxLines": 3
+        },
+        {
+          "type": "image",
+          "src": "./assets/02-learning.png",
+          "x": 80,
+          "y": 396,
+          "w": 920,
+          "h": 760,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 110,
+          "y": 1158,
+          "w": 860,
+          "minHeight": 148,
+          "paddingX": 34,
+          "paddingY": 20,
+          "text": "“不主动”，就成了更安全的选择。\n人慢慢学会了：怎样在这个系统里活得更安全。",
+          "fontSize": 31,
+          "fontWeight": 820,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.94,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 26,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "系统会通过反馈，训练人的行为",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 118,
+          "y": 276,
+          "w": 844,
+          "text": "一个行为发生以后，系统会给它反馈：",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "pill",
+          "x": 112,
+          "y": 360,
+          "w": 188,
+          "text": "奖励",
+          "fontSize": 29,
+          "fill": "#879B82"
+        },
+        {
+          "type": "pill",
+          "x": 332,
+          "y": 360,
+          "w": 188,
+          "text": "惩罚",
+          "fontSize": 29,
+          "fill": "#718395"
+        },
+        {
+          "type": "pill",
+          "x": 552,
+          "y": 360,
+          "w": 188,
+          "text": "风险",
+          "fontSize": 29,
+          "fill": "#B97855"
+        },
+        {
+          "type": "pill",
+          "x": 772,
+          "y": 360,
+          "w": 196,
+          "text": "毫无反应",
+          "fontSize": 28,
+          "fill": "#8B8F88"
+        },
+        {
+          "type": "text",
+          "x": 170,
+          "y": 472,
+          "w": 740,
+          "text": "这些反馈不断告诉人：什么值得做，什么最好别做。",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "align": "center",
+          "color": "#565C56",
+          "maxLines": 1
+        },
+        {
+          "type": "labelRow",
+          "x": 112,
+          "y": 566,
+          "w": 856,
+          "h": 88,
+          "labelW": 230,
+          "gap": 34,
+          "label": "主动承担",
+          "labelFill": "#879B82",
+          "text": "增加工作，也增加风险",
+          "labelFontSize": 29,
+          "fontSize": 34,
+          "fontWeight": 780
+        },
+        {
+          "type": "labelRow",
+          "x": 112,
+          "y": 700,
+          "w": 856,
+          "h": 88,
+          "labelW": 230,
+          "gap": 34,
+          "label": "少说少做",
+          "labelFill": "#718395",
+          "text": "没有额外损失",
+          "labelFontSize": 29,
+          "fontSize": 34,
+          "fontWeight": 780
+        },
+        {
+          "type": "textBox",
+          "x": 126,
+          "y": 860,
+          "w": 828,
+          "minHeight": 180,
+          "paddingX": 38,
+          "paddingY": 25,
+          "text": "系统最后强化的，不是“主动负责”，\n而是“少做、少错、少承担”。",
+          "fontSize": 37,
+          "fontWeight": 860,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.92,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 1100,
+          "w": 796,
+          "text": "不要只听它说“希望大家做什么”，\n更要看：什么行为实际上得到了好处。",
+          "fontSize": 32,
+          "fontWeight": 750,
+          "lineHeight": 1.48,
+          "align": "center",
+          "color": "#B97855",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "制度写在墙上，规则写在结果里",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 118,
+          "y": 270,
+          "w": 844,
+          "text": "真正塑造行为的，往往不是墙上的价值观，\n而是每天发生的事情。",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#4C514D",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/03-learning.png",
+          "x": 90,
+          "y": 346,
+          "w": 900,
+          "h": 800,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 110,
+          "y": 1158,
+          "w": 860,
+          "minHeight": 148,
+          "paddingX": 36,
+          "paddingY": 20,
+          "text": "真正的规则，不一定写在制度里，\n它往往藏在奖励和惩罚里。",
+          "fontSize": 33,
+          "fontWeight": 850,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.94,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "很多“人的问题”，其实是结构的问题",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "text",
+          "x": 118,
+          "y": 274,
+          "w": 844,
+          "text": "遇到问题时，我们最容易给人贴标签：",
+          "fontSize": 33,
+          "fontWeight": 720,
+          "align": "center",
+          "maxLines": 1
+        },
+        {
+          "type": "pill",
+          "x": 114,
+          "y": 354,
+          "w": 176,
+          "text": "懒",
+          "fontSize": 29,
+          "fill": "#8A8E88"
+        },
+        {
+          "type": "pill",
+          "x": 312,
+          "y": 354,
+          "w": 210,
+          "text": "没责任心",
+          "fontSize": 28,
+          "fill": "#8A8E88"
+        },
+        {
+          "type": "pill",
+          "x": 544,
+          "y": 354,
+          "w": 190,
+          "text": "能力差",
+          "fontSize": 28,
+          "fill": "#8A8E88"
+        },
+        {
+          "type": "pill",
+          "x": 756,
+          "y": 354,
+          "w": 210,
+          "text": "不上进",
+          "fontSize": 28,
+          "fill": "#8A8E88"
+        },
+        {
+          "type": "text",
+          "x": 126,
+          "y": 474,
+          "w": 828,
+          "text": "但系统思维会多问一步：\n为什么这种行为会反复出现？",
+          "fontSize": 36,
+          "fontWeight": 830,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "list",
+          "x": 170,
+          "y": 638,
+          "w": 740,
+          "items": [
+            "承担责任有没有额外风险？",
+            "主动的人有没有得到正反馈？",
+            "权责是不是匹配？",
+            "做多和做少，结果有没有区别？"
+          ],
+          "fontSize": 32,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "rowGap": 26,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "textBox",
+          "x": 116,
+          "y": 1008,
+          "w": 848,
+          "minHeight": 214,
+          "paddingX": 40,
+          "paddingY": 26,
+          "text": "如果一个行为持续出现，\n也许不是出现了很多“坏的人”，\n而是存在一个不断生产这种行为的结构。",
+          "fontSize": 32,
+          "fontWeight": 820,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#E8EDE6",
+          "fillOpacity": 0.92,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "判断一个系统，看这四件事",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 286,
+          "w": 860,
+          "h": 112,
+          "labelW": 260,
+          "gap": 30,
+          "label": "01 谁得到奖励",
+          "labelFill": "#879B82",
+          "text": "什么行为会获得资源、机会和认可？",
+          "labelFontSize": 28,
+          "fontSize": 31,
+          "fontWeight": 760,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 442,
+          "w": 860,
+          "h": 112,
+          "labelW": 260,
+          "gap": 30,
+          "label": "02 谁承担风险",
+          "labelFill": "#718395",
+          "text": "做得越多的人，是否反而承担更多责任？",
+          "labelFontSize": 28,
+          "fontSize": 31,
+          "fontWeight": 760,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 598,
+          "w": 860,
+          "h": 112,
+          "labelW": 260,
+          "gap": 30,
+          "label": "03 什么没成本",
+          "labelFill": "#B97855",
+          "text": "拖延、推责和沉默，有没有真正的代价？",
+          "labelFontSize": 28,
+          "fontSize": 31,
+          "fontWeight": 760,
+          "maxLines": 2
+        },
+        {
+          "type": "labelRow",
+          "x": 110,
+          "y": 754,
+          "w": 860,
+          "h": 112,
+          "labelW": 260,
+          "gap": 30,
+          "label": "04 长期强化什么",
+          "labelFill": "#879B82",
+          "text": "不只看它倡导什么，\n还要看谁活得最舒服。",
+          "labelFontSize": 28,
+          "fontSize": 31,
+          "fontWeight": 760,
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 130,
+          "y": 940,
+          "w": 820,
+          "text": "可以用它看公司、团队、家庭、关系，\n也可以反过来看自己。",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "align": "center",
+          "color": "#565C56",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 120,
+          "y": 1088,
+          "w": 840,
+          "minHeight": 168,
+          "paddingX": 38,
+          "paddingY": 24,
+          "text": "真正高质量的改变，不只是要求一个人“你要变好”，\n而是让更好的行为，变得更容易发生。",
+          "fontSize": 31,
+          "fontWeight": 840,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#F3E9DF",
+          "fillOpacity": 0.94,
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "这个环境，究竟教会了他什么？",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "text",
+          "x": 118,
+          "y": 276,
+          "w": 844,
+          "text": "好的系统，不靠一群“永远正确的人”维持。\n它让正确的行为有回报，让错误的行为有成本。",
+          "fontSize": 30,
+          "fontWeight": 720,
+          "lineHeight": 1.42,
+          "align": "center",
+          "color": "#4C514D",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/04-thinking.png",
+          "x": 90,
+          "y": 356,
+          "w": 900,
+          "h": 740,
+          "fit": "contain"
+        },
+        {
+          "type": "textBox",
+          "x": 106,
+          "y": 1110,
+          "w": 868,
+          "minHeight": 196,
+          "paddingX": 38,
+          "paddingY": 24,
+          "text": "真正值得观察的，不只是“这里的人怎么样？”\n而是：什么样的人，会被这个系统慢慢塑造出来？",
+          "fontSize": 31,
+          "fontWeight": 850,
+          "lineHeight": 1.42,
+          "align": "center",
+          "fill": "#EEF0F2",
+          "fillOpacity": 0.94,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 30,
+          "maxLines": 3
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
