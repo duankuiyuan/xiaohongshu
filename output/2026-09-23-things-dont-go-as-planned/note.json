@@ -1,0 +1,933 @@
+{
+  "meta": {
+    "topic": "事与愿违与结果的不确定",
+    "publishTitle": "事与愿违，本就是人生常态",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释为什么‘本来应该如此’的预期会放大事与愿违带来的痛苦，并说明如何在结果不可控时继续认真生活。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "事与愿违，\n本就是人生常态",
+      "titleSize": 60,
+      "subtitle": "很多痛苦，\n都藏在那个“本来应该”里",
+      "subtitleSize": 33,
+      "subtitleY": 336,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-illustration.png",
+          "x": 190,
+          "y": 500,
+          "w": 700,
+          "h": 875,
+          "fit": "contain",
+          "opacity": 0.97
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 452,
+          "x2": 520,
+          "y2": 452,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "最难接受的，不是没如愿",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-01.png",
+          "x": 300,
+          "y": 270,
+          "w": 780,
+          "h": 975,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "很多时候，真正让人难受的，\n不是事情没有按照预期发生。",
+          "x": 64,
+          "y": 228,
+          "w": 575,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "而是我们心里一直觉得：",
+          "x": 64,
+          "y": 350,
+          "w": 520,
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#596F83"
+        },
+        {
+          "type": "text",
+          "text": "我已经努力了",
+          "x": 64,
+          "y": 430,
+          "w": 245,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "arrow",
+          "x1": 318,
+          "y1": 456,
+          "x2": 376,
+          "y2": 456,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "应该会有结果",
+          "x": 394,
+          "y": 430,
+          "w": 230,
+          "fontSize": 33,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "我付出了真心",
+          "x": 64,
+          "y": 502,
+          "w": 245,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "arrow",
+          "x1": 318,
+          "y1": 528,
+          "x2": 376,
+          "y2": 528,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "应该会被珍惜",
+          "x": 394,
+          "y": 502,
+          "w": 230,
+          "fontSize": 33,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "我认真准备了",
+          "x": 64,
+          "y": 574,
+          "w": 245,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "arrow",
+          "x1": 318,
+          "y1": 600,
+          "x2": 376,
+          "y2": 600,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "事情应该顺利一点",
+          "x": 394,
+          "y": 574,
+          "w": 260,
+          "fontSize": 33,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 662,
+          "x2": 590,
+          "y2": 662,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "我们难以接受的，\n往往不是结果本身，\n而是现实打破了那个\n“本来应该如此”的预期。",
+          "x": 64,
+          "y": 704,
+          "w": 560,
+          "fontSize": 37,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#596F83"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "现实不是一条简单的因果线",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-02.png",
+          "x": 300,
+          "y": 270,
+          "w": 780,
+          "h": 975,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "我们很容易把人生理解成：",
+          "x": 64,
+          "y": 228,
+          "w": 560,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "努力",
+          "x": 76,
+          "y": 315,
+          "w": 150,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "arrow",
+          "x1": 218,
+          "y1": 342,
+          "x2": 360,
+          "y2": 342,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "成功",
+          "x": 388,
+          "y": 315,
+          "w": 150,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "付出",
+          "x": 76,
+          "y": 382,
+          "w": 150,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "arrow",
+          "x1": 218,
+          "y1": 409,
+          "x2": 360,
+          "y2": 409,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "回报",
+          "x": 388,
+          "y": 382,
+          "w": 150,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "真心",
+          "x": 76,
+          "y": 449,
+          "w": 150,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "arrow",
+          "x1": 218,
+          "y1": 476,
+          "x2": 360,
+          "y2": 476,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "真心",
+          "x": 388,
+          "y": 449,
+          "w": 150,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "准备充分",
+          "x": 76,
+          "y": 516,
+          "w": 180,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "arrow",
+          "x1": 274,
+          "y1": 543,
+          "x2": 376,
+          "y2": 543,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "一切顺利",
+          "x": 396,
+          "y": 516,
+          "w": 180,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 612,
+          "x2": 592,
+          "y2": 612,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "text",
+          "text": "可真实世界并不是这样运转的。",
+          "x": 64,
+          "y": 648,
+          "w": 560,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "color": "#596F83"
+        },
+        {
+          "type": "line",
+          "x1": 76,
+          "y1": 748,
+          "x2": 76,
+          "y2": 982,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "一个结果的形成，\n除了你的努力，\n还有时机、环境、他人的选择、\n偶然事件，以及很多\n你根本无法控制的变量。",
+          "x": 110,
+          "y": 724,
+          "w": 520,
+          "fontSize": 33,
+          "fontWeight": 400,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "努力很重要，\n却从来不是结果的唯一决定因素。",
+          "x": 64,
+          "y": 1040,
+          "w": 570,
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.48,
+          "color": "#526B55"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们常常在现实之外，\n又痛苦了一次",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-03.png",
+          "x": 300,
+          "y": 270,
+          "w": 780,
+          "h": 975,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "一件事没有如愿，\n本身已经让人难过。",
+          "x": 64,
+          "y": 292,
+          "w": 555,
+          "fontSize": 35,
+          "fontWeight": 550,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "可我们还会不断追问：",
+          "x": 64,
+          "y": 432,
+          "w": 530,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "为什么偏偏是我？\n明明已经这么努力了，\n为什么还是不行？\n事情不应该是这样的。",
+          "x": 94,
+          "y": 500,
+          "w": 510,
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.5,
+          "color": "#596F83"
+        },
+        {
+          "type": "line",
+          "x1": 76,
+          "y1": 742,
+          "x2": 76,
+          "y2": 916,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 76,
+          "cy": 768,
+          "r": 11,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "text": "现实带来一次失落",
+          "x": 112,
+          "y": 742,
+          "w": 460,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "circle",
+          "cx": 76,
+          "cy": 884,
+          "r": 11,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "text": "对现实的抗拒，\n又带来第二次痛苦",
+          "x": 112,
+          "y": 838,
+          "w": 460,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "color": "#526B55"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 974,
+          "x2": 570,
+          "y2": 974,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "有时候真正困住我们的，\n不是事情已经发生，\n而是迟迟无法接受：\n它竟然可以这样发生。",
+          "x": 64,
+          "y": 1016,
+          "w": 560,
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.47,
+          "color": "#596F83"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "成熟，不是降低期待",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-04.png",
+          "x": 300,
+          "y": 270,
+          "w": 780,
+          "h": 975,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "接受事与愿违，不是告诉自己：\n“以后什么都别期待了。”",
+          "x": 64,
+          "y": 228,
+          "w": 570,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "恰恰相反。",
+          "x": 64,
+          "y": 372,
+          "w": 300,
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.4,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "text": "你依然可以期待，可以认真，\n可以全力以赴。",
+          "x": 64,
+          "y": 438,
+          "w": 560,
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "只是慢慢学会区分：",
+          "x": 64,
+          "y": 584,
+          "w": 520,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 84,
+          "y1": 690,
+          "x2": 520,
+          "y2": 690,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 690,
+          "r": 10,
+          "fill": "#F4F0E6",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "我可以决定的",
+          "x": 104,
+          "y": 650,
+          "w": 260,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "尽力",
+          "x": 464,
+          "y": 650,
+          "w": 100,
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#B97855"
+        },
+        {
+          "type": "line",
+          "x1": 84,
+          "y1": 806,
+          "x2": 520,
+          "y2": 806,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 806,
+          "r": 10,
+          "fill": "#F4F0E6",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "我只能影响的",
+          "x": 104,
+          "y": 766,
+          "w": 280,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#596F83"
+        },
+        {
+          "type": "line",
+          "x1": 84,
+          "y1": 922,
+          "x2": 520,
+          "y2": 922,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "2 7"
+        },
+        {
+          "type": "circle",
+          "cx": 84,
+          "cy": 922,
+          "r": 10,
+          "fill": "#F4F0E6",
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "不属于控制范围的",
+          "x": 104,
+          "y": 882,
+          "w": 360,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 998,
+          "x2": 570,
+          "y2": 998,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "对前者尽力。\n对后者，\n留一点空间给人生本身。",
+          "x": 64,
+          "y": 1038,
+          "w": 550,
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.48,
+          "color": "#526B55"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把努力和结果分开",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-05.png",
+          "x": 300,
+          "y": 270,
+          "w": 780,
+          "h": 975,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "真正稳定的人，\n不是因为总能得到想要的结果，\n而是慢慢不再用结果\n反过来审判自己。",
+          "x": 64,
+          "y": 228,
+          "w": 575,
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 478,
+          "x2": 585,
+          "y2": 478,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "事情成功了",
+          "x": 64,
+          "y": 520,
+          "w": 240,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "arrow",
+          "x1": 282,
+          "y1": 547,
+          "x2": 344,
+          "y2": 547,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "不意味着自己\n永远正确",
+          "x": 366,
+          "y": 502,
+          "w": 240,
+          "fontSize": 33,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "事情失败了",
+          "x": 64,
+          "y": 652,
+          "w": 240,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#596F83"
+        },
+        {
+          "type": "arrow",
+          "x1": 282,
+          "y1": 679,
+          "x2": 344,
+          "y2": 679,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "也不等于之前所有努力\n都没有意义",
+          "x": 366,
+          "y": 634,
+          "w": 270,
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 790,
+          "x2": 590,
+          "y2": 790,
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "你能负责的",
+          "x": 64,
+          "y": 842,
+          "w": 250,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "判断 · 选择 · 行动",
+          "x": 64,
+          "y": 906,
+          "w": 520,
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.4,
+          "color": "#596F83"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 992,
+          "x2": 590,
+          "y2": 992,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "text",
+          "text": "至于结果，\n它属于一个比你更复杂的世界。",
+          "x": 64,
+          "y": 1036,
+          "w": 570,
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.5,
+          "color": "#526B55"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "如果结果无法保证，\n我们为什么还要努力？",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/thinking.png",
+          "x": 300,
+          "y": 270,
+          "w": 780,
+          "h": 975,
+          "fit": "contain",
+          "opacity": 0.97
+        },
+        {
+          "type": "text",
+          "text": "这是“事与愿违”背后，\n更值得想的问题。",
+          "x": 64,
+          "y": 292,
+          "w": 580,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "如果认真未必成功，\n真心未必得到回应，\n努力也不能保证结果，\n那我们为什么还要认真生活？",
+          "x": 64,
+          "y": 420,
+          "w": 590,
+          "fontSize": 34,
+          "fontWeight": 650,
+          "lineHeight": 1.46,
+          "color": "#596F83"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 666,
+          "x2": 590,
+          "y2": 666,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "也许因为，\n努力真正能确定的，\n从来不是“事情一定如愿”，\n而是我们在一次次行动中，\n慢慢成为怎样的人。",
+          "x": 64,
+          "y": 708,
+          "w": 590,
+          "fontSize": 34,
+          "fontWeight": 600,
+          "lineHeight": 1.46,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "学会判断 · 学会承担\n面对失去 · 在计划之外重新开始",
+          "x": 64,
+          "y": 1002,
+          "w": 610,
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#B97855"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 1128,
+          "x2": 590,
+          "y2": 1128,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "人生真正属于我们的，\n可能从来不是某一个结果。\n而是无论结果如何，\n我们依然拥有继续选择下一步的能力。",
+          "x": 64,
+          "y": 1162,
+          "w": 610,
+          "fontSize": 34,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "color": "#596F83"
+        }
+      ]
+    }
+  ]
+}
