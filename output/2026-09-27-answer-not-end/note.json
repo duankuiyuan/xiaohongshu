@@ -1,0 +1,986 @@
+{
+  "meta": {
+    "topic": "答案不是终点",
+    "publishTitle": "答案不是终点",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "知道一个答案和真正理解它之间仍有距离；继续看见关系、边界、迁移与新的问题。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "答案\n不是终点",
+      "titleSize": 128,
+      "elements": [
+        {
+          "type": "image",
+          "src": "assets/user-illustration.png",
+          "x": 90,
+          "y": 364,
+          "w": 930,
+          "h": 1030,
+          "viewBox": "250 75 885 1040",
+          "fit": "contain"
+        },
+        {
+          "type": "text",
+          "text": "知道一个答案，",
+          "x": 64,
+          "y": 526,
+          "w": 610,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "和真正理解它，",
+          "x": 64,
+          "y": 588,
+          "w": 610,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "中间还隔着很远的距离。",
+          "x": 64,
+          "y": 666,
+          "w": 620,
+          "fontSize": 38,
+          "fontWeight": 600,
+          "color": "#536F58",
+          "lineHeight": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们太习惯在\n“得到答案”时停下来",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "遇到问题，",
+          "x": 94,
+          "y": 292,
+          "w": 870,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "搜索、看书、问AI，",
+          "x": 94,
+          "y": 366,
+          "w": 870,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "终于得到一个答案：",
+          "x": 94,
+          "y": 440,
+          "w": 870,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "arrow",
+          "x1": 64,
+          "y1": 312,
+          "x2": 64,
+          "y2": 386,
+          "stroke": "#536F58",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 64,
+          "y1": 386,
+          "x2": 64,
+          "y2": 460,
+          "stroke": "#536F58",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "text": "“原来是这样。”",
+          "x": 94,
+          "y": 516,
+          "w": 870,
+          "fontSize": 54,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "大脑获得了一种“问题解决了”的感觉。",
+          "x": 64,
+          "y": 610,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "可很多时候，\n我们只是得到了一个结论，",
+          "x": 64,
+          "y": 708,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "并没有真正理解这个结论。",
+          "x": 64,
+          "y": 832,
+          "w": 950,
+          "fontSize": 42,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 930,
+          "x2": 1016,
+          "y2": 930,
+          "stroke": "#A5B29E",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "text": "答案解决的是：",
+          "x": 64,
+          "y": 984,
+          "w": 450,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "“是什么？”",
+          "x": 572,
+          "y": 978,
+          "w": 438,
+          "fontSize": 52,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "学习还要继续回答：",
+          "x": 64,
+          "y": 1120,
+          "w": 480,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "“为什么？”",
+          "x": 572,
+          "y": 1114,
+          "w": 438,
+          "fontSize": 52,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "答案之后，先往里走一步",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "知道：",
+          "x": 64,
+          "y": 224,
+          "w": 920,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "“间隔学习比临时突击更有效。”",
+          "x": 64,
+          "y": 292,
+          "w": 960,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "只是知道了一个结论。",
+          "x": 64,
+          "y": 372,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "继续往里走，才会开始理解：",
+          "x": 64,
+          "y": 476,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "path",
+          "d": "M 82 542 V 822 M 82 580 H 122 M 82 688 H 122 M 82 796 H 122",
+          "stroke": "#536F58",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "text": "为什么间隔会影响记忆？",
+          "x": 150,
+          "y": 558,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "遗忘在其中起什么作用？",
+          "x": 150,
+          "y": 666,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "重新提取为什么比反复阅读更重要？",
+          "x": 150,
+          "y": 774,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "当你开始理解这些关系，",
+          "x": 64,
+          "y": 908,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "知识才不再是一句话，\n而是变成了一套可以解释现象的结构。",
+          "x": 64,
+          "y": 982,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "答案是结果，\n理解要看见结果背后的关系。",
+          "x": 64,
+          "y": 1164,
+          "w": 950,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "比“答案是什么”更重要的，\n是它的边界",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "我们很容易犯一个错误：",
+          "x": 64,
+          "y": 292,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "学到一句正确的话，\n就开始把它用到所有地方。",
+          "x": 64,
+          "y": 364,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "但真正理解一个答案，还要继续问：",
+          "x": 64,
+          "y": 498,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "它在什么条件下成立？",
+          "x": 64,
+          "y": 578,
+          "w": 950,
+          "fontSize": 48,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "path",
+          "d": "M 82 654 V 916 M 82 700 H 122 M 82 798 H 122 M 82 896 H 122",
+          "stroke": "#536F58",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "text": "它默认了什么前提？",
+          "x": 150,
+          "y": 678,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "换一个环境还成立吗？",
+          "x": 150,
+          "y": 776,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "有没有不适用的情况？",
+          "x": 150,
+          "y": 874,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 1000,
+          "x2": 1016,
+          "y2": 1000,
+          "stroke": "#A5B29E",
+          "strokeWidth": 1.5
+        },
+        {
+          "type": "text",
+          "text": "知道答案，\n让我们靠近确定。",
+          "x": 64,
+          "y": 1060,
+          "w": 450,
+          "fontSize": 40,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "看见边界，\n才让我们靠近真实。",
+          "x": 550,
+          "y": 1060,
+          "w": 466,
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "换一个问题，你还认得它吗？",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "真正拥有一个知识，",
+          "x": 64,
+          "y": 224,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "不是原题再出现时，\n你还能背出原来的答案。",
+          "x": 64,
+          "y": 292,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "而是问题换了一个样子，\n你依然认得出背后的结构。",
+          "x": 64,
+          "y": 416,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "比如真正理解“机会成本”，",
+          "x": 64,
+          "y": 552,
+          "w": 950,
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "以后面对",
+          "x": 64,
+          "y": 636,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "时间",
+          "x": 64,
+          "y": 708,
+          "w": 264,
+          "fontSize": 44,
+          "fontWeight": 600,
+          "color": "#252724",
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "工作",
+          "x": 408,
+          "y": 708,
+          "w": 264,
+          "fontSize": 44,
+          "fontWeight": 600,
+          "color": "#252724",
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "选择时，",
+          "x": 752,
+          "y": 708,
+          "w": 264,
+          "fontSize": 44,
+          "fontWeight": 600,
+          "color": "#252724",
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "path",
+          "d": "M 196 770 V 806 H 884 V 770 M 540 770 V 806",
+          "stroke": "#536F58",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 806,
+          "x2": 540,
+          "y2": 846,
+          "stroke": "#536F58",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "text": "你会自然想到：",
+          "x": 64,
+          "y": 870,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "我选择了这个，\n同时放弃了什么？",
+          "x": 64,
+          "y": 942,
+          "w": 950,
+          "fontSize": 50,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "center",
+          "lineHeight": 1.35
+        },
+        {
+          "type": "text",
+          "text": "这时候，",
+          "x": 64,
+          "y": 1134,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "知识才从一个答案，\n变成了你观察世界的工具。",
+          "x": 64,
+          "y": 1194,
+          "w": 950,
+          "fontSize": 40,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "好的答案，\n最后会改变原来的问题",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "学习最有意思的地方是：\n有时候找到答案以后，",
+          "x": 64,
+          "y": 292,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "原来的问题反而不再重要了。",
+          "x": 64,
+          "y": 408,
+          "w": 950,
+          "fontSize": 42,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "一开始你问：",
+          "x": 116,
+          "y": 500,
+          "w": 884,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "color": "#555A54",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "“为什么我总是记不住？”",
+          "x": 116,
+          "y": 558,
+          "w": 884,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "随着理解变深，你可能慢慢发现：",
+          "x": 116,
+          "y": 650,
+          "w": 884,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "真正值得问的不是",
+          "x": 116,
+          "y": 712,
+          "w": 884,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "“怎样记住更多”，",
+          "x": 116,
+          "y": 770,
+          "w": 884,
+          "fontSize": 42,
+          "fontWeight": 500,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "而是：",
+          "x": 116,
+          "y": 846,
+          "w": 884,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "“我能不能在需要的时候，\n把知识正确地用出来？”",
+          "x": 116,
+          "y": 908,
+          "w": 884,
+          "fontSize": 46,
+          "fontWeight": 700,
+          "color": "#536F58",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "arrow",
+          "x1": 76,
+          "y1": 578,
+          "x2": 76,
+          "y2": 774,
+          "stroke": "#536F58",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "arrow",
+          "x1": 76,
+          "y1": 802,
+          "x2": 76,
+          "y2": 956,
+          "stroke": "#536F58",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "text": "答案没有结束问题。",
+          "x": 64,
+          "y": 1094,
+          "w": 950,
+          "fontSize": 40,
+          "fontWeight": 700,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "它只是让你站到了一个新的位置，\n重新看见了问题。",
+          "x": 64,
+          "y": 1174,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "答案会结束，理解不会",
+      "titleSize": 56,
+      "elements": [
+        {
+          "type": "text",
+          "text": "我们曾经以为，",
+          "x": 64,
+          "y": 224,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "学习就是不断给问题\n找到一个个正确答案。",
+          "x": 64,
+          "y": 284,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "后来才会发现，",
+          "x": 64,
+          "y": 396,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "真正有价值的答案，\n往往不会让思考停止。",
+          "x": 64,
+          "y": 456,
+          "w": 950,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "它会让你看见：",
+          "x": 64,
+          "y": 574,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "path",
+          "d": "M 76 638 V 830 M 76 658 H 110 M 76 726 H 110 M 76 794 H 110",
+          "stroke": "#586F84",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "text": "答案背后的原因，",
+          "x": 134,
+          "y": 638,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "答案成立的边界，",
+          "x": 134,
+          "y": 706,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "答案可以迁移的地方，",
+          "x": 134,
+          "y": 774,
+          "w": 850,
+          "fontSize": 38,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "以及——",
+          "x": 64,
+          "y": 868,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "过去的自己，\n甚至还没有能力提出的问题。",
+          "x": 64,
+          "y": 938,
+          "w": 950,
+          "fontSize": 44,
+          "fontWeight": 700,
+          "color": "#586F84",
+          "align": "left",
+          "lineHeight": 1.38
+        },
+        {
+          "type": "text",
+          "text": "所以，",
+          "x": 64,
+          "y": 1082,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "答案不是终点。",
+          "x": 64,
+          "y": 1142,
+          "w": 950,
+          "fontSize": 48,
+          "fontWeight": 700,
+          "color": "#586F84",
+          "align": "left",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "text": "它只是你重新理解一件事以后，\n下一次出发的位置。",
+          "x": 64,
+          "y": 1224,
+          "w": 950,
+          "fontSize": 36,
+          "fontWeight": 400,
+          "color": "#252724",
+          "align": "left",
+          "lineHeight": 1.4
+        }
+      ]
+    }
+  ]
+}
