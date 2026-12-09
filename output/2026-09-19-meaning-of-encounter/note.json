@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "topic": "相遇的意义",
+    "publishTitle": "如果终究会走散，相遇还有意义吗？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "重新理解一场已经结束或可能结束的相遇，为什么仍然值得。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如果终究会走散，\n相遇还有意义吗？",
+      "titleSize": 68,
+      "subtitle": "有些人只陪我们走过一程，\n却留在了后来很长的人生里。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"image","src":"./assets/cover-focus.png","x":0,"y":440,"w":1080,"h":680,"fit":"contain","opacity":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们为什么会为一场\n相遇难过？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"因为真正难过的，\n往往不是一个人离开了，","fontSize":34,"fontWeight":600,"lineHeight":1.46},
+        {"type":"text","x":108,"y":458,"w":864,"text":"而是从某一天开始，\n曾经属于两个人的日常，\n忽然只剩下一个人继续。","fontSize":39,"fontWeight":790,"lineHeight":1.48,"color":"#718395"},
+        {"type":"line","x1":108,"y1":680,"x2":972,"y2":680,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":108,"y":724,"w":864,"text":"以前有事，第一个想到他；\n以前回到某个地方，总有人在那里；\n以前觉得一顿饭、一次见面、一句叮嘱都很普通。","fontSize":30,"fontWeight":560,"lineHeight":1.56},
+        {"type":"image","src":"./assets/learning-01-trim.png","x":540,"y":906,"w":450,"h":230,"fit":"contain","opacity":1},
+        {"type":"text","x":108,"y":1130,"w":864,"text":"直到后来才明白：","fontSize":29,"fontWeight":600,"color":"#555A54"},
+        {"type":"text","x":108,"y":1190,"w":864,"text":"有些日常，当时不知道，\n后来竟成了最后一次。","fontSize":38,"fontWeight":820,"lineHeight":1.4,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "相遇，会让一个人\n进入你的生活",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"真正的相遇，不只是“认识过”。\n而是从某一天开始，\n你的生活里多了另一个人的痕迹。","fontSize":32,"fontWeight":590,"lineHeight":1.5},
+        {"type":"text","x":108,"y":532,"w":400,"text":"一句话\n一个习惯\n一种看事情的方式","fontSize":37,"fontWeight":780,"lineHeight":1.62,"color":"#879B82"},
+        {"type":"image","src":"./assets/learning-02-trim.png","x":450,"y":496,"w":540,"h":340,"fit":"contain","opacity":1},
+        {"type":"line","x1":108,"y1":840,"x2":972,"y2":840,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":108,"y":886,"w":864,"text":"也可能只是很多年以后，\n吃到一个熟悉的味道，经过一条熟悉的路，\n突然想起一个已经很久没见的人。","fontSize":31,"fontWeight":560,"lineHeight":1.5},
+        {"type":"text","x":108,"y":1100,"w":864,"text":"人离开以后，\n共同生活过的痕迹不会立刻消失。","fontSize":39,"fontWeight":820,"lineHeight":1.45,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些人，是让你看见了\n另一个自己",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"我们常常以为，认识一个人，只是在认识“他”。\n后来才发现，很多时候，\n我们也是通过别人认识自己。","fontSize":31,"fontWeight":580,"lineHeight":1.48},
+        {"type":"line","x1":108,"y1":516,"x2":580,"y2":516,"stroke":"#879B82","strokeWidth":3,"opacity":0.55},
+        {"type":"text","x":108,"y":558,"w":864,"text":"有人让你第一次知道自己会如此依赖；\n有人让你看见自己的敏感和边界；\n有人在你最困难的时候相信过你；","fontSize":30,"fontWeight":600,"lineHeight":1.55},
+        {"type":"image","src":"./assets/learning-03-trim.png","x":520,"y":740,"w":470,"h":250,"fit":"contain","opacity":1},
+        {"type":"text","x":108,"y":806,"w":500,"text":"也有人只是很普通地\n爱过你、照顾过你，","fontSize":30,"fontWeight":560,"lineHeight":1.5},
+        {"type":"text","x":108,"y":972,"w":864,"text":"原来被人放在心上，\n是这样的感觉。","fontSize":41,"fontWeight":820,"lineHeight":1.42,"color":"#B97855"},
+        {"type":"text","x":108,"y":1136,"w":864,"text":"所以有些人离开了，\n他带来的那部分认识，却留了下来。","fontSize":32,"fontWeight":660,"lineHeight":1.48,"color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "很多重要的相遇，\n当时看起来都很普通",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":700,"text":"我们总以为，真正重要的关系，\n应该有一些特别的时刻。","fontSize":32,"fontWeight":600,"lineHeight":1.48},
+        {"type":"text","x":108,"y":478,"w":700,"text":"可后来最容易想起的，\n常常只是一些很小的事情。","fontSize":36,"fontWeight":780,"lineHeight":1.48,"color":"#718395"},
+        {"type":"text","x":108,"y":650,"w":610,"text":"一起走过的一段路，\n放学或下班后的一顿饭，\n\n有人顺手给你留的一盏灯，\n一句当时甚至没认真听完的话。","fontSize":30,"fontWeight":560,"lineHeight":1.48},
+        {"type":"image","src":"./assets/learning-04-trim.png","x":650,"y":454,"w":340,"h":570,"fit":"contain","opacity":1},
+        {"type":"line","x1":108,"y1":1004,"x2":972,"y2":1004,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":108,"y":1048,"w":864,"text":"那时候觉得普通得不能再普通。\n很多年以后才发现：","fontSize":29,"fontWeight":580,"lineHeight":1.5,"color":"#555A54"},
+        {"type":"text","x":108,"y":1170,"w":864,"text":"人生真正舍不得的，\n往往就是这些曾经习以为常的瞬间。","fontSize":36,"fontWeight":820,"lineHeight":1.42,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "相遇的意义，不一定需要\n一个结局证明",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":108,"y":330,"w":864,"text":"我们很容易用后来判断曾经：","fontSize":31,"fontWeight":620,"color":"#555A54"},
+        {"type":"text","x":108,"y":406,"w":520,"text":"还联系吗？\n还在一起吗？\n最后有没有留下？","fontSize":39,"fontWeight":800,"lineHeight":1.5,"color":"#718395"},
+        {"type":"image","src":"./assets/learning-05-trim.png","x":550,"y":390,"w":440,"h":330,"fit":"contain","opacity":1},
+        {"type":"text","x":108,"y":640,"w":864,"text":"好像只有一直拥有，\n才能证明一场相遇值得。","fontSize":31,"fontWeight":560,"lineHeight":1.48},
+        {"type":"line","x1":108,"y1":784,"x2":972,"y2":784,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":108,"y":824,"w":864,"text":"可人生不是这样。\n有些人陪你很多年，有些人只陪你走过一个阶段；\n有些告别发生得很正式，\n有些人只是慢慢消失在彼此的生活里。","fontSize":29,"fontWeight":560,"lineHeight":1.5},
+        {"type":"text","x":108,"y":1056,"w":864,"text":"但只要那段时间真实存在过，\n它就已经成为了你人生的一部分。","fontSize":31,"fontWeight":680,"lineHeight":1.48,"color":"#879B82"},
+        {"type":"text","x":108,"y":1194,"w":864,"text":"结束的是同行，\n不是那段同行曾经发生过。","fontSize":39,"fontWeight":820,"lineHeight":1.4,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "思考篇",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":108,"y":278,"w":864,"text":"后来才懂，\n相遇的意义，\n也许从来不是让所有人都留下。","fontSize":35,"fontWeight":680,"lineHeight":1.55,"color":"#718395"},
+        {"type":"text","x":108,"y":504,"w":864,"text":"而是在漫长的人生里，\n有人陪我们吃过饭，走过路，\n听过我们的故事，\n也把他的故事交给过我们。","fontSize":31,"fontWeight":560,"lineHeight":1.52},
+        {"type":"image","src":"./assets/thinking-trim.png","x":460,"y":682,"w":530,"h":310,"fit":"contain","opacity":1},
+        {"type":"text","x":108,"y":848,"w":500,"text":"有些人继续同行，\n有些人停在了\n某一段岁月里。","fontSize":32,"fontWeight":650,"lineHeight":1.5,"color":"#879B82"},
+        {"type":"line","x1":108,"y1":1048,"x2":972,"y2":1048,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":108,"y":1090,"w":864,"text":"可很多年以后回头看，\n你还是会发现：","fontSize":29,"fontWeight":580,"lineHeight":1.48,"color":"#555A54"},
+        {"type":"text","x":108,"y":1200,"w":864,"text":"正因为曾经遇见过一些人，\n自己后来才成为了现在的自己。","fontSize":37,"fontWeight":820,"lineHeight":1.42,"color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
