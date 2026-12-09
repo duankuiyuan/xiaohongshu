@@ -1,0 +1,260 @@
+{
+  "meta": {
+    "topic": "如何引导孩子使用费曼学习法",
+    "publishTitle": "如何引导孩子使用费曼学习法？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让家长看懂怎样通过孩子的讲解发现理解缺口，并继续引导修正和验证"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何引导孩子使用费曼学习法？",
+      "titleSize": 66,
+      "subtitle": "别只问「会了吗」，让孩子试着把知识讲出来。",
+      "subtitleY": 258,
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":60,"y":330,"w":960,"text":"看懂、跟上  ≠  一定能独立解释和运用","fontSize":32,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":165,"y1":388,"x2":915,"y2":388,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"rect","x":58,"y":415,"w":280,"h":98,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":80,"y":438,"w":236,"text":"选一个知识点","fontSize":34,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":390,"y":425,"w":620,"text":"不贪多，从一个具体概念、原理或方法开始","fontSize":29,"fontWeight":650,"lineHeight":1.42,"color":"#3F443F","maxLines":2},
+        {"type":"line","x1":338,"y1":464,"x2":372,"y2":464,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":338,"y1":515,"x2":338,"y2":553,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":58,"y":565,"w":280,"h":104,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":80,"y":590,"w":236,"text":"用自己的话讲","fontSize":33,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":390,"y":575,"w":620,"text":"讲含义 · 讲原因 · 举例子 · 说适用情况","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#3F443F","maxLines":2},
+        {"type":"line","x1":338,"y1":617,"x2":372,"y2":617,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":338,"y1":671,"x2":338,"y2":708,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":58,"y":720,"w":280,"h":104,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":22},
+        {"type":"text","x":80,"y":745,"w":236,"text":"发现理解缺口","fontSize":33,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":390,"y":730,"w":620,"text":"只会背｜会步骤却说不清原因｜换问法就卡住","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#3F443F","maxLines":2},
+        {"type":"line","x1":338,"y1":772,"x2":372,"y2":772,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":338,"y1":826,"x2":338,"y2":863,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":58,"y":875,"w":280,"h":112,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":22},
+        {"type":"text","x":78,"y":892,"w":240,"text":"回到知识本身\n修正理解","fontSize":31,"fontWeight":900,"lineHeight":1.28,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"text","x":390,"y":886,"w":620,"text":"找准问题｜回看教材与例题｜重新组织","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#3F443F","maxLines":2},
+        {"type":"line","x1":338,"y1":931,"x2":372,"y2":931,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":338,"y1":989,"x2":338,"y2":1020,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":58,"y":1032,"w":280,"h":108,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":22},
+        {"type":"text","x":78,"y":1050,"w":240,"text":"换个问题\n重新验证","fontSize":31,"fontWeight":900,"lineHeight":1.28,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"text","x":390,"y":1045,"w":620,"text":"换例子｜改条件｜看能否独立解释和运用","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#3F443F","maxLines":2},
+        {"type":"line","x1":338,"y1":1086,"x2":372,"y2":1086,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"line","x1":95,"y1":1205,"x2":265,"y2":1205,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":280,"y":1176,"w":520,"text":"讲解不是目的\n发现问题、修正理解，才是重点","fontSize":32,"fontWeight":900,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":815,"y1":1205,"x2":985,"y2":1205,"stroke":"#B97855","strokeWidth":3}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么要让孩子自己讲？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"01","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":75,"y":220,"w":930,"text":"看懂别人的解释，不等于自己能够组织和解释知识。","fontSize":34,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+
+        {"type":"relationRow","x":80,"y":315,"w":920,"fontSize":30,"fontWeight":800,"lineHeight":1.35,"items":[{"text":"看着例题\n每一步都能看懂","w":340,"color":"#647B62"},{"text":"合上书\n不知道从哪里开始","w":390,"color":"#A46546"}],"arrows":[{"w":190,"paddingX":32,"stroke":"#718395","strokeWidth":3.5}]},
+        {"type":"line","x1":155,"y1":435,"x2":925,"y2":435,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"relationRow","x":80,"y":470,"w":920,"fontSize":30,"fontWeight":800,"lineHeight":1.35,"items":[{"text":"记住一个公式","w":340,"color":"#647B62"},{"text":"说不清楚\n公式为什么成立","w":390,"color":"#A46546"}],"arrows":[{"w":190,"paddingX":32,"stroke":"#718395","strokeWidth":3.5}]},
+        {"type":"line","x1":155,"y1":590,"x2":925,"y2":590,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"relationRow","x":80,"y":625,"w":920,"fontSize":30,"fontWeight":800,"lineHeight":1.35,"items":[{"text":"会照老师的方法做","w":340,"color":"#647B62"},{"text":"换一种问法\n就不知道怎么办","w":390,"color":"#A46546"}],"arrows":[{"w":190,"paddingX":32,"stroke":"#718395","strokeWidth":3.5}]},
+
+        {"type":"line","x1":100,"y1":795,"x2":980,"y2":795,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":80,"y":830,"w":920,"text":"孩子讲解时，需要自己重新完成一次知识加工","fontSize":32,"fontWeight":820,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"relationRow","x":80,"y":915,"w":920,"fontSize":30,"fontWeight":900,"lineHeight":1.35,"items":[{"text":"重新提取","w":220,"color":"#5F7182"},{"text":"整理与组织","w":270,"color":"#647B62"},{"text":"理解缺口显现","w":240,"color":"#A46546"}],"arrows":[{"w":95,"paddingX":14,"stroke":"#718395","strokeWidth":3.5},{"w":95,"paddingX":14,"stroke":"#879B82","strokeWidth":3.5}]},
+        {"type":"text","x":95,"y":1085,"w":890,"text":"重点不是让孩子当“小老师”，\n而是通过讲解，发现理解中的缺口。","fontSize":36,"fontWeight":900,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：选定一个知识点，让孩子自己讲",
+      "titleSize": 44,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"02","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":75,"y":215,"w":930,"text":"不要一开始讲整节课，先选择一个具体知识点。","fontSize":31,"fontWeight":720,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"textBox","x":105,"y":278,"w":870,"minHeight":105,"text":"为什么分数除法要乘除数的倒数？","fontSize":36,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":4,"radius":24},
+        {"type":"arrow","x1":540,"y1":392,"x2":540,"y2":430,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":128,"y1":438,"x2":128,"y2":925,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"rect","x":88,"y":468,"w":80,"h":54,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":12},
+        {"type":"text","x":88,"y":479,"w":80,"text":"01","fontSize":28,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":168,"y1":495,"x2":200,"y2":495,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":220,"y":466,"w":770,"text":"这个知识点是什么意思？","fontSize":34,"fontWeight":820,"color":"#252724","maxLines":1},
+
+        {"type":"rect","x":88,"y":590,"w":80,"h":54,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":12},
+        {"type":"text","x":88,"y":601,"w":80,"text":"02","fontSize":28,"fontWeight":900,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":168,"y1":617,"x2":200,"y2":617,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":220,"y":588,"w":770,"text":"它为什么是这样的？","fontSize":34,"fontWeight":820,"color":"#252724","maxLines":1},
+
+        {"type":"rect","x":88,"y":712,"w":80,"h":54,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":12},
+        {"type":"text","x":88,"y":723,"w":80,"text":"03","fontSize":28,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":168,"y1":739,"x2":200,"y2":739,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":220,"y":710,"w":770,"text":"能不能举一个例子说明？","fontSize":34,"fontWeight":820,"color":"#252724","maxLines":1},
+
+        {"type":"rect","x":88,"y":834,"w":80,"h":54,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":12},
+        {"type":"text","x":88,"y":845,"w":80,"text":"04","fontSize":28,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":168,"y1":861,"x2":200,"y2":861,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":220,"y":832,"w":770,"text":"遇到什么情况可以使用它？","fontSize":34,"fontWeight":820,"color":"#252724","maxLines":1},
+
+        {"type":"line","x1":115,"y1":965,"x2":965,"y2":965,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":90,"y":1002,"w":900,"text":"不是背诵教材，\n而是用自己的语言重新组织知识。","fontSize":36,"fontWeight":900,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"text","x":100,"y":1150,"w":880,"text":"暂时讲不出来，也可以画图、写公式，或结合具体例子解释。","fontSize":30,"fontWeight":650,"color":"#4F544E","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：认真听，发现理解的缺口",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"03","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":75,"y":220,"w":930,"text":"不只听孩子说得对不对，还要听他是怎样理解的。","fontSize":31,"fontWeight":720,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"relationRow","x":75,"y":315,"w":930,"fontSize":29,"fontWeight":830,"lineHeight":1.36,"items":[{"text":"只能背出定义","w":320,"color":"#A46546"},{"text":"记住了表述，\n却未必理解实际含义","w":430,"color":"#252724"}],"arrows":[{"w":180,"paddingX":30,"stroke":"#B97855","strokeWidth":3.5}]},
+        {"type":"line","x1":130,"y1":430,"x2":950,"y2":430,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"relationRow","x":75,"y":460,"w":930,"fontSize":29,"fontWeight":830,"lineHeight":1.36,"items":[{"text":"能说出步骤","w":320,"color":"#5F7182"},{"text":"记住了方法，\n却解释不了背后的原理","w":430,"color":"#252724"}],"arrows":[{"w":180,"paddingX":30,"stroke":"#718395","strokeWidth":3.5}]},
+        {"type":"line","x1":130,"y1":575,"x2":950,"y2":575,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"relationRow","x":75,"y":605,"w":930,"fontSize":29,"fontWeight":830,"lineHeight":1.36,"items":[{"text":"只会讲教材例题","w":320,"color":"#647B62"},{"text":"熟悉特定题型，\n还不清楚适用范围","w":430,"color":"#252724"}],"arrows":[{"w":180,"paddingX":30,"stroke":"#879B82","strokeWidth":3.5}]},
+        {"type":"line","x1":130,"y1":720,"x2":950,"y2":720,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"relationRow","x":75,"y":750,"w":930,"fontSize":29,"fontWeight":830,"lineHeight":1.36,"items":[{"text":"换一个问题就卡住","w":320,"color":"#A46546"},{"text":"应用条件和前后联系\n还不够清楚","w":430,"color":"#252724"}],"arrows":[{"w":180,"paddingX":30,"stroke":"#B97855","strokeWidth":3.5}]},
+
+        {"type":"line","x1":100,"y1":895,"x2":980,"y2":895,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":105,"y":925,"w":870,"text":"先追问，不马上给答案：","fontSize":31,"fontWeight":850,"color":"#253B58","maxLines":1},
+        {"type":"line","x1":120,"y1":988,"x2":120,"y2":1135,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":155,"y":975,"w":810,"text":"你刚才这一步是怎么想到的？\n这里为什么可以这样做？\n如果换一个条件，还能这样解释吗？","fontSize":30,"fontWeight":680,"lineHeight":1.62,"color":"#3F443F","maxLines":3},
+        {"type":"text","x":90,"y":1190,"w":900,"text":"讲不清楚的地方，\n往往就是下一步需要学习的地方。","fontSize":35,"fontWeight":900,"lineHeight":1.35,"color":"#253B58","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：回到知识本身，修正理解",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"04","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"relationRow","x":80,"y":230,"w":920,"fontSize":31,"fontWeight":900,"lineHeight":1.3,"items":[{"text":"找到问题","w":230,"color":"#A46546"},{"text":"重新学习","w":230,"color":"#5F7182"},{"text":"重新组织","w":230,"color":"#647B62"}],"arrows":[{"w":115,"paddingX":18,"stroke":"#B97855","strokeWidth":3.5},{"w":115,"paddingX":18,"stroke":"#718395","strokeWidth":3.5}]},
+        {"type":"text","x":70,"y":305,"w":280,"text":"找出概念、步骤\n或原理中的卡点","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":400,"y":305,"w":280,"text":"回看教材、笔记\n与相关例题","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"text","x":730,"y":305,"w":280,"text":"再用自己的话\n解释一遍","fontSize":28,"fontWeight":620,"lineHeight":1.38,"color":"#4F544E","align":"center","maxLines":2},
+        {"type":"line","x1":95,"y1":412,"x2":985,"y2":412,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"text","x":80,"y":445,"w":920,"text":"例：3/4 ÷ 1/2，是在求3/4里面有几个1/2。","fontSize":32,"fontWeight":850,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":505,"w":900,"text":"把3/4看成3个1/4","fontSize":30,"fontWeight":700,"color":"#4F544E","align":"center","maxLines":1},
+
+        {"type":"text","x":190,"y":552,"w":430,"text":"1个完整的1/2（2/4）","fontSize":29,"fontWeight":850,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":160,"y1":598,"x2":650,"y2":598,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":160,"y1":598,"x2":160,"y2":620,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":650,"y1":598,"x2":650,"y2":620,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":655,"y":552,"w":245,"text":"半个1/2","fontSize":29,"fontWeight":850,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":650,"y1":598,"x2":900,"y2":598,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":900,"y1":598,"x2":900,"y2":620,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":160,"y":630,"w":245,"h":112,"fill":"none","stroke":"#879B82","strokeWidth":4,"radius":14},
+        {"type":"text","x":160,"y":660,"w":245,"text":"1/4","fontSize":34,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"rect","x":405,"y":630,"w":245,"h":112,"fill":"none","stroke":"#879B82","strokeWidth":4,"radius":14},
+        {"type":"text","x":405,"y":660,"w":245,"text":"1/4","fontSize":34,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"rect","x":650,"y":630,"w":250,"h":112,"fill":"none","stroke":"#B97855","strokeWidth":4,"radius":14},
+        {"type":"text","x":650,"y":660,"w":250,"text":"1/4","fontSize":34,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"text","x":90,"y":800,"w":900,"text":"1个1/2 + 半个1/2 = 1又1/2 = 3/2","fontSize":36,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"line","x1":150,"y1":870,"x2":930,"y2":870,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":95,"y":915,"w":890,"text":"让孩子看见计算规则与分数除法意义之间的联系，\n而不是只记住一个运算口诀。","fontSize":34,"fontWeight":820,"lineHeight":1.48,"color":"#3F443F","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：换个问题，重新验证理解",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"05","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":80,"y":220,"w":920,"text":"能够把刚才的知识讲出来，还需要用新的问题验证。","fontSize":31,"fontWeight":720,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"textBox","x":185,"y":285,"w":710,"minHeight":96,"text":"刚才的理解，能不能用到新问题里？","fontSize":35,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":4,"radius":24},
+        {"type":"line","x1":540,"y1":390,"x2":540,"y2":430,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":430,"x2":810,"y2":430,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":270,"y1":430,"x2":270,"y2":485,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":810,"y1":430,"x2":810,"y2":485,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"text","x":70,"y":505,"w":400,"text":"换一个例子","fontSize":36,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":135,"y1":560,"x2":405,"y2":560,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":70,"y":600,"w":400,"text":"2/3 ÷ 1/6","fontSize":40,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1},
+        {"type":"text","x":80,"y":690,"w":380,"text":"这道题求的是什么？\n为什么可以这样计算？\n结果代表什么？","fontSize":29,"fontWeight":680,"lineHeight":1.62,"color":"#3F443F","align":"center","maxLines":3},
+
+        {"type":"line","x1":540,"y1":500,"x2":540,"y2":900,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":610,"y":505,"w":400,"text":"改变问题条件","fontSize":36,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":675,"y1":560,"x2":945,"y2":560,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":620,"y":610,"w":380,"text":"改变被除数、除数\n或提问方式","fontSize":32,"fontWeight":850,"lineHeight":1.42,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"text","x":620,"y":750,"w":380,"text":"原来的理解和计算方法\n是否仍然适用？","fontSize":29,"fontWeight":680,"lineHeight":1.55,"color":"#3F443F","align":"center","maxLines":2},
+
+        {"type":"line","x1":270,"y1":900,"x2":270,"y2":940,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":810,"y1":900,"x2":810,"y2":940,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":270,"y1":940,"x2":810,"y2":940,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":940,"x2":540,"y2":980,"stroke":"#718395","strokeWidth":4},
+        {"type":"relationRow","x":80,"y":1010,"w":920,"fontSize":29,"fontWeight":900,"lineHeight":1.35,"items":[{"text":"能解释含义","w":220,"color":"#5F7182"},{"text":"能说清依据","w":220,"color":"#647B62"},{"text":"能用于新问题","w":230,"color":"#A46546"}],"arrows":[{"w":125,"paddingX":20,"stroke":"#718395","strokeWidth":3.5},{"w":125,"paddingX":20,"stroke":"#879B82","strokeWidth":3.5}]},
+        {"type":"text","x":90,"y":1150,"w":900,"text":"不要以“讲完”为结束，\n而要以能否解释和运用作为检验。","fontSize":35,"fontWeight":900,"lineHeight":1.4,"color":"#253B58","align":"center","maxLines":2}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "家长引导时，容易犯的4个错误",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":184,"y":68,"w":80,"text":"06","fontSize":28,"fontWeight":760,"letterSpacing":2,"color":"#879B82","maxLines":1},
+        {"type":"text","x":70,"y":225,"w":410,"text":"容易犯的错误","fontSize":31,"fontWeight":900,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":600,"y":225,"w":410,"text":"更合适的引导","fontSize":31,"fontWeight":900,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":80,"y1":282,"x2":1000,"y2":282,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":70,"y":318,"w":410,"text":"01  一次让孩子讲太多","fontSize":31,"fontWeight":900,"color":"#253B58","maxLines":1},
+        {"type":"text","x":95,"y":370,"w":370,"text":"一上来讲完整章节，\n孩子容易不知道从哪里开始。","fontSize":28,"fontWeight":620,"lineHeight":1.42,"color":"#4F544E","maxLines":2},
+        {"type":"arrow","x1":485,"y1":390,"x2":590,"y2":390,"stroke":"#B97855","strokeWidth":4,"manualTextAxisVerified":true},
+        {"type":"text","x":620,"y":338,"w":360,"text":"从一个具体知识点开始","fontSize":30,"fontWeight":850,"lineHeight":1.45,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"line","x1":105,"y1":505,"x2":975,"y2":505,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":540,"w":410,"text":"02  要求孩子讲得像老师一样","fontSize":30,"fontWeight":900,"color":"#253B58","maxLines":1},
+        {"type":"text","x":95,"y":592,"w":370,"text":"一停顿就着急纠正，\n反而让孩子不敢表达。","fontSize":28,"fontWeight":620,"lineHeight":1.42,"color":"#4F544E","maxLines":2},
+        {"type":"arrow","x1":485,"y1":612,"x2":590,"y2":612,"stroke":"#718395","strokeWidth":4,"manualTextAxisVerified":true},
+        {"type":"text","x":620,"y":558,"w":360,"text":"允许停顿、画图、举例，\n用自己的方式解释","fontSize":29,"fontWeight":850,"lineHeight":1.45,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"line","x1":105,"y1":725,"x2":975,"y2":725,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":760,"w":410,"text":"03  孩子讲错，马上给答案","fontSize":31,"fontWeight":900,"color":"#253B58","maxLines":1},
+        {"type":"text","x":95,"y":812,"w":370,"text":"讲解容易变成家长授课，\n孩子失去发现问题的机会。","fontSize":28,"fontWeight":620,"lineHeight":1.42,"color":"#4F544E","maxLines":2},
+        {"type":"arrow","x1":485,"y1":832,"x2":590,"y2":832,"stroke":"#B97855","strokeWidth":4,"manualTextAxisVerified":true},
+        {"type":"text","x":620,"y":778,"w":360,"text":"先通过提问，让孩子找到\n自己不理解的地方","fontSize":29,"fontWeight":850,"lineHeight":1.45,"color":"#A46546","align":"center","maxLines":2},
+        {"type":"line","x1":105,"y1":945,"x2":975,"y2":945,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":980,"w":410,"text":"04  讲完就认为已经学会","fontSize":31,"fontWeight":900,"color":"#253B58","maxLines":1},
+        {"type":"text","x":95,"y":1032,"w":370,"text":"能够复述知识，\n不代表能够独立运用。","fontSize":28,"fontWeight":620,"lineHeight":1.42,"color":"#4F544E","maxLines":2},
+        {"type":"arrow","x1":485,"y1":1052,"x2":590,"y2":1052,"stroke":"#879B82","strokeWidth":4,"manualTextAxisVerified":true},
+        {"type":"text","x":620,"y":998,"w":360,"text":"换一个例子或改变条件，\n再验证一次","fontSize":29,"fontWeight":850,"lineHeight":1.45,"color":"#647B62","align":"center","maxLines":2},
+
+        {"type":"line","x1":160,"y1":1195,"x2":920,"y2":1195,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":100,"y":1230,"w":880,"text":"“讲完了”，不等于“已经学会”。","fontSize":35,"fontWeight":900,"color":"#253B58","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "帮助孩子学会自己理解知识",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":80,"y":225,"w":920,"text":"费曼学习法的价值，不是让孩子把知识讲给别人听，\n而是在讲解中发现问题、修正理解。","fontSize":33,"fontWeight":820,"lineHeight":1.45,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":125,"y1":350,"x2":955,"y2":350,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"relationRow","x":75,"y":405,"w":930,"fontSize":30,"fontWeight":850,"lineHeight":1.4,"items":[{"text":"家长不急着\n替孩子讲清楚","w":330,"color":"#A46546"},{"text":"通过提问、等待，\n引导孩子回到知识","w":410,"color":"#252724"}],"arrows":[{"w":190,"paddingX":30,"stroke":"#B97855","strokeWidth":3.5}]},
+        {"type":"line","x1":135,"y1":545,"x2":945,"y2":545,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"relationRow","x":75,"y":590,"w":930,"fontSize":30,"fontWeight":850,"lineHeight":1.4,"items":[{"text":"孩子不只是\n听到一个答案","w":330,"color":"#5F7182"},{"text":"自己发现问题、寻找依据，\n再重新解释与验证","w":410,"color":"#252724"}],"arrows":[{"w":190,"paddingX":30,"stroke":"#718395","strokeWidth":3.5}]},
+
+        {"type":"line","x1":125,"y1":755,"x2":955,"y2":755,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":90,"y":792,"w":900,"text":"孩子逐渐完成的是：","fontSize":31,"fontWeight":800,"color":"#4F544E","align":"center","maxLines":1},
+        {"type":"relationRow","x":85,"y":875,"w":910,"fontSize":31,"fontWeight":900,"lineHeight":1.35,"items":[{"text":"发现问题","w":210,"color":"#A46546"},{"text":"修正理解","w":210,"color":"#5F7182"},{"text":"重新验证","w":210,"color":"#647B62"}],"arrows":[{"w":140,"paddingX":22,"stroke":"#B97855","strokeWidth":3.5},{"w":140,"paddingX":22,"stroke":"#718395","strokeWidth":3.5}]},
+
+        {"type":"text","x":95,"y":1015,"w":890,"text":"家长要做的，不是替孩子讲清楚知识，\n而是帮助孩子学会自己理解知识。","fontSize":37,"fontWeight":900,"lineHeight":1.45,"color":"#253B58","align":"center","maxLines":2},
+        {"type":"line","x1":190,"y1":1155,"x2":890,"y2":1155,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":85,"y":1190,"w":910,"text":"学习不是记住别人给出的答案，\n而是不断认识、理解和拓展自己的认知边界。","fontSize":34,"fontWeight":820,"lineHeight":1.48,"color":"#3F443F","align":"center","maxLines":2}
+      ]
+    }
+  ]
+}
