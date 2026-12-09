@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "topic": "如何培养离开平台也有用的能力",
+    "publishTitle": "如何培养离开平台也有用的能力？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者看懂，怎样把平台中的工作经历逐渐转化为换到其他环境后仍可使用的理解、判断、方法和专业证据"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何培养离开平台\n也有用的能力？",
+      "titleSize": 64,
+      "subtitle": "把平台提供的工作经历，\n慢慢转化为自己能够带走的能力。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":210,"y":470,"w":660,"text":"平台提供的工作经历","fontSize":29,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":540,"y1":516,"x2":540,"y2":558,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":558,"x2":540,"y2":1110,"stroke":"#718395","strokeWidth":2.8},
+
+        {"type":"circle","cx":540,"cy":600,"r":13,"fill":"#F4F0E6","stroke":"#879B82","strokeWidth":3.2},
+        {"type":"line","x1":554,"y1":600,"x2":588,"y2":600,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"text","x":600,"y":572,"w":58,"text":"01","fontSize":28,"fontWeight":720,"color":"#879B82"},
+        {"type":"text","x":666,"y":566,"w":318,"text":"看清条件","fontSize":36,"fontWeight":850,"color":"#252724"},
+
+        {"type":"circle","cx":540,"cy":720,"r":13,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3.2},
+        {"type":"line","x1":492,"y1":720,"x2":526,"y2":720,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"text","x":422,"y":692,"w":58,"text":"02","fontSize":28,"fontWeight":720,"align":"right","color":"#718395"},
+        {"type":"text","x":86,"y":686,"w":324,"text":"理解问题","fontSize":36,"fontWeight":850,"align":"right","color":"#252724"},
+
+        {"type":"circle","cx":540,"cy":840,"r":13,"fill":"#F4F0E6","stroke":"#879B82","strokeWidth":3.2},
+        {"type":"line","x1":554,"y1":840,"x2":588,"y2":840,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"text","x":600,"y":812,"w":58,"text":"03","fontSize":28,"fontWeight":720,"color":"#879B82"},
+        {"type":"text","x":666,"y":806,"w":318,"text":"提炼方法","fontSize":36,"fontWeight":850,"color":"#252724"},
+
+        {"type":"circle","cx":540,"cy":960,"r":13,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":3.2},
+        {"type":"line","x1":492,"y1":960,"x2":526,"y2":960,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"text","x":422,"y":932,"w":58,"text":"04","fontSize":28,"fontWeight":720,"align":"right","color":"#718395"},
+        {"type":"text","x":86,"y":926,"w":324,"text":"练习迁移","fontSize":36,"fontWeight":850,"align":"right","color":"#252724"},
+
+        {"type":"circle","cx":540,"cy":1080,"r":13,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":3.4},
+        {"type":"line","x1":554,"y1":1080,"x2":588,"y2":1080,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"text","x":600,"y":1052,"w":58,"text":"05","fontSize":28,"fontWeight":740,"color":"#B97855"},
+        {"type":"text","x":666,"y":1046,"w":318,"text":"积累证据","fontSize":36,"fontWeight":880,"color":"#252724"},
+
+        {"type":"arrow","x1":540,"y1":1110,"x2":540,"y2":1160,"stroke":"#B97855","strokeWidth":3.4},
+        {"type":"text","x":140,"y":1190,"w":800,"text":"自己能够带走的能力","fontSize":45,"fontWeight":900,"align":"center","color":"#B97855"},
+        {"type":"line","x1":246,"y1":1264,"x2":834,"y2":1264,"stroke":"#B97855","strokeWidth":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "看清工作成果背后的支持条件",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":74,"y":222,"w":932,"text":"在一家公司工作久了，我们熟悉业务、流程，也知道遇到事情该找谁。\n可一想到换个环境，仍会犹豫：过去的经验，还有多少能用得上？","fontSize":29,"fontWeight":590,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":330,"y":362,"w":420,"minHeight":82,"text":"一项工作成果","fontSize":35,"fontWeight":820,"align":"center","fill":"none","stroke":"#252724","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 540 456 L 540 486 L 190 486 L 190 508 M 540 486 L 540 508 M 540 486 L 890 486 L 890 508","stroke":"#718395","strokeWidth":3,"fill":"none"},
+
+        {"type":"textBox","x":54,"y":520,"w":272,"minHeight":130,"text":"平台提供了\n哪些资源？","fontSize":29,"fontWeight":760,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":24},
+        {"type":"textBox","x":352,"y":520,"w":376,"minHeight":130,"text":"对内部环境的熟悉，\n帮了什么忙？","fontSize":29,"fontWeight":760,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":24},
+        {"type":"textBox","x":754,"y":520,"w":272,"minHeight":130,"text":"自己作出了哪些判断，\n解决了什么问题？","fontSize":28,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":24},
+
+        {"type":"text","x":54,"y":686,"w":272,"text":"品牌、团队与成熟系统","fontSize":28,"fontWeight":680,"align":"center","color":"#718395"},
+        {"type":"text","x":352,"y":686,"w":376,"text":"业务、流程与协作关系","fontSize":28,"fontWeight":680,"align":"center","color":"#879B82"},
+        {"type":"text","x":754,"y":686,"w":272,"text":"专业判断与问题解决","fontSize":28,"fontWeight":680,"align":"center","color":"#B97855"},
+
+        {"type":"line","x1":118,"y1":766,"x2":962,"y2":766,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"10 8"},
+        {"type":"text","x":92,"y":808,"w":896,"text":"品牌、团队和成熟系统的支持值得承认，\n自己的专业贡献也值得辨认。","fontSize":31,"fontWeight":680,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":176,"y1":938,"x2":904,"y2":938,"stroke":"#879B82","strokeWidth":2.6},
+        {"type":"text","x":82,"y":982,"w":916,"text":"看清成果是怎样产生的，才能知道\n哪些经验可以带走，\n哪些条件需要重新建立。","fontSize":37,"fontWeight":850,"lineHeight":1.43,"align":"center","color":"#252724"},
+        {"type":"line","x1":258,"y1":1170,"x2":822,"y2":1170,"stroke":"#B97855","strokeWidth":2.8}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "理解每项任务真正要解决的问题",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":80,"y":222,"w":920,"text":"工作中，我们很容易把注意力放在“怎么完成”上。\n培养可以迁移的能力，还需要往前多想一步。","fontSize":29,"fontWeight":600,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":408,"y":344,"w":264,"minHeight":76,"text":"一项任务","fontSize":34,"fontWeight":820,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.8,"radius":26},
+        {"type":"arrow","x1":540,"y1":432,"x2":540,"y2":466,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":122,"y":478,"w":836,"minHeight":88,"text":"这件事要解决谁的什么问题？","fontSize":32,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":26},
+        {"type":"arrow","x1":540,"y1":578,"x2":540,"y2":612,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":122,"y":624,"w":836,"minHeight":88,"text":"为什么采用现在的做法？","fontSize":32,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":26},
+        {"type":"arrow","x1":540,"y1":724,"x2":540,"y2":758,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":122,"y":770,"w":836,"minHeight":88,"text":"什么结果能够说明它有效？","fontSize":32,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":26},
+
+        {"type":"text","x":94,"y":890,"w":892,"text":"理解这些，才有依据判断：\n哪些步骤必须保留，哪些做法可以调整。","fontSize":29,"fontWeight":680,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":154,"y1":984,"x2":926,"y2":984,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"text","x":104,"y":1018,"w":872,"text":"可以从自己负责的一项工作开始，试着讲清楚：","fontSize":28,"fontWeight":680,"align":"center","color":"#B97855"},
+        {"type":"text","x":82,"y":1072,"w":916,"text":"它为什么值得做，\n我的做法怎样帮助它达成目标。","fontSize":38,"fontWeight":850,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":88,"y":1212,"w":904,"text":"当需求不够明确、流程尚未建立时，\n这份理解会成为你推进工作的依据。","fontSize":28,"fontWeight":650,"lineHeight":1.42,"align":"center","color":"#4A4E49"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把工作经历提炼成有条件的方法",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":82,"y":222,"w":916,"text":"做过一件事，留下的是经历。\n理解它为什么有效，才能积累可复用的方法。","fontSize":29,"fontWeight":600,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":354,"y":338,"w":372,"minHeight":76,"text":"一次重要任务","fontSize":33,"fontWeight":820,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.8,"radius":26},
+        {"type":"arrow","x1":540,"y1":426,"x2":540,"y2":452,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":108,"y1":482,"x2":108,"y2":826,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"7 7"},
+        {"type":"numberedRow","x":80,"y":458,"w":920,"number":"1","text":"当时最关键的限制是什么？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":80,"y":566,"w":920,"number":"2","text":"我依据什么作出判断？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":80,"y":674,"w":920,"number":"3","text":"哪些做法有效，证据是什么？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":80,"y":782,"w":920,"number":"4","text":"换了条件，哪些地方需要调整？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"arrow","x1":540,"y1":850,"x2":540,"y2":884,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":314,"y":896,"w":452,"minHeight":78,"text":"有条件的方法","fontSize":35,"fontWeight":840,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":96,"y":990,"w":888,"text":"复盘得越具体，下一次遇到相似问题时，\n就越容易找到可以借鉴的部分。","fontSize":28,"fontWeight":640,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":134,"y1":1080,"x2":946,"y2":1080,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"9 8"},
+        {"type":"text","x":120,"y":1104,"w":840,"text":"一次成功，可能同时包含：","fontSize":28,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"textBox","x":54,"y":1152,"w":292,"minHeight":68,"text":"合适的方法","fontSize":28,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":22},
+        {"type":"textBox","x":394,"y":1152,"w":292,"minHeight":68,"text":"团队的支持","fontSize":28,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":22},
+        {"type":"textBox","x":734,"y":1152,"w":292,"minHeight":68,"text":"有利的时机","fontSize":28,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":22},
+        {"type":"text","x":82,"y":1252,"w":916,"text":"方法的价值，也包括知道它什么时候适用、\n什么时候需要改变。","fontSize":32,"fontWeight":830,"lineHeight":1.38,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "在不同条件下练习调整自己的方法",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":84,"y":222,"w":912,"text":"同一种做法，在不同业务、团队和资源条件下，\n可能产生不同结果。","fontSize":29,"fontWeight":600,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":384,"y":336,"w":312,"minHeight":76,"text":"原来的经验","fontSize":33,"fontWeight":820,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.8,"radius":26},
+        {"type":"path","d":"M 540 424 L 540 456 L 200 456 L 200 488 M 540 456 L 540 488 M 540 456 L 880 456 L 880 488","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"textBox","x":70,"y":500,"w":260,"minHeight":72,"text":"不同业务","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.6,"radius":24},
+        {"type":"textBox","x":410,"y":500,"w":260,"minHeight":72,"text":"不同团队","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":24},
+        {"type":"textBox","x":750,"y":500,"w":260,"minHeight":72,"text":"不同资源","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":24},
+
+        {"type":"text","x":92,"y":610,"w":896,"text":"在工作允许的范围内，可以接触陌生任务、\n不同协作对象，或新的业务环节。","fontSize":28,"fontWeight":640,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"numberedRow","x":86,"y":706,"w":908,"number":"1","text":"原来的经验，哪些仍然有效？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":86,"y":806,"w":908,"number":"2","text":"哪些条件发生了变化？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":86,"y":906,"w":908,"number":"3","text":"需要补充什么信息、调整什么做法？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"arrow","x1":540,"y1":974,"x2":540,"y2":1004,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":276,"y":1016,"w":528,"minHeight":80,"text":"补充信息 · 调整做法","fontSize":34,"fontWeight":830,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":98,"y":1126,"w":884,"text":"遇到新环境时，需要学习、请教和磨合，都很正常。","fontSize":28,"fontWeight":650,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":148,"y1":1190,"x2":932,"y2":1190,"stroke":"#718395","strokeWidth":2.3},
+        {"type":"text","x":80,"y":1220,"w":920,"text":"值得培养的，是逐渐看懂新条件，\n并据此找到推进事情的办法。","fontSize":35,"fontWeight":840,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"text","x":176,"y":1304,"w":728,"text":"这些调整的过程，也是能力增长的一部分。","fontSize":28,"fontWeight":680,"align":"center","color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为自己的专业能力积累具体证据",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":82,"y":222,"w":916,"text":"“沟通能力强”“善于解决问题”，\n很难让别人判断你究竟能做什么。","fontSize":29,"fontWeight":600,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":118,"y":330,"w":844,"text":"可以围绕自己的专业方向，定期整理几份工作案例：","fontSize":29,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"line","x1":114,"y1":414,"x2":114,"y2":914,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"7 7"},
+        {"type":"numberedRow","x":86,"y":390,"w":908,"number":"1","text":"遇到了什么问题？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":86,"y":502,"w":908,"number":"2","text":"自己具体负责什么？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":86,"y":614,"w":908,"number":"3","text":"作出了哪些关键判断？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":86,"y":726,"w":908,"number":"4","text":"结果怎样，有什么依据？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":86,"y":838,"w":908,"number":"5","text":"这段经验，能帮助自己处理哪一类问题？","diameter":56,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"line","x1":144,"y1":944,"x2":936,"y2":944,"stroke":"#879B82","strokeWidth":2.3},
+        {"type":"text","x":92,"y":980,"w":896,"text":"只使用允许保留的信息，记录思考、方法和公开成果，\n也说明团队与平台提供的支持。","fontSize":28,"fontWeight":640,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":172,"y1":1080,"x2":908,"y2":1080,"stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"10 8"},
+        {"type":"text","x":80,"y":1120,"w":920,"text":"一份讲得清楚的案例，\n能帮助别人理解你的能力，\n也能帮助你看清下一步该补什么。","fontSize":36,"fontWeight":850,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "有选择的能力，也值得在留下时培养",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":84,"y":222,"w":912,"text":"认真投入眼前的工作，\n与为未来积累选择，可以同时发生。","fontSize":30,"fontWeight":620,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+        {"type":"textBox","x":352,"y":344,"w":376,"minHeight":76,"text":"每一阶段的工作","fontSize":33,"fontWeight":820,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.8,"radius":26},
+        {"type":"path","d":"M 540 432 L 540 462 L 270 462 L 270 498 M 540 462 L 810 462 L 810 498","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"text","x":64,"y":512,"w":412,"text":"认真投入眼前的工作","fontSize":31,"fontWeight":780,"align":"center","color":"#879B82"},
+        {"type":"text","x":604,"y":512,"w":412,"text":"为未来积累选择","fontSize":31,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"line","x1":270,"y1":562,"x2":270,"y2":914,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":810,"y1":562,"x2":810,"y2":914,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"line","x1":270,"y1":618,"x2":330,"y2":618,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"textBox","x":330,"y":580,"w":420,"minHeight":76,"text":"更擅长解决什么问题？","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.6,"radius":24},
+        {"type":"line","x1":750,"y1":618,"x2":810,"y2":618,"stroke":"#718395","strokeWidth":2.8},
+
+        {"type":"line","x1":270,"y1":746,"x2":330,"y2":746,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"textBox","x":330,"y":708,"w":420,"minHeight":76,"text":"有没有机会接触新的判断？","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":24},
+        {"type":"line","x1":750,"y1":746,"x2":810,"y2":746,"stroke":"#718395","strokeWidth":2.8},
+
+        {"type":"line","x1":270,"y1":874,"x2":330,"y2":874,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"textBox","x":330,"y":836,"w":420,"minHeight":76,"text":"能否逐渐承担新的责任？","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":24},
+        {"type":"line","x1":750,"y1":874,"x2":810,"y2":874,"stroke":"#718395","strokeWidth":2.8},
+
+        {"type":"path","d":"M 270 914 L 270 946 L 540 946 M 810 914 L 810 946 L 540 946","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":540,"y1":946,"x2":540,"y2":978,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"textBox","x":300,"y":990,"w":480,"minHeight":78,"text":"持续成长的能力","fontSize":35,"fontWeight":840,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"text","x":92,"y":1092,"w":896,"text":"除了待遇和职位，一个值得投入的环境，\n也会给人学习、实践和逐渐承担责任的机会。","fontSize":28,"fontWeight":640,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":92,"y":1180,"w":896,"text":"能力需要时间生长，进入新环境后，也仍然需要重新适应。","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"line","x1":170,"y1":1240,"x2":910,"y2":1240,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":82,"y":1270,"w":916,"text":"让未来的选择，\n有自己持续成长的能力作为支撑。","fontSize":35,"fontWeight":850,"lineHeight":1.38,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
