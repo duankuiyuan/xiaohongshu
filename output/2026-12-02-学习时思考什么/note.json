@@ -1,0 +1,2172 @@
+{
+  "meta": {
+    "topic": "学习时，究竟应该思考什么？",
+    "publishTitle": "学习时，究竟应该思考什么？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "围绕一个知识点，可以从理解含义、理解原理、建立联系、辨析条件、检验掌握五个方向思考。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "学习时，\n究竟应该思考什么？",
+      "titleSize": 90,
+      "titleFirstSize": 67,
+      "subtitle": "别只顾着记住知识，更要学会思考知识。",
+      "subtitleY": 363,
+      "subtitleSize": 35,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 262,
+          "y1": 609,
+          "x2": 302,
+          "y2": 609,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 282,
+          "y1": 609,
+          "x2": 423,
+          "y2": 704,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 778,
+          "y1": 609,
+          "x2": 818,
+          "y2": 609,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 798,
+          "y1": 609,
+          "x2": 657,
+          "y2": 704,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 394,
+          "y1": 779,
+          "x2": 265,
+          "y2": 878,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 245,
+          "y1": 878,
+          "x2": 285,
+          "y2": 878,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 686,
+          "y1": 779,
+          "x2": 815,
+          "y2": 878,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 795,
+          "y1": 878,
+          "x2": 835,
+          "y2": 878,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 797,
+          "x2": 540,
+          "y2": 1078,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 519,
+          "y1": 1078,
+          "x2": 561,
+          "y2": 1078,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "textBox",
+          "x": 394,
+          "y": 704,
+          "w": 292,
+          "h": 93,
+          "minHeight": 93,
+          "text": "一个知识点",
+          "fontSize": 47,
+          "fontWeight": 750,
+          "paddingX": 16,
+          "paddingY": 10,
+          "lineHeight": 1.22,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#9C553B",
+          "strokeWidth": 3,
+          "radius": 9,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 453,
+          "w": 396,
+          "text": "理解含义",
+          "fontSize": 47,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 84,
+          "y": 516,
+          "w": 396,
+          "text": "这个知识究竟\n是什么意思？",
+          "fontSize": 34,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 453,
+          "w": 396,
+          "text": "理解原理",
+          "fontSize": 47,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 600,
+          "y": 516,
+          "w": 396,
+          "text": "它为什么成立？",
+          "fontSize": 34,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 68,
+          "y": 909,
+          "w": 394,
+          "text": "建立联系",
+          "fontSize": 47,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 68,
+          "y": 972,
+          "w": 394,
+          "text": "它和已有知识\n有什么关系？",
+          "fontSize": 34,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 618,
+          "y": 909,
+          "w": 394,
+          "text": "辨析条件",
+          "fontSize": 47,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 618,
+          "y": 972,
+          "w": 394,
+          "text": "它在什么情况下\n适用？",
+          "fontSize": 34,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 1112,
+          "w": 560,
+          "text": "检验掌握",
+          "fontSize": 47,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 260,
+          "y": 1175,
+          "w": 560,
+          "text": "我能不能独立解释和使用它？",
+          "fontSize": 34,
+          "lineHeight": 1.22,
+          "color": "#252724",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么有些人学了很多，却始终学不透？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 70,
+          "y": 232,
+          "w": 924,
+          "text": "学习时，我们很容易陷入这样的状态。",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "relationRow",
+          "x": 74,
+          "y": 360,
+          "w": 930,
+          "fontSize": 40,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "看到知识点",
+              "w": 315,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 520
+            },
+            {
+              "text": "想着怎么记住",
+              "w": 463,
+              "align": "left",
+              "color": "#3F5F49",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 152,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 438,
+          "x2": 1004,
+          "y2": 438,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 74,
+          "y": 474,
+          "w": 930,
+          "fontSize": 40,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "听老师讲解",
+              "w": 315,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 520
+            },
+            {
+              "text": "想着怎么记下步骤",
+              "w": 463,
+              "align": "left",
+              "color": "#3F5F49",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 152,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 552,
+          "x2": 1004,
+          "y2": 552,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 74,
+          "y": 588,
+          "w": 930,
+          "fontSize": 40,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "遇到题目",
+              "w": 315,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 520
+            },
+            {
+              "text": "想着套用什么方法",
+              "w": 463,
+              "align": "left",
+              "color": "#3F5F49",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 152,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 666,
+          "x2": 1004,
+          "y2": 666,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 74,
+          "y": 702,
+          "w": 930,
+          "fontSize": 40,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "做完练习",
+              "w": 315,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 520
+            },
+            {
+              "text": "想着答案对不对",
+              "w": 463,
+              "align": "left",
+              "color": "#3F5F49",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 152,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 74,
+          "y1": 780,
+          "x2": 1004,
+          "y2": 780,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 876,
+          "w": 929,
+          "text": "整个过程看起来很认真，但还有一个问题值得问自己。",
+          "fontSize": 36,
+          "lineHeight": 1.31,
+          "color": "#515B55"
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 952,
+          "w": 934,
+          "text": "学习一个知识时，\n究竟应该思考什么？",
+          "fontSize": 50,
+          "lineHeight": 1.18,
+          "color": "#252724",
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 73,
+          "y1": 1120,
+          "x2": 144,
+          "y2": 1120,
+          "stroke": "#9C553B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 73,
+          "y": 1160,
+          "w": 920,
+          "text": "学习时的思考，是有方向地加工知识。\n可以从下面五个方向入手。",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        }
+      ],
+      "learningNumber": "01"
+    },
+    {
+      "kind": "learning",
+      "title": "这个知识究竟是什么意思？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 230,
+          "w": 930,
+          "text": "学习一个新知识，先弄清楚它到底在讲什么。",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 318,
+          "x2": 121,
+          "y2": 318,
+          "stroke": "#647D72",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 344,
+          "w": 446,
+          "text": "它描述的是什么？",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 580
+        },
+        {
+          "type": "line",
+          "x1": 562,
+          "y1": 318,
+          "x2": 611,
+          "y2": 318,
+          "stroke": "#647D72",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 344,
+          "w": 446,
+          "text": "它想解决什么问题？",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 580
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 439,
+          "x2": 121,
+          "y2": 439,
+          "stroke": "#647D72",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 465,
+          "w": 446,
+          "text": "其中的关键概念\n分别是什么意思？",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 580
+        },
+        {
+          "type": "line",
+          "x1": 562,
+          "y1": 439,
+          "x2": 611,
+          "y2": 439,
+          "stroke": "#647D72",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 465,
+          "w": 446,
+          "text": "不用教材上的语言，\n我能把它解释清楚吗？",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 580
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 660,
+          "w": 900,
+          "text": "以一元一次方程为例",
+          "fontSize": 32,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 724,
+          "x2": 1008,
+          "y2": 724,
+          "stroke": "#728694",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "line",
+          "x1": 515,
+          "y1": 755,
+          "x2": 515,
+          "y2": 1032,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2.1
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 772,
+          "w": 420,
+          "text": "方程是什么",
+          "fontSize": 43,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 853,
+          "w": 417,
+          "text": "含有未知数的等式。",
+          "fontSize": 40,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 772,
+          "w": 440,
+          "text": "解方程做什么",
+          "fontSize": 43,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 853,
+          "w": 439,
+          "text": "找到能使等式成立的\n未知数的值。",
+          "fontSize": 40,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1123,
+          "x2": 148,
+          "y2": 1123,
+          "stroke": "#9C553B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1161,
+          "w": 936,
+          "text": "我是在记住这个知识，\n还是已经真正理解它的含义？",
+          "fontSize": 42,
+          "lineHeight": 1.25,
+          "color": "#252724",
+          "fontWeight": 750
+        }
+      ],
+      "learningNumber": "02"
+    },
+    {
+      "kind": "learning",
+      "title": "它为什么成立？背后的原理是什么？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 230,
+          "w": 458,
+          "text": "为什么会得到这个结论？\n它依据什么原理成立？",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 548,
+          "y": 230,
+          "w": 460,
+          "text": "推导中每一步为何可行？\n条件变了，结论还成立吗？",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 385,
+          "w": 940,
+          "text": "以「移项变号」为例",
+          "fontSize": 32,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 444,
+          "x2": 1008,
+          "y2": 444,
+          "stroke": "#728694",
+          "strokeWidth": 2.3
+        },
+        {
+          "type": "line",
+          "x1": 645,
+          "y1": 496,
+          "x2": 645,
+          "y2": 945,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2.1
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 502,
+          "w": 287,
+          "text": "3(x−2)",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "right",
+          "fontWeight": 560
+        },
+        {
+          "type": "text",
+          "x": 375,
+          "y": 502,
+          "w": 64,
+          "text": "＝",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "center",
+          "fontWeight": 560
+        },
+        {
+          "type": "text",
+          "x": 451,
+          "y": 502,
+          "w": 178,
+          "text": "2x＋5",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 560
+        },
+        {
+          "type": "line",
+          "x1": 646,
+          "y1": 531,
+          "x2": 674,
+          "y2": 531,
+          "stroke": "#728694",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 697,
+          "y": 513,
+          "w": 314,
+          "text": "原方程",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#515B55",
+          "fontWeight": 600
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 621,
+          "w": 287,
+          "text": "3x−6",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "right",
+          "fontWeight": 560
+        },
+        {
+          "type": "text",
+          "x": 375,
+          "y": 621,
+          "w": 64,
+          "text": "＝",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "center",
+          "fontWeight": 560
+        },
+        {
+          "type": "text",
+          "x": 451,
+          "y": 621,
+          "w": 178,
+          "text": "2x＋5",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 560
+        },
+        {
+          "type": "line",
+          "x1": 646,
+          "y1": 650,
+          "x2": 674,
+          "y2": 650,
+          "stroke": "#728694",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 697,
+          "y": 632,
+          "w": 314,
+          "text": "展开",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 600
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 740,
+          "w": 287,
+          "text": "x−6",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "right",
+          "fontWeight": 560
+        },
+        {
+          "type": "text",
+          "x": 375,
+          "y": 740,
+          "w": 64,
+          "text": "＝",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "center",
+          "fontWeight": 560
+        },
+        {
+          "type": "text",
+          "x": 451,
+          "y": 740,
+          "w": 178,
+          "text": "5",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 560
+        },
+        {
+          "type": "line",
+          "x1": 646,
+          "y1": 769,
+          "x2": 674,
+          "y2": 769,
+          "stroke": "#728694",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 697,
+          "y": 751,
+          "w": 314,
+          "text": "两边同时减去 2x",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 600
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 859,
+          "w": 287,
+          "text": "x",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "align": "right",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 375,
+          "y": 859,
+          "w": 64,
+          "text": "＝",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "align": "center",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 451,
+          "y": 859,
+          "w": 178,
+          "text": "11",
+          "fontSize": 57,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 646,
+          "y1": 888,
+          "x2": 674,
+          "y2": 888,
+          "stroke": "#728694",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 697,
+          "y": 870,
+          "w": 314,
+          "text": "两边同时加上 6",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 600
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1011,
+          "x2": 146,
+          "y2": 1011,
+          "stroke": "#9C553B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1054,
+          "w": 930,
+          "text": "移项变号，依据等式的基本性质。",
+          "fontSize": 42,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1144,
+          "w": 928,
+          "text": "等式两边同加或同减相同的量，\n得到的等式仍然成立。",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        }
+      ],
+      "learningNumber": "03"
+    },
+    {
+      "kind": "learning",
+      "title": "它和以前学过的知识有什么关系？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 230,
+          "w": 940,
+          "text": "单独看，每个知识点好像都懂。\n放在一起，却不知道怎么联系和使用。",
+          "fontSize": 37,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 371,
+          "w": 920,
+          "text": "学一元一次方程时，可以联系这些旧知识",
+          "fontSize": 32,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 452,
+          "w": 500,
+          "text": "等式的基本性质",
+          "fontSize": 41,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 510,
+          "w": 477,
+          "text": "理解方程为什么可以这样变形",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 532,
+          "y1": 493,
+          "x2": 687,
+          "y2": 627,
+          "stroke": "#728694",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 586,
+          "w": 500,
+          "text": "逆运算",
+          "fontSize": 41,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 644,
+          "w": 477,
+          "text": "理解怎样逐步求出未知数",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 532,
+          "y1": 627,
+          "x2": 687,
+          "y2": 627,
+          "stroke": "#728694",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 720,
+          "w": 500,
+          "text": "代数式",
+          "fontSize": 41,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 778,
+          "w": 477,
+          "text": "看懂未知数和运算之间的关系",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 532,
+          "y1": 761,
+          "x2": 687,
+          "y2": 627,
+          "stroke": "#728694",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "textBox",
+          "x": 687,
+          "y": 580,
+          "w": 318,
+          "h": 94,
+          "minHeight": 94,
+          "text": "一元一次方程",
+          "fontSize": 41,
+          "fontWeight": 750,
+          "paddingX": 16,
+          "paddingY": 10,
+          "lineHeight": 1.22,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#647D72",
+          "strokeWidth": 2.6,
+          "radius": 10,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 875,
+          "x2": 1007,
+          "y2": 875,
+          "stroke": "#728694",
+          "strokeWidth": 2.15
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 916,
+          "w": 930,
+          "text": "遇到一个新知识，可以问自己",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 993,
+          "w": 445,
+          "text": "它和哪些旧知识有关？",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 993,
+          "w": 445,
+          "text": "它们有哪些异同？",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1057,
+          "w": 445,
+          "text": "它在旧知识上增加了什么？",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 1057,
+          "w": 445,
+          "text": "能借助旧知识来理解它吗？",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1190,
+          "w": 936,
+          "text": "把新知识和旧知识连起来，\n理解、记忆和运用就有了更扎实的基础。",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 630
+        }
+      ],
+      "learningNumber": "04"
+    },
+    {
+      "kind": "learning",
+      "title": "它在什么情况下适用？有没有边界？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 230,
+          "w": 465,
+          "text": "这个方法需要什么条件？\n有哪些相似的概念或方法\n容易混淆？",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 553,
+          "y": 230,
+          "w": 455,
+          "text": "条件变了，结论还成立吗？\n什么反例能说明它的边界？",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 258,
+          "y": 393,
+          "w": 564,
+          "text": "x(x−2)＝0",
+          "fontSize": 64,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "center",
+          "fontWeight": 690
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 486,
+          "x2": 540,
+          "y2": 529,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 294,
+          "y1": 529,
+          "x2": 786,
+          "y2": 529,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 294,
+          "y1": 529,
+          "x2": 294,
+          "y2": 568,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "line",
+          "x1": 786,
+          "y1": 529,
+          "x2": 786,
+          "y2": 568,
+          "stroke": "#728694",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 69,
+          "y": 603,
+          "w": 450,
+          "text": "直接两边除以 x",
+          "fontSize": 42,
+          "lineHeight": 1.31,
+          "color": "#9C553B",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 555,
+          "y": 603,
+          "w": 462,
+          "text": "从两个因数入手",
+          "fontSize": 42,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 609,
+          "x2": 540,
+          "y2": 1007,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 69,
+          "y": 672,
+          "w": 450,
+          "text": "除数须非零，\n这里还没有确认 x≠0。",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#515B55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 555,
+          "y": 672,
+          "w": 462,
+          "text": "积为 0，\n至少有一个因数为 0。",
+          "fontSize": 33,
+          "lineHeight": 1.31,
+          "color": "#515B55",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 69,
+          "y": 790,
+          "w": 450,
+          "text": "x−2＝0",
+          "fontSize": 48,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "center",
+          "fontWeight": 580
+        },
+        {
+          "type": "text",
+          "x": 555,
+          "y": 790,
+          "w": 462,
+          "text": "x＝0 或 x−2＝0",
+          "fontSize": 43,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "center",
+          "fontWeight": 580
+        },
+        {
+          "type": "arrow",
+          "x1": 294,
+          "y1": 848,
+          "x2": 294,
+          "y2": 883,
+          "stroke": "#9C553B",
+          "strokeWidth": 2.3
+        },
+        {
+          "type": "arrow",
+          "x1": 786,
+          "y1": 848,
+          "x2": 786,
+          "y2": 883,
+          "stroke": "#3F5F49",
+          "strokeWidth": 2.3
+        },
+        {
+          "type": "text",
+          "x": 69,
+          "y": 905,
+          "w": 450,
+          "text": "只得到 x＝2",
+          "fontSize": 42,
+          "lineHeight": 1.31,
+          "color": "#9C553B",
+          "align": "center",
+          "fontWeight": 680
+        },
+        {
+          "type": "text",
+          "x": 555,
+          "y": 905,
+          "w": 462,
+          "text": "x＝0 或 x＝2",
+          "fontSize": 44,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "align": "center",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 69,
+          "y": 981,
+          "w": 450,
+          "text": "漏掉 x＝0",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#9C553B",
+          "align": "center",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 555,
+          "y": 981,
+          "w": 462,
+          "text": "原方程的两个解",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "align": "center",
+          "fontWeight": 650
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1090,
+          "x2": 146,
+          "y2": 1090,
+          "stroke": "#9C553B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1134,
+          "w": 926,
+          "text": "用一个方法之前，先确认它的适用条件。",
+          "fontSize": 42,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1224,
+          "w": 930,
+          "text": "看清方法的边界，能避免机械套用。",
+          "fontSize": 36,
+          "lineHeight": 1.31,
+          "color": "#3F5F49"
+        }
+      ],
+      "learningNumber": "05"
+    },
+    {
+      "kind": "learning",
+      "title": "我能不能独立解释和使用它？",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 230,
+          "w": 936,
+          "text": "学完一元一次方程，合上教材独立解题。",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 350,
+          "w": 936,
+          "text": "2(x＋3)＝3x−1",
+          "fontSize": 68,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "align": "center",
+          "fontWeight": 710
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 438,
+          "x2": 540,
+          "y2": 469,
+          "stroke": "#728694",
+          "strokeWidth": 2.7
+        },
+        {
+          "type": "line",
+          "x1": 215,
+          "y1": 469,
+          "x2": 865,
+          "y2": 469,
+          "stroke": "#728694",
+          "strokeWidth": 2.7
+        },
+        {
+          "type": "line",
+          "x1": 215,
+          "y1": 469,
+          "x2": 215,
+          "y2": 507,
+          "stroke": "#728694",
+          "strokeWidth": 2.7
+        },
+        {
+          "type": "text",
+          "x": 63,
+          "y": 528,
+          "w": 304,
+          "text": "去括号",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 63,
+          "y": 589,
+          "w": 304,
+          "text": "为什么先去括号？",
+          "fontSize": 31,
+          "lineHeight": 1.24,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 469,
+          "x2": 540,
+          "y2": 507,
+          "stroke": "#728694",
+          "strokeWidth": 2.7
+        },
+        {
+          "type": "text",
+          "x": 388,
+          "y": 528,
+          "w": 304,
+          "text": "整理未知数项",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 388,
+          "y": 589,
+          "w": 304,
+          "text": "为什么能把未知数项\n放在一边？",
+          "fontSize": 31,
+          "lineHeight": 1.24,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 865,
+          "y1": 469,
+          "x2": 865,
+          "y2": 507,
+          "stroke": "#728694",
+          "strokeWidth": 2.7
+        },
+        {
+          "type": "text",
+          "x": 713,
+          "y": 528,
+          "w": 304,
+          "text": "说明变形依据",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 713,
+          "y": 589,
+          "w": 304,
+          "text": "每一步变形\n依据什么？",
+          "fontSize": 31,
+          "lineHeight": 1.24,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 736,
+          "x2": 1008,
+          "y2": 736,
+          "stroke": "#728694",
+          "strokeWidth": 2.1
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 775,
+          "w": 920,
+          "text": "检验掌握时，还可以问自己",
+          "fontSize": 32,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 855,
+          "w": 447,
+          "text": "合上教材后",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 855,
+          "w": 440,
+          "text": "遇到新问题时",
+          "fontSize": 38,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 920,
+          "w": 451,
+          "text": "能回忆出核心内容吗？\n能用自己的话解释吗？\n能独立还原推导吗？",
+          "fontSize": 34,
+          "lineHeight": 1.61,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 562,
+          "y": 920,
+          "w": 442,
+          "text": "能判断该不该用它吗？\n换个情境还能灵活用吗？",
+          "fontSize": 34,
+          "lineHeight": 1.61,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1201,
+          "w": 936,
+          "text": "主动回忆、独立解释和实际练习，\n能帮我们发现哪里还没弄懂。",
+          "fontSize": 36,
+          "lineHeight": 1.31,
+          "color": "#3F5F49",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1124,
+          "w": 930,
+          "text": "感觉自己理解了，不代表真正掌握了。",
+          "fontSize": 34,
+          "lineHeight": 1.31,
+          "color": "#515B55"
+        }
+      ],
+      "learningNumber": "06"
+    },
+    {
+      "kind": "learning",
+      "title": "不要把五个问题变成机械的学习任务",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 230,
+          "w": 936,
+          "text": "不同类型的知识，值得思考的重点各有不同。",
+          "fontSize": 37,
+          "lineHeight": 1.31,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 337,
+          "w": 300,
+          "text": "学习情境",
+          "fontSize": 32,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 337,
+          "w": 586,
+          "text": "思考重点",
+          "fontSize": 32,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 392,
+          "x2": 1008,
+          "y2": 392,
+          "stroke": "#728694",
+          "strokeWidth": 2.6
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 428,
+          "w": 315,
+          "text": "学习概念",
+          "fontSize": 37,
+          "lineHeight": 1.2,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 423,
+          "w": 598,
+          "text": "它是什么意思？有什么关键特征？\n和相似概念的区别、适用边界在哪？",
+          "fontSize": 34,
+          "lineHeight": 1.27,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 531,
+          "x2": 1008,
+          "y2": 531,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 567,
+          "w": 315,
+          "text": "学习原理和公式",
+          "fontSize": 37,
+          "lineHeight": 1.2,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 562,
+          "w": 598,
+          "text": "它为什么成立？\n推导依据和成立条件是什么？",
+          "fontSize": 34,
+          "lineHeight": 1.27,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 670,
+          "x2": 1008,
+          "y2": 670,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 706,
+          "w": 315,
+          "text": "学习方法和\n解题步骤",
+          "fontSize": 37,
+          "lineHeight": 1.2,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 701,
+          "w": 598,
+          "text": "为什么这样做？\n每一步解决什么问题？何时适用？",
+          "fontSize": 34,
+          "lineHeight": 1.27,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 809,
+          "x2": 1008,
+          "y2": 809,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 845,
+          "w": 315,
+          "text": "学习复杂知识",
+          "fontSize": 37,
+          "lineHeight": 1.2,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 840,
+          "w": 598,
+          "text": "知识点之间有什么关系？\n哪些是基础？哪些依赖其他知识？",
+          "fontSize": 34,
+          "lineHeight": 1.27,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 948,
+          "x2": 1008,
+          "y2": 948,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 984,
+          "w": 315,
+          "text": "学完一个知识点",
+          "fontSize": 37,
+          "lineHeight": 1.2,
+          "color": "#3F5F49",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 410,
+          "y": 979,
+          "w": 598,
+          "text": "合上教材，主动回忆、独立解释，\n用练习检验自己能否使用。",
+          "fontSize": 34,
+          "lineHeight": 1.27,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1087,
+          "x2": 1008,
+          "y2": 1087,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 1172,
+          "x2": 143,
+          "y2": 1172,
+          "stroke": "#9C553B",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1210,
+          "w": 936,
+          "text": "根据知识本身的特点，找到最值得思考的问题。",
+          "fontSize": 41,
+          "lineHeight": 1.31,
+          "color": "#252724",
+          "fontWeight": 750
+        }
+      ],
+      "learningNumber": "07"
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的学习，不只是知道得更多",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 232,
+          "w": 936,
+          "text": "理解含义",
+          "fontSize": 35,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 286,
+          "w": 936,
+          "fontSize": 36,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "关注记住了多少",
+              "w": 340,
+              "align": "left",
+              "color": "#515B55",
+              "fontWeight": 520
+            },
+            {
+              "text": "关注自己理解了什么",
+              "w": 476,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 120,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 342,
+          "x2": 1008,
+          "y2": 342,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 378,
+          "w": 936,
+          "text": "理解原理",
+          "fontSize": 35,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 432,
+          "w": 936,
+          "fontSize": 36,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "只关注结论",
+              "w": 340,
+              "align": "left",
+              "color": "#515B55",
+              "fontWeight": 520
+            },
+            {
+              "text": "探究结论背后的原理",
+              "w": 476,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 120,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 488,
+          "x2": 1008,
+          "y2": 488,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 524,
+          "w": 936,
+          "text": "建立联系",
+          "fontSize": 35,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 578,
+          "w": 936,
+          "fontSize": 36,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "单独学一个知识点",
+              "w": 340,
+              "align": "left",
+              "color": "#515B55",
+              "fontWeight": 520
+            },
+            {
+              "text": "看见知识之间的联系",
+              "w": 476,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 120,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 634,
+          "x2": 1008,
+          "y2": 634,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 670,
+          "w": 936,
+          "text": "辨析条件",
+          "fontSize": 35,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 724,
+          "w": 936,
+          "fontSize": 36,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "机械套用方法",
+              "w": 340,
+              "align": "left",
+              "color": "#515B55",
+              "fontWeight": 520
+            },
+            {
+              "text": "看清方法的适用条件",
+              "w": 476,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 120,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 780,
+          "x2": 1008,
+          "y2": 780,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 816,
+          "w": 936,
+          "text": "检验掌握",
+          "fontSize": 35,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "relationRow",
+          "x": 72,
+          "y": 870,
+          "w": 936,
+          "fontSize": 36,
+          "fontWeight": 540,
+          "lineHeight": 1.22,
+          "items": [
+            {
+              "text": "感觉自己学会了",
+              "w": 340,
+              "align": "left",
+              "color": "#515B55",
+              "fontWeight": 520
+            },
+            {
+              "text": "主动检验掌握程度",
+              "w": 476,
+              "align": "left",
+              "color": "#252724",
+              "fontWeight": 680
+            }
+          ],
+          "arrows": [
+            {
+              "w": 120,
+              "paddingX": 22,
+              "stroke": "#53677B",
+              "strokeWidth": 2.8
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 926,
+          "x2": 1008,
+          "y2": 926,
+          "stroke": "#B4BDB3",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1007,
+          "w": 936,
+          "text": "学习的意义，不只是让我们知道更多，\n而是让我们逐渐拥有理解知识、\n判断问题和运用知识的能力。",
+          "fontSize": 40,
+          "lineHeight": 1.24,
+          "color": "#252724",
+          "fontWeight": 720
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1175,
+          "w": 936,
+          "text": "勤学习，慢思考。",
+          "fontSize": 35,
+          "lineHeight": 1.31,
+          "color": "#53677B",
+          "fontWeight": 750
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1237,
+          "w": 936,
+          "text": "让每一次学习，都不只是增加一点记忆，\n而是真正增加一点理解。",
+          "fontSize": 32,
+          "lineHeight": 1.27,
+          "color": "#515B55"
+        }
+      ]
+    }
+  ]
+}
