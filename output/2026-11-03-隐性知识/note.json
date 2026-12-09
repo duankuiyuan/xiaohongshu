@@ -1,0 +1,225 @@
+{
+  "meta": {
+    "topic": "隐性知识",
+    "publishTitle": "真正拉开人与人差距的，是隐性知识",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "展示显性知识与真实经验如何经过观察、实践和反思，逐渐转化为判断力、迁移能力和解决问题的能力"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "真正拉开人与人差距的，\n是隐性知识",
+      "subtitle": "为什么学过相同的知识，有人却能做得更好？",
+      "titleSize": 68,
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"text","x":116,"y":241,"w":340,"text":"隐性知识","fontSize":68,"fontWeight":750,"lineHeight":1.25,"color":"#B97855"},
+
+        {"type":"textBox","x":75,"y":430,"w":430,"minHeight":104,"text":"显性知识\n理论 · 方法 · 规则","fontSize":31,"fontWeight":740,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":30},
+        {"type":"textBox","x":575,"y":430,"w":430,"minHeight":104,"text":"真实经验\n情境 · 试错 · 反馈","fontSize":31,"fontWeight":740,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":30},
+
+        {"type":"line","x1":290,"y1":534,"x2":290,"y2":565,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":790,"y1":534,"x2":790,"y2":565,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":290,"y1":565,"x2":790,"y2":565,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":565,"x2":540,"y2":605,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"textBox","x":260,"y":605,"w":560,"minHeight":76,"text":"观察 · 实践 · 反思","fontSize":35,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":32},
+        {"type":"arrow","x1":540,"y1":681,"x2":540,"y2":715,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":230,"y":715,"w":620,"h":102,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"text","x":230,"y":726,"w":620,"text":"隐性知识","fontSize":35,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":230,"y":772,"w":620,"text":"经验内化成判断","fontSize":35,"fontWeight":780,"align":"center"},
+
+        {"type":"line","x1":540,"y1":817,"x2":540,"y2":850,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"line","x1":300,"y1":850,"x2":780,"y2":850,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":300,"y1":850,"x2":300,"y2":880,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":780,"y1":850,"x2":780,"y2":880,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":120,"y":880,"w":360,"minHeight":82,"text":"判断力","fontSize":37,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":34},
+        {"type":"textBox","x":600,"y":880,"w":360,"minHeight":82,"text":"迁移能力","fontSize":37,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":34},
+
+        {"type":"line","x1":300,"y1":962,"x2":300,"y2":990,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":780,"y1":962,"x2":780,"y2":990,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":300,"y1":990,"x2":780,"y2":990,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":990,"x2":540,"y2":1025,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"textBox","x":200,"y":1025,"w":680,"minHeight":104,"text":"解决问题的能力\n会学，更会用","fontSize":34,"fontWeight":780,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":38},
+        {"type":"arrow","x1":540,"y1":1129,"x2":540,"y2":1165,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":160,"y":1170,"w":760,"text":"能力差距，往往由此拉开","fontSize":39,"fontWeight":800,"color":"#B97855","align":"center"},
+
+        {"type":"line","x1":270,"y1":1240,"x2":810,"y2":1240,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":100,"y":1265,"w":880,"text":"知道怎么做是一回事，知道什么时候怎么做，是另一回事。","fontSize":28,"fontWeight":650,"lineHeight":1.4,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "知识其实有两种",
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":145,"y":67,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":48,"y":220,"w":984,"text":"我们通常认为，学习就是不断获取知识。","fontSize":34,"fontWeight":560,"color":"#555A54"},
+
+        {"type":"textBox","x":455,"y":310,"w":170,"minHeight":76,"text":"知识","fontSize":36,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":38},
+        {"type":"line","x1":540,"y1":386,"x2":540,"y2":420,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":420,"x2":275,"y2":475,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":420,"x2":805,"y2":475,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":460,"x2":540,"y2":920,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":65,"y":485,"w":420,"text":"1. 显性知识","fontSize":39,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"text","x":75,"y":550,"w":400,"text":"能够被清楚表达、记录和传授的知识。","fontSize":30,"fontWeight":520,"lineHeight":1.42,"align":"center"},
+        {"type":"list","x":85,"y":660,"w":390,"items":["一套解决问题的方法","一种沟通技巧","一份工作流程","一本书中的理论"],"fontSize":29,"fontWeight":560,"lineHeight":1.35,"rowGap":24,"bulletColor":"#718395"},
+
+        {"type":"text","x":595,"y":485,"w":420,"text":"2. 隐性知识","fontSize":39,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":605,"y":550,"w":400,"text":"难以被完整表达，却能在实践中发挥作用。","fontSize":30,"fontWeight":520,"lineHeight":1.42,"align":"center"},
+        {"type":"list","x":615,"y":640,"w":390,"items":["什么时候应该调整方法","如何判断问题的关键","如何应对不同的人和情况","如何从复杂信息中发现规律"],"fontSize":29,"fontWeight":560,"lineHeight":1.35,"rowGap":20,"bulletColor":"#879B82"},
+
+        {"type":"line","x1":80,"y1":970,"x2":1000,"y2":970,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":1020,"w":270,"text":"显性知识","fontSize":32,"fontWeight":760,"color":"#718395"},
+        {"type":"arrow","x1":300,"y1":1042,"x2":395,"y2":1042,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":420,"y":1020,"w":560,"text":"告诉我们有什么方法","fontSize":34,"fontWeight":680},
+
+        {"type":"text","x":80,"y":1125,"w":270,"text":"隐性知识","fontSize":32,"fontWeight":760,"color":"#879B82"},
+        {"type":"arrow","x1":300,"y1":1147,"x2":395,"y2":1147,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":420,"y":1110,"w":560,"text":"帮助我们在具体情境中\n作出判断","fontSize":34,"fontWeight":680,"lineHeight":1.35}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "隐性知识究竟藏在哪里？",
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":145,"y":67,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":48,"y":220,"w":984,"text":"它往往藏在三个容易被忽略的地方。","fontSize":34,"fontWeight":560,"color":"#555A54"},
+
+        {"type":"line","x1":109,"y1":330,"x2":109,"y2":990,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"numberedRow","x":80,"y":320,"w":920,"number":"01","text":"技能经验","diameter":58,"gap":24,"numberFontSize":28,"fontSize":38,"fontWeight":780,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":162,"y":390,"w":820,"text":"知道一件事应该怎么做，也知道遇到意外情况时如何调整。","fontSize":31,"fontWeight":560,"lineHeight":1.42},
+        {"type":"text","x":162,"y":465,"w":820,"text":"例如：同样是做一份汇报，有人只会按照模板填写，\n有人却知道哪些信息应该重点呈现。","fontSize":29,"fontWeight":500,"lineHeight":1.42,"color":"#555A54"},
+        {"type":"line","x1":162,"y1":575,"x2":990,"y2":575,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"numberedRow","x":80,"y":610,"w":920,"number":"02","text":"情境判断","diameter":58,"gap":24,"numberFontSize":28,"fontSize":38,"fontWeight":780,"accent":"#718395","fill":"none"},
+        {"type":"text","x":162,"y":680,"w":820,"text":"面对不同的人、不同的环境，能够判断应该采用什么方式。","fontSize":31,"fontWeight":560,"lineHeight":1.42},
+        {"type":"text","x":162,"y":755,"w":820,"text":"例如：沟通时，有时需要解释清楚，有时需要先倾听，\n有时则需要直接给出解决方案。","fontSize":29,"fontWeight":500,"lineHeight":1.42,"color":"#555A54"},
+        {"type":"line","x1":162,"y1":865,"x2":990,"y2":865,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"numberedRow","x":80,"y":900,"w":920,"number":"03","text":"思维模式","diameter":58,"gap":24,"numberFontSize":28,"fontSize":38,"fontWeight":780,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":162,"y":970,"w":820,"text":"能够从过去的经验中识别规律，发现问题之间的联系。","fontSize":31,"fontWeight":560,"lineHeight":1.42},
+        {"type":"text","x":162,"y":1045,"w":820,"text":"例如：看到一个问题，不只关注表面现象，\n还能判断背后的关键因素。","fontSize":29,"fontWeight":500,"lineHeight":1.42,"color":"#555A54"},
+
+        {"type":"text","x":100,"y":1190,"w":880,"text":"这些能力，很难仅仅通过记住几条知识和规则获得。","fontSize":35,"fontWeight":740,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么隐性知识能拉开差距？",
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":145,"y":67,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":48,"y":220,"w":984,"text":"现实中的问题，很少完全按照书本上的情况出现。","fontSize":34,"fontWeight":620,"color":"#555A54"},
+
+        {"type":"textBox","x":300,"y":315,"w":480,"minHeight":82,"text":"同样学习过沟通技巧","fontSize":35,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":38},
+        {"type":"line","x1":540,"y1":397,"x2":540,"y2":450,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":450,"x2":275,"y2":505,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":450,"x2":805,"y2":505,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":500,"x2":540,"y2":865,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":65,"y":520,"w":420,"text":"知道方法","fontSize":39,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"text","x":75,"y":600,"w":400,"text":"倾听\n表达\n换位思考","fontSize":34,"fontWeight":620,"lineHeight":1.7,"align":"center"},
+        {"type":"text","x":80,"y":805,"w":390,"text":"掌握理论和规则","fontSize":29,"fontWeight":520,"color":"#718395","align":"center"},
+
+        {"type":"text","x":590,"y":520,"w":430,"text":"还能结合情境判断","fontSize":39,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"list","x":605,"y":600,"w":400,"items":["对方真正关心的是什么？","现在应该先解决哪个问题？","哪些信息需要重点表达？","什么时候应该\n调整沟通方式？"],"fontSize":29,"fontWeight":560,"lineHeight":1.38,"rowGap":18,"bulletColor":"#879B82"},
+
+        {"type":"text","x":90,"y":915,"w":900,"text":"两个人掌握的理论可能相同，\n但面对具体问题时，表现却可能不同。","fontSize":33,"fontWeight":600,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":80,"y":1055,"w":920,"text":"真正的差距，不只是知道多少方法，\n而是能否根据实际情况灵活运用。","fontSize":39,"fontWeight":790,"lineHeight":1.4,"color":"#B97855","align":"center"},
+        {"type":"text","x":90,"y":1210,"w":900,"text":"尤其面对没有标准答案的复杂问题时，\n这种差距会更加明显。","fontSize":30,"fontWeight":520,"lineHeight":1.42,"color":"#555A54","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "隐性知识是如何形成的？",
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":145,"y":67,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":48,"y":220,"w":984,"text":"隐性知识不是凭空产生的。\n它往往来自持续的观察、实践和反思。","fontSize":33,"fontWeight":600,"lineHeight":1.42},
+        {"type":"text","x":48,"y":330,"w":984,"text":"可以把它理解为一个不断积累的过程：","fontSize":30,"fontWeight":520,"color":"#555A54"},
+
+        {"type":"textBox","x":150,"y":395,"w":780,"minHeight":90,"text":"观察高手｜看别人如何处理问题，尤其关注他们如何判断","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":30},
+        {"type":"arrow","x1":540,"y1":485,"x2":540,"y2":525,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":150,"y":525,"w":780,"minHeight":90,"text":"模仿实践｜把看到的方法运用到自己的实际任务中","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":30},
+        {"type":"arrow","x1":540,"y1":615,"x2":540,"y2":655,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":150,"y":655,"w":780,"minHeight":90,"text":"获得反馈｜观察方法是否有效，结果与预期有什么不同","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":30},
+        {"type":"arrow","x1":540,"y1":745,"x2":540,"y2":785,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":150,"y":785,"w":780,"minHeight":90,"text":"复盘经验｜分析当时为什么这样做，还有没有更好的选择","fontSize":30,"fontWeight":650,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":30},
+        {"type":"arrow","x1":540,"y1":875,"x2":540,"y2":915,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":150,"y":915,"w":780,"minHeight":96,"text":"提炼规律｜从具体经历中总结可以迁移的方法和判断依据","fontSize":30,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30},
+
+        {"type":"line","x1":150,"y1":1065,"x2":930,"y2":1065,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":90,"y":1115,"w":900,"text":"观察让我们看到经验，实践让我们获得经验，\n反思让经验逐渐变成自己的知识。","fontSize":35,"fontWeight":760,"lineHeight":1.45,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "普通人如何积累隐性知识？",
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":145,"y":67,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":48,"y":220,"w":984,"text":"可以从这4件事开始：","fontSize":34,"fontWeight":620,"color":"#555A54"},
+
+        {"type":"numberedRow","x":80,"y":300,"w":920,"number":"01","text":"观察高手的思考过程","diameter":58,"gap":24,"numberFontSize":28,"fontSize":36,"fontWeight":780,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":162,"y":365,"w":820,"text":"不要只关注别人最后做出了什么结果。","fontSize":29,"fontWeight":540},
+        {"type":"text","x":162,"y":420,"w":820,"text":"他看到了什么信息？为什么这样判断？\n为什么没有选择其他方法？","fontSize":28,"fontWeight":590,"lineHeight":1.4,"color":"#555A54"},
+        {"type":"line","x1":162,"y1":515,"x2":995,"y2":515,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"numberedRow","x":80,"y":545,"w":920,"number":"02","text":"主动进入真实场景","diameter":58,"gap":24,"numberFontSize":28,"fontSize":36,"fontWeight":780,"accent":"#718395","fill":"none"},
+        {"type":"text","x":162,"y":610,"w":820,"text":"不要只停留在看书、听课和记笔记。\n尝试解决真实问题，发现知识与现实之间的差距。","fontSize":29,"fontWeight":540,"lineHeight":1.42},
+        {"type":"line","x1":162,"y1":710,"x2":995,"y2":710,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"numberedRow","x":80,"y":740,"w":920,"number":"03","text":"养成复盘的习惯","diameter":58,"gap":24,"numberFontSize":28,"fontSize":36,"fontWeight":780,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":162,"y":805,"w":820,"text":"每完成一件事情，问问自己：","fontSize":29,"fontWeight":540},
+        {"type":"list","x":162,"y":855,"w":820,"items":["当时为什么这样做？","哪个判断起到了关键作用？","如果重新做一次，我会如何调整？"],"fontSize":28,"fontWeight":560,"lineHeight":1.35,"rowGap":10,"bulletColor":"#B97855"},
+        {"type":"line","x1":162,"y1":1010,"x2":995,"y2":1010,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"numberedRow","x":80,"y":1040,"w":920,"number":"04","text":"尝试迁移经验","diameter":58,"gap":24,"numberFontSize":28,"fontSize":36,"fontWeight":780,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":162,"y":1105,"w":820,"text":"把已经掌握的经验运用到新的问题中，\n看看哪些规律依然有效，哪些需要调整。","fontSize":29,"fontWeight":540,"lineHeight":1.42},
+
+        {"type":"text","x":90,"y":1230,"w":900,"text":"经验只有经过提炼和检验，\n才有机会成为可以迁移的能力。","fontSize":35,"fontWeight":770,"lineHeight":1.42,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "学习的终点，不是记住多少知识，\n而是逐渐拥有独立解决问题的能力。",
+      "titleSize": 48,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":70,"y":295,"w":940,"text":"真正的成长，是逐渐把这些知识和经验内化为自己的判断力。","fontSize":30,"fontWeight":580,"color":"#555A54","align":"center"},
+
+        {"type":"text","x":85,"y":410,"w":160,"text":"读书","fontSize":38,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":255,"y1":434,"x2":345,"y2":434,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":365,"y":410,"w":340,"text":"获得别人的知识","fontSize":34,"fontWeight":660},
+        {"type":"line","x1":720,"y1":434,"x2":875,"y2":434,"stroke":"#718395","strokeWidth":2.5},
+
+        {"type":"text","x":85,"y":555,"w":160,"text":"实践","fontSize":38,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":255,"y1":579,"x2":345,"y2":579,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":365,"y":555,"w":340,"text":"积累自己的经验","fontSize":34,"fontWeight":660},
+        {"type":"line","x1":720,"y1":579,"x2":875,"y2":579,"stroke":"#879B82","strokeWidth":2.5},
+
+        {"type":"text","x":85,"y":700,"w":160,"text":"反思","fontSize":38,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":255,"y1":724,"x2":345,"y2":724,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":365,"y":700,"w":370,"text":"从经验中提炼规律","fontSize":34,"fontWeight":660},
+        {"type":"line","x1":750,"y1":724,"x2":875,"y2":724,"stroke":"#B97855","strokeWidth":2.5},
+
+        {"type":"line","x1":875,"y1":434,"x2":875,"y2":765,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":875,"y1":765,"x2":680,"y2":835,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":300,"y":805,"w":420,"minHeight":94,"text":"逐渐内化为判断力","fontSize":38,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":42},
+
+        {"type":"arrow","x1":510,"y1":900,"x2":510,"y2":950,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":130,"y":970,"w":820,"text":"知识决定我们知道什么，\n经验帮助我们理解现实，\n而判断力决定我们如何行动。","fontSize":36,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+
+        {"type":"line","x1":260,"y1":1150,"x2":820,"y2":1150,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":100,"y":1190,"w":880,"text":"我们不必只追求知道更多，也要学会观察、思考和总结。","fontSize":29,"fontWeight":540,"color":"#555A54","align":"center"}
+      ]
+    }
+  ]
+}
