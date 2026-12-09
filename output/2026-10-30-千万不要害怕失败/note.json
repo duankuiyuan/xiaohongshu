@@ -1,0 +1,263 @@
+{
+  "meta": {
+    "topic": "千万不要害怕失败",
+    "publishTitle": "千万不要害怕失败",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让读者看见回避失败与主动获得反馈形成的两条不同路径，并理解如何从失败中获得下一步行动的依据"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "千万不要害怕失败",
+      "titleSize": 76,
+      "subtitle": "你真正需要害怕的，不是失败，而是因为害怕失败，放弃了尝试的机会。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":100,"y":380,"w":380,"text":"路径一｜被失败困住","fontSize":31,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"text","x":600,"y":380,"w":380,"text":"路径二｜从失败中成长","fontSize":31,"fontWeight":750,"color":"#879B82","align":"center"},
+
+        {"type":"textBox","x":125,"y":485,"w":330,"minHeight":72,"text":"害怕失败","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":290,"y1":570,"x2":290,"y2":625,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":125,"y":635,"w":330,"minHeight":72,"text":"回避尝试","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":290,"y1":720,"x2":290,"y2":775,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":125,"y":785,"w":330,"minHeight":72,"text":"缺少反馈","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":290,"y1":870,"x2":290,"y2":925,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":125,"y":935,"w":330,"minHeight":78,"text":"停滞不前","fontSize":32,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":4,"radius":24},
+
+        {"type":"textBox","x":625,"y":465,"w":330,"minHeight":66,"text":"主动尝试","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":790,"y1":543,"x2":790,"y2":575,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":625,"y":585,"w":330,"minHeight":66,"text":"获得反馈","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":790,"y1":663,"x2":790,"y2":695,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":625,"y":705,"w":330,"minHeight":66,"text":"分析原因","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":790,"y1":783,"x2":790,"y2":815,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":625,"y":825,"w":330,"minHeight":66,"text":"调整方法","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":790,"y1":903,"x2":790,"y2":935,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":625,"y":945,"w":330,"minHeight":78,"text":"积累经验","fontSize":32,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":4,"radius":24},
+
+        {"type":"line","x1":150,"y1":1095,"x2":930,"y2":1095,"stroke":"#718395","strokeWidth":2,"opacity":0.65},
+        {"type":"text","x":120,"y":1135,"w":840,"text":"不要追求永远不犯错，\n而要学会从错误中找到下一步的方向。","fontSize":35,"fontWeight":750,"lineHeight":1.45,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们害怕的，其实不只是失败",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":140,"y":68,"w":80,"text":"01","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":235,"w":900,"text":"为什么有些事情，明明想做，却迟迟不敢开始？\n因为我们害怕的，往往不只是结果不好。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+
+        {"type":"numberedRow","x":80,"y":360,"w":830,"number":"1","text":"害怕自我否定","diameter":56,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":750,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":160,"y":425,"w":750,"text":"一次失败，就开始怀疑自己的能力，\n甚至觉得自己不适合做这件事。","fontSize":28,"fontWeight":500,"lineHeight":1.42,"color":"#50544F"},
+
+        {"type":"numberedRow","x":80,"y":555,"w":830,"number":"2","text":"害怕外界评价","diameter":56,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":750,"accent":"#718395","fill":"none"},
+        {"type":"text","x":160,"y":620,"w":750,"text":"担心别人觉得自己不够优秀，\n不敢暴露自己的不足。","fontSize":28,"fontWeight":500,"lineHeight":1.42,"color":"#50544F"},
+
+        {"type":"numberedRow","x":80,"y":750,"w":830,"number":"3","text":"害怕付出没有回报","diameter":56,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":750,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":160,"y":815,"w":750,"text":"投入了时间、精力和金钱，\n却没有得到预期的结果。","fontSize":28,"fontWeight":500,"lineHeight":1.42,"color":"#50544F"},
+
+        {"type":"line","x1":930,"y1":388,"x2":965,"y2":388,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":930,"y1":583,"x2":965,"y2":583,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":930,"y1":778,"x2":965,"y2":778,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":965,"y1":388,"x2":965,"y2":915,"stroke":"#718395","strokeWidth":2},
+        {"type":"arrow","x1":965,"y1":915,"x2":890,"y2":990,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":180,"y":975,"w":710,"minHeight":88,"text":"于是，我们开始用不行动来保护自己。","fontSize":32,"fontWeight":750,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+
+        {"type":"line","x1":155,"y1":1110,"x2":925,"y2":1110,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":110,"y":1150,"w":860,"text":"当你为了避免失败而拒绝尝试，\n也同时放弃了获得新经验的机会。","fontSize":34,"fontWeight":750,"lineHeight":1.45,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "害怕失败，会让人失去行动力",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":140,"y":68,"w":80,"text":"02","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":95,"y":235,"w":890,"text":"失败的恐惧，往往不会直接阻止你，\n而是让你找到各种理由，推迟行动。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+
+        {"type":"numberedRow","x":75,"y":335,"w":900,"number":"1","text":"过度准备","diameter":54,"gap":22,"numberFontSize":28,"fontSize":33,"fontWeight":750,"accent":"#B97855","fill":"none"},
+        {"type":"textBox","x":75,"y":405,"w":250,"minHeight":72,"text":"总觉得没准备好","fontSize":28,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":337,"y1":441,"x2":402,"y2":441,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":415,"y":405,"w":250,"minHeight":72,"text":"等有足够把握","fontSize":28,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":677,"y1":441,"x2":742,"y2":441,"stroke":"#B97855","strokeWidth":3},
+        {"type":"textBox","x":755,"y":405,"w":250,"minHeight":72,"text":"始终没有行动","fontSize":28,"fontWeight":650,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2,"radius":22},
+
+        {"type":"numberedRow","x":75,"y":570,"w":900,"number":"2","text":"回避挑战","diameter":54,"gap":22,"numberFontSize":28,"fontSize":33,"fontWeight":750,"accent":"#718395","fill":"none"},
+        {"type":"textBox","x":75,"y":640,"w":250,"minHeight":76,"text":"只做熟悉、\n有把握的事","fontSize":28,"fontWeight":650,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":337,"y1":678,"x2":402,"y2":678,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":415,"y":640,"w":250,"minHeight":76,"text":"不愿接触\n新的领域","fontSize":28,"fontWeight":650,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":677,"y1":678,"x2":742,"y2":678,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":755,"y":640,"w":250,"minHeight":76,"text":"陌生意味着\n可能犯错","fontSize":28,"fontWeight":650,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":22},
+
+        {"type":"numberedRow","x":75,"y":805,"w":900,"number":"3","text":"拖延决定","diameter":54,"gap":22,"numberFontSize":28,"fontSize":33,"fontWeight":750,"accent":"#879B82","fill":"none"},
+        {"type":"textBox","x":75,"y":875,"w":250,"minHeight":82,"text":"害怕选错","fontSize":28,"fontWeight":650,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":337,"y1":916,"x2":402,"y2":916,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":415,"y":875,"w":250,"minHeight":82,"text":"反复权衡，\n迟迟不决定","fontSize":28,"fontWeight":650,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+        {"type":"arrow","x1":677,"y1":916,"x2":742,"y2":916,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":755,"y":875,"w":250,"minHeight":82,"text":"忘了很多答案\n要行动后才知道","fontSize":28,"fontWeight":650,"lineHeight":1.32,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":22},
+
+        {"type":"line","x1":150,"y1":1070,"x2":930,"y2":1070,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1120,"w":880,"text":"真正的问题不是你没有能力，\n而是你把避免失败，放在了获得成长之前。","fontSize":35,"fontWeight":760,"lineHeight":1.45,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "一次失败，不等于你没有能力",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":140,"y":68,"w":80,"text":"03","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":100,"y":230,"w":880,"text":"我们很容易把事情的结果，和对自己的评价绑定在一起。","fontSize":31,"fontWeight":650,"align":"center"},
+        {"type":"text","x":145,"y":305,"w":790,"text":"工作没做好  ≠  能力不足","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":145,"y":365,"w":790,"text":"考试没考好  ≠  不够聪明","fontSize":31,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":145,"y":425,"w":790,"text":"新尝试没成功  ≠  自己不适合","fontSize":31,"fontWeight":700,"color":"#879B82","align":"center"},
+
+        {"type":"line","x1":260,"y1":620,"x2":465,"y2":715,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":820,"y1":620,"x2":615,"y2":715,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":245,"y1":880,"x2":460,"y2":800,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":835,"y1":880,"x2":620,"y2":800,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":990,"x2":540,"y2":850,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"circle","cx":540,"cy":770,"r":92,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":450,"y":747,"w":180,"text":"本次结果","fontSize":35,"fontWeight":780,"color":"#B97855","align":"center"},
+
+        {"type":"circle","cx":210,"cy":600,"r":82,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":130,"y":560,"w":160,"text":"能力\n知识与技能","fontSize":28,"fontWeight":700,"lineHeight":1.35,"align":"center"},
+        {"type":"circle","cx":870,"cy":600,"r":82,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":790,"y":538,"w":160,"text":"方法\n策略是否\n合理","fontSize":28,"fontWeight":700,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":190,"cy":900,"r":82,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":110,"y":838,"w":160,"text":"信息\n掌握是否\n足够","fontSize":28,"fontWeight":700,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":890,"cy":900,"r":82,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":810,"y":838,"w":160,"text":"资源\n条件是否\n具备","fontSize":28,"fontWeight":700,"lineHeight":1.2,"align":"center"},
+        {"type":"circle","cx":540,"cy":1030,"r":82,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":460,"y":968,"w":160,"text":"环境\n外部因素\n影响","fontSize":28,"fontWeight":700,"lineHeight":1.2,"align":"center"},
+
+        {"type":"text","x":120,"y":1135,"w":840,"text":"面对不理想的结果，先看看究竟是哪个环节出了问题。","fontSize":30,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"line","x1":160,"y1":1200,"x2":920,"y2":1200,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":110,"y":1230,"w":860,"text":"这次尝试没有达到预期，\n不代表你永远做不好。","fontSize":33,"fontWeight":760,"lineHeight":1.4,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不是所有失败，都值得庆祝",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":140,"y":68,"w":80,"text":"04","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":90,"y":225,"w":900,"text":"失败本身并不值得赞美，\n真正有价值的是从失败中获得新的信息。","fontSize":30,"fontWeight":650,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":90,"y":315,"w":900,"text":"Amy C. Edmondson 在《Right Kind of Wrong》中将失败分为三类：","fontSize":26,"fontWeight":600,"color":"#718395","align":"center"},
+
+        {"type":"line","x1":112,"y1":390,"x2":112,"y2":1010,"stroke":"#718395","strokeWidth":3,"opacity":0.55},
+
+        {"type":"numberedRow","x":78,"y":350,"w":897,"number":"1","text":"基础性失败","diameter":68,"gap":29,"numberFontSize":28,"fontSize":34,"fontWeight":780,"accent":"#B97855","color":"#B97855","fill":"none"},
+        {"type":"text","x":175,"y":415,"w":800,"text":"熟悉领域中，因为疏忽、操作错误或没有遵循已有流程而失败。","fontSize":28,"fontWeight":600,"lineHeight":1.38},
+        {"type":"text","x":175,"y":468,"w":800,"text":"例：明知工作流程，却因粗心遗漏关键步骤。","fontSize":28,"fontWeight":500,"color":"#5D625C"},
+        {"type":"text","x":175,"y":510,"w":800,"text":"重点：找到漏洞，避免重复犯错。","fontSize":28,"fontWeight":750,"color":"#B97855"},
+
+        {"type":"numberedRow","x":78,"y":605,"w":897,"number":"2","text":"复杂性失败","diameter":68,"gap":29,"numberFontSize":28,"fontSize":34,"fontWeight":780,"accent":"#718395","color":"#718395","fill":"none"},
+        {"type":"text","x":175,"y":670,"w":800,"text":"多个因素相互作用，最终形成不理想的结果。","fontSize":28,"fontWeight":600,"lineHeight":1.38},
+        {"type":"text","x":175,"y":718,"w":800,"text":"例：项目延期，可能同时受到需求变化、资源不足、沟通不畅影响。","fontSize":28,"fontWeight":500,"lineHeight":1.35,"color":"#5D625C"},
+        {"type":"text","x":175,"y":795,"w":800,"text":"重点：分析因素之间的关系，不简单归咎于某一个人。","fontSize":28,"fontWeight":750,"color":"#718395"},
+
+        {"type":"numberedRow","x":78,"y":840,"w":897,"number":"3","text":"智能性失败","diameter":68,"gap":29,"numberFontSize":28,"fontSize":34,"fontWeight":780,"accent":"#879B82","color":"#879B82","fill":"none"},
+        {"type":"text","x":175,"y":905,"w":800,"text":"在未知领域，围绕明确目标，基于已有知识，以尽量小的试验验证假设，仍得到不理想结果。","fontSize":28,"fontWeight":600,"lineHeight":1.34,"maxLines":3},
+        {"type":"text","x":175,"y":995,"w":800,"text":"例：尝试一种新的学习方法，验证后发现它并不适合自己。","fontSize":28,"fontWeight":500,"lineHeight":1.35,"color":"#5D625C"},
+        {"type":"text","x":175,"y":1080,"w":800,"text":"重点：提取有效信息，修正原来的假设。","fontSize":28,"fontWeight":750,"color":"#879B82"},
+
+        {"type":"line","x1":150,"y1":1135,"x2":930,"y2":1135,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1170,"w":880,"text":"真正值得重视的，不是失败了多少次，\n而是每一次失败之后，你是否获得了新的认识。","fontSize":31,"fontWeight":760,"lineHeight":1.42,"color":"#B97855","align":"center"},
+        {"type":"text","x":110,"y":1288,"w":860,"text":"来源：Amy C. Edmondson, Right Kind of Wrong","fontSize":23,"fontWeight":500,"color":"#6A6F68","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "如何降低对失败的恐惧？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":140,"y":68,"w":80,"text":"05","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":100,"y":225,"w":880,"text":"不必强迫自己变得无所畏惧，\n可以先改变面对失败的方式。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+
+        {"type":"numberedRow","x":80,"y":330,"w":920,"number":"1","text":"把大目标拆成小尝试","diameter":56,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":160,"y":395,"w":810,"text":"不要一开始就要求完整结果，先用小任务验证想法。\n想做新领域账号，可以先发几篇内容观察反馈，\n而不是一开始投入大量资源。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+        {"type":"line","x1":160,"y1":525,"x2":960,"y2":525,"stroke":"#B97855","strokeWidth":1.5,"opacity":0.55},
+
+        {"type":"numberedRow","x":80,"y":555,"w":920,"number":"2","text":"提前控制试错成本","diameter":56,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":160,"y":620,"w":810,"text":"尝试之前，先想清楚自己能够承受多少时间、金钱和精力，\n让失败的代价处于可控范围内。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+        {"type":"line","x1":160,"y1":725,"x2":960,"y2":725,"stroke":"#718395","strokeWidth":1.5,"opacity":0.55},
+
+        {"type":"numberedRow","x":80,"y":755,"w":920,"number":"3","text":"区分可逆与不可逆的选择","diameter":56,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":160,"y":820,"w":810,"text":"容易调整、能够重新开始的事情，可以更快尝试；\n代价高昂、难以挽回的决定，需要充分评估。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+        {"type":"line","x1":160,"y1":925,"x2":960,"y2":925,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.55},
+
+        {"type":"numberedRow","x":80,"y":955,"w":920,"number":"4","text":"把注意力放在行动上","diameter":56,"gap":24,"numberFontSize":28,"fontSize":34,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":160,"y":1020,"w":810,"text":"不要只关注最终结果，也要关注自己能否完成计划、\n积累经验、改善方法。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+
+        {"type":"line","x1":150,"y1":1140,"x2":930,"y2":1140,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1180,"w":880,"text":"真正的勇敢，不是毫无顾虑地冒险，\n而是知道风险在哪里，依然能够理性地采取行动。","fontSize":32,"fontWeight":760,"lineHeight":1.42,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "失败之后，最应该做什么？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":140,"y":68,"w":80,"text":"06","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":95,"y":225,"w":890,"text":"如果失败后只剩难过、自责和重新开始，\n很可能会重复之前的问题。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+
+        {"type":"line","x1":108,"y1":370,"x2":108,"y2":990,"stroke":"#718395","strokeWidth":3,"opacity":0.55},
+
+        {"type":"numberedRow","x":80,"y":340,"w":920,"number":"1","text":"回顾预期","diameter":56,"gap":24,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":160,"y":405,"w":810,"text":"原本希望达到什么结果？\n明确自己最初的目标和判断。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+
+        {"type":"numberedRow","x":80,"y":535,"w":920,"number":"2","text":"对照现实","diameter":56,"gap":24,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":160,"y":600,"w":810,"text":"实际结果与预期之间有什么差距？\n先还原事实，不要急着解释。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+
+        {"type":"numberedRow","x":80,"y":730,"w":920,"number":"3","text":"分析原因","diameter":56,"gap":24,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":160,"y":795,"w":810,"text":"是判断偏差、方法不合理、信息不足，\n还是外部条件发生了变化？找到关键因素。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+
+        {"type":"numberedRow","x":80,"y":925,"w":920,"number":"4","text":"调整行动","diameter":56,"gap":24,"numberFontSize":28,"fontSize":35,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":160,"y":990,"w":810,"text":"下一次具体改变什么？\n保留有效的方法，修正有问题的环节。","fontSize":28,"fontWeight":500,"lineHeight":1.4,"color":"#50544F"},
+
+        {"type":"path","d":"M 108 1010 C 65 1085, 120 1130, 300 1130","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":285,"y1":1130,"x2":350,"y2":1130,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":375,"y":1108,"w":520,"text":"让下一次行动建立在这一次经验之上","fontSize":29,"fontWeight":700,"color":"#718395"},
+        {"type":"line","x1":150,"y1":1195,"x2":930,"y2":1195,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":100,"y":1230,"w":880,"text":"复盘不是反复责怪自己，\n而是让下一次尝试比上一次更有依据。","fontSize":32,"fontWeight":760,"lineHeight":1.42,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "别让害怕失败，替你做决定",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":90,"y":225,"w":900,"text":"很多时候，我们还没有真正开始，\n就已经在脑海里预演了各种失败的结果。","fontSize":31,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+
+        {"type":"circle","cx":180,"cy":405,"r":72,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":110,"y":386,"w":140,"text":"担心\n做不好","fontSize":28,"fontWeight":700,"lineHeight":1.3,"align":"center"},
+        {"type":"circle","cx":540,"cy":405,"r":72,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":470,"y":386,"w":140,"text":"担心\n别人否定","fontSize":28,"fontWeight":700,"lineHeight":1.3,"align":"center"},
+        {"type":"circle","cx":900,"cy":405,"r":72,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":830,"y":386,"w":140,"text":"担心付出\n没有回报","fontSize":28,"fontWeight":700,"lineHeight":1.3,"align":"center"},
+        {"type":"arrow","x1":215,"y1":470,"x2":350,"y2":535,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":480,"x2":540,"y2":525,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":865,"y1":470,"x2":730,"y2":535,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":220,"y":535,"w":640,"minHeight":88,"text":"于是，我们用想象中的困难，阻止了现实中的行动。","fontSize":31,"fontWeight":750,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+
+        {"type":"line","x1":150,"y1":665,"x2":930,"y2":665,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":120,"y":715,"w":260,"text":"行动","fontSize":34,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":390,"y1":735,"x2":560,"y2":735,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":600,"y":715,"w":360,"text":"知道判断是否正确","fontSize":31,"fontWeight":650,"align":"center"},
+
+        {"type":"text","x":120,"y":835,"w":260,"text":"经历","fontSize":34,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":390,"y1":855,"x2":560,"y2":855,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":600,"y":835,"w":360,"text":"看见自己的能力边界","fontSize":31,"fontWeight":650,"align":"center"},
+
+        {"type":"text","x":120,"y":955,"w":260,"text":"接受不完美","fontSize":32,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":390,"y1":975,"x2":560,"y2":975,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":600,"y":955,"w":360,"text":"逐渐学会调整方向","fontSize":31,"fontWeight":650,"align":"center"},
+
+        {"type":"line","x1":150,"y1":1065,"x2":930,"y2":1065,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1100,"w":900,"text":"不要因为害怕一个可能发生的失败，\n就提前放弃一个可能改变自己的机会。","fontSize":34,"fontWeight":780,"lineHeight":1.42,"color":"#B97855","align":"center"},
+        {"type":"text","x":105,"y":1230,"w":870,"text":"人生不需要每一步都走对；重要的是走错之后，\n依然能重新判断、继续前进。","fontSize":29,"fontWeight":650,"lineHeight":1.42,"color":"#5B605A","align":"center"}
+      ]
+    }
+  ]
+}
