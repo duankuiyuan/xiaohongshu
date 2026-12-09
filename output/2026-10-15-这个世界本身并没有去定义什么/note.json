@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "topic": "这个世界本身并没有去定义什么",
+    "publishTitle": "这个世界本身并没有去定义什么",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者区分世界正在发生的事实与人们赋予事实的定义和评价，并看见不同人生不必服从同一把尺度"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "这个世界本身\n并没有去定义什么",
+      "titleSize": 76,
+      "subtitle": "世界有规律，却没有为每种人生写好统一的评判标准。",
+      "subtitleSize": 29,
+      "elements": [
+        {"type":"text","x":84,"y":460,"w":912,"text":"很多困住我们的定义，\n其实来自我们理解世界的方式。","fontSize":32,"fontWeight":580,"lineHeight":1.45,"align":"left","color":"#4A4E49"},
+        {"type":"textBox","x":226,"y":602,"w":628,"minHeight":92,"text":"世界正在发生什么","fontSize":38,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":540,"y1":706,"x2":540,"y2":762,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":602,"y":722,"w":250,"text":"经过理解","fontSize":28,"fontWeight":650,"color":"#718395"},
+        {"type":"textBox","x":202,"y":784,"w":676,"minHeight":92,"text":"我们如何理解这些事实","fontSize":36,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":540,"y1":888,"x2":540,"y2":944,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":250,"y":966,"w":580,"minHeight":92,"text":"形成定义与评价","fontSize":38,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3.5,"radius":28},
+        {"type":"line","x1":120,"y1":1130,"x2":960,"y2":1130,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":100,"y":1168,"w":880,"text":"事实是世界正在发生什么；\n评价是我们如何理解这些事实。","fontSize":32,"fontWeight":720,"lineHeight":1.45,"align":"center","color":"#252724"},
+        {"type":"text","x":365,"y":1274,"w":350,"text":"两者并不总是一回事","fontSize":28,"fontWeight":650,"align":"center","color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "很多习以为常的定义，\n并非世界本来的样子",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":76,"y":286,"w":928,"text":"我们逐渐习惯用这些标准认识别人，\n也用它们衡量自己。","fontSize":31,"fontWeight":520,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":76,"y":398,"w":350,"text":"世界正在发生什么","fontSize":29,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"text","x":654,"y":398,"w":350,"text":"我们赋予的评价","fontSize":29,"fontWeight":720,"align":"center","color":"#B97855"},
+        {"type":"textBox","x":68,"y":460,"w":360,"minHeight":94,"text":"年龄\n生命走过的时间","fontSize":31,"fontWeight":680,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":446,"y1":510,"x2":634,"y2":510,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"text","x":460,"y":464,"w":160,"text":"渐渐变成","fontSize":28,"fontWeight":620,"align":"center","color":"#879B82"},
+        {"type":"textBox","x":652,"y":460,"w":360,"minHeight":94,"text":"衡量人生进度的标准","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":24},
+        {"type":"textBox","x":68,"y":604,"w":360,"minHeight":94,"text":"工作\n生活的一部分","fontSize":31,"fontWeight":680,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":446,"y1":654,"x2":634,"y2":654,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"text","x":460,"y":608,"w":160,"text":"常常用来","fontSize":28,"fontWeight":620,"align":"center","color":"#879B82"},
+        {"type":"textBox","x":652,"y":604,"w":360,"minHeight":94,"text":"判断一个人的价值","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":24},
+        {"type":"textBox","x":68,"y":748,"w":360,"minHeight":94,"text":"婚姻／财富／身份／成就","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":446,"y1":798,"x2":634,"y2":798,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"text","x":460,"y":752,"w":160,"text":"被赋予","fontSize":28,"fontWeight":620,"align":"center","color":"#879B82"},
+        {"type":"textBox","x":652,"y":748,"w":360,"minHeight":94,"text":"越来越多的意义","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":24},
+        {"type":"text","x":76,"y":914,"w":928,"text":"但我们需要分清：","fontSize":30,"fontWeight":650,"align":"center","color":"#879B82"},
+        {"type":"line","x1":150,"y1":980,"x2":930,"y2":980,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":88,"y":1022,"w":904,"text":"事实是世界正在发生什么，\n评价是我们如何理解这些事实。","fontSize":40,"fontWeight":780,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":250,"y":1184,"w":580,"text":"两者并不总是一回事。","fontSize":32,"fontWeight":700,"align":"center","color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么不同的人生，\n总被放在同一把尺子上？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":286,"w":936,"text":"什么是成功，什么是理想的生活，\n什么样的选择更值得追求？","fontSize":31,"fontWeight":540,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"textBox","x":230,"y":402,"w":620,"minHeight":78,"text":"共同标准帮助我们建立秩序、提供参照","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":540,"y1":490,"x2":540,"y2":540,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":260,"y":562,"w":560,"minHeight":78,"text":"一种标准被反复强调","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":540,"y1":650,"x2":540,"y2":700,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":230,"y":722,"w":620,"minHeight":78,"text":"它被当成唯一正确的答案","fontSize":32,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3.2,"radius":24},
+        {"type":"path","d":"M 540 812 L 540 850 L 255 850 L 255 890 M 540 850 L 825 850 L 825 890","stroke":"#B97855","strokeWidth":3,"fill":"none"},
+        {"type":"textBox","x":70,"y":908,"w":370,"minHeight":88,"text":"不同经历被放在一起比较","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":24},
+        {"type":"textBox","x":640,"y":908,"w":370,"minHeight":88,"text":"不同选择被简单分成好坏","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":24},
+        {"type":"line","x1":110,"y1":1054,"x2":970,"y2":1054,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":84,"y":1094,"w":912,"text":"标准可以帮助我们理解生活，\n却不应该成为限制生活的边界。","fontSize":39,"fontWeight":780,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":150,"y":1254,"w":780,"text":"世界的丰富，恰恰在于它容得下许多不同。","fontSize":30,"fontWeight":650,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "最深的束缚，\n是把别人的评价变成自己的判断",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":72,"y":282,"w":936,"text":"有时候，真正让我们感到疲惫的，\n已经不再是外界的声音。","fontSize":31,"fontWeight":540,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"circle","cx":540,"cy":704,"r":296,"fill":"none","stroke":"#879B82","strokeWidth":2.8},
+        {"type":"circle","cx":540,"cy":704,"r":218,"fill":"none","stroke":"#718395","strokeWidth":2.8},
+        {"type":"circle","cx":540,"cy":704,"r":138,"fill":"none","stroke":"#B97855","strokeWidth":3.2},
+        {"type":"text","x":390,"y":410,"w":300,"text":"外界的评价","fontSize":29,"fontWeight":720,"align":"center","color":"#879B82"},
+        {"type":"text","x":395,"y":490,"w":290,"text":"被长期接受","fontSize":29,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"text","x":400,"y":568,"w":280,"text":"变成自己的判断","fontSize":28,"fontWeight":720,"align":"center","color":"#B97855"},
+        {"type":"text","x":376,"y":646,"w":328,"text":"这些目标，\n是自己真正想要的？\n还是因为别人都认为\n它们重要？","fontSize":29,"fontWeight":740,"lineHeight":1.4,"align":"center"},
+        {"type":"text","x":78,"y":900,"w":390,"text":"即使没有人催促，\n仍会因为年龄而焦虑","fontSize":29,"fontWeight":620,"lineHeight":1.45,"align":"center","color":"#718395"},
+        {"type":"text","x":612,"y":900,"w":390,"text":"即使没有人否定，\n仍可能怀疑自己不够出色","fontSize":29,"fontWeight":620,"lineHeight":1.45,"align":"center","color":"#718395"},
+        {"type":"line","x1":120,"y1":1036,"x2":960,"y2":1036,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":88,"y":1074,"w":904,"text":"当一种评价被接受得太久，\n我们就可能误以为，\n那是自己真实的愿望。","fontSize":38,"fontWeight":780,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":120,"y":1278,"w":840,"text":"重新认识自己，或许就从学会区分这两者开始。","fontSize":29,"fontWeight":650,"align":"center","color":"#879B82"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "人生的意义，\n不需要在开始之前就被确定",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":286,"w":936,"text":"我们总希望提前知道，什么选择是正确的，\n什么样的人生才值得。","fontSize":31,"fontWeight":540,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"textBox","x":58,"y":458,"w":206,"minHeight":82,"text":"做出选择","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":274,"y1":502,"x2":332,"y2":502,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":342,"y":458,"w":206,"minHeight":82,"text":"真实经历","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":558,"y1":502,"x2":616,"y2":502,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"textBox","x":626,"y":458,"w":206,"minHeight":82,"text":"后来的理解","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":24},
+        {"type":"arrow","x1":842,"y1":502,"x2":900,"y2":502,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":910,"y":438,"w":112,"minHeight":122,"text":"意义\n慢慢\n形成","fontSize":29,"fontWeight":740,"lineHeight":1.3,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":72,"y":604,"w":936,"text":"有些选择，走过之后才明白自己真正重视什么。\n有些经历，当时看不出意义，却可能在后来改变我们理解世界的方式。","fontSize":30,"fontWeight":540,"lineHeight":1.5,"align":"center"},
+        {"type":"line","x1":100,"y1":760,"x2":980,"y2":760,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"8 7"},
+        {"type":"text","x":84,"y":800,"w":912,"text":"并不是所有遗憾都值得，\n也不是所有错误都能变成收获。","fontSize":34,"fontWeight":720,"lineHeight":1.45,"align":"center","color":"#718395"},
+        {"type":"text","x":78,"y":934,"w":924,"text":"只是，一个阶段的得失，\n并不足以定义一个人的全部人生。","fontSize":32,"fontWeight":620,"lineHeight":1.45,"align":"center"},
+        {"type":"line","x1":170,"y1":1066,"x2":910,"y2":1066,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":94,"y":1104,"w":892,"text":"人生不是先证明自己正确，\n才有资格继续向前。","fontSize":40,"fontWeight":790,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":130,"y":1262,"w":820,"text":"很多意义，本就是在认真生活的过程中慢慢形成的。","fontSize":29,"fontWeight":650,"align":"center","color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "允许人生有不同的答案，\n也允许世界存在不同的活法",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":68,"y":282,"w":944,"text":"当我们希望别人不要用年龄、收入和身份定义自己时，\n也应该重新思考：我们是否正在用同样的标准评价别人？","fontSize":30,"fontWeight":540,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"circle","cx":540,"cy":678,"r":112,"fill":"none","stroke":"#B97855","strokeWidth":3.5},
+        {"type":"circle","cx":540,"cy":678,"r":128,"fill":"none","stroke":"#B97855","strokeWidth":1.8,"opacity":0.45},
+        {"type":"text","x":410,"y":638,"w":260,"text":"生活可以有\n不同的答案","fontSize":34,"fontWeight":760,"lineHeight":1.4,"align":"center"},
+        {"type":"line","x1":448,"y1":606,"x2":302,"y2":500,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":632,"y1":606,"x2":778,"y2":500,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":418,"y1":678,"x2":250,"y2":678,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":662,"y1":678,"x2":830,"y2":678,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":448,"y1":750,"x2":302,"y2":856,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":632,"y1":750,"x2":778,"y2":856,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":84,"y":438,"w":300,"text":"追求成就","fontSize":32,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"text","x":696,"y":438,"w":300,"text":"珍惜安稳","fontSize":32,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"text","x":66,"y":650,"w":260,"text":"渴望热闹","fontSize":32,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"text","x":754,"y":650,"w":260,"text":"享受独处","fontSize":32,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"text","x":52,"y":852,"w":350,"text":"早早找到方向","fontSize":32,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"text","x":678,"y":852,"w":350,"text":"仍在探索可能","fontSize":32,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"text","x":80,"y":968,"w":920,"text":"不同的选择当然有各自的代价，\n但不意味着所有人都必须追求相同的结果。","fontSize":32,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+        {"type":"line","x1":120,"y1":1098,"x2":960,"y2":1098,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":80,"y":1136,"w":920,"text":"尊重不同，不是认为一切选择都正确，\n而是承认自己的生活经验，\n并不是衡量世界的唯一尺度。","fontSize":36,"fontWeight":780,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":150,"y":1280,"w":780,"text":"我们不必活成彼此的模样，也不必急着说服彼此。","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "不要急着给任何一种生命下结论",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":226,"w":936,"text":"我们依靠语言和定义认识世界，\n却也可能因为这些定义，错过世界原本丰富的模样。","fontSize":31,"fontWeight":540,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"path","d":"M 244 526 C 318 378, 540 330, 724 408 C 884 476, 916 664, 818 782 C 704 918, 458 924, 300 810 C 208 744, 174 630, 210 548","stroke":"#718395","strokeWidth":3.2,"fill":"none"},
+        {"type":"text","x":150,"y":418,"w":170,"text":"成功","fontSize":31,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"text","x":760,"y":472,"w":170,"text":"平凡","fontSize":31,"fontWeight":700,"align":"center","color":"#879B82"},
+        {"type":"text","x":120,"y":690,"w":170,"text":"年龄","fontSize":31,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"text","x":768,"y":710,"w":170,"text":"身份","fontSize":31,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"text","x":455,"y":844,"w":170,"text":"成就","fontSize":31,"fontWeight":700,"align":"center","color":"#718395"},
+        {"type":"text","x":320,"y":536,"w":440,"text":"一个词语\n可以描述人生的一部分\n却无法概括\n一个人完整的生命","fontSize":38,"fontWeight":760,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":64,"y":934,"w":450,"text":"被称作成功的人，\n也可能有不为人知的困惑。","fontSize":29,"fontWeight":620,"lineHeight":1.45,"align":"center"},
+        {"type":"line","x1":540,"y1":936,"x2":540,"y2":1028,"stroke":"#718395","strokeWidth":2.2},
+        {"type":"text","x":566,"y":934,"w":450,"text":"看似平凡的生活，\n也可能拥有难以衡量的幸福。","fontSize":29,"fontWeight":620,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":84,"y":1060,"w":912,"text":"也许真正的成长，不是终于学会如何准确地评价一切，\n而是渐渐懂得：","fontSize":29,"fontWeight":560,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":100,"y":1146,"w":880,"text":"我们所看见的，\n永远不等于事物的全部。","fontSize":40,"fontWeight":790,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":76,"y":1264,"w":928,"text":"因为世界远比我们的判断更加宽广，\n而生命的意义，也不应该被几个简单的词语所概括。","fontSize":28,"fontWeight":700,"lineHeight":1.42,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
+
