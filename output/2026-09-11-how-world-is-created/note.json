@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "topic": "从看成品到理解世界怎样被创造",
+    "publishTitle": "真正的见世面，是去看看世界怎么被创造出来",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "从眼前的成品继续看到它出现之前经历的设计、制作、协作与积累"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "真正的见世面，是去看看世界怎么被创造出来",
+      "titleSize": 1,
+      "titleColor": "transparent",
+      "elements": [
+        {"type":"circle","cx":520,"cy":226,"r":92,"fill":"#D9C9A5","opacity":0.20},
+        {"type":"circle","cx":590,"cy":214,"r":64,"fill":"#B97855","opacity":0.08},
+        {"type":"rect","x":356,"y":164,"w":340,"h":132,"fill":"#F0E2C7","fillOpacity":0.64,"stroke":"#D7B57B","strokeOpacity":0.42,"strokeWidth":2,"radius":24},
+        {"type":"text","x":96,"y":219,"w":280,"text":"真正的见","fontSize":68,"fontWeight":880,"lineHeight":1,"color":"#252724","maxLines":1},
+        {"type":"text","x":392,"y":185,"w":336,"text":"世面，","fontSize":110,"fontWeight":900,"lineHeight":1,"color":"#D9C9A5","opacity":0.74,"letterSpacing":2,"maxLines":1},
+        {"type":"text","x":384,"y":177,"w":336,"text":"世面，","fontSize":110,"fontWeight":900,"lineHeight":1,"color":"#B97855","letterSpacing":2,"maxLines":1},
+        {"type":"path","d":"M 370 291 C 448 309, 558 308, 684 284","stroke":"#B97855","strokeWidth":12,"fill":"none","opacity":0.22},
+        {"type":"path","d":"M 386 298 C 476 310, 576 304, 668 286","stroke":"#B97855","strokeWidth":4,"fill":"none","opacity":0.78},
+        {"type":"line","x1":710,"y1":178,"x2":724,"y2":158,"stroke":"#B97855","strokeWidth":4,"opacity":0.66},
+        {"type":"line","x1":726,"y1":190,"x2":750,"y2":186,"stroke":"#B97855","strokeWidth":4,"opacity":0.66},
+        {"type":"line","x1":708,"y1":198,"x2":722,"y2":218,"stroke":"#B97855","strokeWidth":4,"opacity":0.66},
+        {"type":"text","x":96,"y":326,"w":720,"text":"是去看看世界","fontSize":64,"fontWeight":860,"lineHeight":1,"color":"#252724","maxLines":1},
+        {"type":"text","x":96,"y":410,"w":800,"text":"怎么被创造出来","fontSize":64,"fontWeight":860,"lineHeight":1,"color":"#252724","maxLines":1},
+        {"type":"text","x":98,"y":500,"w":840,"text":"我们平时看见的，大多只是世界已经完成的样子。\n真正拓宽认知的，是去看看它成为今天这样之前，发生过什么。","fontSize":28,"fontWeight":430,"lineHeight":1.42,"color":"#555A54","maxLines":2},
+        {"type":"image","src":"./assets/cover-world.png","x":90,"y":584,"w":900,"h":820,"fit":"contain"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们太习惯看“成品”了",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":108,"y":278,"w":864,"text":"看到一家很火的店，我们看到排队的人。\n看到一个爆款产品，我们看到销量。\n看到一个厉害的人，我们看到结果。","fontSize":34,"fontWeight":520,"lineHeight":1.52,"color":"#252724","maxLines":3},
+        {"type":"text","x":108,"y":450,"w":864,"text":"但这些，都只是最后呈现出来的一小部分。","fontSize":31,"fontWeight":430,"lineHeight":1.4,"color":"#62665F","maxLines":1},
+        {"type":"image","src":"./assets/learning-result.png","x":190,"y":500,"w":700,"h":610,"fit":"contain"},
+        {"type":"textBox","x":108,"y":1122,"w":864,"minHeight":128,"paddingX":38,"paddingY":22,"text":"结果很显眼，\n创造结果的过程，往往藏在后面。","fontSize":38,"fontWeight":820,"lineHeight":1.34,"align":"center","fill":"#E6ECE7","fillOpacity":0.88,"stroke":"#879B82","strokeWidth":2,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "去生产端，看到的是另一套世界",
+      "titleSize": 50,
+      "elements": [
+        {"type":"labelRow","x":108,"y":278,"w":864,"h":76,"labelW":170,"gap":28,"label":"一件商品","labelFill":"#879B82","text":"设计 · 原料 · 生产 · 运输 · 渠道 · 营销 · 服务","labelFontSize":28,"fontSize":29,"fontWeight":650},
+        {"type":"labelRow","x":108,"y":382,"w":864,"h":76,"labelW":170,"gap":28,"label":"一条内容","labelFill":"#718395","text":"选题 · 表达 · 制作 · 分发 · 反馈 · 迭代","labelFontSize":28,"fontSize":29,"fontWeight":650},
+        {"type":"image","src":"./assets/learning-system.png","x":238,"y":488,"w":604,"h":604,"fit":"contain"},
+        {"type":"textBox","x":108,"y":1112,"w":864,"minHeight":130,"paddingX":36,"paddingY":22,"text":"很多我们以为“突然出现”的东西，\n其实都是一个系统长期运转之后的结果。","fontSize":36,"fontWeight":790,"lineHeight":1.35,"align":"center","fill":"#E9E3D5","fillOpacity":0.92,"stroke":"#D9C9A5","strokeWidth":2,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "看见过程，才开始理解价值",
+      "titleSize": 51,
+      "elements": [
+        {"type":"textBox","x":108,"y":278,"w":864,"minHeight":92,"paddingX":34,"paddingY":18,"text":"只看售价，很容易觉得：“这个东西凭什么这么贵？”","fontSize":32,"fontWeight":700,"lineHeight":1.3,"align":"center","fill":"#F0E2C7","fillOpacity":0.78,"stroke":"#B97855","strokeWidth":2,"radius":22,"maxLines":2},
+        {"type":"list","x":112,"y":416,"w":372,"items":["有人解决效率","有人承担风险","有人创造体验","有人建立信任"],"fontSize":34,"fontWeight":680,"lineHeight":1.35,"rowGap":25,"bulletColor":"#B97855"},
+        {"type":"image","src":"./assets/learning-value.png","x":430,"y":390,"w":610,"h":610,"fit":"contain"},
+        {"type":"textBox","x":108,"y":1048,"w":864,"minHeight":146,"paddingX":38,"paddingY":24,"text":"价格只是最后的数字，\n价值是在整个过程中被创造出来的。","fontSize":39,"fontWeight":830,"lineHeight":1.35,"align":"center","fill":"#E6ECE7","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":2,"radius":26,"maxLines":2},
+        {"type":"text","x":132,"y":1230,"w":816,"text":"看见过程，不等于所有价格都合理；它让我们看见数字之前的具体贡献。","fontSize":28,"fontWeight":430,"lineHeight":1.35,"color":"#62665F","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "更重要的是，你开始看见“因果”",
+      "titleSize": 48,
+      "elements": [
+        {"type":"textBox","x":108,"y":278,"w":390,"minHeight":88,"paddingX":26,"paddingY":16,"text":"这家公司成功了。","fontSize":38,"fontWeight":840,"lineHeight":1.2,"align":"center","fill":"#F0E2C7","fillOpacity":0.82,"stroke":"#B97855","strokeWidth":2,"radius":22,"maxLines":1},
+        {"type":"text","x":108,"y":402,"w":410,"text":"生产者视角会继续问：","fontSize":31,"fontWeight":700,"lineHeight":1.3,"color":"#718395","maxLines":1},
+        {"type":"list","x":112,"y":460,"w":390,"items":["为什么是它？","哪个环节最关键？","真正的壁垒是什么？","拿掉其中一步，结果还会出现吗？"],"fontSize":31,"fontWeight":600,"lineHeight":1.32,"rowGap":20,"bulletColor":"#718395"},
+        {"type":"image","src":"./assets/learning-cause.png","x":430,"y":340,"w":610,"h":610,"fit":"contain"},
+        {"type":"textBox","x":108,"y":1002,"w":864,"minHeight":168,"paddingX":38,"paddingY":24,"text":"当你开始追问这些问题，\n看到的就不再只是一个结果，\n而是一条完整的因果链。","fontSize":37,"fontWeight":810,"lineHeight":1.32,"align":"center","fill":"#E6EBEF","fillOpacity":0.92,"stroke":"#718395","strokeWidth":2,"radius":26,"maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "所谓见世面，不只是见得多",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":108,"y":278,"w":864,"text":"去很多地方，见很多人，买很多东西，当然也是经历。\n但还有另一种见世面：","fontSize":33,"fontWeight":520,"lineHeight":1.48,"color":"#252724","maxLines":2},
+        {"type":"list","x":110,"y":420,"w":390,"items":["看一件东西如何从无到有","看一个想法怎样变成产品","看一个普通人怎样一步步做成一件事"],"fontSize":30,"fontWeight":650,"lineHeight":1.35,"rowGap":24,"bulletColor":"#879B82"},
+        {"type":"image","src":"./assets/learning-seeing.png","x":414,"y":382,"w":626,"h":626,"fit":"contain"},
+        {"type":"textBox","x":108,"y":1028,"w":864,"minHeight":158,"paddingX":38,"paddingY":24,"text":"你不再只是世界的参观者，\n也开始理解世界是怎样运转的。","fontSize":39,"fontWeight":830,"lineHeight":1.35,"align":"center","fill":"#E7ECE5","fillOpacity":0.94,"stroke":"#879B82","strokeWidth":2,"radius":26,"maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "世界最容易让人误解的，\n是它总把结果摆在我们面前",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":108,"y":328,"w":864,"text":"我们常常看见盛开的花、成功的公司、一个人的能力，\n却很少看见它们形成之前的生长、试错和积累。\n于是，我们很容易高估“结果”，低估“过程”。","fontSize":31,"fontWeight":500,"lineHeight":1.48,"color":"#333632","maxLines":3},
+        {"type":"image","src":"./assets/thinking-process.png","x":220,"y":500,"w":640,"h":640,"fit":"contain"},
+        {"type":"text","x":108,"y":1138,"w":864,"text":"真正的见世面，不只是知道世界上有多少厉害的东西，\n而是慢慢看懂：","fontSize":30,"fontWeight":620,"lineHeight":1.32,"color":"#414541","align":"center","maxLines":2},
+        {"type":"textBox","x":108,"y":1234,"w":864,"minHeight":82,"paddingX":32,"paddingY":18,"text":"那些东西，究竟是怎么被创造出来的。","fontSize":36,"fontWeight":830,"lineHeight":1.2,"align":"center","fill":"#E7EAED","fillOpacity":0.94,"stroke":"#718395","strokeWidth":2,"radius":24,"maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
