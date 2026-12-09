@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "topic": "有些教育如何限制成长",
+    "publishTitle": "为什么有些教育反而限制了成长？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v2",
+    "coverPromise": "说明过度强调听话、标准答案和结果，如何可能限制独立判断、多角度思考以及试错与探索的空间"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么有些教育\n反而限制了成长？",
+      "titleSize": 66,
+      "subtitle": "教育本来帮助人成长，\n有些方式却可能限制人的发展。",
+      "subtitleY": 334,
+      "subtitleSize": 28,
+      "elements": [
+        {"type":"text","x":48,"y":455,"w":205,"text":"教育","fontSize":45,"fontWeight":820,"align":"center","color":"#252724"},
+        {"type":"text","x":48,"y":513,"w":205,"text":"帮助成长","fontSize":29,"fontWeight":650,"align":"center","color":"#879B82"},
+        {"type":"text","x":294,"y":455,"w":300,"text":"有些教育方式","fontSize":30,"fontWeight":760,"align":"center","color":"#B97855"},
+        {"type":"text","x":690,"y":455,"w":342,"text":"可能限制的能力","fontSize":30,"fontWeight":760,"align":"center","color":"#718395"},
+
+        {"type":"line","x1":260,"y1":540,"x2":260,"y2":930,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":240,"y1":540,"x2":260,"y2":540,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":240,"y1":930,"x2":260,"y2":930,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":260,"y1":735,"x2":288,"y2":735,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"text","x":58,"y":599,"w":175,"text":"传递知识","fontSize":29,"fontWeight":680,"align":"center","color":"#4F554F"},
+        {"type":"line","x1":82,"y1":651,"x2":210,"y2":651,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":58,"y":709,"w":175,"text":"建立规则","fontSize":29,"fontWeight":680,"align":"center","color":"#4F554F"},
+        {"type":"line","x1":82,"y1":761,"x2":210,"y2":761,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":58,"y":819,"w":175,"text":"提供指导","fontSize":29,"fontWeight":680,"align":"center","color":"#4F554F"},
+        {"type":"line","x1":82,"y1":871,"x2":210,"y2":871,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"textBox","x":294,"y":525,"w":300,"h":104,"text":"过度强调听话","fontSize":31,"fontWeight":740,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":24},
+        {"type":"arrow","x1":604,"y1":577,"x2":680,"y2":577,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"textBox","x":690,"y":525,"w":342,"h":104,"text":"独立判断","fontSize":32,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":24},
+
+        {"type":"textBox","x":294,"y":683,"w":300,"h":104,"text":"只接受标准答案","fontSize":30,"fontWeight":740,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":24},
+        {"type":"arrow","x1":604,"y1":735,"x2":680,"y2":735,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"textBox","x":690,"y":683,"w":342,"h":104,"text":"多角度思考","fontSize":31,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":24},
+
+        {"type":"textBox","x":294,"y":841,"w":300,"h":104,"text":"过度关注结果","fontSize":31,"fontWeight":740,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":24},
+        {"type":"arrow","x1":604,"y1":893,"x2":680,"y2":893,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"textBox","x":690,"y":841,"w":342,"h":104,"text":"试错与探索信心","fontSize":29,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":24},
+
+        {"type":"line","x1":120,"y1":997,"x2":960,"y2":997,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":997,"x2":540,"y2":1045,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":90,"y":1057,"w":900,"text":"更有利于成长的教育","fontSize":36,"fontWeight":800,"align":"center","color":"#252724"},
+        {"type":"text","x":90,"y":1109,"w":900,"text":"应帮助一个人形成更强的自我成长能力","fontSize":30,"fontWeight":580,"align":"center","color":"#4F554F"},
+        {"type":"line","x1":210,"y1":1175,"x2":870,"y2":1175,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":90,"y":1200,"w":900,"text":"独立思考  ·  主动探索  ·  自主判断","fontSize":31,"fontWeight":730,"align":"center","color":"#879B82"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "教育不应该成为控制",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":226,"w":940,"text":"教育的初衷，是帮助一个人认识世界、发展能力。\n但有时候，我们容易把教育变成：","fontSize":32,"fontWeight":540,"lineHeight":1.38,"align":"center","color":"#4F554F"},
+        {"type":"text","x":70,"y":340,"w":380,"text":"替代思考","fontSize":29,"fontWeight":730,"align":"center","color":"#B97855"},
+        {"type":"text","x":630,"y":340,"w":380,"text":"帮助成长","fontSize":29,"fontWeight":730,"align":"center","color":"#879B82"},
+
+        {"type":"textBox","x":60,"y":398,"w":390,"h":112,"text":"告诉他应该怎么做","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":462,"y1":454,"x2":618,"y2":454,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":490,"y":420,"w":100,"text":"而不是","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"textBox","x":630,"y":398,"w":390,"h":112,"text":"帮助他理解为什么","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+
+        {"type":"textBox","x":60,"y":568,"w":390,"h":112,"text":"要求他接受结论","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":462,"y1":624,"x2":618,"y2":624,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":490,"y":590,"w":100,"text":"而不是","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"textBox","x":630,"y":568,"w":390,"h":112,"text":"鼓励他提出问题","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+
+        {"type":"textBox","x":60,"y":738,"w":390,"h":112,"text":"替他安排好一切","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":462,"y1":794,"x2":618,"y2":794,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":490,"y":760,"w":100,"text":"而不是","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"textBox","x":630,"y":738,"w":390,"h":112,"text":"让他学会自主选择","fontSize":31,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+
+        {"type":"line","x1":170,"y1":944,"x2":910,"y2":944,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":88,"y":1000,"w":904,"text":"当教育开始替代一个人的思考，\n成长的空间也可能随之缩小。","fontSize":40,"fontWeight":790,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "听话，不等于懂事",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":68,"y":226,"w":944,"text":"有些教育过度强调听话：\n不要质疑，不要反驳，按照安排做好每一件事。","fontSize":32,"fontWeight":540,"lineHeight":1.38,"align":"center","color":"#4F554F"},
+        {"type":"textBox","x":330,"y":350,"w":420,"h":92,"text":"只习惯接受安排","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":28},
+        {"type":"arrow","x1":540,"y1":448,"x2":540,"y2":498,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"line","x1":215,"y1":504,"x2":865,"y2":504,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":215,"y1":504,"x2":215,"y2":548,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":540,"y1":504,"x2":540,"y2":548,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":865,"y1":504,"x2":865,"y2":548,"stroke":"#718395","strokeWidth":2.6},
+
+        {"type":"textBox","x":60,"y":552,"w":310,"h":118,"text":"遇到问题\n等待别人给答案","fontSize":29,"fontWeight":680,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"textBox","x":385,"y":552,"w":310,"h":118,"text":"面对不同意见\n不敢表达看法","fontSize":29,"fontWeight":680,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"textBox","x":710,"y":552,"w":310,"h":118,"text":"发现不合理\n也不愿提出质疑","fontSize":29,"fontWeight":680,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+
+        {"type":"line","x1":215,"y1":676,"x2":215,"y2":736,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":540,"y1":676,"x2":540,"y2":736,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":865,"y1":676,"x2":865,"y2":736,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":215,"y1":736,"x2":865,"y2":736,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"arrow","x1":540,"y1":736,"x2":540,"y2":782,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"textBox","x":300,"y":792,"w":480,"h":92,"text":"独立判断的机会减少","fontSize":34,"fontWeight":770,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":28},
+
+        {"type":"text","x":90,"y":940,"w":900,"text":"教育可以教会一个人遵守规则，\n也应该让他理解规则、判断规则。","fontSize":34,"fontWeight":670,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"textBox","x":70,"y":1090,"w":250,"h":86,"text":"遵守规则","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":330,"y1":1133,"x2":405,"y2":1133,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":415,"y":1090,"w":250,"h":86,"text":"理解规则","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":675,"y1":1133,"x2":750,"y2":1133,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":760,"y":1090,"w":250,"h":86,"text":"判断规则","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "标准答案，不等于真正理解",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":226,"w":940,"text":"有些教育过度关注答案是否正确，\n却忽略了思考的过程。","fontSize":33,"fontWeight":540,"lineHeight":1.38,"align":"center","color":"#4F554F"},
+        {"type":"textBox","x":300,"y":345,"w":480,"h":90,"text":"只关注答案是否正确","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":28},
+        {"type":"line","x1":540,"y1":441,"x2":540,"y2":488,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":205,"y1":488,"x2":875,"y2":488,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":205,"y1":488,"x2":205,"y2":530,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":540,"y1":488,"x2":540,"y2":530,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":875,"y1":488,"x2":875,"y2":530,"stroke":"#718395","strokeWidth":2.6},
+
+        {"type":"textBox","x":55,"y":535,"w":300,"h":112,"text":"习惯记住结论","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"textBox","x":390,"y":535,"w":300,"h":112,"text":"习惯使用固定方法","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"textBox","x":725,"y":535,"w":300,"h":112,"text":"寻找唯一标准答案","fontSize":28,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+
+        {"type":"line","x1":540,"y1":675,"x2":540,"y2":724,"stroke":"#718395","strokeWidth":2.6,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":180,"y":736,"w":720,"h":92,"text":"现实中的很多问题，本来就没有唯一的解决方案","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"strokeDasharray":"8 7","radius":28},
+        {"type":"arrow","x1":540,"y1":834,"x2":540,"y2":884,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"text","x":88,"y":900,"w":904,"text":"如果只习惯寻找标准答案，\n就可能失去从不同角度分析问题的能力。","fontSize":36,"fontWeight":730,"lineHeight":1.4,"align":"center","color":"#252724"},
+        {"type":"line","x1":190,"y1":1070,"x2":890,"y2":1070,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"text","x":84,"y":1115,"w":912,"text":"真正的学习，不只是记住已有的答案，\n还要拥有探索未知答案的能力。","fontSize":38,"fontWeight":790,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不犯错，不等于会成长",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":226,"w":940,"text":"有些教育过度强调结果。","fontSize":33,"fontWeight":560,"align":"center","color":"#4F554F"},
+        {"type":"textBox","x":240,"y":305,"w":600,"h":120,"text":"考得好才值得肯定\n做错了就意味着能力不足","fontSize":31,"fontWeight":700,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":28},
+        {"type":"arrow","x1":540,"y1":431,"x2":540,"y2":478,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"textBox","x":360,"y":490,"w":360,"h":86,"text":"慢慢变得害怕犯错","fontSize":32,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":26},
+        {"type":"line","x1":540,"y1":582,"x2":540,"y2":620,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":215,"y1":620,"x2":865,"y2":620,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":215,"y1":620,"x2":215,"y2":660,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":540,"y1":620,"x2":540,"y2":660,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":865,"y1":620,"x2":865,"y2":660,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"textBox","x":60,"y":665,"w":310,"h":116,"text":"不愿尝试\n陌生的事情","fontSize":29,"fontWeight":680,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"textBox","x":385,"y":665,"w":310,"h":116,"text":"不愿选择\n有挑战的任务","fontSize":29,"fontWeight":680,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+        {"type":"textBox","x":710,"y":665,"w":310,"h":116,"text":"只选择\n熟悉的路径","fontSize":29,"fontWeight":680,"lineHeight":1.34,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":24},
+
+        {"type":"line","x1":150,"y1":844,"x2":930,"y2":844,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":90,"y":874,"w":900,"text":"但成长本来就离不开","fontSize":30,"fontWeight":650,"align":"center","color":"#879B82"},
+        {"type":"textBox","x":55,"y":935,"w":180,"h":82,"text":"尝试","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":245,"y1":976,"x2":300,"y2":976,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":310,"y":935,"w":180,"h":82,"text":"反馈","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":500,"y1":976,"x2":555,"y2":976,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":565,"y":935,"w":180,"h":82,"text":"调整","fontSize":31,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":755,"y1":976,"x2":810,"y2":976,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":820,"y":935,"w":205,"h":82,"text":"再次尝试","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"text","x":95,"y":1068,"w":890,"text":"错误并不一定意味着失败，\n它也可能帮助我们发现认知中的盲区。","fontSize":33,"fontWeight":650,"lineHeight":1.4,"align":"center","color":"#4F554F"},
+        {"type":"text","x":80,"y":1190,"w":920,"text":"越害怕犯错，就可能越不敢探索新的可能。","fontSize":37,"fontWeight":790,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "什么样的教育更有利于成长？",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":168,"y":68,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":65,"y":226,"w":950,"text":"好的教育，不是放任不管，也不是安排好所有事情，\n而是在引导与自主之间找到平衡。","fontSize":31,"fontWeight":550,"lineHeight":1.38,"align":"center","color":"#4F554F"},
+        {"type":"text","x":70,"y":340,"w":300,"text":"给予引导","fontSize":30,"fontWeight":740,"align":"center","color":"#B97855"},
+        {"type":"text","x":710,"y":340,"w":300,"text":"保留自主","fontSize":30,"fontWeight":740,"align":"center","color":"#879B82"},
+
+        {"type":"textBox","x":70,"y":400,"w":300,"h":92,"text":"给出规则","fontSize":32,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":382,"y1":446,"x2":698,"y2":446,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":420,"y":408,"w":240,"text":"同时解释原因","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"textBox","x":710,"y":400,"w":300,"h":92,"text":"理解规则逻辑","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+
+        {"type":"textBox","x":70,"y":555,"w":300,"h":92,"text":"提供答案","fontSize":32,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":382,"y1":601,"x2":698,"y2":601,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":420,"y":563,"w":240,"text":"同时鼓励提问","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"textBox","x":710,"y":555,"w":300,"h":92,"text":"继续追问为什么","fontSize":29,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+
+        {"type":"textBox","x":70,"y":710,"w":300,"h":92,"text":"允许试错","fontSize":32,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":382,"y1":756,"x2":698,"y2":756,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":420,"y":718,"w":240,"text":"同时重视反馈","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"textBox","x":710,"y":710,"w":300,"h":92,"text":"总结过程经验","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+
+        {"type":"textBox","x":70,"y":865,"w":300,"h":92,"text":"给予指导","fontSize":32,"fontWeight":720,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":382,"y1":911,"x2":698,"y2":911,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":420,"y":873,"w":240,"text":"同时保留选择","fontSize":28,"fontWeight":650,"align":"center","color":"#718395"},
+        {"type":"textBox","x":710,"y":865,"w":300,"h":92,"text":"培养自主判断","fontSize":30,"fontWeight":720,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+
+        {"type":"line","x1":170,"y1":1035,"x2":910,"y2":1035,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":1035,"x2":540,"y2":1085,"stroke":"#879B82","strokeWidth":3.4},
+        {"type":"textBox","x":210,"y":1100,"w":660,"h":104,"text":"越来越强的自我成长能力","fontSize":38,"fontWeight":790,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "教育应该留下什么？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":70,"y":238,"w":940,"text":"教育可以提供很多东西，\n但不能替一个人完成一生的思考与选择。","fontSize":33,"fontWeight":550,"lineHeight":1.4,"align":"center","color":"#586D80"},
+
+        {"type":"textBox","x":70,"y":360,"w":360,"h":92,"text":"教会很多知识","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":442,"y1":406,"x2":528,"y2":406,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":540,"y":360,"w":470,"h":92,"text":"不能替他思考一生","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+
+        {"type":"textBox","x":70,"y":510,"w":360,"h":92,"text":"告诉他什么正确","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":442,"y1":556,"x2":528,"y2":556,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":540,"y":510,"w":470,"h":92,"text":"也要让他理解为什么","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+
+        {"type":"textBox","x":70,"y":660,"w":360,"h":92,"text":"提供成长方向","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":442,"y1":706,"x2":528,"y2":706,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":540,"y":660,"w":470,"h":92,"text":"不能替他走完所有的路","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+
+        {"type":"line","x1":160,"y1":830,"x2":920,"y2":830,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":100,"y":865,"w":880,"text":"一个人真正的成长，是逐渐拥有：","fontSize":32,"fontWeight":650,"align":"center","color":"#4F554F"},
+        {"type":"textBox","x":60,"y":940,"w":300,"h":90,"text":"自己的判断","fontSize":31,"fontWeight":730,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":390,"y":940,"w":300,"h":90,"text":"探索未知的勇气","fontSize":30,"fontWeight":730,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":720,"y":940,"w":300,"h":90,"text":"承担选择的责任","fontSize":30,"fontWeight":730,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":190,"y1":1100,"x2":890,"y2":1100,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"text","x":78,"y":1142,"w":924,"text":"好的教育，不是让一个人永远依赖答案，\n而是让他拥有寻找答案的能力。","fontSize":39,"fontWeight":790,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
