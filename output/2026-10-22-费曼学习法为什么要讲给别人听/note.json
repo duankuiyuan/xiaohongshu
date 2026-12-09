@@ -1,0 +1,1411 @@
+{
+  "meta": {
+    "topic": "费曼学习法为什么要讲给别人听",
+    "publishTitle": "费曼学习法：为什么要讲给别人听？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "讲给别人听之所以有用，是因为开口解释会把原来隐藏的理解缺口显现出来。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "费曼学习法：\n为什么要讲给别人听？",
+      "subtitle": "一开口，才发现自己哪里没懂。",
+      "subtitleY": 382,
+      "elements": [
+        {
+          "type": "text",
+          "x": 54,
+          "y": 480,
+          "w": 432,
+          "text": "看着资料",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 594,
+          "y": 480,
+          "w": 432,
+          "text": "自己解释",
+          "fontSize": 31,
+          "fontWeight": 620,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 234 572 C 250 564, 264 565, 270 576 L 270 618 C 262 608, 248 606, 234 612 Z M 306 572 C 290 564, 276 565, 270 576 L 270 618 C 278 608, 292 606, 306 612 Z",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.95
+        },
+        {
+          "type": "path",
+          "d": "M 784 577 C 784 559, 797 546, 816 546 C 836 546, 850 560, 850 578 C 850 597, 835 610, 816 610 L 796 622 L 800 604 C 790 598, 784 589, 784 577 Z",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none",
+          "opacity": 0.95
+        },
+        {
+          "type": "line",
+          "x1": 169,
+          "y1": 722,
+          "x2": 211,
+          "y2": 722,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "line",
+          "x1": 329,
+          "y1": 722,
+          "x2": 371,
+          "y2": 722,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "circle",
+          "cx": 110,
+          "cy": 722,
+          "r": 59,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 50,
+          "y": 707,
+          "w": 120,
+          "text": "概念",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 270,
+          "cy": 722,
+          "r": 59,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 210,
+          "y": 707,
+          "w": 120,
+          "text": "原因",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 430,
+          "cy": 722,
+          "r": 59,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 370,
+          "y": 707,
+          "w": 120,
+          "text": "结论",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 709,
+          "y1": 722,
+          "x2": 751,
+          "y2": 722,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "line",
+          "x1": 869,
+          "y1": 722,
+          "x2": 911,
+          "y2": 722,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "circle",
+          "cx": 650,
+          "cy": 722,
+          "r": 59,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 707,
+          "w": 120,
+          "text": "概念",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 810,
+          "cy": 722,
+          "r": 59,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "strokeDasharray": "8 7"
+        },
+        {
+          "type": "text",
+          "x": 750,
+          "y": 696,
+          "w": 120,
+          "text": "？",
+          "fontSize": 52,
+          "fontWeight": 650,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 970,
+          "cy": 722,
+          "r": 59,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 910,
+          "y": 707,
+          "w": 120,
+          "text": "结论",
+          "fontSize": 30,
+          "fontWeight": 620,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 54,
+          "y": 830,
+          "w": 432,
+          "text": "“嗯，我懂了。”",
+          "fontSize": 33,
+          "fontWeight": 560,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 594,
+          "y": 830,
+          "w": 432,
+          "text": "“中间为什么？”",
+          "fontSize": 33,
+          "fontWeight": 620,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 360,
+          "y1": 994,
+          "x2": 720,
+          "y2": 994,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8",
+          "opacity": 0.75
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 1036,
+          "w": 880,
+          "text": "卡住的地方，是下一步学习的线索",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "color": "#555A54",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "看懂时，有些逻辑是资料替你完成的",
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 232,
+          "w": 936,
+          "text": "看书时每句话都能理解，听课时也能跟上思路。\n可一到自己讲，却不知道从哪里开始。",
+          "fontSize": 33,
+          "fontWeight": 430,
+          "lineHeight": 1.5,
+          "color": "#4C504B"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 382,
+          "w": 180,
+          "text": "跟随资料",
+          "fontSize": 29,
+          "fontWeight": 700,
+          "color": "#718395"
+        },
+        {
+          "type": "textBox",
+          "x": 72,
+          "y": 432,
+          "w": 264,
+          "h": 104,
+          "text": "看书／听课",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "arrow",
+          "x1": 356,
+          "y1": 484,
+          "x2": 430,
+          "y2": 484,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 452,
+          "y": 412,
+          "w": 556,
+          "h": 144,
+          "text": "概念顺序、推导步骤、前后联系\n已经被资料安排好",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 624,
+          "w": 180,
+          "text": "独立组织",
+          "fontSize": 29,
+          "fontWeight": 700,
+          "color": "#B97855"
+        },
+        {
+          "type": "textBox",
+          "x": 72,
+          "y": 674,
+          "w": 264,
+          "h": 112,
+          "text": "尝试自己讲",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "arrow",
+          "x1": 356,
+          "y1": 730,
+          "x2": 430,
+          "y2": 730,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 452,
+          "y": 632,
+          "w": 556,
+          "h": 202,
+          "text": "从哪里开始？\n哪些内容重要？\n怎样从这一步走到下一步？",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.42,
+          "align": "left",
+          "paddingX": 28,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 910,
+          "w": 864,
+          "text": "我们可以沿着现成思路理解，\n却还没有独立组织过这些内容。",
+          "fontSize": 32,
+          "fontWeight": 500,
+          "lineHeight": 1.5,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 126,
+          "y1": 1088,
+          "x2": 126,
+          "y2": 1268,
+          "stroke": "#879B82",
+          "strokeWidth": 6
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 1092,
+          "w": 790,
+          "text": "能跟上一个解释之后，\n我们还需要练习，独立形成一个解释。",
+          "fontSize": 40,
+          "fontWeight": 760,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "暂时合上资料，练习主动提取知识",
+      "elements": [
+        {
+          "type": "text",
+          "x": 90,
+          "y": 232,
+          "w": 900,
+          "text": "资料摆在眼前时，很多内容会让你觉得熟悉。",
+          "fontSize": 33,
+          "fontWeight": 430,
+          "color": "#4C504B",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 86,
+          "y": 336,
+          "w": 318,
+          "h": 96,
+          "text": "资料在眼前",
+          "fontSize": 33,
+          "fontWeight": 690,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "arrow",
+          "x1": 430,
+          "y1": 384,
+          "x2": 650,
+          "y2": 384,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 676,
+          "y": 336,
+          "w": 318,
+          "h": 96,
+          "text": "感觉很熟悉",
+          "fontSize": 33,
+          "fontWeight": 690,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 458,
+          "x2": 540,
+          "y2": 510,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 366,
+          "y": 530,
+          "w": 348,
+          "h": 94,
+          "text": "暂时合上资料",
+          "fontSize": 35,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "radius": 47
+        },
+        {
+          "type": "path",
+          "d": "M 540 626 C 540 670, 288 660, 288 716",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 540 626 C 540 670, 792 660, 792 716",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "textBox",
+          "x": 72,
+          "y": 716,
+          "w": 432,
+          "h": 144,
+          "text": "概念能认出来\n却说不出含义",
+          "fontSize": 32,
+          "fontWeight": 660,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "textBox",
+          "x": 576,
+          "y": 716,
+          "w": 432,
+          "h": 144,
+          "text": "结论还记得\n却想不起依据",
+          "fontSize": 32,
+          "fontWeight": 660,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "textBox",
+          "x": 72,
+          "y": 934,
+          "w": 242,
+          "h": 92,
+          "text": "主动回想",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 332,
+          "y1": 980,
+          "x2": 402,
+          "y2": 980,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 420,
+          "y": 934,
+          "w": 242,
+          "h": 92,
+          "text": "回查核对",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 680,
+          "y1": 980,
+          "x2": 750,
+          "y2": 980,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 768,
+          "y": 934,
+          "w": 240,
+          "h": 92,
+          "text": "纠正理解",
+          "fontSize": 31,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "line",
+          "x1": 126,
+          "y1": 1110,
+          "x2": 126,
+          "y2": 1288,
+          "stroke": "#879B82",
+          "strokeWidth": 6
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 1110,
+          "w": 790,
+          "text": "给自己一段离开提示、主动回想的时间，\n看看哪些知识已经能够独立提取。",
+          "fontSize": 38,
+          "fontWeight": 750,
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为了让别人听懂，你需要补上知识之间的联系",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 76,
+          "y": 250,
+          "w": 928,
+          "text": "学过一个概念后，我们可能记住了定义和结论。\n面对一个不了解它的人，还需要回答更多问题。",
+          "fontSize": 31,
+          "fontWeight": 430,
+          "lineHeight": 1.48,
+          "color": "#4C504B",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 58,
+          "y": 420,
+          "w": 332,
+          "h": 96,
+          "text": "先要知道什么？",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 690,
+          "y": 420,
+          "w": 332,
+          "h": 96,
+          "text": "为什么成立？",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 332,
+          "y": 548,
+          "w": 416,
+          "h": 120,
+          "text": "让一个不了解它的人听懂",
+          "fontSize": 34,
+          "fontWeight": 760,
+          "color": "#B97855",
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "radius": 36
+        },
+        {
+          "type": "line",
+          "x1": 390,
+          "y1": 468,
+          "x2": 444,
+          "y2": 548,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 690,
+          "y1": 468,
+          "x2": 636,
+          "y2": 548,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 58,
+          "y": 700,
+          "w": 332,
+          "h": 96,
+          "text": "经历哪些步骤？",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "textBox",
+          "x": 690,
+          "y": 686,
+          "w": 332,
+          "h": 124,
+          "text": "与熟悉的知识\n有什么关系？",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "lineHeight": 1.35,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "line",
+          "x1": 390,
+          "y1": 748,
+          "x2": 444,
+          "y2": 668,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 690,
+          "y1": 748,
+          "x2": 636,
+          "y2": 668,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 66,
+          "y": 900,
+          "w": 260,
+          "h": 102,
+          "text": "定义／结论／经验",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "arrow",
+          "x1": 344,
+          "y1": 951,
+          "x2": 388,
+          "y2": 951,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 404,
+          "y": 878,
+          "w": 272,
+          "h": 146,
+          "text": "重新安排顺序\n补上跳过的环节",
+          "fontSize": 29,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 26
+        },
+        {
+          "type": "arrow",
+          "x1": 692,
+          "y1": 951,
+          "x2": 736,
+          "y2": 951,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 752,
+          "y": 900,
+          "w": 262,
+          "h": 102,
+          "text": "可理解的思路",
+          "fontSize": 29,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 24
+        },
+        {
+          "type": "line",
+          "x1": 126,
+          "y1": 1094,
+          "x2": 126,
+          "y2": 1286,
+          "stroke": "#879B82",
+          "strokeWidth": 6
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 1096,
+          "w": 790,
+          "text": "解释的过程，让零散的知识点，\n逐渐形成一条可以理解的思路。",
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "卡住的地方，是下一步学习的线索",
+      "elements": [
+        {
+          "type": "text",
+          "x": 68,
+          "y": 232,
+          "w": 420,
+          "text": "讲解时的卡点",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 232,
+          "w": 420,
+          "text": "下一步检查",
+          "fontSize": 29,
+          "fontWeight": 720,
+          "color": "#879B82"
+        },
+        {
+          "type": "line",
+          "x1": 68,
+          "y1": 286,
+          "x2": 1012,
+          "y2": 286,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "opacity": 0.45
+        },
+        {
+          "type": "text",
+          "x": 68,
+          "y": 328,
+          "w": 390,
+          "text": "只能重复专业名词",
+          "fontSize": 32,
+          "fontWeight": 650
+        },
+        {
+          "type": "arrow",
+          "x1": 460,
+          "y1": 350,
+          "x2": 548,
+          "y2": 350,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 312,
+          "w": 420,
+          "text": "我理解这个词的\n含义了吗？",
+          "fontSize": 31,
+          "fontWeight": 590,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "line",
+          "x1": 68,
+          "y1": 448,
+          "x2": 1012,
+          "y2": 448,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8",
+          "opacity": 0.45
+        },
+        {
+          "type": "text",
+          "x": 68,
+          "y": 490,
+          "w": 390,
+          "text": "记得结论，\n却解释不了原因",
+          "fontSize": 32,
+          "fontWeight": 650,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "arrow",
+          "x1": 460,
+          "y1": 534,
+          "x2": 548,
+          "y2": 534,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 490,
+          "w": 420,
+          "text": "推导过程中，\n我漏掉了哪一步？",
+          "fontSize": 31,
+          "fontWeight": 590,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "line",
+          "x1": 68,
+          "y1": 626,
+          "x2": 1012,
+          "y2": 626,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8",
+          "opacity": 0.45
+        },
+        {
+          "type": "text",
+          "x": 68,
+          "y": 668,
+          "w": 390,
+          "text": "会讲书里的例子，\n换个情境就不会判断",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "arrow",
+          "x1": 460,
+          "y1": 712,
+          "x2": 548,
+          "y2": 712,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 668,
+          "w": 420,
+          "text": "我理解它的\n适用条件了吗？",
+          "fontSize": 31,
+          "fontWeight": 590,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "line",
+          "x1": 68,
+          "y1": 804,
+          "x2": 1012,
+          "y2": 804,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8",
+          "opacity": 0.45
+        },
+        {
+          "type": "text",
+          "x": 68,
+          "y": 846,
+          "w": 390,
+          "text": "被问到一个前提，\n就不知道怎么继续",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "arrow",
+          "x1": 460,
+          "y1": 890,
+          "x2": 548,
+          "y2": 890,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 590,
+          "y": 846,
+          "w": 420,
+          "text": "哪些条件被我\n默认成立了？",
+          "fontSize": 31,
+          "fontWeight": 590,
+          "lineHeight": 1.42
+        },
+        {
+          "type": "line",
+          "x1": 86,
+          "y1": 1012,
+          "x2": 994,
+          "y2": 1012,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "strokeDasharray": "10 10"
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 1048,
+          "w": 370,
+          "text": "也可能是紧张，\n或表达不熟练",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "color": "#718395"
+        },
+        {
+          "type": "arrow",
+          "x1": 450,
+          "y1": 1092,
+          "x2": 540,
+          "y2": 1092,
+          "stroke": "#718395",
+          "strokeWidth": 4,
+          "strokeDasharray": "8 8"
+        },
+        {
+          "type": "text",
+          "x": 574,
+          "y": 1048,
+          "w": 420,
+          "text": "先写下思路 → 核对知识\n→ 练习表达",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "color": "#718395"
+        },
+        {
+          "type": "line",
+          "x1": 126,
+          "y1": 1192,
+          "x2": 126,
+          "y2": 1288,
+          "stroke": "#B97855",
+          "strokeWidth": 6
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 1198,
+          "w": 790,
+          "text": "卡住以后，先找到需要补上的那一块。",
+          "fontSize": 39,
+          "fontWeight": 760,
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "讲完之后，还要回查与验证",
+      "elements": [
+        {
+          "type": "text",
+          "x": 80,
+          "y": 226,
+          "w": 920,
+          "text": "学完一个知识点，可以这样试一次：",
+          "fontSize": 32,
+          "fontWeight": 480,
+          "color": "#4C504B"
+        },
+        {
+          "type": "arrow",
+          "x1": 111,
+          "y1": 354,
+          "x2": 111,
+          "y2": 412,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 111,
+          "y1": 546,
+          "x2": 111,
+          "y2": 604,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 111,
+          "y1": 738,
+          "x2": 111,
+          "y2": 796,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "numberedRow",
+          "x": 80,
+          "y": 286,
+          "w": 920,
+          "number": "1",
+          "text": "选一个足够小的内容",
+          "diameter": 62,
+          "gap": 24,
+          "numberFontSize": 28,
+          "fontSize": 35,
+          "fontWeight": 760,
+          "accent": "#718395",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 350,
+          "w": 820,
+          "text": "一个概念、一条原理、一种方法都可以。",
+          "fontSize": 29,
+          "fontWeight": 430,
+          "color": "#555A54"
+        },
+        {
+          "type": "numberedRow",
+          "x": 80,
+          "y": 478,
+          "w": 920,
+          "number": "2",
+          "text": "暂时合上资料，尝试解释",
+          "diameter": 62,
+          "gap": 24,
+          "numberFontSize": 28,
+          "fontSize": 35,
+          "fontWeight": 760,
+          "accent": "#879B82",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 542,
+          "w": 820,
+          "text": "它是什么？为什么这样？何时能用？有哪些限制？",
+          "fontSize": 29,
+          "fontWeight": 430,
+          "color": "#555A54"
+        },
+        {
+          "type": "numberedRow",
+          "x": 80,
+          "y": 670,
+          "w": 920,
+          "number": "3",
+          "text": "记录卡点，回查资料",
+          "diameter": 62,
+          "gap": 24,
+          "numberFontSize": 28,
+          "fontSize": 35,
+          "fontWeight": 760,
+          "accent": "#B97855",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 734,
+          "w": 820,
+          "text": "标出不确定、说不通的地方，找到依据，修正理解。",
+          "fontSize": 29,
+          "fontWeight": 430,
+          "color": "#555A54"
+        },
+        {
+          "type": "numberedRow",
+          "x": 80,
+          "y": 862,
+          "w": 920,
+          "number": "4",
+          "text": "重新讲一遍，再换个情境判断",
+          "diameter": 62,
+          "gap": 24,
+          "numberFontSize": 28,
+          "fontSize": 35,
+          "fontWeight": 760,
+          "accent": "#879B82",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 166,
+          "y": 926,
+          "w": 820,
+          "text": "检查解释是否准确，也看看自己能否把它用起来。",
+          "fontSize": 29,
+          "fontWeight": 430,
+          "color": "#555A54"
+        },
+        {
+          "type": "line",
+          "x1": 80,
+          "y1": 1020,
+          "x2": 1000,
+          "y2": 1020,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "strokeDasharray": "10 10"
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 1058,
+          "w": 330,
+          "text": "没有合适的听众",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "color": "#718395"
+        },
+        {
+          "type": "arrow",
+          "x1": 398,
+          "y1": 1080,
+          "x2": 500,
+          "y2": 1080,
+          "stroke": "#718395",
+          "strokeWidth": 4,
+          "strokeDasharray": "8 8"
+        },
+        {
+          "type": "text",
+          "x": 532,
+          "y": 1058,
+          "w": 468,
+          "text": "录音，或写给一个\n假想的初学者",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 82,
+          "y": 1162,
+          "w": 920,
+          "text": "语言可以简单，关键的前提、条件和限制要保留。",
+          "fontSize": 29,
+          "fontWeight": 560,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 86,
+          "y": 1240,
+          "w": 908,
+          "text": "一次有效的练习，包含解释，\n也包含核对和修正。",
+          "fontSize": 37,
+          "fontWeight": 760,
+          "lineHeight": 1.45,
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "别等完全懂了，才开始表达",
+      "elements": [
+        {
+          "type": "text",
+          "x": 100,
+          "y": 230,
+          "w": 880,
+          "text": "因为担心被问住，我们有时会把表达一再推迟。\n一些模糊的地方，也因此一直没有被认真检查。",
+          "fontSize": 32,
+          "fontWeight": 440,
+          "lineHeight": 1.5,
+          "color": "#4C504B",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 76,
+          "y": 402,
+          "w": 382,
+          "h": 108,
+          "text": "说出当前的理解",
+          "fontSize": 34,
+          "fontWeight": 710,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "arrow",
+          "x1": 476,
+          "y1": 456,
+          "x2": 594,
+          "y2": 456,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 614,
+          "y": 402,
+          "w": 390,
+          "h": 108,
+          "text": "发现卡顿或问题",
+          "fontSize": 34,
+          "fontWeight": 710,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "arrow",
+          "x1": 809,
+          "y1": 530,
+          "x2": 809,
+          "y2": 632,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 568,
+          "y": 652,
+          "w": 436,
+          "h": 138,
+          "text": "“这里，\n我需要再查一查。”",
+          "fontSize": 36,
+          "fontWeight": 770,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 4,
+          "radius": 34
+        },
+        {
+          "type": "arrow",
+          "x1": 548,
+          "y1": 721,
+          "x2": 474,
+          "y2": 721,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "textBox",
+          "x": 76,
+          "y": 666,
+          "w": 378,
+          "h": 110,
+          "text": "核对并修改",
+          "fontSize": 34,
+          "fontWeight": 710,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 30
+        },
+        {
+          "type": "path",
+          "d": "M 265 666 C 188 618, 188 558, 265 510",
+          "stroke": "#718395",
+          "strokeWidth": 4,
+          "strokeDasharray": "10 8",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 100,
+          "y": 852,
+          "w": 880,
+          "text": "学习允许我们说出一个还不完整的解释，\n也允许我们在发现问题后，修改它。",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.52,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 236,
+          "y1": 1020,
+          "x2": 844,
+          "y2": 1020,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 8",
+          "opacity": 0.7
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 1064,
+          "w": 848,
+          "text": "一次卡顿，可以留下一个值得追问的问题；\n一次修正，也能让理解往前走一点。",
+          "fontSize": 33,
+          "fontWeight": 520,
+          "lineHeight": 1.52,
+          "color": "#555A54",
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}
