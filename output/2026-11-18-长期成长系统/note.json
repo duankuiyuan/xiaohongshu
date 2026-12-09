@@ -1,0 +1,290 @@
+{
+  "meta": {
+    "topic": "如何建立自己的长期成长系统",
+    "publishTitle": "如何建立自己的长期成长系统？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "用明确方向、识别差距、持续行动、获取反馈和复盘迭代五个环节，说明如何让努力形成持续积累的成长系统"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何建立自己的\n长期成长系统？",
+      "titleSize": 76,
+      "subtitle": "让努力不再依赖热情，让进步能够持续积累。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"rect","x":340,"y":470,"w":400,"h":130,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":375,"y":492,"w":330,"text":"明确方向","fontSize":40,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":375,"y":548,"w":330,"text":"想获得什么能力","fontSize":28,"fontWeight":420,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"rect","x":720,"y":635,"w":312,"h":150,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":748,"y":658,"w":256,"text":"识别差距","fontSize":38,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":748,"y":714,"w":256,"text":"看清现状与目标之间的距离","fontSize":28,"fontWeight":420,"lineHeight":1.35,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"rect","x":690,"y":980,"w":342,"h":150,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":718,"y":1003,"w":286,"text":"持续行动","fontSize":38,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":718,"y":1059,"w":286,"text":"学习 · 练习 · 实践","fontSize":28,"fontWeight":420,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"rect","x":48,"y":980,"w":342,"h":150,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":76,"y":1003,"w":286,"text":"获取反馈","fontSize":38,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":76,"y":1059,"w":286,"text":"结果 · 他人 · 自我","fontSize":28,"fontWeight":420,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"rect","x":48,"y":635,"w":312,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":76,"y":658,"w":256,"text":"复盘迭代","fontSize":38,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":76,"y":714,"w":256,"text":"保留有效经验，调整下一步","fontSize":28,"fontWeight":420,"lineHeight":1.35,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"rect","x":388,"y":690,"w":304,"h":240,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"line","x1":414,"y1":716,"x2":472,"y2":716,"stroke":"#B97855","strokeWidth":4},
+        {"type":"line","x1":608,"y1":904,"x2":666,"y2":904,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":420,"y":748,"w":240,"text":"长期\n成长系统","fontSize":52,"fontWeight":800,"lineHeight":1.2,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":420,"y":865,"w":240,"text":"五个环节持续运转","fontSize":28,"fontWeight":520,"color":"#8D5F47","align":"center","maxLines":1},
+
+        {"type":"arrow","x1":740,"y1":550,"x2":770,"y2":635,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":876,"y1":785,"x2":876,"y2":980,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":690,"y1":1055,"x2":390,"y2":1055,"stroke":"#B97855","strokeWidth":4},
+        {"type":"arrow","x1":219,"y1":980,"x2":219,"y2":785,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":360,"y1":700,"x2":420,"y2":600,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"line","x1":178,"y1":1184,"x2":902,"y2":1184,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":120,"y":1210,"w":840,"text":"方向 → 差距 → 行动 → 反馈 → 迭代","fontSize":31,"fontWeight":700,"color":"#3E433E","align":"center","maxLines":1},
+        {"type":"line","x1":178,"y1":1262,"x2":902,"y2":1262,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":110,"y":1300,"w":860,"text":"每一轮，都建立在上一轮经验之上","fontSize":28,"fontWeight":500,"color":"#6B7069","align":"center","maxLines":1}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么努力了很久，却没有明显成长？",
+      "elements": [
+        {"type":"text","x":158,"y":68,"w":90,"text":"01","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":60,"y":238,"w":960,"text":"很多人并不缺少成长的愿望，也一直在学习、工作和制定计划。","fontSize":32,"fontWeight":430,"color":"#50554F","align":"center","maxLines":2},
+
+        {"type":"line","x1":72,"y1":330,"x2":132,"y2":330,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":72,"y":355,"w":420,"text":"学了很多东西","fontSize":37,"fontWeight":730,"color":"#647B62","maxLines":1},
+        {"type":"text","x":72,"y":409,"w":420,"text":"却不知道如何运用","fontSize":30,"fontWeight":420,"color":"#4E534D","maxLines":1},
+
+        {"type":"line","x1":588,"y1":330,"x2":648,"y2":330,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":588,"y":355,"w":420,"text":"做了很多事情","fontSize":37,"fontWeight":730,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":588,"y":409,"w":420,"text":"却没有形成真正的能力","fontSize":30,"fontWeight":420,"color":"#4E534D","maxLines":1},
+
+        {"type":"line","x1":72,"y1":500,"x2":132,"y2":500,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":72,"y":525,"w":420,"text":"每天都很忙","fontSize":37,"fontWeight":730,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":72,"y":579,"w":420,"text":"却说不清进步在哪里","fontSize":30,"fontWeight":420,"color":"#4E534D","maxLines":1},
+
+        {"type":"line","x1":588,"y1":500,"x2":648,"y2":500,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":588,"y":525,"w":420,"text":"一旦失去动力","fontSize":37,"fontWeight":730,"color":"#A46546","maxLines":1},
+        {"type":"text","x":588,"y":579,"w":420,"text":"原来的计划就很难继续","fontSize":30,"fontWeight":420,"color":"#4E534D","maxLines":1},
+
+        {"type":"line","x1":100,"y1":685,"x2":980,"y2":685,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":110,"y":724,"w":860,"text":"学习、工作和实践，只是成长的素材","fontSize":34,"fontWeight":520,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"text","x":110,"y":785,"w":860,"text":"不会自动变成能力","fontSize":50,"fontWeight":800,"color":"#252724","align":"center","maxLines":1},
+        {"type":"text","x":110,"y":864,"w":860,"text":"问题可能不在于不够努力，而在于缺少一套转化机制。","fontSize":31,"fontWeight":500,"color":"#8D5F47","align":"center","maxLines":2},
+
+        {"type":"text","x":58,"y":1028,"w":155,"text":"明确方向","fontSize":28,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":218,"y1":1045,"x2":248,"y2":1045,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":253,"y":1028,"w":155,"text":"识别差距","fontSize":28,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":413,"y1":1045,"x2":443,"y2":1045,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":448,"y":1028,"w":155,"text":"持续行动","fontSize":28,"fontWeight":700,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":608,"y1":1045,"x2":638,"y2":1045,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":643,"y":1028,"w":155,"text":"获取反馈","fontSize":28,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":803,"y1":1045,"x2":833,"y2":1045,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":838,"y":1028,"w":175,"text":"复盘迭代","fontSize":28,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":58,"y1":1085,"x2":1013,"y2":1085,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+
+        {"type":"text","x":96,"y":1165,"w":888,"text":"当这些环节能够持续运转，成长才不再依赖一时的热情。","fontSize":34,"fontWeight":700,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：明确方向，知道自己想提升什么",
+      "elements": [
+        {"type":"text","x":158,"y":68,"w":90,"text":"02","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":58,"y":246,"w":76,"text":"01","fontSize":32,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"line","x1":58,"y1":292,"x2":116,"y2":292,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":146,"y":246,"w":820,"text":"我希望自己具备什么能力？","fontSize":38,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":146,"y":304,"w":820,"text":"不要只写读书、考证或学习新技能，要看到行动最终想获得的能力。","fontSize":30,"fontWeight":420,"lineHeight":1.4,"color":"#50554F","maxLines":2},
+
+        {"type":"text","x":58,"y":430,"w":76,"text":"02","fontSize":32,"fontWeight":800,"color":"#718395","maxLines":1},
+        {"type":"line","x1":58,"y1":476,"x2":116,"y2":476,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":146,"y":430,"w":820,"text":"这项能力能解决什么问题？","fontSize":38,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":146,"y":488,"w":820,"text":"例如，表达能力可以用于汇报工作、讲解复杂问题和沟通协作。","fontSize":30,"fontWeight":420,"lineHeight":1.4,"color":"#50554F","maxLines":2},
+
+        {"type":"text","x":58,"y":614,"w":76,"text":"03","fontSize":32,"fontWeight":800,"color":"#B97855","maxLines":1},
+        {"type":"line","x1":58,"y1":660,"x2":116,"y2":660,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":146,"y":614,"w":820,"text":"现阶段最值得优先提升的是什么？","fontSize":38,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":146,"y":672,"w":820,"text":"长期方向可以保持稳定，但阶段重点需要有所取舍。","fontSize":30,"fontWeight":420,"color":"#50554F","maxLines":1},
+
+        {"type":"line","x1":80,"y1":786,"x2":1000,"y2":786,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":80,"y":824,"w":920,"text":"以表达能力为例","fontSize":30,"fontWeight":700,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"rect","x":70,"y":890,"w":390,"h":160,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":98,"y":915,"w":334,"text":"长期方向","fontSize":31,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":98,"y":969,"w":334,"text":"提升表达能力","fontSize":35,"fontWeight":650,"color":"#252724","align":"center","maxLines":1},
+        {"type":"arrow","x1":482,"y1":970,"x2":598,"y2":970,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":620,"y":890,"w":390,"h":160,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":648,"y":915,"w":334,"text":"阶段目标 · 未来三个月","fontSize":30,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":648,"y":966,"w":334,"text":"独立、有条理地讲清楚一个复杂问题","fontSize":29,"fontWeight":600,"lineHeight":1.35,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"text","x":100,"y":1150,"w":880,"text":"成长方向越具体，后续的学习和行动就越容易找到落点。","fontSize":34,"fontWeight":760,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第二、三步：识别差距，把目标变成行动",
+      "elements": [
+        {"type":"text","x":158,"y":68,"w":90,"text":"03","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":60,"y":246,"w":960,"text":"不要笼统地认为自己能力不足，要把不足拆成可以观察的问题。","fontSize":32,"fontWeight":500,"color":"#50554F","align":"center","maxLines":2},
+
+        {"type":"line","x1":72,"y1":338,"x2":72,"y2":452,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":102,"y":338,"w":390,"text":"观点不清楚","fontSize":36,"fontWeight":760,"color":"#647B62","maxLines":1},
+        {"type":"text","x":102,"y":393,"w":390,"text":"不知道如何提炼核心结论","fontSize":29,"fontWeight":420,"color":"#4E534D","maxLines":1},
+        {"type":"line","x1":588,"y1":338,"x2":588,"y2":452,"stroke":"#718395","strokeWidth":5},
+        {"type":"text","x":618,"y":338,"w":390,"text":"逻辑不连贯","fontSize":36,"fontWeight":760,"color":"#5F7182","maxLines":1},
+        {"type":"text","x":618,"y":393,"w":390,"text":"观点之间缺少合理联系","fontSize":29,"fontWeight":420,"color":"#4E534D","maxLines":1},
+        {"type":"line","x1":72,"y1":488,"x2":72,"y2":602,"stroke":"#B97855","strokeWidth":5},
+        {"type":"text","x":102,"y":488,"w":390,"text":"论据不足","fontSize":36,"fontWeight":760,"color":"#A46546","maxLines":1},
+        {"type":"text","x":102,"y":543,"w":390,"text":"有观点，却缺少事实和案例","fontSize":29,"fontWeight":420,"color":"#4E534D","maxLines":1},
+        {"type":"line","x1":588,"y1":488,"x2":588,"y2":602,"stroke":"#879B82","strokeWidth":5},
+        {"type":"text","x":618,"y":488,"w":390,"text":"表达不够准确","fontSize":36,"fontWeight":760,"color":"#647B62","maxLines":1},
+        {"type":"text","x":618,"y":543,"w":390,"text":"无法根据听众调整表达方式","fontSize":29,"fontWeight":420,"color":"#4E534D","maxLines":1},
+
+        {"type":"line","x1":72,"y1":650,"x2":1008,"y2":650,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":72,"y":690,"w":936,"text":"根据发现的差距，设计能够改善问题的练习","fontSize":34,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"text","x":72,"y":780,"w":260,"text":"观点不清楚","fontSize":31,"fontWeight":700,"color":"#647B62","maxLines":1},
+        {"type":"arrow","x1":332,"y1":799,"x2":432,"y2":799,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":462,"y":780,"w":546,"text":"先说结论，再解释理由","fontSize":32,"fontWeight":560,"color":"#252724","maxLines":1},
+        {"type":"line","x1":72,"y1":850,"x2":1008,"y2":850,"stroke":"#718395","strokeWidth":1,"opacity":0.25},
+
+        {"type":"text","x":72,"y":890,"w":260,"text":"逻辑不连贯","fontSize":31,"fontWeight":700,"color":"#5F7182","maxLines":1},
+        {"type":"arrow","x1":332,"y1":909,"x2":432,"y2":909,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":462,"y":890,"w":546,"text":"按照因果、对比、递进组织内容","fontSize":32,"fontWeight":560,"color":"#252724","maxLines":1},
+        {"type":"line","x1":72,"y1":960,"x2":1008,"y2":960,"stroke":"#718395","strokeWidth":1,"opacity":0.25},
+
+        {"type":"text","x":72,"y":1000,"w":260,"text":"论据不足","fontSize":31,"fontWeight":700,"color":"#A46546","maxLines":1},
+        {"type":"arrow","x1":332,"y1":1019,"x2":432,"y2":1019,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":462,"y":1000,"w":546,"text":"用事实、数据和案例支撑观点","fontSize":32,"fontWeight":560,"color":"#252724","maxLines":1},
+
+        {"type":"text","x":72,"y":1115,"w":936,"text":"每周一个真实问题 → 完整表达 → 记录练习成果","fontSize":31,"fontWeight":650,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"text","x":95,"y":1208,"w":890,"text":"不要只积累知识，还要让知识进入真实场景，变成解决问题的能力。","fontSize":34,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：获取反馈，判断自己有没有真正进步",
+      "elements": [
+        {"type":"text","x":158,"y":68,"w":90,"text":"04","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":48,"y":300,"w":280,"text":"结果反馈","fontSize":37,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":52,"y":362,"w":304,"text":"对比过去和现在的成果\n同类汇报是否更快、更清楚","fontSize":28,"fontWeight":420,"lineHeight":1.45,"color":"#4E534D","align":"center","maxLines":3},
+        {"type":"line","x1":360,"y1":300,"x2":360,"y2":500,"stroke":"#252724","strokeWidth":1,"opacity":0.25},
+        {"type":"text","x":400,"y":300,"w":280,"text":"他人反馈","fontSize":37,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":392,"y":362,"w":304,"text":"请别人指出具体问题\n哪里不清楚，哪里难以理解","fontSize":28,"fontWeight":420,"lineHeight":1.45,"color":"#4E534D","align":"center","maxLines":3},
+        {"type":"line","x1":712,"y1":300,"x2":712,"y2":500,"stroke":"#252724","strokeWidth":1,"opacity":0.25},
+        {"type":"text","x":752,"y":300,"w":280,"text":"自我反馈","fontSize":37,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":732,"y":362,"w":304,"text":"回顾自己的行动过程\n问题出在观点、逻辑还是论据","fontSize":28,"fontWeight":420,"lineHeight":1.45,"color":"#4E534D","align":"center","maxLines":3},
+
+        {"type":"line","x1":110,"y1":560,"x2":970,"y2":560,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":100,"y":602,"w":880,"text":"反馈不只是回答“做得好不好”\n更要帮助我们找到下一步改善的方向","fontSize":37,"fontWeight":760,"lineHeight":1.35,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"text","x":80,"y":750,"w":920,"text":"用三个问题校准反馈","fontSize":31,"fontWeight":700,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"line","x1":160,"y1":825,"x2":920,"y2":825,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":200,"y1":805,"x2":200,"y2":850,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":805,"x2":540,"y2":850,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":880,"y1":805,"x2":880,"y2":850,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":60,"y":872,"w":280,"text":"目标","fontSize":30,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":926,"w":280,"text":"我想达到什么目标？","fontSize":31,"fontWeight":560,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":400,"y":872,"w":280,"text":"进展","fontSize":30,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":400,"y":926,"w":280,"text":"我目前进展如何？","fontSize":31,"fontWeight":560,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":740,"y":872,"w":280,"text":"下一步","fontSize":30,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":740,"y":926,"w":280,"text":"下一步应该怎么改进？","fontSize":31,"fontWeight":560,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"text","x":100,"y":1048,"w":880,"text":"借鉴 Hattie 与 Timperley 的三个反馈问题","fontSize":28,"fontWeight":450,"color":"#6B7069","align":"center","maxLines":1},
+        {"type":"text","x":96,"y":1142,"w":888,"text":"反馈的价值，不只是告诉你做得好不好，\n而是帮助你找到下一步改善的方向。","fontSize":36,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "第五步：复盘迭代，让每一次经历成为下一次进步的起点",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":158,"y":68,"w":90,"text":"05","fontSize":25,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+
+        {"type":"text","x":58,"y":292,"w":78,"text":"01","fontSize":32,"fontWeight":800,"color":"#879B82","maxLines":1},
+        {"type":"text","x":150,"y":292,"w":820,"text":"哪些地方取得了进步？","fontSize":36,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":150,"y":345,"w":820,"text":"记录真正有效的方法和已经获得的能力。","fontSize":29,"fontWeight":420,"color":"#50554F","maxLines":1},
+        {"type":"line","x1":58,"y1":408,"x2":1000,"y2":408,"stroke":"#879B82","strokeWidth":1,"opacity":0.35},
+
+        {"type":"text","x":58,"y":442,"w":78,"text":"02","fontSize":32,"fontWeight":800,"color":"#718395","maxLines":1},
+        {"type":"text","x":150,"y":442,"w":820,"text":"哪些问题仍然存在？","fontSize":36,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":150,"y":495,"w":820,"text":"分析是知识不足、方法不合适，还是练习不够。","fontSize":29,"fontWeight":420,"color":"#50554F","maxLines":1},
+        {"type":"line","x1":58,"y1":558,"x2":1000,"y2":558,"stroke":"#718395","strokeWidth":1,"opacity":0.35},
+
+        {"type":"text","x":58,"y":592,"w":78,"text":"03","fontSize":32,"fontWeight":800,"color":"#B97855","maxLines":1},
+        {"type":"text","x":150,"y":592,"w":820,"text":"下一阶段应该调整什么？","fontSize":36,"fontWeight":760,"color":"#252724","maxLines":1},
+        {"type":"text","x":150,"y":645,"w":820,"text":"保留有效的方法，改变不合适的做法。","fontSize":29,"fontWeight":420,"color":"#50554F","maxLines":1},
+
+        {"type":"line","x1":80,"y1":724,"x2":1000,"y2":724,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":70,"y":758,"w":940,"text":"表达练习中的一次调整","fontSize":30,"fontWeight":700,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"text","x":70,"y":820,"w":380,"text":"本周\n观点已清楚，论据仍不足","fontSize":29,"fontWeight":560,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+        {"type":"arrow","x1":472,"y1":860,"x2":608,"y2":860,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":630,"y":820,"w":380,"text":"下周\n转向论据搜集和案例运用","fontSize":29,"fontWeight":560,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"text","x":70,"y":976,"w":940,"text":"把复盘变成每周循环","fontSize":30,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":48,"y":1045,"w":155,"text":"确定问题","fontSize":28,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":205,"y1":1062,"x2":238,"y2":1062,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":240,"y":1045,"w":155,"text":"有效练习","fontSize":28,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":397,"y1":1062,"x2":430,"y2":1062,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":432,"y":1045,"w":155,"text":"获取反馈","fontSize":28,"fontWeight":700,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":589,"y1":1062,"x2":622,"y2":1062,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":624,"y":1045,"w":155,"text":"完成复盘","fontSize":28,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":781,"y1":1062,"x2":814,"y2":1062,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":816,"y":1045,"w":216,"text":"调整下周行动","fontSize":28,"fontWeight":700,"color":"#647B62","align":"center","maxLines":1},
+
+        {"type":"line","x1":924,"y1":1100,"x2":924,"y2":1204,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":924,"y1":1204,"x2":128,"y2":1204,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":128,"y1":1204,"x2":128,"y2":1100,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":90,"y":1250,"w":900,"text":"成长不是重复同样的努力，而是让每一轮努力都建立在上一轮经验之上。","fontSize":31,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的成长，是拥有自我更新的能力",
+      "elements": [
+        {"type":"text","x":88,"y":230,"w":904,"text":"长期成长不要求自己永远保持自律，\n而是即使遇到困难，也能够重新启动、持续调整。","fontSize":35,"fontWeight":700,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"text","x":76,"y":440,"w":210,"text":"学习","fontSize":43,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":318,"y1":424,"x2":318,"y2":525,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":364,"y":435,"w":620,"text":"获得新的知识","fontSize":35,"fontWeight":560,"color":"#252724","maxLines":1},
+        {"type":"text","x":364,"y":485,"w":620,"text":"为解决问题提供新的材料","fontSize":28,"fontWeight":420,"color":"#565B55","maxLines":1},
+        {"type":"arrow","x1":181,"y1":525,"x2":181,"y2":590,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":76,"y":620,"w":210,"text":"思考","fontSize":43,"fontWeight":800,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":318,"y1":604,"x2":318,"y2":705,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":364,"y":615,"w":620,"text":"重新认识自己的不足","fontSize":35,"fontWeight":560,"color":"#252724","maxLines":1},
+        {"type":"text","x":364,"y":665,"w":620,"text":"发现目标、方法与现状之间的差距","fontSize":28,"fontWeight":420,"color":"#565B55","maxLines":1},
+        {"type":"arrow","x1":181,"y1":705,"x2":181,"y2":770,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":52,"y":800,"w":258,"text":"行动与反馈","fontSize":39,"fontWeight":800,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":318,"y1":784,"x2":318,"y2":885,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":364,"y":795,"w":620,"text":"把知识转化为能力","fontSize":35,"fontWeight":560,"color":"#252724","maxLines":1},
+        {"type":"text","x":364,"y":845,"w":620,"text":"用真实结果判断方法是否有效","fontSize":28,"fontWeight":420,"color":"#565B55","maxLines":1},
+        {"type":"arrow","x1":181,"y1":885,"x2":181,"y2":950,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":60,"y":980,"w":242,"text":"持续迭代","fontSize":41,"fontWeight":800,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":318,"y1":964,"x2":318,"y2":1065,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":364,"y":975,"w":620,"text":"让积累真正成为自己的一部分","fontSize":35,"fontWeight":560,"color":"#252724","maxLines":1},
+        {"type":"text","x":364,"y":1025,"w":620,"text":"上一轮经验，成为下一轮行动的依据","fontSize":28,"fontWeight":420,"color":"#565B55","maxLines":1},
+
+        {"type":"line","x1":100,"y1":1138,"x2":980,"y2":1138,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":90,"y":1174,"w":900,"text":"当你能够发现不足、调整方法并重新开始，\n成长就不再完全依赖外部安排或一时的动力。","fontSize":34,"fontWeight":700,"lineHeight":1.4,"color":"#252724","align":"center","maxLines":2},
+        {"type":"text","x":100,"y":1294,"w":880,"text":"这或许才是长期成长最重要的意义。","fontSize":30,"fontWeight":520,"color":"#5F7182","align":"center","maxLines":1}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
