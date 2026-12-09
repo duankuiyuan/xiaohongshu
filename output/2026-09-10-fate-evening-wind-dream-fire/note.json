@@ -1,0 +1,429 @@
+{
+  "meta": {
+    "topic": "让命运的晚风，点燃梦想的火吧",
+    "publishTitle": "让命运的晚风，点燃梦想的火吧",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "写给经历过低谷、仍愿意保留心中微光的人"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "让命运的晚风，\n点燃梦想的火吧",
+      "titleSize": 70,
+      "titleColor": "rgba(0,0,0,0)",
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-title-art.png",
+          "x": 96,
+          "y": 198,
+          "w": 850,
+          "h": 236,
+          "fit": "contain",
+          "opacity": 1
+        },
+        {
+          "type": "text",
+          "x": 112,
+          "y": 475,
+          "w": 856,
+          "text": "走过低谷，淋过风雨，\n愿你心里的那点火，始终没有熄灭，等到命运的晚风。",
+          "fontSize": 29,
+          "fontWeight": 620,
+          "lineHeight": 1.46,
+          "color": "#4C504B",
+          "maxLines": 2
+        },
+        {
+          "type": "image",
+          "src": "./assets/01-cover-sprout-wind.png",
+          "x": 190,
+          "y": 630,
+          "w": 700,
+          "h": 700,
+          "fit": "contain",
+          "opacity": 0.92
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "低谷，只是人生的一段路",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/02-lowland-rain-seed.png",
+          "x": 404,
+          "y": 398,
+          "w": 650,
+          "h": 650,
+          "fit": "contain",
+          "opacity": 0.88
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 272,
+          "w": 466,
+          "text": "人在最难的时候，\n总以为以后都会这样。",
+          "fontSize": 33,
+          "fontWeight": 620,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 518,
+          "w": 440,
+          "text": "可很多曾经过不去的地方，\n最后都只是经过。",
+          "fontSize": 33,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1068,
+          "w": 864,
+          "minHeight": 112,
+          "paddingX": 34,
+          "paddingY": 22,
+          "text": "低谷会来，也会过去。",
+          "fontSize": 39,
+          "fontWeight": 900,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.13,
+          "stroke": "#718395",
+          "strokeOpacity": 0.45,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 1
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "世界从来不只有晴天",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/03-rain-and-sun.png",
+          "x": 365,
+          "y": 368,
+          "w": 700,
+          "h": 700,
+          "fit": "contain",
+          "opacity": 0.86
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 278,
+          "w": 370,
+          "text": "有鲜花，\n也会有乌云。",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 518,
+          "w": 350,
+          "text": "有幸运，\n也会有失望。",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "color": "#B97855",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1058,
+          "w": 864,
+          "minHeight": 132,
+          "paddingX": 36,
+          "paddingY": 22,
+          "text": "真正的成熟，\n是接受美好与不美好同时存在。",
+          "fontSize": 35,
+          "fontWeight": 880,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.15,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.48,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些伤疤，是成长的代价",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/04-after-rain-scar.png",
+          "x": 390,
+          "y": 338,
+          "w": 690,
+          "h": 730,
+          "fit": "contain",
+          "opacity": 0.88
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 278,
+          "w": 410,
+          "text": "风雨不会让人\n毫发无伤。",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.48,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 513,
+          "w": 420,
+          "text": "有些经历留下伤痕，\n也带走了曾经的脆弱。",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1063,
+          "w": 864,
+          "minHeight": 132,
+          "paddingX": 34,
+          "paddingY": 22,
+          "text": "晚霞之所以动人，\n是因为它来在风雨之后。",
+          "fontSize": 36,
+          "fontWeight": 900,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.28,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.48,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "风浪，会筛选真正想留下的人",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/05-hold-on-in-wind.png",
+          "x": 400,
+          "y": 358,
+          "w": 680,
+          "h": 700,
+          "fit": "contain",
+          "opacity": 0.88
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 278,
+          "w": 430,
+          "text": "梦想不会让道路\n变得平坦。",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 508,
+          "w": 430,
+          "text": "失败、等待、怀疑，\n本来就是路的一部分。",
+          "fontSize": 32,
+          "fontWeight": 680,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1058,
+          "w": 864,
+          "minHeight": 142,
+          "paddingX": 34,
+          "paddingY": 22,
+          "text": "风浪真正考验的，\n是你还愿不愿意继续走。",
+          "fontSize": 37,
+          "fontWeight": 920,
+          "lineHeight": 1.38,
+          "align": "center",
+          "fill": "#879B82",
+          "fillOpacity": 0.16,
+          "stroke": "#879B82",
+          "strokeOpacity": 0.52,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "别让风雨，吹灭最初的火",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/06-keep-the-fire.png",
+          "x": 420,
+          "y": 368,
+          "w": 660,
+          "h": 690,
+          "fit": "contain",
+          "opacity": 0.9
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 278,
+          "w": 420,
+          "text": "可以慢一点，\n可以绕一点路，",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "maxLines": 2
+        },
+        {
+          "type": "text",
+          "x": 108,
+          "y": 508,
+          "w": 440,
+          "text": "但不要因为受过伤，\n就忘了自己真正想去哪里。",
+          "fontSize": 32,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#718395",
+          "maxLines": 2
+        },
+        {
+          "type": "textBox",
+          "x": 108,
+          "y": 1053,
+          "w": 864,
+          "minHeight": 150,
+          "paddingX": 34,
+          "paddingY": 22,
+          "text": "只要火还在，\n晚来的风，也能让它燃得更亮。",
+          "fontSize": 37,
+          "fontWeight": 920,
+          "lineHeight": 1.38,
+          "align": "center",
+          "fill": "#D9C9A5",
+          "fillOpacity": 0.32,
+          "stroke": "#B97855",
+          "strokeOpacity": 0.56,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "何为命运？",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 130,
+          "y": 278,
+          "w": 820,
+          "text": "也许不是等来一次好运，\n而是在漫长的岁月里，\n依然守住自己想成为的人。",
+          "fontSize": 34,
+          "fontWeight": 680,
+          "lineHeight": 1.5,
+          "color": "#383B37",
+          "align": "center",
+          "maxLines": 3
+        },
+        {
+          "type": "textBox",
+          "x": 170,
+          "y": 493,
+          "w": 740,
+          "minHeight": 100,
+          "paddingX": 34,
+          "paddingY": 22,
+          "text": "坚守自己，等待花开。",
+          "fontSize": 39,
+          "fontWeight": 900,
+          "align": "center",
+          "fill": "#718395",
+          "fillOpacity": 0.13,
+          "stroke": "#718395",
+          "strokeOpacity": 0.42,
+          "strokeWidth": 2,
+          "radius": 28,
+          "maxLines": 1
+        },
+        {
+          "type": "image",
+          "src": "./assets/07-flower-bloom.png",
+          "x": 275,
+          "y": 623,
+          "w": 530,
+          "h": 530,
+          "fit": "contain",
+          "opacity": 0.82
+        },
+        {
+          "type": "text",
+          "x": 180,
+          "y": 1153,
+          "w": 720,
+          "text": "花期未到，\n就继续生长。",
+          "fontSize": 40,
+          "fontWeight": 840,
+          "lineHeight": 1.38,
+          "color": "#B97855",
+          "align": "center",
+          "maxLines": 2
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
