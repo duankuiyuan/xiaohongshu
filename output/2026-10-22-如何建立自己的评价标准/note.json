@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "topic": "如何建立自己的评价标准",
+    "publishTitle": "如何建立自己的评价标准？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "呈现建立、检验和调整个人评价标准的思考路径，并说明自己的标准仍需要具体依据和现实检验"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何建立自己的\n评价标准？",
+      "titleSize": 70,
+      "subtitle": "知道自己为什么认可自己，\n也知道哪里需要改进。",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"circle","cx":540,"cy":770,"r":142,"fill":"none","stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":390,"y":712,"w":300,"text":"自己的\n评价标准","fontSize":40,"fontWeight":900,"lineHeight":1.35,"align":"center","color":"#252724"},
+
+        {"type":"circle","cx":540,"cy":528,"r":72,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":456,"y":506,"w":168,"text":"看见标准","fontSize":29,"fontWeight":850,"align":"center","color":"#879B82"},
+
+        {"type":"circle","cx":820,"cy":668,"r":72,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":736,"y":646,"w":168,"text":"明确取舍","fontSize":29,"fontWeight":850,"align":"center","color":"#718395"},
+
+        {"type":"circle","cx":720,"cy":1022,"r":72,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":636,"y":1000,"w":168,"text":"找到依据","fontSize":29,"fontWeight":850,"align":"center","color":"#B97855"},
+
+        {"type":"circle","cx":360,"cy":1022,"r":72,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":276,"y":1000,"w":168,"text":"提取反馈","fontSize":29,"fontWeight":850,"align":"center","color":"#718395"},
+
+        {"type":"circle","cx":260,"cy":668,"r":72,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":176,"y":646,"w":168,"text":"实践调整","fontSize":29,"fontWeight":850,"align":"center","color":"#879B82"},
+
+        {"type":"arrow","x1":609,"y1":550,"x2":749,"y2":620,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":819,"y1":745,"x2":747,"y2":942,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":642,"y1":1022,"x2":438,"y2":1022,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":333,"y1":946,"x2":278,"y2":747,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":326,"y1":620,"x2":469,"y2":550,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":150,"y":1160,"w":780,"text":"看见 · 取舍 · 依据 · 反馈 · 调整","fontSize":30,"fontWeight":760,"align":"center","color":"#555A54"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "看见你正在使用的\n评价标准",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":80,"y":274,"w":920,"text":"我们对自己的要求，有些来自家庭，有些来自学校，\n有些来自周围人的生活。","fontSize":29,"fontWeight":680,"lineHeight":1.38,"align":"center","color":"#4A4E49"},
+
+        {"type":"text","x":72,"y":390,"w":240,"text":"家庭","fontSize":30,"fontWeight":850,"align":"center","color":"#879B82"},
+        {"type":"text","x":420,"y":390,"w":240,"text":"学校","fontSize":30,"fontWeight":850,"align":"center","color":"#718395"},
+        {"type":"text","x":768,"y":390,"w":240,"text":"周围人的生活","fontSize":30,"fontWeight":850,"align":"center","color":"#B97855"},
+        {"type":"line","x1":192,"y1":438,"x2":430,"y2":516,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"line","x1":540,"y1":438,"x2":540,"y2":516,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"line","x1":888,"y1":438,"x2":650,"y2":516,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"textBox","x":350,"y":516,"w":380,"minHeight":82,"paddingX":22,"paddingY":12,"text":"我正在使用的标准","fontSize":33,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":28},
+
+        {"type":"text","x":78,"y":640,"w":924,"text":"同龄人升职了，觉得自己落后；\n别人不满意，就觉得自己做得不够；\n一天没有明显收获，就觉得时间被浪费了。","fontSize":28,"fontWeight":650,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":90,"y":794,"w":900,"text":"这些判断背后，都藏着一条标准。","fontSize":31,"fontWeight":860,"align":"center","color":"#252724"},
+
+        {"type":"line","x1":136,"y1":860,"x2":944,"y2":860,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"text","x":82,"y":892,"w":916,"text":"“只有________，\n我才觉得自己足够好。”","fontSize":38,"fontWeight":900,"lineHeight":1.38,"align":"center","color":"#252724"},
+
+        {"type":"numberedRow","x":110,"y":1032,"w":860,"number":"1","text":"它从哪里来？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":800,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":110,"y":1114,"w":860,"number":"2","text":"我为什么认可它？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":800,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":110,"y":1196,"w":860,"number":"3","text":"它适合我现在的处境吗？","diameter":54,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":800,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":90,"y":1284,"w":900,"text":"一条标准被使用了很久，也值得重新检查。","fontSize":29,"fontWeight":820,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "明确现阶段什么\n对你更重要",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":88,"y":274,"w":904,"text":"收入、成长、健康、陪伴、自由，\n都可能是你看重的东西。","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+
+        {"type":"text","x":60,"y":390,"w":180,"text":"收入","fontSize":29,"fontWeight":850,"align":"center","color":"#879B82"},
+        {"type":"text","x":255,"y":390,"w":180,"text":"成长","fontSize":29,"fontWeight":850,"align":"center","color":"#718395"},
+        {"type":"text","x":450,"y":390,"w":180,"text":"健康","fontSize":29,"fontWeight":850,"align":"center","color":"#B97855"},
+        {"type":"text","x":645,"y":390,"w":180,"text":"陪伴","fontSize":29,"fontWeight":850,"align":"center","color":"#718395"},
+        {"type":"text","x":840,"y":390,"w":180,"text":"自由","fontSize":29,"fontWeight":850,"align":"center","color":"#879B82"},
+        {"type":"line","x1":150,"y1":440,"x2":540,"y2":506,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"line","x1":345,"y1":440,"x2":540,"y2":506,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":540,"y1":440,"x2":540,"y2":506,"stroke":"#B97855","strokeWidth":2.4},
+        {"type":"line","x1":735,"y1":440,"x2":540,"y2":506,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"line","x1":930,"y1":440,"x2":540,"y2":506,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"textBox","x":354,"y":506,"w":372,"minHeight":78,"paddingX":22,"text":"时间和精力有限","fontSize":32,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":26},
+        {"type":"text","x":90,"y":610,"w":900,"text":"有时，你需要在它们之间做出取舍。","fontSize":29,"fontWeight":720,"align":"center","color":"#4A4E49"},
+
+        {"type":"numberedRow","x":92,"y":678,"w":900,"number":"1","text":"我目前最需要解决什么？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":32,"fontWeight":860,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":92,"y":770,"w":900,"number":"2","text":"我愿意为此付出哪些代价？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":32,"fontWeight":860,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":92,"y":862,"w":900,"number":"3","text":"哪些东西，是我需要守住的？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":32,"fontWeight":860,"accent":"#B97855","fill":"none"},
+
+        {"type":"line","x1":142,"y1":956,"x2":938,"y2":956,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"text","x":84,"y":990,"w":912,"text":"评价一份工作","fontSize":31,"fontWeight":900,"align":"center","color":"#252724"},
+        {"type":"text","x":80,"y":1054,"w":260,"text":"收入","fontSize":29,"fontWeight":820,"align":"center","color":"#879B82"},
+        {"type":"text","x":410,"y":1054,"w":260,"text":"能力积累","fontSize":29,"fontWeight":820,"align":"center","color":"#718395"},
+        {"type":"text","x":740,"y":1054,"w":260,"text":"生活安排","fontSize":29,"fontWeight":820,"align":"center","color":"#B97855"},
+        {"type":"line","x1":210,"y1":1104,"x2":540,"y2":1160,"stroke":"#879B82","strokeWidth":2.6},
+        {"type":"line","x1":540,"y1":1104,"x2":540,"y2":1160,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":870,"y1":1104,"x2":540,"y2":1160,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"text","x":160,"y":1168,"w":760,"text":"根据自己的处境确定优先顺序","fontSize":31,"fontWeight":880,"align":"center","color":"#252724"},
+        {"type":"text","x":82,"y":1240,"w":916,"text":"当你清楚自己为什么这样选择，\n就有了判断这份选择是否合适的依据。","fontSize":30,"fontWeight":850,"lineHeight":1.4,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为自己的判断\n找到具体依据",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":84,"y":274,"w":912,"text":"“我要优秀”“我要成长”，表达了期待，\n却很难让你知道自己究竟做得怎样。","fontSize":29,"fontWeight":670,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":90,"y":382,"w":900,"text":"具体发生什么，\n我才有理由认为自己正在进步？","fontSize":36,"fontWeight":900,"lineHeight":1.38,"align":"center","color":"#252724"},
+
+        {"type":"textBox","x":382,"y":520,"w":316,"minHeight":78,"paddingX":20,"text":"下班后学习","fontSize":32,"fontWeight":880,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":26},
+        {"type":"line","x1":540,"y1":604,"x2":540,"y2":640,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":202,"y1":640,"x2":878,"y2":640,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":202,"y1":640,"x2":202,"y2":676,"stroke":"#879B82","strokeWidth":2.6},
+        {"type":"line","x1":540,"y1":640,"x2":540,"y2":676,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":878,"y1":640,"x2":878,"y2":676,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"circle","cx":202,"cy":686,"r":10,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":540,"cy":686,"r":10,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":878,"cy":686,"r":10,"fill":"none","stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":54,"y":722,"w":296,"text":"能用自己的话\n解释一个概念","fontSize":29,"fontWeight":850,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"text","x":392,"y":722,"w":296,"text":"把学到的方法\n用于实际问题","fontSize":29,"fontWeight":850,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"text","x":730,"y":722,"w":296,"text":"发现自己的错误\n并修正","fontSize":29,"fontWeight":850,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"text","x":54,"y":824,"w":296,"text":"理解的证据","fontSize":28,"fontWeight":760,"align":"center","color":"#879B82"},
+        {"type":"text","x":392,"y":824,"w":296,"text":"应用能力的证据","fontSize":28,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"text","x":730,"y":824,"w":296,"text":"也是进步的证据","fontSize":28,"fontWeight":760,"align":"center","color":"#B97855"},
+
+        {"type":"line","x1":202,"y1":876,"x2":540,"y2":930,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":540,"y1":876,"x2":540,"y2":930,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":878,"y1":876,"x2":540,"y2":930,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":300,"y":940,"w":480,"text":"把这些变化记录下来","fontSize":32,"fontWeight":900,"align":"center","color":"#252724"},
+
+        {"type":"line","x1":540,"y1":990,"x2":540,"y2":1020,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":310,"y1":1020,"x2":770,"y2":1020,"stroke":"#718395","strokeWidth":2.6},
+        {"type":"line","x1":310,"y1":1020,"x2":310,"y2":1060,"stroke":"#879B82","strokeWidth":2.6},
+        {"type":"line","x1":770,"y1":1020,"x2":770,"y2":1060,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"text","x":120,"y":1070,"w":380,"text":"哪些已经掌握","fontSize":31,"fontWeight":850,"align":"center","color":"#879B82"},
+        {"type":"text","x":580,"y":1070,"w":380,"text":"哪些还需要练习","fontSize":31,"fontWeight":850,"align":"center","color":"#B97855"},
+        {"type":"line","x1":152,"y1":1170,"x2":928,"y2":1170,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":80,"y":1210,"w":920,"text":"有依据的评价，\n才更能帮助你行动。","fontSize":38,"fontWeight":920,"lineHeight":1.4,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "从外部评价中\n提取有用的信息",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":90,"y":274,"w":900,"text":"别人的评价，可以帮助我们发现盲点。\n收到反馈时，先弄清楚：","fontSize":29,"fontWeight":670,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"textBox","x":390,"y":376,"w":300,"minHeight":76,"paddingX":20,"text":"收到反馈","fontSize":32,"fontWeight":900,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":26},
+        {"type":"arrow","x1":540,"y1":458,"x2":540,"y2":500,"stroke":"#718395","strokeWidth":2.8},
+
+        {"type":"numberedRow","x":100,"y":514,"w":880,"number":"1","text":"对方具体指出了什么？","diameter":56,"gap":26,"numberFontSize":28,"fontSize":31,"fontWeight":850,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":100,"y":604,"w":880,"number":"2","text":"有没有事实或专业依据？","diameter":56,"gap":26,"numberFontSize":28,"fontSize":31,"fontWeight":850,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":100,"y":694,"w":880,"number":"3","text":"与我正在追求的目标有什么关系？","diameter":56,"gap":26,"numberFontSize":28,"fontSize":31,"fontWeight":850,"accent":"#B97855","fill":"none"},
+        {"type":"arrow","x1":540,"y1":760,"x2":540,"y2":808,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"text","x":170,"y":820,"w":740,"text":"把反馈落实到具体问题上","fontSize":32,"fontWeight":900,"align":"center","color":"#252724"},
+
+        {"type":"line","x1":110,"y1":890,"x2":970,"y2":890,"stroke":"#879B82","strokeWidth":2.2},
+        {"type":"text","x":68,"y":924,"w":386,"text":"“这份报告缺少\n关键数据”","fontSize":29,"fontWeight":850,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":464,"y1":974,"x2":596,"y2":974,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"text","x":616,"y":930,"w":396,"text":"检查论据\n是否充分","fontSize":29,"fontWeight":800,"lineHeight":1.38,"align":"center","color":"#879B82"},
+
+        {"type":"line","x1":112,"y1":1040,"x2":968,"y2":1040,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"8 8"},
+        {"type":"text","x":68,"y":1072,"w":386,"text":"“你做事\n就是不行”","fontSize":29,"fontWeight":850,"lineHeight":1.38,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":464,"y1":1120,"x2":596,"y2":1120,"stroke":"#B97855","strokeWidth":2.8,"strokeDasharray":"7 7"},
+        {"type":"text","x":596,"y":1072,"w":426,"text":"继续追问：具体是哪件事，\n哪里没有达到要求？","fontSize":28,"fontWeight":800,"lineHeight":1.42,"align":"center","color":"#B97855"},
+
+        {"type":"text","x":78,"y":1192,"w":924,"text":"个人选择，需要结合自己的处境权衡；\n工作质量，也需要接受专业要求和实际效果的检验。","fontSize":28,"fontWeight":670,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":82,"y":1280,"w":916,"text":"把反馈落实到具体问题上，\n你才能知道该改进什么。","fontSize":34,"fontWeight":920,"lineHeight":1.4,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "在实践中检验和\n调整标准",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":88,"y":274,"w":904,"text":"有些标准，在执行之前看起来很合理，\n真正用起来，才会发现问题。","fontSize":29,"fontWeight":680,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+
+        {"type":"textBox","x":376,"y":380,"w":328,"minHeight":76,"paddingX":20,"text":"每天学满两小时","fontSize":31,"fontWeight":880,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":26},
+        {"type":"arrow","x1":540,"y1":462,"x2":540,"y2":506,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"text","x":160,"y":518,"w":760,"text":"开始熬夜凑时长","fontSize":31,"fontWeight":860,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":540,"y1":566,"x2":540,"y2":610,"stroke":"#718395","strokeWidth":2.8},
+        {"type":"text","x":122,"y":624,"w":836,"text":"理解和应用，并没有相应增加","fontSize":31,"fontWeight":860,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":540,"y1":672,"x2":540,"y2":718,"stroke":"#B97855","strokeWidth":2.8},
+        {"type":"text","x":90,"y":730,"w":900,"text":"重新检查：这条标准衡量到了什么？\n又遗漏了什么？","fontSize":31,"fontWeight":900,"lineHeight":1.4,"align":"center","color":"#B97855"},
+
+        {"type":"line","x1":144,"y1":830,"x2":936,"y2":830,"stroke":"#879B82","strokeWidth":2.4},
+        {"type":"text","x":90,"y":858,"w":900,"text":"实践一段时间后，可以问：","fontSize":29,"fontWeight":760,"align":"center","color":"#4A4E49"},
+        {"type":"numberedRow","x":92,"y":914,"w":900,"number":"1","text":"它有没有帮助我做选择？","diameter":56,"gap":26,"numberFontSize":28,"fontSize":31,"fontWeight":850,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":92,"y":998,"w":900,"number":"2","text":"有没有让我看见进步与不足？","diameter":56,"gap":26,"numberFontSize":28,"fontSize":31,"fontWeight":850,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":92,"y":1082,"w":900,"number":"3","text":"长期按照它生活，代价能否承受？","diameter":56,"gap":26,"numberFontSize":28,"fontSize":31,"fontWeight":850,"accent":"#B97855","fill":"none"},
+
+        {"type":"text","x":54,"y":1176,"w":466,"text":"方法有问题\n就调整方法","fontSize":29,"fontWeight":860,"lineHeight":1.38,"align":"center","color":"#879B82"},
+        {"type":"line","x1":540,"y1":1170,"x2":540,"y2":1252,"stroke":"#718395","strokeWidth":2.2,"strokeDasharray":"7 8"},
+        {"type":"text","x":560,"y":1176,"w":466,"text":"目标和处境变了\n也可以修改标准","fontSize":29,"fontWeight":860,"lineHeight":1.38,"align":"center","color":"#718395"},
+        {"type":"text","x":82,"y":1280,"w":916,"text":"你可以说明自己为什么坚持，\n也可以说明自己为什么改变。","fontSize":31,"fontWeight":900,"lineHeight":1.4,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "一次表现，不能\n概括全部的你",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":54,"y":286,"w":456,"text":"一次表达不清楚，\n可以让你看见表达中\n需要练习的地方。","fontSize":29,"fontWeight":760,"lineHeight":1.38,"align":"center","color":"#879B82"},
+        {"type":"text","x":570,"y":286,"w":456,"text":"一个目标没有完成，\n可以让你重新检查计划、\n方法和现实条件。","fontSize":29,"fontWeight":760,"lineHeight":1.38,"align":"center","color":"#718395"},
+        {"type":"line","x1":280,"y1":424,"x2":472,"y2":500,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":800,"y1":424,"x2":608,"y2":500,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":190,"y":508,"w":700,"text":"这些评价，都有各自能够说明的范围。","fontSize":31,"fontWeight":900,"align":"center","color":"#252724"},
+
+        {"type":"text","x":56,"y":626,"w":340,"text":"“这件事没做好”","fontSize":30,"fontWeight":880,"align":"center","color":"#B97855"},
+        {"type":"line","x1":396,"y1":650,"x2":684,"y2":650,"stroke":"#B97855","strokeWidth":2.8,"strokeDasharray":"8 8"},
+        {"type":"circle","cx":540,"cy":650,"r":17,"fill":"none","stroke":"#B97855","strokeWidth":3.4},
+        {"type":"line","x1":528,"y1":638,"x2":552,"y2":662,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":552,"y1":638,"x2":528,"y2":662,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":684,"y":626,"w":340,"text":"“我这个人不够好”","fontSize":30,"fontWeight":880,"align":"center","color":"#252724"},
+        {"type":"text","x":370,"y":690,"w":340,"text":"不能直接扩大成","fontSize":28,"fontWeight":760,"align":"center","color":"#B97855"},
+
+        {"type":"circle","cx":540,"cy":958,"r":188,"fill":"none","stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":380,"y":804,"w":320,"text":"完整的你","fontSize":32,"fontWeight":900,"align":"center","color":"#252724"},
+        {"type":"circle","cx":430,"cy":924,"r":8,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":464,"y":906,"w":240,"text":"付出过的努力","fontSize":29,"fontWeight":820,"color":"#879B82"},
+        {"type":"circle","cx":430,"cy":994,"r":8,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":464,"y":976,"w":240,"text":"承担过的责任","fontSize":29,"fontWeight":820,"color":"#718395"},
+        {"type":"circle","cx":430,"cy":1064,"r":8,"fill":"none","stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":464,"y":1038,"w":320,"text":"认真对待过的\n人和事","fontSize":29,"fontWeight":820,"lineHeight":1.34,"color":"#B97855"},
+
+        {"type":"line","x1":170,"y1":1186,"x2":910,"y2":1186,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":82,"y":1226,"w":916,"text":"把问题看具体一点，\n把自己看完整一点。","fontSize":39,"fontWeight":920,"lineHeight":1.4,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
