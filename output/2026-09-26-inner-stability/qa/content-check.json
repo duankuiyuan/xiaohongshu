@@ -1,0 +1,55 @@
+{
+  "allPassed": true,
+  "comparison": "Ignores whitespace and punctuation; checks ordered body characters against separately transcribed user source.",
+  "pages": [
+    {
+      "page": 1,
+      "titleUnchanged": true,
+      "bodyCharactersPreserved": true,
+      "images": 1,
+      "filledBoxes": 0
+    },
+    {
+      "page": 2,
+      "titleUnchanged": true,
+      "bodyCharactersPreserved": true,
+      "images": 0,
+      "filledBoxes": 0
+    },
+    {
+      "page": 3,
+      "titleUnchanged": true,
+      "bodyCharactersPreserved": true,
+      "images": 0,
+      "filledBoxes": 0
+    },
+    {
+      "page": 4,
+      "titleUnchanged": true,
+      "bodyCharactersPreserved": true,
+      "images": 0,
+      "filledBoxes": 0
+    },
+    {
+      "page": 5,
+      "titleUnchanged": true,
+      "bodyCharactersPreserved": true,
+      "images": 0,
+      "filledBoxes": 0
+    },
+    {
+      "page": 6,
+      "titleUnchanged": true,
+      "bodyCharactersPreserved": true,
+      "images": 0,
+      "filledBoxes": 0
+    },
+    {
+      "page": 7,
+      "titleUnchanged": true,
+      "bodyCharactersPreserved": true,
+      "images": 0,
+      "filledBoxes": 0
+    }
+  ]
+}

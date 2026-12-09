@@ -1,0 +1,896 @@
+{
+  "meta": {
+    "topic": "内核稳定",
+    "publishTitle": "比情绪稳定更重要的，是内核稳定",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1.1",
+    "coverPromise": "理解内核稳定：允许情绪波动，不轻易因一次波动全面否定自己。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "比情绪稳定更重要的，\n是内核稳定",
+      "titleSize": 72,
+      "titleAlign": "center",
+      "titleParts": [
+        {
+          "text": "比情绪稳定更重要的，",
+          "y": 156,
+          "fontSize": 64
+        },
+        {
+          "text": "是内核稳定",
+          "y": 247,
+          "fontSize": 86,
+          "color": "#52694F"
+        }
+      ],
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 370,
+          "w": 936,
+          "text": "真正的稳定，不是没有情绪，\n而是情绪来了，你依然没有失去自己。",
+          "fontSize": 36,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "./assets/cover-illustration.png",
+          "x": 120,
+          "y": 348,
+          "w": 840,
+          "h": 1050,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "稳定，不等于永远平静",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "我们很容易把“情绪稳定”理解成：",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 286,
+          "w": 936,
+          "text": "不生气、不焦虑、不崩溃，\n遇到什么都能保持平静。",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#50564F"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 454,
+          "w": 936,
+          "text": "但情绪本来就是人对现实的反应。",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 560,
+          "w": 280,
+          "text": "被否定",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 400,
+          "y1": 583,
+          "x2": 572,
+          "y2": 583,
+          "stroke": "#566D80",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 630,
+          "y": 560,
+          "w": 330,
+          "text": "会失落，",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#566D80"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 658,
+          "w": 280,
+          "text": "面对未知",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 400,
+          "y1": 681,
+          "x2": 572,
+          "y2": 681,
+          "stroke": "#566D80",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 630,
+          "y": 658,
+          "w": 330,
+          "text": "会焦虑，",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#566D80"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 756,
+          "w": 280,
+          "text": "遭遇不公",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 400,
+          "y1": 779,
+          "x2": 572,
+          "y2": 779,
+          "stroke": "#566D80",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 630,
+          "y": 756,
+          "w": 330,
+          "text": "会愤怒。",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#566D80"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 919,
+          "x2": 1008,
+          "y2": 919,
+          "stroke": "#A5ADA0",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 972,
+          "w": 936,
+          "text": "真正的问题，从来不是你有没有情绪，",
+          "fontSize": 42,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1044,
+          "w": 936,
+          "text": "而是情绪出现以后，\n会不会把整个你一起带走。",
+          "fontSize": 42,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很多“不稳定”，\n其实是自我在摇晃",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 286,
+          "w": 936,
+          "text": "有时候真正让人痛苦的，\n不只是那件事本身。",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 418,
+          "w": 936,
+          "text": "而是：",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 513,
+          "w": 215,
+          "text": "一次失败",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 298,
+          "y": 490,
+          "w": 100,
+          "text": "变成",
+          "fontSize": 28,
+          "lineHeight": 1.5,
+          "color": "#566D80",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 295,
+          "y1": 552,
+          "x2": 400,
+          "y2": 552,
+          "stroke": "#566D80",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 434,
+          "y": 513,
+          "w": 574,
+          "text": "“我是不是不行”；",
+          "fontSize": 36,
+          "lineHeight": 1.42,
+          "color": "#566D80"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 648,
+          "w": 215,
+          "text": "一句否定",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 298,
+          "y": 625,
+          "w": 100,
+          "text": "变成",
+          "fontSize": 28,
+          "lineHeight": 1.5,
+          "color": "#566D80",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 295,
+          "y1": 687,
+          "x2": 400,
+          "y2": 687,
+          "stroke": "#566D80",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 434,
+          "y": 648,
+          "w": 574,
+          "text": "“是不是大家都不喜欢我”；",
+          "fontSize": 36,
+          "lineHeight": 1.42,
+          "color": "#566D80"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 783,
+          "w": 215,
+          "text": "一段低谷",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 298,
+          "y": 760,
+          "w": 100,
+          "text": "变成",
+          "fontSize": 28,
+          "lineHeight": 1.5,
+          "color": "#566D80",
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 295,
+          "y1": 822,
+          "x2": 400,
+          "y2": 822,
+          "stroke": "#566D80",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 434,
+          "y": 783,
+          "w": 574,
+          "text": "“我的人生是不是完了”。",
+          "fontSize": 36,
+          "lineHeight": 1.42,
+          "color": "#566D80"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 939,
+          "w": 936,
+          "text": "外界发生一点变化，\n我们就要重新判断一次自己的价值。",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1115,
+          "w": 936,
+          "text": "当“我是谁”不断依赖外界确认，\n情绪自然很难真正稳定。",
+          "fontSize": 42,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "什么是“内核稳定”？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "内核稳定，不是变得刀枪不入。",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 286,
+          "w": 936,
+          "text": "而是你心里逐渐有了一套\n相对稳定的坐标：",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 88,
+          "y1": 455,
+          "x2": 88,
+          "y2": 918,
+          "stroke": "#8C9D89",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 88,
+          "y1": 469,
+          "x2": 118,
+          "y2": 469,
+          "stroke": "#8C9D89",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 445,
+          "w": 842,
+          "text": "我是谁。",
+          "fontSize": 42,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 510,
+          "w": 842,
+          "text": "我不需要因为一次评价，\n就重新定义自己。",
+          "fontSize": 36,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 88,
+          "y1": 638,
+          "x2": 118,
+          "y2": 638,
+          "stroke": "#8C9D89",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 614,
+          "w": 842,
+          "text": "什么对我重要。",
+          "fontSize": 42,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 679,
+          "w": 842,
+          "text": "我知道什么值得长期投入，\n不轻易被短期得失带走。",
+          "fontSize": 36,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 88,
+          "y1": 807,
+          "x2": 118,
+          "y2": 807,
+          "stroke": "#8C9D89",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 783,
+          "w": 842,
+          "text": "什么由我决定。",
+          "fontSize": 42,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 848,
+          "w": 842,
+          "text": "情绪可以出现，\n但行动不必完全听它指挥。",
+          "fontSize": 36,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1000,
+          "w": 936,
+          "text": "所以真正稳定的人，\n也会难过、焦虑、怀疑。",
+          "fontSize": 36,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1128,
+          "w": 936,
+          "text": "只是这些东西，",
+          "fontSize": 36,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1190,
+          "w": 936,
+          "text": "不会轻易改写他对自己的全部判断。",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "内核，是一点点建立起来的",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "内核稳定，不是靠反复告诉自己：",
+          "fontSize": 35,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 277,
+          "w": 936,
+          "text": "“我要强大一点。”",
+          "fontSize": 37,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 340,
+          "w": 936,
+          "text": "而是慢慢练习三件事：",
+          "fontSize": 35,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 413,
+          "w": 936,
+          "text": "① 把事实和自我评价分开",
+          "fontSize": 39,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 478,
+          "w": 350,
+          "text": "“这件事失败了”",
+          "fontSize": 34,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 454,
+          "y": 478,
+          "w": 135,
+          "text": "不等于",
+          "fontSize": 34,
+          "lineHeight": 1.5,
+          "color": "#566D80",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 599,
+          "y": 478,
+          "w": 409,
+          "text": "“我是一个失败的人”。",
+          "fontSize": 34,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 552,
+          "x2": 1008,
+          "y2": 552,
+          "stroke": "#A5ADA0",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 584,
+          "w": 936,
+          "text": "② 建立自己的判断标准",
+          "fontSize": 39,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 649,
+          "w": 936,
+          "text": "别人怎么看很重要，\n但不能成为你唯一的尺度。",
+          "fontSize": 35,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 766,
+          "w": 936,
+          "text": "你需要知道：",
+          "fontSize": 35,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 820,
+          "w": 936,
+          "text": "什么是你认可的生活，\n什么是你愿意长期坚持的东西。",
+          "fontSize": 35,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 941,
+          "x2": 1008,
+          "y2": 941,
+          "stroke": "#A5ADA0",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 973,
+          "w": 936,
+          "text": "③ 情绪很大的时候，暂缓重大判断",
+          "fontSize": 39,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1040,
+          "w": 936,
+          "text": "难过的时候，不急着否定人生。\n愤怒的时候，不急着否定一个人。\n焦虑的时候，不急着否定自己。",
+          "fontSize": 35,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1242,
+          "w": 936,
+          "text": "先让情绪过去，再处理问题。",
+          "fontSize": 42,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 700
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "你需要的不是“不动摇”",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "真正的内核稳定，\n不是任何事情都无法影响你。",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 366,
+          "w": 936,
+          "text": "而是：",
+          "fontSize": 38,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 458,
+          "w": 936,
+          "text": "你会被影响，",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 522,
+          "w": 936,
+          "text": "但可以慢慢回来。",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 650
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 619,
+          "x2": 1008,
+          "y2": 619,
+          "stroke": "#A5ADA0",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 657,
+          "w": 936,
+          "text": "你会怀疑自己，",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 721,
+          "w": 936,
+          "text": "但不会因为一次怀疑就全部推翻自己。",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 650
+        },
+        {
+          "type": "line",
+          "x1": 72,
+          "y1": 818,
+          "x2": 1008,
+          "y2": 818,
+          "stroke": "#A5ADA0",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 856,
+          "w": 936,
+          "text": "你会经历混乱，",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 920,
+          "w": 936,
+          "text": "但依然知道自己最终想走向哪里。",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#52694F",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1114,
+          "w": 936,
+          "text": "稳定不是永远不偏离，\n而是拥有回到自己的能力。",
+          "fontSize": 46,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "fontWeight": 700
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "情绪是天气，内核是气候",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 72,
+          "y": 222,
+          "w": 936,
+          "text": "一天可以下雨，\n一阵风也可以让海面起浪。",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 390,
+          "w": 936,
+          "text": "但我们不会因为一场雨，\n就断定一个地方永远没有晴天。",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 571,
+          "w": 936,
+          "text": "人也是一样。",
+          "fontSize": 43,
+          "lineHeight": 1.5,
+          "color": "#566D80",
+          "fontWeight": 650
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 702,
+          "w": 936,
+          "text": "真正值得建立的，\n不是一种永远平静的情绪，",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 887,
+          "w": 936,
+          "text": "而是一个足够宽广的自己——",
+          "fontSize": 40,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1025,
+          "w": 936,
+          "text": "能够容纳波动，\n也不会轻易被一次波动定义。",
+          "fontSize": 48,
+          "lineHeight": 1.55,
+          "color": "#566D80",
+          "fontWeight": 700
+        }
+      ]
+    }
+  ]
+}
