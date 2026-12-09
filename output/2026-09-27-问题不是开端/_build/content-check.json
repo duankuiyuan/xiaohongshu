@@ -1,0 +1,49 @@
+{
+  "pages": 7,
+  "titlesPreserved": true,
+  "checks": [
+    {
+      "page": 1,
+      "title": "问题不是开端",
+      "sourceClauses": 2,
+      "missing": 0
+    },
+    {
+      "page": 2,
+      "title": "我们太习惯“从问题开始”",
+      "sourceClauses": 12,
+      "missing": 0
+    },
+    {
+      "page": 3,
+      "title": "问题本身，也是一个结果",
+      "sourceClauses": 23,
+      "missing": 0
+    },
+    {
+      "page": 4,
+      "title": "答案解决一个问题，机制解释一类问题",
+      "sourceClauses": 21,
+      "missing": 0
+    },
+    {
+      "page": 5,
+      "title": "所以，遇到问题时，别急着只找答案",
+      "sourceClauses": 16,
+      "missing": 0
+    },
+    {
+      "page": 6,
+      "title": "学习的终点，不是拥有更多答案",
+      "sourceClauses": 19,
+      "missing": 0
+    },
+    {
+      "page": 7,
+      "title": "问题之前，还有世界",
+      "sourceClauses": 21,
+      "missing": 0
+    }
+  ],
+  "issues": []
+}
