@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "topic": "思考与维护原结论",
+    "publishTitle": "你是在思考，还是在证明自己没错？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者区分认真分析与真正检验结论，并用修改条件检查判断是否保留调整空间"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你是在思考，\n还是在证明自己没错？",
+      "subtitle": "查资料、讲逻辑、反复分析，\n也可能始终在维护同一个结论。",
+      "titleSize": 72,
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"textBox","x":55,"y":500,"w":250,"minHeight":96,"text":"原有判断","fontSize":36,"fontWeight":760,"fill":"none","stroke":"#252724","strokeWidth":3,"radius":48},
+        {"type":"arrow","x1":320,"y1":548,"x2":380,"y2":548,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":395,"y":485,"w":290,"minHeight":126,"text":"查资料｜讲逻辑\n反复分析","fontSize":32,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":700,"y1":548,"x2":760,"y2":548,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":775,"y":500,"w":250,"minHeight":96,"text":"判断不变","fontSize":36,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":48},
+        {"type":"line","x1":900,"y1":596,"x2":900,"y2":715,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":900,"y1":715,"x2":180,"y2":715,"stroke":"#718395","strokeWidth":4},
+        {"type":"line","x1":180,"y1":715,"x2":180,"y2":596,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":180,"y":642,"w":720,"text":"支持信息继续增加｜不利信息被排除","fontSize":28,"fontWeight":600,"color":"#555A54","align":"center"},
+        {"type":"arrow","x1":540,"y1":750,"x2":540,"y2":875,"stroke":"#B97855","strokeWidth":4,"strokeDasharray":"8 7"},
+        {"type":"text","x":100,"y":915,"w":880,"text":"什么证据出现时，\n你愿意修改现在的判断？","fontSize":45,"fontWeight":800,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":300,"y1":1080,"x2":780,"y2":1080,"stroke":"#B97855","strokeWidth":3}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "认真分析，也可能只是在维护结论",
+      "elements": [
+        {"type":"text","x":148,"y":68,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":225,"w":940,"text":"讨论一个问题时，我们可能查资料、找案例、列理由，反复推演。","fontSize":32,"fontWeight":500,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":215,"y":320,"w":650,"minHeight":104,"text":"“怎样说明我原来的判断是对的？”","fontSize":36,"fontWeight":760,"fill":"none","stroke":"#252724","strokeWidth":3,"radius":28},
+        {"type":"line","x1":540,"y1":424,"x2":540,"y2":480,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":260,"y1":480,"x2":820,"y2":480,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":260,"y1":480,"x2":260,"y2":520,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":820,"y1":480,"x2":820,"y2":520,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":60,"y":520,"w":400,"minHeight":126,"text":"支持自己的信息\n被不断补充","fontSize":34,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"textBox","x":620,"y":520,"w":400,"minHeight":126,"text":"不支持自己的信息\n总能找到理由排除","fontSize":32,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":260,"y1":666,"x2":420,"y2":755,"stroke":"#718395","strokeWidth":4},
+        {"type":"arrow","x1":820,"y1":666,"x2":660,"y2":755,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":280,"y":760,"w":520,"minHeight":96,"text":"原来的判断保持不变","fontSize":36,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":48},
+        {"type":"textBox","x":170,"y":900,"w":740,"minHeight":90,"text":"这个判断，有没有可能不成立？","fontSize":36,"fontWeight":740,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 6","radius":24},
+        {"type":"line","x1":110,"y1":1040,"x2":970,"y2":1040,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":70,"y":1080,"w":390,"text":"分析用了多少力气","fontSize":38,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":485,"y":1070,"w":110,"text":"≠","fontSize":54,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":620,"y":1080,"w":390,"text":"结论有没有接受检验","fontSize":38,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":330,"y":1170,"w":420,"text":"是两件事","fontSize":31,"fontWeight":650,"color":"#555A54","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "想要的结论，会影响你如何分析",
+      "elements": [
+        {"type":"text","x":148,"y":68,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":225,"w":920,"text":"当我们特别希望一个判断成立时，\n这种期待可能悄悄进入分析过程。","fontSize":32,"fontWeight":500,"lineHeight":1.45,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":320,"y":335,"w":440,"minHeight":106,"text":"特别希望\n一个判断成立","fontSize":36,"fontWeight":760,"lineHeight":1.35,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+        {"type":"line","x1":540,"y1":441,"x2":540,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":210,"y1":485,"x2":870,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":210,"y1":485,"x2":210,"y2":525,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":485,"x2":540,"y2":525,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":870,"y1":485,"x2":870,"y2":525,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":50,"y":525,"w":320,"minHeight":138,"text":"更容易想起\n支持它的经历","fontSize":31,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":25},
+        {"type":"textBox","x":380,"y":525,"w":320,"minHeight":138,"text":"更愿意接受\n符合期待的解释","fontSize":31,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":25},
+        {"type":"textBox","x":710,"y":525,"w":320,"minHeight":138,"text":"更努力寻找\n反对意见中的漏洞","fontSize":30,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":25},
+        {"type":"text","x":100,"y":710,"w":880,"text":"我们仍然在推理，也能给出看似合理的理由。","fontSize":31,"fontWeight":520,"color":"#555A54","align":"center"},
+        {"type":"arrow","x1":210,"y1":683,"x2":390,"y2":845,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":683,"x2":540,"y2":835,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":870,"y1":683,"x2":690,"y2":845,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":180,"y":845,"w":720,"minHeight":118,"text":"“什么理由足以让我相信”\n的标准","fontSize":35,"fontWeight":760,"lineHeight":1.35,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"text","x":130,"y":1000,"w":820,"text":"这与心理学研究中的“动机性推理”有关。","fontSize":30,"fontWeight":520,"color":"#555A54","align":"center"},
+        {"type":"line","x1":190,"y1":1065,"x2":890,"y2":1065,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":100,"y":1105,"w":880,"text":"偏向，有时就藏在\n“什么理由足以让我相信”的标准里。","fontSize":40,"fontWeight":800,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":120,"y":1240,"w":840,"text":"理由越来越多时，也值得检查那些不利的信息。","fontSize":29,"fontWeight":520,"color":"#555A54","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "检查自己有没有使用同一套标准",
+      "elements": [
+        {"type":"text","x":148,"y":68,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":225,"w":920,"text":"面对不同立场的信息，我们可能使用了不同的审查标准。","fontSize":32,"fontWeight":500,"color":"#555A54","align":"center"},
+        {"type":"text","x":70,"y":320,"w":440,"text":"支持自己的信息","fontSize":32,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":570,"y":320,"w":440,"text":"反对自己的信息","fontSize":32,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"textBox","x":60,"y":380,"w":460,"minHeight":126,"text":"“这个案例\n很有说服力。”","fontSize":34,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":560,"y":380,"w":460,"minHeight":126,"text":"“来源可靠吗？\n有没有特殊条件？”","fontSize":33,"fontWeight":700,"lineHeight":1.4,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"line","x1":290,"y1":506,"x2":390,"y2":590,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":790,"y1":506,"x2":690,"y2":590,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":250,"y":555,"w":580,"text":"把同样的严谨用在两边","fontSize":31,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":160,"y":635,"w":760,"minHeight":90,"text":"支持与反对的信息，都要核实来源","fontSize":34,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"textBox","x":160,"y":770,"w":760,"minHeight":90,"text":"符合期待与不符合期待的案例，都要检查适用条件","fontSize":32,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"line","x1":190,"y1":915,"x2":890,"y2":915,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":110,"y":955,"w":860,"text":"如果同样质量的证据，\n支持的是相反结论，\n我还会觉得它可靠吗？","fontSize":40,"fontWeight":800,"lineHeight":1.38,"color":"#252724","align":"center"},
+        {"type":"text","x":100,"y":1185,"w":880,"text":"这个问题能帮助我们看见：\n自己认可的是证据，还是证据所支持的立场。","fontSize":31,"fontWeight":520,"lineHeight":1.45,"color":"#555A54","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "给自己的判断写下修改条件",
+      "elements": [
+        {"type":"text","x":148,"y":68,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":225,"w":920,"text":"下次讨论或做决定时，可以拿一张纸，写下三件事。","fontSize":32,"fontWeight":500,"color":"#555A54","align":"center"},
+        {"type":"numberedRow","x":80,"y":310,"w":920,"number":"1","text":"我现在的判断，依赖哪些事实？","diameter":60,"gap":28,"numberFontSize":28,"fontSize":36,"fontWeight":780,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":168,"y":390,"w":820,"text":"把已经确认的事实，与自己的猜测、推断分开。\n一句“应该是这样”，不能直接当作依据。","fontSize":30,"fontWeight":480,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"line","x1":168,"y1":500,"x2":990,"y2":500,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"numberedRow","x":80,"y":540,"w":920,"number":"2","text":"最值得认真对待的反对理由是什么？","diameter":60,"gap":28,"numberFontSize":28,"fontSize":36,"fontWeight":780,"accent":"#718395","fill":"none"},
+        {"type":"text","x":168,"y":620,"w":820,"text":"试着完整说明它为什么可能成立。\n先理解它，再评价它的不足。","fontSize":30,"fontWeight":480,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"line","x1":168,"y1":730,"x2":990,"y2":730,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"numberedRow","x":80,"y":770,"w":920,"number":"3","text":"什么信息出现时，我会修改判断？","diameter":60,"gap":28,"numberFontSize":28,"fontSize":36,"fontWeight":780,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":168,"y":850,"w":820,"text":"关键前提被推翻？出现更可靠的相反证据？\n还是原先忽略的条件被证实？","fontSize":30,"fontWeight":480,"lineHeight":1.45,"color":"#555A54"},
+        {"type":"arrow","x1":540,"y1":965,"x2":540,"y2":1035,"stroke":"#B97855","strokeWidth":4,"strokeDasharray":"8 6"},
+        {"type":"textBox","x":115,"y":1055,"w":850,"minHeight":130,"text":"如果暂时答不出来，就先检查：\n自己是否真的为结论留下了调整的余地。","fontSize":36,"fontWeight":760,"lineHeight":1.42,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "修正判断，可以从调整范围开始",
+      "elements": [
+        {"type":"text","x":148,"y":68,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":90,"y":225,"w":900,"text":"认真检查过后，原来的判断仍然可能成立。\n也可能需要把判断说得更准确。","fontSize":32,"fontWeight":500,"lineHeight":1.45,"color":"#555A54","align":"center"},
+        {"type":"textBox","x":365,"y":345,"w":350,"minHeight":92,"text":"原来的判断","fontSize":36,"fontWeight":760,"fill":"none","stroke":"#252724","strokeWidth":3,"radius":46},
+        {"type":"line","x1":540,"y1":437,"x2":540,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":200,"y1":485,"x2":880,"y2":485,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":200,"y1":485,"x2":200,"y2":530,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":485,"x2":540,"y2":530,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":880,"y1":485,"x2":880,"y2":530,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":50,"y":525,"w":300,"text":"降低确信程度","fontSize":28,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"text","x":390,"y":525,"w":300,"text":"缩小适用范围","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":730,"y":525,"w":300,"text":"区分已确认与待核实","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":50,"y":585,"w":300,"minHeight":180,"text":"“我目前更倾向\n这个解释，\n但还缺少一项\n关键信息。”","fontSize":28,"fontWeight":650,"lineHeight":1.35,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"textBox","x":390,"y":585,"w":300,"minHeight":180,"text":"“这个方法在这些\n条件下有效，\n我之前把适用范围\n说大了。”","fontSize":28,"fontWeight":650,"lineHeight":1.35,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"textBox","x":730,"y":585,"w":300,"minHeight":180,"text":"“这一部分有依据，\n另一部分需要\n重新核实。”","fontSize":28,"fontWeight":650,"lineHeight":1.35,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":120,"y":795,"w":840,"text":"修正判断，不一定是全盘推翻。","fontSize":38,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":100,"y":875,"w":880,"text":"它可以是在证据允许的范围内，\n把原来过于确定的说法调整得更准确。","fontSize":32,"fontWeight":520,"lineHeight":1.45,"color":"#555A54","align":"center"},
+        {"type":"line","x1":180,"y1":1010,"x2":900,"y2":1010,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":90,"y":1050,"w":900,"text":"思考可以带来坚持，也可以带来修改。\n让确信程度与证据相称，\n本身就是一种进步。","fontSize":40,"fontWeight":800,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "允许现在的自己，修正过去的判断",
+      "elements": [
+        {"type":"text","x":85,"y":225,"w":910,"text":"有些观点难以放下，是因为我们已经为它投入时间，\n公开表达过，也据此做过选择。","fontSize":33,"fontWeight":520,"lineHeight":1.45,"color":"#555A54","align":"center"},
+        {"type":"line","x1":145,"y1":465,"x2":935,"y2":465,"stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":160,"cy":465,"r":14,"fill":"#F4F0E6","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":415,"cy":465,"r":14,"fill":"#F4F0E6","stroke":"#879B82","strokeWidth":4},
+        {"type":"circle","cx":680,"cy":465,"r":14,"fill":"#F4F0E6","stroke":"#718395","strokeWidth":4},
+        {"type":"circle","cx":920,"cy":465,"r":14,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":70,"y":375,"w":180,"text":"当时知道的\n信息","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#879B82","align":"center"},
+        {"type":"text","x":325,"y":500,"w":180,"text":"作出选择","fontSize":28,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"text","x":580,"y":375,"w":200,"text":"今天多知道\n一些","fontSize":28,"fontWeight":700,"lineHeight":1.35,"color":"#718395","align":"center"},
+        {"type":"text","x":820,"y":500,"w":200,"text":"重新考虑下一步","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"text","x":100,"y":610,"w":880,"text":"改变判断，似乎还意味着：\n要面对当时没有看清的地方，以及已经付出的努力。","fontSize":33,"fontWeight":520,"lineHeight":1.48,"color":"#555A54","align":"center"},
+        {"type":"text","x":95,"y":770,"w":890,"text":"但发现一个判断需要修正，\n并不意味着过去的努力全部失去意义。","fontSize":36,"fontWeight":720,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"textBox","x":80,"y":930,"w":360,"minHeight":104,"text":"从过去获得的经验","fontSize":32,"fontWeight":700,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"arrow","x1":465,"y1":982,"x2":615,"y2":982,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":640,"y":930,"w":360,"minHeight":104,"text":"也能帮助看清局限","fontSize":32,"fontWeight":700,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"line","x1":200,"y1":1090,"x2":880,"y2":1090,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":95,"y":1130,"w":890,"text":"你可以尊重过去的自己，\n也允许现在的自己，作出不同的判断。","fontSize":42,"fontWeight":800,"lineHeight":1.45,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
