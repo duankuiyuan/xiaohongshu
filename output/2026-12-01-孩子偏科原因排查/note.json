@@ -1,0 +1,239 @@
+{
+  "meta": {
+    "topic": "孩子偏科原因排查",
+    "publishTitle": "孩子偏科，应该从哪里找原因？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助家长看见从确认问题是否持续、排查五个学习环节，到分析证据、针对调整并验证效果的一条完整路径"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "孩子偏科，\n应该从哪里找原因？",
+      "titleSize": 70,
+      "elements": [
+        {
+          "type": "textBox",
+          "x": 72,
+          "y": 350,
+          "w": 936,
+          "minHeight": 110,
+          "paddingX": 28,
+          "paddingY": 14,
+          "text": "别急着补弱科，先弄清楚孩子究竟是哪个学习环节出了问题。",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "lineHeight": 1.4,
+          "align": "center",
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2.5,
+          "radius": 26
+        },
+
+        {"type":"text","x":72,"y":505,"w":180,"text":"01  先判断","fontSize":32,"fontWeight":850,"color":"#718395"},
+        {"type":"text","x":286,"y":497,"w":722,"text":"是真的偏科，还是阶段性波动？","fontSize":34,"fontWeight":820},
+        {"type":"text","x":286,"y":548,"w":722,"text":"结合多次考试、日常作业和学习过程，确认问题是否持续。","fontSize":28,"fontWeight":480,"color":"#4C504B"},
+        {"type":"arrow","x1":122,"y1":565,"x2":122,"y2":615,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":72,"y":625,"w":180,"text":"02  找原因","fontSize":32,"fontWeight":850,"color":"#718395"},
+        {"type":"text","x":286,"y":620,"w":722,"text":"从五个方面排查可能的原因","fontSize":34,"fontWeight":820},
+
+        {"type":"line","x1":540,"y1":675,"x2":540,"y2":695,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":250,"y1":695,"x2":830,"y2":695,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":250,"y1":695,"x2":250,"y2":715,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":830,"y1":695,"x2":830,"y2":715,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":110,"y":720,"w":280,"text":"基础知识","fontSize":30,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":110,"y":762,"w":280,"text":"前面的知识\n是否掌握？","fontSize":28,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":690,"y":720,"w":280,"text":"理解能力","fontSize":30,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":690,"y":762,"w":280,"text":"真正理解，\n还是只是听懂？","fontSize":28,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+
+        {"type":"line","x1":540,"y1":695,"x2":540,"y2":850,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":170,"y1":850,"x2":910,"y2":850,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":170,"y1":850,"x2":170,"y2":872,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":540,"y1":850,"x2":540,"y2":872,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":910,"y1":850,"x2":910,"y2":872,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":55,"y":878,"w":230,"text":"知识运用","fontSize":29,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":55,"y":918,"w":230,"text":"换个题目\n还能做吗？","fontSize":28,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":425,"y":878,"w":230,"text":"学习方法","fontSize":29,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":425,"y":918,"w":230,"text":"投入了时间，\n方法用对了吗？","fontSize":28,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+        {"type":"text","x":795,"y":878,"w":230,"text":"学习状态","fontSize":29,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":795,"y":918,"w":230,"text":"信心、焦虑或\n课堂节奏？","fontSize":28,"fontWeight":560,"lineHeight":1.35,"align":"center"},
+
+        {"type":"arrow","x1":122,"y1":965,"x2":122,"y2":1025,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":72,"y":1035,"w":180,"text":"03  做诊断","fontSize":32,"fontWeight":850,"color":"#718395"},
+        {"type":"text","x":286,"y":1028,"w":722,"text":"通过试卷和作业，找到具体问题","fontSize":34,"fontWeight":820},
+        {"type":"text","x":286,"y":1078,"w":722,"text":"分析错误类型，再通过提问了解孩子的思考过程。","fontSize":28,"fontWeight":480,"color":"#4C504B"},
+        {"type":"arrow","x1":122,"y1":1115,"x2":122,"y2":1170,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":72,"y":1180,"w":180,"text":"04  定改进","fontSize":32,"fontWeight":850,"color":"#718395"},
+        {"type":"text","x":286,"y":1173,"w":722,"text":"根据原因，针对调整并验证效果","fontSize":34,"fontWeight":820},
+        {"type":"text","x":286,"y":1223,"w":722,"text":"一次聚焦一个明显问题，用后续练习观察是否改善。","fontSize":28,"fontWeight":480,"color":"#4C504B"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先判断：是真的偏科，\n还是阶段性波动？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":72,"y":275,"w":936,"text":"一次考试成绩不好，不一定意味着偏科。\n要结合一段时间内的学习表现判断。","fontSize":31,"fontWeight":590,"lineHeight":1.45,"align":"center"},
+
+        {"type":"text","x":72,"y":405,"w":230,"text":"01｜考试成绩","fontSize":34,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":330,"y":395,"w":678,"text":"连续几次考试是否明显落后？\n是否总在相似的知识点或题型上失分？","fontSize":30,"fontWeight":500,"lineHeight":1.45},
+        {"type":"line","x1":72,"y1":535,"x2":1008,"y2":535,"stroke":"#879B82","strokeWidth":1.7,"opacity":0.55},
+
+        {"type":"text","x":72,"y":580,"w":230,"text":"02｜日常作业","fontSize":34,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":330,"y":570,"w":678,"text":"平时做作业是否也反复遇到类似困难？\n如果日常也出现，就需要进一步检查。","fontSize":30,"fontWeight":500,"lineHeight":1.45},
+        {"type":"line","x1":72,"y1":710,"x2":1008,"y2":710,"stroke":"#879B82","strokeWidth":1.7,"opacity":0.55},
+
+        {"type":"text","x":72,"y":755,"w":230,"text":"03｜学习过程","fontSize":34,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":330,"y":745,"w":678,"text":"上课经常跟不上，新知识越来越吃力；\n做题不知从何入手，或需要花费明显更多时间。","fontSize":30,"fontWeight":500,"lineHeight":1.45},
+
+        {"type":"text","x":72,"y":935,"w":936,"text":"这些情况如果持续出现，就值得进一步排查。","fontSize":35,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":540,"y1":1005,"x2":540,"y2":1065,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"textBox","x":120,"y":1090,"w":840,"minHeight":135,"paddingX":34,"paddingY":18,"text":"先确认问题是否持续存在，\n再寻找背后的原因。","fontSize":37,"fontWeight":820,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":22}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "从知识学习的三个环节寻找原因",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":72,"y":225,"w":936,"text":"同样是成绩不好，孩子可能在完全不同的学习环节遇到困难。","fontSize":30,"fontWeight":590,"color":"#4C504B","align":"center"},
+
+        {"type":"text","x":72,"y":295,"w":62,"text":"01","fontSize":36,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":155,"y":295,"w":853,"text":"基础知识｜前面的知识真的掌握了吗？","fontSize":36,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":155,"y":355,"w":853,"text":"基本概念是否理解？重要知识点是否记得？\n前后知识之间是否存在断层？","fontSize":29,"fontWeight":500,"lineHeight":1.45},
+        {"type":"text","x":155,"y":455,"w":853,"text":"前面的知识没有掌握好，后面学习新内容时就容易越来越吃力。","fontSize":28,"fontWeight":650,"color":"#4C504B"},
+        {"type":"arrow","x1":103,"y1":405,"x2":103,"y2":555,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":72,"y":575,"w":62,"text":"02","fontSize":36,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":155,"y":575,"w":853,"text":"理解能力｜是真的理解，还是只是听懂了？","fontSize":36,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":155,"y":635,"w":853,"text":"能否用自己的话解释知识？能否说清题目在考什么？\n能否解释解题步骤背后的原因？","fontSize":29,"fontWeight":500,"lineHeight":1.45},
+        {"type":"text","x":155,"y":735,"w":853,"text":"如果只是跟着老师听懂了，离独立掌握还有一段距离。","fontSize":28,"fontWeight":650,"color":"#4C504B"},
+        {"type":"arrow","x1":103,"y1":685,"x2":103,"y2":835,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":72,"y":855,"w":62,"text":"03","fontSize":36,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":155,"y":855,"w":853,"text":"知识运用｜为什么换一种题目就不会了？","fontSize":36,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":155,"y":915,"w":853,"text":"能否从题目中识别相关知识？能否根据条件选择方法？\n条件发生变化后，还能不能解决问题？","fontSize":29,"fontWeight":500,"lineHeight":1.45},
+        {"type":"textBox","x":155,"y":1035,"w":820,"minHeight":135,"paddingX":24,"paddingY":14,"text":"熟悉的题目会做，条件稍微改变就不会，\n可能说明知识迁移和灵活运用还存在困难。","fontSize":29,"fontWeight":690,"lineHeight":1.45,"fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":18}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "从学习方法和学习状态寻找原因",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":72,"y":225,"w":936,"text":"除了知识本身，还要检查孩子是怎样学习这门学科的。","fontSize":30,"fontWeight":590,"color":"#4C504B","align":"center"},
+        {"type":"line","x1":540,"y1":310,"x2":540,"y2":1050,"stroke":"#879B82","strokeWidth":1.8,"opacity":0.55},
+
+        {"type":"text","x":72,"y":300,"w":420,"text":"04｜学习方法","fontSize":37,"fontWeight":850,"color":"#718395"},
+        {"type":"text","x":72,"y":352,"w":420,"text":"投入了时间，还要看学习过程是否完整。","fontSize":28,"fontWeight":520,"color":"#4C504B"},
+        {"type":"text","x":100,"y":430,"w":360,"text":"看书、听课","fontSize":31,"fontWeight":820,"align":"center"},
+        {"type":"text","x":100,"y":470,"w":360,"text":"是否停在被动接收？","fontSize":28,"fontWeight":500,"color":"#4C504B","align":"center"},
+        {"type":"arrow","x1":280,"y1":520,"x2":280,"y2":555,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":100,"y":570,"w":360,"text":"主动回忆","fontSize":31,"fontWeight":820,"align":"center"},
+        {"type":"arrow","x1":280,"y1":625,"x2":280,"y2":660,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":100,"y":675,"w":360,"text":"分析错误","fontSize":31,"fontWeight":820,"align":"center"},
+        {"type":"text","x":100,"y":715,"w":360,"text":"不能只看做了多少题","fontSize":28,"fontWeight":500,"color":"#4C504B","align":"center"},
+        {"type":"arrow","x1":280,"y1":765,"x2":280,"y2":800,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":100,"y":815,"w":360,"text":"重新做题验证","fontSize":31,"fontWeight":820,"align":"center"},
+        {"type":"arrow","x1":280,"y1":870,"x2":280,"y2":905,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":100,"y":920,"w":360,"text":"定期复习整理","fontSize":31,"fontWeight":820,"align":"center"},
+
+        {"type":"text","x":588,"y":300,"w":420,"text":"05｜学习状态","fontSize":37,"fontWeight":850,"color":"#718395"},
+        {"type":"text","x":588,"y":352,"w":420,"text":"一提到这门学科时，孩子出现了什么反应？","fontSize":28,"fontWeight":520,"color":"#4C504B"},
+        {"type":"text","x":588,"y":430,"w":150,"text":"信心","fontSize":31,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":745,"y":430,"w":263,"text":"是否对这门学科缺乏信心？","fontSize":28,"fontWeight":520},
+        {"type":"line","x1":588,"y1":510,"x2":1008,"y2":510,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.45},
+        {"type":"text","x":588,"y":545,"w":150,"text":"焦虑回避","fontSize":31,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":745,"y":535,"w":263,"text":"遇到难题是否容易焦虑、回避？","fontSize":28,"fontWeight":520,"lineHeight":1.4},
+        {"type":"line","x1":588,"y1":630,"x2":1008,"y2":630,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.45},
+        {"type":"text","x":588,"y":665,"w":150,"text":"课堂节奏","fontSize":31,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":745,"y":655,"w":263,"text":"是否经常跟不上老师的讲解？","fontSize":28,"fontWeight":520,"lineHeight":1.4},
+        {"type":"line","x1":588,"y1":750,"x2":1008,"y2":750,"stroke":"#879B82","strokeWidth":1.5,"opacity":0.45},
+        {"type":"text","x":588,"y":785,"w":150,"text":"注意沟通","fontSize":31,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":745,"y":775,"w":263,"text":"注意力、学习节奏或师生沟通是否存在困难？","fontSize":28,"fontWeight":520,"lineHeight":1.4},
+        {"type":"text","x":588,"y":920,"w":420,"text":"抵触不等于简单的“不喜欢”，\n还要继续了解情绪从哪里产生。","fontSize":28,"fontWeight":650,"lineHeight":1.45,"color":"#4C504B"},
+
+        {"type":"textBox","x":90,"y":1090,"w":900,"minHeight":165,"paddingX":30,"paddingY":18,"text":"有时孩子并不是不努力，而是学习过程缺少有效练习和反馈。\n学习表现只是结果，还要了解结果背后的过程。","fontSize":30,"fontWeight":720,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":20}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "怎样通过试卷和作业\n找到真正的问题？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2},
+        {"type":"relationRow","x":72,"y":280,"w":936,"fontSize":28,"fontWeight":800,"items":[{"text":"试卷与作业","w":170,"color":"#718395"},{"text":"错误分类","w":150,"color":"#718395"},{"text":"提问确认","w":150,"color":"#718395"},{"text":"反复出现的问题","w":220,"color":"#B97855"}],"arrows":[{"w":82,"paddingX":12,"stroke":"#879B82","strokeWidth":3},{"w":82,"paddingX":12,"stroke":"#879B82","strokeWidth":3},{"w":82,"paddingX":12,"stroke":"#879B82","strokeWidth":3}]},
+        {"type":"line","x1":540,"y1":390,"x2":540,"y2":800,"stroke":"#879B82","strokeWidth":1.7,"opacity":0.55},
+
+        {"type":"text","x":72,"y":405,"w":420,"text":"01｜基础知识错误","fontSize":32,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":72,"y":455,"w":420,"text":"概念记错、公式混淆、\n基本知识点掌握不牢。","fontSize":28,"fontWeight":500,"lineHeight":1.45},
+        {"type":"text","x":588,"y":405,"w":420,"text":"02｜理解问题","fontSize":32,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":588,"y":455,"w":420,"text":"题目读不懂、条件理解错误、\n不清楚题目要求什么。","fontSize":28,"fontWeight":500,"lineHeight":1.45},
+        {"type":"line","x1":72,"y1":575,"x2":1008,"y2":575,"stroke":"#879B82","strokeWidth":1.6,"opacity":0.45},
+
+        {"type":"text","x":72,"y":610,"w":420,"text":"03｜运用问题","fontSize":32,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":72,"y":660,"w":420,"text":"知道相关知识，\n但不知道应该用什么方法解决。","fontSize":28,"fontWeight":500,"lineHeight":1.45},
+        {"type":"text","x":588,"y":610,"w":420,"text":"04｜学习过程问题","fontSize":32,"fontWeight":830,"color":"#718395"},
+        {"type":"text","x":588,"y":660,"w":420,"text":"计算失误、书写不规范，\n审题遗漏、时间分配不合理。","fontSize":28,"fontWeight":500,"lineHeight":1.45},
+        {"type":"text","x":588,"y":745,"w":420,"text":"“粗心”只是表面，\n还要继续追问具体原因。","fontSize":28,"fontWeight":700,"lineHeight":1.4,"color":"#B97855"},
+
+        {"type":"text","x":72,"y":855,"w":936,"text":"不要急着告诉答案，先让孩子说出思考过程","fontSize":35,"fontWeight":840,"color":"#718395","align":"center"},
+        {"type":"text","x":92,"y":930,"w":896,"text":"01｜这道题，你是从哪一步开始不确定的？\n02｜你觉得这道题需要用到哪些知识？\n03｜如果改变一个条件，你还会做吗？\n04｜这种错误以前出现过吗？\n05｜你是不会做，还是知道方法但没有做好？","fontSize":28,"fontWeight":580,"lineHeight":1.55},
+        {"type":"line","x1":170,"y1":1220,"x2":910,"y2":1220,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":72,"y":1250,"w":936,"text":"要找的不是错题数量，而是反复出现的问题。","fontSize":33,"fontWeight":840,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "找到原因之后，\n怎样帮助孩子改善？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":160,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":760,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":72,"y":275,"w":936,"text":"原因不同，改进的方法也应该不同。","fontSize":33,"fontWeight":700,"color":"#4C504B","align":"center"},
+
+        {"type":"relationRow","x":72,"y":355,"w":936,"fontSize":28,"fontWeight":720,"items":[{"text":"基础知识不牢","w":220,"color":"#718395"},{"text":"回到对应知识点，补齐前置知识","w":560}],"arrows":[{"w":100,"paddingX":18,"stroke":"#879B82","strokeWidth":3}]},
+        {"type":"line","x1":72,"y1":445,"x2":1008,"y2":445,"stroke":"#879B82","strokeWidth":1.4,"opacity":0.4},
+        {"type":"relationRow","x":72,"y":475,"w":936,"fontSize":28,"fontWeight":720,"items":[{"text":"理解不够深入","w":220,"color":"#718395"},{"text":"尝试解释概念、原理和解题过程","w":560}],"arrows":[{"w":100,"paddingX":18,"stroke":"#879B82","strokeWidth":3}]},
+        {"type":"line","x1":72,"y1":565,"x2":1008,"y2":565,"stroke":"#879B82","strokeWidth":1.4,"opacity":0.4},
+        {"type":"relationRow","x":72,"y":595,"w":936,"fontSize":28,"fontWeight":720,"items":[{"text":"知识不会运用","w":220,"color":"#718395"},{"text":"练习不同条件下的应用，比较题目之间的联系","w":560}],"arrows":[{"w":100,"paddingX":18,"stroke":"#879B82","strokeWidth":3}]},
+        {"type":"line","x1":72,"y1":685,"x2":1008,"y2":685,"stroke":"#879B82","strokeWidth":1.4,"opacity":0.4},
+        {"type":"relationRow","x":72,"y":715,"w":936,"fontSize":28,"fontWeight":720,"items":[{"text":"学习方法不合适","w":220,"color":"#718395"},{"text":"增加主动回忆、针对性练习和错题复盘","w":560}],"arrows":[{"w":100,"paddingX":18,"stroke":"#879B82","strokeWidth":3}]},
+        {"type":"line","x1":72,"y1":805,"x2":1008,"y2":805,"stroke":"#879B82","strokeWidth":1.4,"opacity":0.4},
+        {"type":"relationRow","x":72,"y":835,"w":936,"fontSize":28,"fontWeight":720,"items":[{"text":"学习状态不佳","w":220,"color":"#718395"},{"text":"了解具体困难，调整学习节奏，\n必要时寻求老师帮助","w":560}],"arrows":[{"w":100,"paddingX":18,"stroke":"#879B82","strokeWidth":3}]},
+
+        {"type":"text","x":72,"y":965,"w":936,"text":"不要一次性给孩子安排太多改进任务。","fontSize":36,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"relationRow","x":55,"y":1055,"w":970,"fontSize":28,"fontWeight":800,"lineHeight":1.35,"items":[{"text":"聚焦一个\n高频问题","w":190,"color":"#718395"},{"text":"采取对应的\n调整方法","w":170,"color":"#718395"},{"text":"用新作业、相似题\n或测试验证","w":210,"color":"#718395"},{"text":"没有改善，\n重新检查判断","w":180,"color":"#B97855"}],"arrows":[{"w":70,"paddingX":10,"stroke":"#879B82","strokeWidth":3},{"w":70,"paddingX":10,"stroke":"#879B82","strokeWidth":3},{"w":70,"paddingX":10,"stroke":"#879B82","strokeWidth":3}]},
+        {"type":"textBox","x":110,"y":1215,"w":860,"minHeight":105,"paddingX":28,"paddingY":12,"text":"如果没有改善，不要只增加学习时间。","fontSize":33,"fontWeight":800,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.6,"radius":18}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "最后想说",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":100,"y":250,"w":880,"text":"孩子偏科，不应该成为\n家长给孩子贴标签的理由。","fontSize":43,"fontWeight":850,"lineHeight":1.4,"color":"#718395","align":"center"},
+        {"type":"line","x1":230,"y1":390,"x2":850,"y2":390,"stroke":"#879B82","strokeWidth":2.4},
+
+        {"type":"text","x":105,"y":455,"w":350,"text":"数学不好","fontSize":39,"fontWeight":820,"align":"right"},
+        {"type":"text","x":470,"y":445,"w":140,"text":"≠","fontSize":52,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":625,"y":455,"w":350,"text":"缺乏逻辑思维","fontSize":39,"fontWeight":820},
+        {"type":"text","x":105,"y":565,"w":350,"text":"语文不好","fontSize":39,"fontWeight":820,"align":"right"},
+        {"type":"text","x":470,"y":555,"w":140,"text":"≠","fontSize":52,"fontWeight":850,"color":"#B97855","align":"center"},
+        {"type":"text","x":625,"y":565,"w":350,"text":"没有语言天赋","fontSize":39,"fontWeight":820},
+
+        {"type":"text","x":120,"y":700,"w":840,"text":"一门学科的学习表现，往往涉及多个环节。","fontSize":35,"fontWeight":680,"color":"#4C504B","align":"center"},
+        {"type":"text","x":120,"y":785,"w":840,"text":"家长真正需要做的，是帮助孩子看清楚：","fontSize":33,"fontWeight":760,"align":"center"},
+        {"type":"relationRow","x":90,"y":885,"w":900,"fontSize":32,"fontWeight":820,"items":[{"text":"已经掌握了什么","w":230,"color":"#718395"},{"text":"哪里还存在困难","w":230,"color":"#718395"},{"text":"下一步怎样改进","w":230,"color":"#718395"}],"arrows":[{"w":105,"paddingX":16,"stroke":"#879B82","strokeWidth":3.2},{"w":105,"paddingX":16,"stroke":"#879B82","strokeWidth":3.2}]},
+        {"type":"line","x1":260,"y1":1035,"x2":820,"y2":1035,"stroke":"#879B82","strokeWidth":2.2},
+        {"type":"text","x":100,"y":1080,"w":880,"text":"找到问题，才能让努力真正有方向。","fontSize":45,"fontWeight":880,"color":"#718395","align":"center"},
+        {"type":"text","x":100,"y":1215,"w":880,"text":"勤学习，慢思考。","fontSize":38,"fontWeight":820,"color":"#B97855","align":"center"}
+      ]
+    }
+  ]
+}
