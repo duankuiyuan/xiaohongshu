@@ -1,0 +1,399 @@
+{
+  "meta": {
+    "topic": "用类比法理解抽象知识",
+    "publishTitle": "抽象知识太难懂，怎样用类比法理解？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "借助熟悉经验与陌生知识之间相似的关系结构，看懂抽象知识的组成和运行逻辑"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "抽象知识太难懂，\n怎样用类比法理解？",
+      "titleSize": 64,
+      "subtitle": "把陌生的知识，转化成熟悉的经验。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"rect","x":80,"y":430,"w":330,"h":170,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":105,"y":452,"w":280,"text":"陌生知识","fontSize":39,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":130,"y1":505,"x2":360,"y2":505,"stroke":"#718395","strokeWidth":2,"opacity":0.58},
+        {"type":"text","x":105,"y":525,"w":280,"text":"拆解组成、关系\n与运行过程","fontSize":28,"fontWeight":520,"lineHeight":1.42,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":80,"y":720,"w":330,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":105,"y":742,"w":280,"text":"熟悉经验","fontSize":39,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":130,"y1":795,"x2":360,"y2":795,"stroke":"#879B82","strokeWidth":2,"opacity":0.58},
+        {"type":"text","x":105,"y":815,"w":280,"text":"寻找结构与过程\n相似的参照","fontSize":28,"fontWeight":520,"lineHeight":1.42,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":410,"y1":515,"x2":450,"y2":515,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":410,"y1":805,"x2":450,"y2":805,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":450,"y1":515,"x2":450,"y2":805,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":450,"y1":665,"x2":470,"y2":665,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":470,"y":565,"w":260,"h":200,"fill":"none","stroke":"#B97855","strokeWidth":4,"radius":26},
+        {"type":"text","x":490,"y":595,"w":220,"text":"关系对应","fontSize":40,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"line","x1":510,"y1":655,"x2":690,"y2":655,"stroke":"#B97855","strokeWidth":2,"opacity":0.62},
+        {"type":"text","x":495,"y":680,"w":210,"text":"不是表面相似\n而是结构相似","fontSize":28,"fontWeight":560,"lineHeight":1.4,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":730,"y1":665,"x2":760,"y2":665,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":760,"y":565,"w":260,"h":200,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":785,"y":590,"w":210,"text":"理解原知识","fontSize":37,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"line","x1":800,"y1":650,"x2":980,"y2":650,"stroke":"#718395","strokeWidth":2,"opacity":0.58},
+        {"type":"text","x":785,"y":677,"w":210,"text":"看懂它为什么\n这样运行","fontSize":29,"fontWeight":600,"lineHeight":1.4,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":125,"y1":1055,"x2":955,"y2":1055,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":70,"y":1005,"w":210,"text":"拆解","fontSize":31,"fontWeight":750,"color":"#718395","align":"center"},
+        {"type":"text","x":300,"y":1005,"w":210,"text":"寻找","fontSize":31,"fontWeight":750,"color":"#879B82","align":"center"},
+        {"type":"text","x":530,"y":1005,"w":210,"text":"对应","fontSize":31,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"text","x":760,"y":1005,"w":250,"text":"回到原知识","fontSize":31,"fontWeight":750,"color":"#718395","align":"center"},
+        {"type":"rect","x":170,"y":1042,"w":20,"h":26,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":5},
+        {"type":"rect","x":400,"y":1042,"w":20,"h":26,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":5},
+        {"type":"rect","x":630,"y":1042,"w":20,"h":26,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":5},
+        {"type":"rect","x":875,"y":1042,"w":20,"h":26,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":5},
+        {"type":"arrow","x1":190,"y1":1055,"x2":400,"y2":1055,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":420,"y1":1055,"x2":630,"y2":1055,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":650,"y1":1055,"x2":875,"y2":1055,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":140,"y1":1165,"x2":940,"y2":1165,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":110,"y":1198,"w":860,"text":"不是记住一个知识“像什么”\n而是看懂它为什么这样运行","fontSize":36,"fontWeight":760,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么有些知识读了很多遍，还是不理解？",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"01","fontSize":28,"fontWeight":750,"color":"#879B82","letterSpacing":3},
+
+        {"type":"text","x":80,"y":275,"w":140,"text":"概念","fontSize":36,"fontWeight":780,"color":"#879B82"},
+        {"type":"line","x1":245,"y1":270,"x2":245,"y2":360,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":290,"y":270,"w":700,"text":"定义背下来了","fontSize":34,"fontWeight":730,"color":"#252724"},
+        {"type":"text","x":290,"y":317,"w":700,"text":"却不知道它究竟是什么意思","fontSize":29,"fontWeight":450,"color":"#565A55"},
+        {"type":"line","x1":80,"y1":392,"x2":1000,"y2":392,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":425,"w":140,"text":"原理","fontSize":36,"fontWeight":780,"color":"#718395"},
+        {"type":"line","x1":245,"y1":420,"x2":245,"y2":510,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":290,"y":420,"w":700,"text":"每句话都能看懂","fontSize":34,"fontWeight":730,"color":"#252724"},
+        {"type":"text","x":290,"y":467,"w":700,"text":"连起来却不知道它怎样运行","fontSize":29,"fontWeight":450,"color":"#565A55"},
+        {"type":"line","x1":80,"y1":542,"x2":1000,"y2":542,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":575,"w":140,"text":"理论","fontSize":36,"fontWeight":780,"color":"#B97855"},
+        {"type":"line","x1":245,"y1":570,"x2":245,"y2":660,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":290,"y":570,"w":700,"text":"听老师讲时觉得明白了","fontSize":34,"fontWeight":730,"color":"#252724"},
+        {"type":"text","x":290,"y":617,"w":700,"text":"轮到自己，却无法解释","fontSize":29,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"arrow","x1":540,"y1":690,"x2":540,"y2":738,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":100,"y":760,"w":880,"h":190,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":140,"y":785,"w":800,"text":"共同问题","fontSize":30,"fontWeight":750,"color":"#718395","align":"center","letterSpacing":3},
+        {"type":"line","x1":165,"y1":833,"x2":915,"y2":833,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":130,"y":856,"w":820,"text":"接触到的可能只是文字描述\n还没有看懂背后的关系和运行逻辑","fontSize":34,"fontWeight":700,"lineHeight":1.4,"color":"#252724","align":"center"},
+
+        {"type":"text","x":80,"y":1005,"w":360,"text":"看懂文字","fontSize":38,"fontWeight":760,"color":"#565A55","align":"center"},
+        {"type":"text","x":475,"y":980,"w":130,"text":"≠","fontSize":72,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":625,"y":985,"w":380,"text":"理解关系与\n运行逻辑","fontSize":36,"fontWeight":760,"lineHeight":1.34,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":1110,"x2":540,"y2":1155,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":120,"y":1175,"w":840,"text":"这时候，可以尝试：类比法","fontSize":41,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"text","x":115,"y":1235,"w":850,"text":"借熟悉的事物，理解陌生知识怎样组成、怎样运行","fontSize":29,"fontWeight":520,"color":"#565A55","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "类比法，关键不是找相似的东西",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"02","fontSize":28,"fontWeight":750,"color":"#879B82","letterSpacing":3},
+
+        {"type":"text","x":70,"y":235,"w":430,"text":"表面相似","fontSize":38,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":90,"y":290,"w":390,"text":"给抽象概念找一个\n看起来很像的生活比喻","fontSize":30,"fontWeight":500,"lineHeight":1.45,"color":"#565A55","align":"center"},
+        {"type":"line","x1":540,"y1":230,"x2":540,"y2":390,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":580,"y":235,"w":430,"text":"关系相似","fontSize":38,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":600,"y":290,"w":390,"text":"找到两个事物之间\n相似的组成关系和运行过程","fontSize":30,"fontWeight":600,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":420,"x2":980,"y2":420,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":100,"y":452,"w":880,"text":"用空调自动调节室温，理解反馈机制","fontSize":35,"fontWeight":700,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":50,"y":545,"w":220,"h":180,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":70,"y":572,"w":180,"text":"获取信息","fontSize":34,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":85,"y1":622,"x2":235,"y2":622,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":70,"y":648,"w":180,"text":"检测当前室温","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":270,"y1":635,"x2":305,"y2":635,"stroke":"#718395","strokeWidth":3.5},
+
+        {"type":"rect","x":305,"y":545,"w":220,"h":180,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":325,"y":572,"w":180,"text":"判断差距","fontSize":34,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":340,"y1":622,"x2":490,"y2":622,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":325,"y":648,"w":180,"text":"比较设定温度","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":525,"y1":635,"x2":560,"y2":635,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"rect","x":560,"y":545,"w":220,"h":180,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":580,"y":572,"w":180,"text":"调整行动","fontSize":34,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":595,"y1":622,"x2":745,"y2":622,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":580,"y":648,"w":180,"text":"改变制冷状态","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":780,"y1":635,"x2":815,"y2":635,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":815,"y":545,"w":220,"h":180,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":835,"y":563,"w":180,"text":"再次获取\n信息","fontSize":32,"fontWeight":780,"lineHeight":1.32,"color":"#718395","align":"center"},
+        {"type":"line","x1":850,"y1":642,"x2":1000,"y2":642,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":835,"y":667,"w":180,"text":"重新检测温度","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":925,"y1":725,"x2":925,"y2":800,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":160,"y1":800,"x2":925,"y2":800,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":160,"y1":800,"x2":160,"y2":725,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":120,"y":850,"w":840,"text":"相似的不是“都涉及温度”","fontSize":33,"fontWeight":650,"color":"#565A55","align":"center"},
+        {"type":"text","x":100,"y":910,"w":880,"text":"而是这套反复运行的关系","fontSize":46,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"line","x1":180,"y1":990,"x2":900,"y2":990,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":120,"y":1035,"w":840,"text":"获取信息 → 判断差距 → 调整行动 → 再次获取信息","fontSize":32,"fontWeight":720,"color":"#879B82","align":"center"},
+        {"type":"text","x":140,"y":1145,"w":800,"text":"找到关系上的相似\n类比才真正有助于理解","fontSize":38,"fontWeight":760,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：先拆解抽象知识",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"03","fontSize":28,"fontWeight":750,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":90,"y":230,"w":900,"text":"不要急着找生活中的例子，先把概念拆开。","fontSize":32,"fontWeight":560,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":80,"y":320,"w":72,"h":72,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":80,"y":338,"w":72,"text":"01","fontSize":29,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"text","x":190,"y":333,"w":800,"text":"它包含哪些组成部分？","fontSize":36,"fontWeight":720,"color":"#252724"},
+        {"type":"line","x1":190,"y1":390,"x2":980,"y2":390,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":80,"y":440,"w":72,"h":72,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":80,"y":458,"w":72,"text":"02","fontSize":29,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"text","x":190,"y":453,"w":800,"text":"这些部分之间有什么关系？","fontSize":36,"fontWeight":720,"color":"#252724"},
+        {"type":"line","x1":190,"y1":510,"x2":980,"y2":510,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":80,"y":560,"w":72,"h":72,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":80,"y":578,"w":72,"text":"03","fontSize":29,"fontWeight":790,"color":"#B97855","align":"center"},
+        {"type":"text","x":190,"y":573,"w":800,"text":"整个过程是怎样运行的？","fontSize":36,"fontWeight":720,"color":"#252724"},
+
+        {"type":"line","x1":90,"y1":675,"x2":990,"y2":675,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"rect","x":390,"y":720,"w":300,"h":110,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":415,"y":747,"w":250,"text":"反馈机制","fontSize":39,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"line","x1":540,"y1":830,"x2":540,"y2":880,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":165,"y1":880,"x2":915,"y2":880,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":165,"y1":880,"x2":165,"y2":925,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":415,"y1":880,"x2":415,"y2":925,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":665,"y1":880,"x2":665,"y2":925,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":915,"y1":880,"x2":915,"y2":925,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"line","x1":80,"y1":945,"x2":250,"y2":945,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":70,"y":965,"w":190,"text":"目标","fontSize":37,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"text","x":70,"y":1018,"w":190,"text":"希望达到\n什么状态？","fontSize":28,"fontWeight":500,"lineHeight":1.38,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":330,"y1":945,"x2":500,"y2":945,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":320,"y":965,"w":190,"text":"结果","fontSize":37,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"text","x":320,"y":1018,"w":190,"text":"当前实际\n情况是什么？","fontSize":28,"fontWeight":500,"lineHeight":1.38,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":580,"y1":945,"x2":750,"y2":945,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":570,"y":965,"w":190,"text":"比较","fontSize":37,"fontWeight":790,"color":"#B97855","align":"center"},
+        {"type":"text","x":570,"y":1018,"w":190,"text":"与目标之间\n有什么差距？","fontSize":28,"fontWeight":500,"lineHeight":1.38,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":830,"y1":945,"x2":1000,"y2":945,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":820,"y":965,"w":190,"text":"调整","fontSize":37,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"text","x":820,"y":1018,"w":190,"text":"根据结果改变\n接下来的行动","fontSize":28,"fontWeight":500,"lineHeight":1.38,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":140,"y1":1160,"x2":940,"y2":1160,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":110,"y":1195,"w":860,"text":"先把关系理清楚\n才知道后面应该寻找什么样的类比","fontSize":35,"fontWeight":730,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：寻找熟悉的事物",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"04","fontSize":28,"fontWeight":750,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":80,"y":225,"w":920,"text":"重点不是外形相似，而是运行过程和关系结构相似。","fontSize":32,"fontWeight":650,"color":"#565A55","align":"center"},
+        {"type":"text","x":100,"y":285,"w":880,"text":"26℃","fontSize":76,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":100,"y":378,"w":880,"text":"从空调自动调节室温的过程开始","fontSize":30,"fontWeight":600,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":90,"y":450,"w":68,"h":68,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":15},
+        {"type":"text","x":90,"y":466,"w":68,"text":"01","fontSize":28,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"text","x":205,"y":448,"w":760,"text":"设定 26℃","fontSize":36,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":205,"y":495,"w":760,"text":"先确定希望达到的室温","fontSize":28,"fontWeight":480,"color":"#565A55"},
+        {"type":"arrow","x1":124,"y1":518,"x2":124,"y2":575,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":90,"y":585,"w":68,"h":68,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":15},
+        {"type":"text","x":90,"y":601,"w":68,"text":"02","fontSize":28,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"text","x":205,"y":583,"w":760,"text":"检测当前室温","fontSize":36,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":205,"y":630,"w":760,"text":"获取房间现在的实际状态","fontSize":28,"fontWeight":480,"color":"#565A55"},
+        {"type":"arrow","x1":124,"y1":653,"x2":124,"y2":710,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":90,"y":720,"w":68,"h":68,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":15},
+        {"type":"text","x":90,"y":736,"w":68,"text":"03","fontSize":28,"fontWeight":790,"color":"#B97855","align":"center"},
+        {"type":"text","x":205,"y":718,"w":760,"text":"发现温度高于设定值","fontSize":36,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":205,"y":765,"w":760,"text":"把当前室温与目标温度进行比较","fontSize":28,"fontWeight":480,"color":"#565A55"},
+        {"type":"arrow","x1":124,"y1":788,"x2":124,"y2":845,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":90,"y":855,"w":68,"h":68,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":15},
+        {"type":"text","x":90,"y":871,"w":68,"text":"04","fontSize":28,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"text","x":205,"y":853,"w":760,"text":"启动制冷","fontSize":36,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":205,"y":900,"w":760,"text":"根据温度差距调整运行状态","fontSize":28,"fontWeight":480,"color":"#565A55"},
+        {"type":"arrow","x1":124,"y1":923,"x2":124,"y2":980,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":90,"y":990,"w":68,"h":68,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":15},
+        {"type":"text","x":90,"y":1006,"w":68,"text":"05","fontSize":28,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"text","x":205,"y":988,"w":760,"text":"温度变化后，再次检测","fontSize":36,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":205,"y":1035,"w":760,"text":"根据新的情况继续调整","fontSize":28,"fontWeight":480,"color":"#565A55"},
+
+        {"type":"line","x1":140,"y1":1135,"x2":940,"y2":1135,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":110,"y":1175,"w":860,"text":"熟悉的控温过程\n与反馈机制的核心逻辑存在相似之处","fontSize":35,"fontWeight":730,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：建立两者之间的对应关系",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"05","fontSize":28,"fontWeight":750,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":70,"y":230,"w":360,"text":"空调控温","fontSize":37,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"text","x":455,"y":234,"w":170,"text":"对应","fontSize":30,"fontWeight":680,"color":"#718395","align":"center","letterSpacing":3},
+        {"type":"text","x":650,"y":230,"w":360,"text":"反馈机制","fontSize":37,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"line","x1":70,"y1":292,"x2":1010,"y2":292,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"text","x":80,"y":340,"w":340,"text":"设定 26℃","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":455,"y1":365,"x2":625,"y2":365,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":660,"y":340,"w":340,"text":"目标状态","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":445,"x2":980,"y2":445,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":490,"w":340,"text":"当前室温","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":455,"y1":515,"x2":625,"y2":515,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":660,"y":490,"w":340,"text":"实际状态","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":595,"x2":980,"y2":595,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":640,"w":340,"text":"传感器检测温度","fontSize":33,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":455,"y1":665,"x2":625,"y2":665,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":660,"y":640,"w":340,"text":"获取反馈信息","fontSize":33,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":745,"x2":980,"y2":745,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":790,"w":340,"text":"调整制冷状态","fontSize":33,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":455,"y1":815,"x2":625,"y2":815,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":650,"y":772,"w":360,"text":"根据反馈\n调整行动","fontSize":32,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":895,"x2":980,"y2":895,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":80,"y":940,"w":340,"text":"再次检测温度","fontSize":33,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":455,"y1":965,"x2":625,"y2":965,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":660,"y":940,"w":340,"text":"重新获取结果","fontSize":33,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":1045,"x2":980,"y2":1045,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":120,"y":1090,"w":840,"text":"对应关系把抽象的反馈机制\n转化成一个容易理解的运行过程","fontSize":34,"fontWeight":680,"lineHeight":1.4,"color":"#565A55","align":"center"},
+        {"type":"line","x1":170,"y1":1200,"x2":910,"y2":1200,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":110,"y":1230,"w":860,"text":"真正需要理解的不是空调，而是它背后的反馈逻辑。","fontSize":32,"fontWeight":780,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：回到原知识，重新解释",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"06","fontSize":28,"fontWeight":750,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":90,"y":225,"w":900,"text":"类比只是帮助理解的桥梁，不能停留在类比本身。","fontSize":32,"fontWeight":620,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":50,"y":310,"w":300,"h":190,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":75,"y":338,"w":250,"text":"借助例子","fontSize":37,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":100,"y1":392,"x2":300,"y2":392,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":80,"y":420,"w":240,"text":"先用空调控温\n看见运行过程","fontSize":28,"fontWeight":500,"lineHeight":1.38,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":350,"y1":405,"x2":390,"y2":405,"stroke":"#879B82","strokeWidth":3.5},
+
+        {"type":"rect","x":390,"y":310,"w":300,"h":190,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":415,"y":338,"w":250,"text":"建立对应","fontSize":37,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":440,"y1":392,"x2":640,"y2":392,"stroke":"#B97855","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":420,"y":420,"w":240,"text":"把熟悉经验与\n抽象结构逐项连接","fontSize":28,"fontWeight":500,"lineHeight":1.38,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":690,"y1":405,"x2":730,"y2":405,"stroke":"#B97855","strokeWidth":3.5},
+
+        {"type":"rect","x":730,"y":310,"w":300,"h":190,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":755,"y":338,"w":250,"text":"独立解释","fontSize":37,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":780,"y1":392,"x2":980,"y2":392,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":760,"y":420,"w":240,"text":"脱离空调例子\n重新说明原理","fontSize":28,"fontWeight":500,"lineHeight":1.38,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":80,"y":590,"w":920,"h":270,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":120,"y":618,"w":840,"text":"反馈机制","fontSize":36,"fontWeight":790,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":150,"y1":674,"x2":930,"y2":674,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":125,"y":705,"w":830,"text":"系统获取自身运行结果的信息，\n将实际结果与目标或预期进行比较，\n再根据反馈调整后续行动，并不断重复这个过程。","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+
+        {"type":"text","x":80,"y":930,"w":250,"text":"脱离例子","fontSize":34,"fontWeight":740,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":330,"y1":952,"x2":395,"y2":952,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"text","x":395,"y":915,"w":290,"text":"能否把原理\n讲清楚？","fontSize":34,"fontWeight":780,"lineHeight":1.35,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":685,"y1":952,"x2":750,"y2":952,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"text","x":750,"y":930,"w":250,"text":"换场景识别","fontSize":34,"fontWeight":740,"color":"#718395","align":"center"},
+        {"type":"line","x1":160,"y1":1050,"x2":920,"y2":1050,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"text","x":120,"y":1090,"w":840,"text":"如果不依赖空调，也能把原理讲清楚\n说明你已经开始理解原知识了","fontSize":35,"fontWeight":730,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":130,"y":1215,"w":820,"text":"还可以换一个场景，看看能否识别出类似关系。","fontSize":30,"fontWeight":560,"color":"#565A55","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "使用类比法，还要注意一个问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"07","fontSize":28,"fontWeight":750,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":100,"y":230,"w":880,"text":"相似 ≠ 完全相同","fontSize":58,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":130,"y1":320,"x2":950,"y2":320,"stroke":"#D9C9A5","strokeWidth":3},
+
+        {"type":"text","x":70,"y":370,"w":430,"text":"可以借用","fontSize":37,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":95,"y":430,"w":380,"text":"空调控温中的\n负反馈调节逻辑","fontSize":32,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":540,"y1":360,"x2":540,"y2":570,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":580,"y":370,"w":430,"text":"不能照搬","fontSize":37,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":605,"y":418,"w":380,"text":"不能认为所有反馈机制\n都和空调完全一样","fontSize":32,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":90,"y1":610,"x2":990,"y2":610,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"rect","x":80,"y":660,"w":76,"h":76,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":80,"y":679,"w":76,"text":"01","fontSize":29,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"text","x":200,"y":650,"w":790,"text":"只借用真正相似的部分","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":200,"y":700,"w":790,"text":"不要把所有特征都套用过去","fontSize":29,"fontWeight":480,"color":"#565A55"},
+        {"type":"line","x1":200,"y1":770,"x2":990,"y2":770,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":80,"y":820,"w":76,"h":76,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":80,"y":839,"w":76,"text":"02","fontSize":29,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"text","x":200,"y":810,"w":790,"text":"明确两个事物的对应关系","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":200,"y":860,"w":790,"text":"不能只说“它们很像”","fontSize":29,"fontWeight":480,"color":"#565A55"},
+        {"type":"line","x1":200,"y1":930,"x2":990,"y2":930,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":80,"y":980,"w":76,"h":76,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":80,"y":999,"w":76,"text":"03","fontSize":29,"fontWeight":790,"color":"#B97855","align":"center"},
+        {"type":"text","x":200,"y":970,"w":790,"text":"理解之后，回到原知识检查","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":200,"y":1020,"w":790,"text":"找出类比不适用的地方","fontSize":29,"fontWeight":480,"color":"#565A55"},
+
+        {"type":"line","x1":140,"y1":1135,"x2":940,"y2":1135,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":110,"y":1175,"w":860,"text":"不要让一个帮助理解的例子\n反过来限制自己对知识的认识","fontSize":35,"fontWeight":740,"lineHeight":1.42,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "类比是理解知识的桥梁，\n而不是知识本身。",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":90,"y":275,"w":900,"text":"陌生知识离生活经验太远时\n熟悉的参照物能帮助我们逐渐看懂它的组成、关系和运行规律","fontSize":31,"fontWeight":560,"lineHeight":1.45,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":50,"y":440,"w":280,"h":170,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":75,"y":470,"w":230,"text":"熟悉经验","fontSize":38,"fontWeight":790,"color":"#879B82","align":"center"},
+        {"type":"line","x1":95,"y1":525,"x2":285,"y2":525,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":75,"y":552,"w":230,"text":"已经拥有的参照","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":330,"y1":525,"x2":400,"y2":525,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"rect","x":400,"y":440,"w":280,"h":170,"fill":"none","stroke":"#B97855","strokeWidth":3.5,"radius":24},
+        {"type":"text","x":425,"y":470,"w":230,"text":"类比桥梁","fontSize":38,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"line","x1":445,"y1":525,"x2":635,"y2":525,"stroke":"#B97855","strokeWidth":2,"opacity":0.58},
+        {"type":"text","x":425,"y":552,"w":230,"text":"寻找相似的关系","fontSize":28,"fontWeight":520,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":680,"y1":525,"x2":750,"y2":525,"stroke":"#B97855","strokeWidth":4},
+
+        {"type":"rect","x":750,"y":440,"w":280,"h":170,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":775,"y":470,"w":230,"text":"抽象知识","fontSize":38,"fontWeight":790,"color":"#718395","align":"center"},
+        {"type":"line","x1":795,"y1":525,"x2":985,"y2":525,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":775,"y":552,"w":230,"text":"开始形成理解","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+
+        {"type":"arrow","x1":540,"y1":635,"x2":540,"y2":690,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":50,"y":720,"w":280,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":75,"y":758,"w":230,"text":"初步理解","fontSize":35,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":330,"y1":780,"x2":400,"y2":780,"stroke":"#879B82","strokeWidth":4},
+        {"type":"rect","x":400,"y":720,"w":280,"h":120,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":420,"y":744,"w":240,"text":"学习 · 验证\n· 应用","fontSize":32,"fontWeight":760,"lineHeight":1.3,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":680,"y1":780,"x2":750,"y2":780,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":750,"y":720,"w":280,"h":120,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":775,"y":758,"w":230,"text":"修正认识","fontSize":35,"fontWeight":760,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":100,"y":910,"w":880,"text":"类比不能代替深入学习。\n它帮助我们建立初步理解，之后还要继续学习、验证和应用。","fontSize":32,"fontWeight":620,"lineHeight":1.45,"color":"#565A55","align":"center"},
+        {"type":"line","x1":140,"y1":1055,"x2":940,"y2":1055,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":105,"y":1100,"w":870,"text":"真正的理解，不是记住一个知识像什么\n而是能够看懂它为什么这样运行","fontSize":39,"fontWeight":790,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"line","x1":260,"y1":1245,"x2":820,"y2":1245,"stroke":"#718395","strokeWidth":3}
+      ]
+    }
+  ]
+}
