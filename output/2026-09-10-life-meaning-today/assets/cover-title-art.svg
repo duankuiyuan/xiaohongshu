@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="154" viewBox="0 0 820 154">
+  <defs>
+    <filter id="soft-shadow" x="-20%" y="-30%" width="150%" height="170%">
+      <feDropShadow dx="2" dy="4" stdDeviation="2.5" flood-color="#6E5A4D" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <text x="4" y="112" fill="#252724" font-family="'Microsoft YaHei',sans-serif" font-size="96" font-weight="800">人生</text>
+
+  <g transform="rotate(-2 326 80)">
+    <path d="M 214 89 C 264 64, 361 66, 432 91" fill="none" stroke="#D9C9A5" stroke-width="36" stroke-linecap="round" opacity="0.34"/>
+    <text x="216" y="119" fill="none" stroke="#718395" stroke-width="2.5" opacity="0.24" font-family="KaiTi,STKaiti,serif" font-size="112" font-weight="700" letter-spacing="-5" transform="translate(5 -4)">没有</text>
+    <text x="211" y="119" fill="#B97855" stroke="#F4F0E6" stroke-width="3" paint-order="stroke fill" font-family="KaiTi,STKaiti,serif" font-size="112" font-weight="700" letter-spacing="-5" filter="url(#soft-shadow)">没有</text>
+    <path d="M 222 132 C 276 143, 368 139, 429 123" fill="none" stroke="#B97855" stroke-width="5" stroke-linecap="round" opacity="0.70"/>
+    <path d="M 386 35 L 417 22" fill="none" stroke="#B97855" stroke-width="4" stroke-linecap="round" opacity="0.54"/>
+    <path d="M 399 48 L 431 39" fill="none" stroke="#718395" stroke-width="3" stroke-linecap="round" opacity="0.34"/>
+    <circle cx="438" cy="91" r="4" fill="#B97855" opacity="0.46"/>
+    <circle cx="449" cy="79" r="2.5" fill="#718395" opacity="0.34"/>
+  </g>
+
+  <text x="456" y="112" fill="#252724" font-family="'Microsoft YaHei',sans-serif" font-size="96" font-weight="800">意义</text>
+</svg>
