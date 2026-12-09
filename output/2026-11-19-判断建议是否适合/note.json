@@ -1,0 +1,343 @@
+{
+  "meta": {
+    "topic": "判断别人的建议是否适合自己",
+    "publishTitle": "别人给的建议，真的适合自己吗？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "给出从收到一条建议到决定直接采纳、调整后使用或暂缓执行的五步判断路径"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "别人给的建议，\n怎样判断是否适合自己？",
+      "titleSize": 66,
+      "subtitle": "不要急着照搬，\n先看它是否适合你的实际情况。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"text","x":350,"y":470,"w":380,"text":"收到一条建议","fontSize":30,"fontWeight":760,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":512,"x2":540,"y2":540,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":275,"y":540,"w":530,"h":72,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":300,"y":554,"w":480,"text":"01  找准问题｜卡点与原因","fontSize":30,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":612,"x2":540,"y2":642,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":275,"y":642,"w":530,"h":72,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":300,"y":656,"w":480,"text":"02  分析前提｜能力·资源·环境","fontSize":29,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":714,"x2":540,"y2":744,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":275,"y":744,"w":530,"h":72,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":300,"y":758,"w":480,"text":"03  衡量代价｜时间·机会·风险","fontSize":29,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":816,"x2":540,"y2":846,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":275,"y":846,"w":530,"h":72,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":300,"y":860,"w":480,"text":"04  小范围验证｜目标·周期·结果","fontSize":29,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":918,"x2":540,"y2":948,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":275,"y":948,"w":530,"h":72,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":300,"y":962,"w":480,"text":"05  灵活调整｜采纳·改造·暂缓","fontSize":29,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+
+        {"type":"line","x1":540,"y1":1020,"x2":540,"y2":1060,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":190,"y1":1060,"x2":890,"y2":1060,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":190,"y1":1060,"x2":190,"y2":1090,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":1060,"x2":540,"y2":1090,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":890,"y1":1060,"x2":890,"y2":1090,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":50,"y":1090,"w":280,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":70,"y":1110,"w":240,"text":"直接采纳","fontSize":30,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"rect","x":400,"y":1090,"w":280,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":420,"y":1110,"w":240,"text":"调整后使用","fontSize":30,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"rect","x":750,"y":1090,"w":280,"h":78,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":770,"y":1110,"w":240,"text":"暂缓执行","fontSize":30,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+
+        {"type":"line","x1":120,"y1":1198,"x2":960,"y2":1198,"stroke":"#718395","strokeWidth":2,"opacity":0.55},
+
+        {"type":"text","x":245,"y":1224,"w":230,"text":"听取建议，是","fontSize":31,"fontWeight":760,"color":"#252724","align":"right","maxLines":1},
+        {"type":"text","x":490,"y":1224,"w":350,"text":"借鉴别人的经验；","fontSize":31,"fontWeight":790,"color":"#252724","align":"left","maxLines":1},
+        {"type":"line","x1":490,"y1":1268,"x2":742,"y2":1268,"stroke":"#B97855","strokeWidth":6,"opacity":0.72},
+
+        {"type":"text","x":245,"y":1286,"w":230,"text":"判断建议，是","fontSize":31,"fontWeight":760,"color":"#252724","align":"right","maxLines":1},
+        {"type":"text","x":490,"y":1286,"w":350,"text":"认识自己的处境。","fontSize":31,"fontWeight":790,"color":"#252724","align":"left","maxLines":1},
+        {"type":"line","x1":490,"y1":1330,"x2":742,"y2":1330,"stroke":"#B97855","strokeWidth":6,"opacity":0.72}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "先找准问题：\n你真正卡在哪里？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":66,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":272,"w":940,"text":"相同的「做题出错」，背后可能是不同原因。","fontSize":32,"fontWeight":650,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"rect","x":350,"y":335,"w":380,"h":72,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":375,"y":350,"w":330,"text":"表面现象：做题经常出错","fontSize":30,"fontWeight":780,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":407,"x2":540,"y2":445,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":190,"y1":445,"x2":890,"y2":445,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":190,"y1":445,"x2":190,"y2":470,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":445,"x2":540,"y2":470,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":890,"y1":445,"x2":890,"y2":470,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":60,"y":480,"w":260,"text":"基础理解","fontSize":31,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":95,"y1":526,"x2":285,"y2":526,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":60,"y":548,"w":260,"text":"知识点没掌握","fontSize":28,"fontWeight":560,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":602,"w":260,"text":"需要：补充知识","fontSize":29,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"text","x":410,"y":480,"w":260,"text":"知识迁移","fontSize":31,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":445,"y1":526,"x2":635,"y2":526,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":410,"y":548,"w":260,"text":"懂知识，不知何时用","fontSize":28,"fontWeight":560,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"text","x":410,"y":614,"w":260,"text":"需要：对比与归纳","fontSize":28,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"text","x":760,"y":480,"w":260,"text":"执行过程","fontSize":31,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":795,"y1":526,"x2":985,"y2":526,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":760,"y":548,"w":260,"text":"思路正确，操作出错","fontSize":28,"fontWeight":560,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"text","x":760,"y":614,"w":260,"text":"需要：针对性纠错","fontSize":28,"fontWeight":700,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"line","x1":70,"y1":690,"x2":1010,"y2":690,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":70,"y":724,"w":940,"text":"判断建议前，先问自己：","fontSize":31,"fontWeight":760,"color":"#8D5F47","align":"center","maxLines":1},
+
+        {"type":"text","x":70,"y":790,"w":70,"text":"01","fontSize":29,"fontWeight":800,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"line","x1":160,"y1":810,"x2":205,"y2":810,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":235,"y":786,"w":775,"text":"我具体在哪个环节遇到了困难？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":235,"y1":842,"x2":1010,"y2":842,"stroke":"#879B82","strokeWidth":1,"opacity":0.3},
+
+        {"type":"text","x":70,"y":875,"w":70,"text":"02","fontSize":29,"fontWeight":800,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"line","x1":160,"y1":895,"x2":205,"y2":895,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":235,"y":871,"w":775,"text":"造成这个困难的直接原因是什么？","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":235,"y1":927,"x2":1010,"y2":927,"stroke":"#718395","strokeWidth":1,"opacity":0.3},
+
+        {"type":"text","x":70,"y":960,"w":70,"text":"03","fontSize":29,"fontWeight":800,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"line","x1":160,"y1":980,"x2":205,"y2":980,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":235,"y":956,"w":775,"text":"这条建议，能否针对这个原因发挥作用？","fontSize":30,"fontWeight":650,"color":"#252724","maxLines":1},
+
+        {"type":"line","x1":130,"y1":1060,"x2":950,"y2":1060,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1100,"w":900,"text":"把问题拆解到具体环节，\n而不是停留在表面现象。","fontSize":36,"fontWeight":790,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "分析前提：\n这条建议依赖什么条件？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":66,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"rect","x":150,"y":275,"w":780,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":180,"y":294,"w":720,"text":"建议：通过大量实战，快速掌握一项新技能","fontSize":30,"fontWeight":760,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":353,"x2":540,"y2":690,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"line","x1":450,"y1":425,"x2":630,"y2":425,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":55,"y":380,"w":395,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":80,"y":396,"w":345,"text":"基础知识","fontSize":31,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":80,"y":438,"w":345,"text":"能理解实践中的问题","fontSize":28,"fontWeight":540,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"rect","x":630,"y":380,"w":395,"h":100,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":655,"y":396,"w":345,"text":"实践机会","fontSize":31,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":655,"y":438,"w":345,"text":"有机会反复尝试","fontSize":28,"fontWeight":540,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"line","x1":450,"y1":575,"x2":630,"y2":575,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":55,"y":530,"w":395,"h":100,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":80,"y":546,"w":345,"text":"有效反馈","fontSize":31,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":80,"y":588,"w":345,"text":"知道自己错在哪里","fontSize":28,"fontWeight":540,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"rect","x":630,"y":530,"w":395,"h":100,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":655,"y":546,"w":345,"text":"纠错能力","fontSize":31,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":655,"y":588,"w":345,"text":"能根据反馈调整行动","fontSize":28,"fontWeight":540,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"text","x":90,"y":690,"w":900,"text":"四项是并列前提，不是四个先后步骤","fontSize":30,"fontWeight":720,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":90,"y":750,"w":900,"text":"缺少关键条件，增加练习可能只是重复错误","fontSize":31,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"line","x1":60,"y1":825,"x2":1020,"y2":825,"stroke":"#252724","strokeWidth":2,"opacity":0.45},
+        {"type":"line","x1":380,"y1":825,"x2":380,"y2":1000,"stroke":"#718395","strokeWidth":1,"opacity":0.4},
+        {"type":"line","x1":700,"y1":825,"x2":700,"y2":1000,"stroke":"#718395","strokeWidth":1,"opacity":0.4},
+        {"type":"text","x":60,"y":852,"w":320,"text":"建议需要什么？","fontSize":29,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":380,"y":852,"w":320,"text":"我现在具备什么？","fontSize":29,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":700,"y":852,"w":320,"text":"我还缺少什么？","fontSize":29,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":85,"y":916,"w":270,"text":"列出能力、资源、\n环境和阶段要求","fontSize":28,"fontWeight":520,"lineHeight":1.35,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"text","x":405,"y":916,"w":270,"text":"对照自己现有的\n条件和能力","fontSize":28,"fontWeight":520,"lineHeight":1.35,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"text","x":725,"y":916,"w":270,"text":"找出会影响效果的\n关键缺口","fontSize":28,"fontWeight":520,"lineHeight":1.35,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"line","x1":60,"y1":1000,"x2":1020,"y2":1000,"stroke":"#252724","strokeWidth":2,"opacity":0.45},
+
+        {"type":"text","x":90,"y":1050,"w":900,"text":"如果关键条件暂时不具备，\n先补齐条件，或选择更适合当前阶段的方法。","fontSize":35,"fontWeight":780,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "衡量代价：\n执行它需要付出什么？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":66,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+
+        {"type":"rect","x":60,"y":285,"w":400,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":85,"y":304,"w":350,"text":"这条建议可能有效","fontSize":30,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":485,"y":300,"w":110,"text":"≠","fontSize":48,"fontWeight":760,"color":"#B97855","align":"center","maxLines":1},
+        {"type":"rect","x":620,"y":285,"w":400,"h":78,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":645,"y":304,"w":350,"text":"它就一定值得采纳","fontSize":30,"fontWeight":760,"color":"#5F7182","align":"center","maxLines":1},
+
+        {"type":"line","x1":300,"y1":410,"x2":300,"y2":740,"stroke":"#718395","strokeWidth":2,"opacity":0.45},
+        {"type":"text","x":65,"y":410,"w":210,"text":"时间成本","fontSize":32,"fontWeight":780,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"text","x":340,"y":402,"w":660,"text":"需要投入多少时间？\n会不会挤占其他重要事情？","fontSize":29,"fontWeight":560,"lineHeight":1.35,"color":"#4E534D","maxLines":2},
+        {"type":"line","x1":340,"y1":500,"x2":1000,"y2":500,"stroke":"#879B82","strokeWidth":1,"opacity":0.35},
+
+        {"type":"text","x":65,"y":525,"w":210,"text":"机会成本","fontSize":32,"fontWeight":780,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"text","x":340,"y":517,"w":660,"text":"为了执行它，需要放弃什么？\n有没有其他更值得投入的方向？","fontSize":29,"fontWeight":560,"lineHeight":1.35,"color":"#4E534D","maxLines":2},
+        {"type":"line","x1":340,"y1":615,"x2":1000,"y2":615,"stroke":"#718395","strokeWidth":1,"opacity":0.35},
+
+        {"type":"text","x":65,"y":640,"w":210,"text":"风险成本","fontSize":32,"fontWeight":780,"color":"#A46546","align":"right","maxLines":1},
+        {"type":"text","x":340,"y":632,"w":660,"text":"如果没有达到预期，会产生什么后果？\n自己能否承担？","fontSize":29,"fontWeight":560,"lineHeight":1.35,"color":"#4E534D","maxLines":2},
+
+        {"type":"line","x1":70,"y1":755,"x2":1010,"y2":755,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":70,"y":790,"w":940,"text":"例：辞职后全职学习一项新技能","fontSize":31,"fontWeight":760,"color":"#8D5F47","align":"center","maxLines":1},
+
+        {"type":"text","x":75,"y":860,"w":410,"text":"没有足够的经济储备","fontSize":29,"fontWeight":650,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"line","x1":140,"y1":905,"x2":420,"y2":905,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":595,"y":860,"w":410,"text":"没有明确的学习计划","fontSize":29,"fontWeight":650,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":660,"y1":905,"x2":940,"y2":905,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":280,"y1":905,"x2":280,"y2":945,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":800,"y1":905,"x2":800,"y2":945,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":280,"y1":945,"x2":800,"y2":945,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":945,"x2":540,"y2":980,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":320,"y":992,"w":440,"text":"辞职带来的风险可能大于收益","fontSize":30,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"rect","x":160,"y":1050,"w":760,"h":80,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":190,"y":1069,"w":700,"text":"保留工作 → 先用业余时间验证学习效果","fontSize":30,"fontWeight":760,"color":"#252724","align":"center","maxLines":1},
+
+        {"type":"text","x":90,"y":1180,"w":900,"text":"不仅要看建议能带来什么，\n还要看为了得到它，自己需要付出什么。","fontSize":35,"fontWeight":790,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "小范围验证：\n实践效果是否符合预期？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":66,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+
+        {"type":"rect","x":120,"y":275,"w":840,"h":125,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":150,"y":292,"w":780,"text":"第一步｜确定验证目标","fontSize":32,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":160,"y":343,"w":760,"text":"明确想解决什么问题，希望看到什么变化。","fontSize":28,"fontWeight":540,"color":"#4E534D","align":"center","maxLines":1},
+        {"type":"arrow","x1":540,"y1":400,"x2":540,"y2":440,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":120,"y":440,"w":840,"h":125,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":150,"y":457,"w":780,"text":"第二步｜设置实践周期","fontSize":32,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":160,"y":504,"w":760,"text":"在相对稳定的条件下尝试一段时间，\n避免频繁换方法，最后无法判断效果。","fontSize":28,"fontWeight":540,"lineHeight":1.3,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"arrow","x1":540,"y1":565,"x2":540,"y2":605,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":120,"y":605,"w":840,"h":125,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":150,"y":622,"w":780,"text":"第三步｜对照实际结果","fontSize":32,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":160,"y":669,"w":760,"text":"观察原问题是否改善、改善了多少，\n过程中又出现了哪些新问题。","fontSize":28,"fontWeight":540,"lineHeight":1.3,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"text","x":70,"y":770,"w":940,"text":"例：先用一个知识模块验证「主动回忆」","fontSize":31,"fontWeight":760,"color":"#8D5F47","align":"center","maxLines":1},
+
+        {"type":"rect","x":40,"y":840,"w":290,"h":92,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":60,"y":855,"w":250,"text":"选一个\n知识模块","fontSize":29,"fontWeight":700,"lineHeight":1.25,"color":"#647B62","align":"center","maxLines":2},
+        {"type":"arrow","x1":330,"y1":886,"x2":385,"y2":886,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":395,"y":840,"w":290,"h":92,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":415,"y":855,"w":250,"text":"对比之前的\n重复阅读","fontSize":29,"fontWeight":700,"lineHeight":1.25,"color":"#5F7182","align":"center","maxLines":2},
+        {"type":"arrow","x1":685,"y1":886,"x2":740,"y2":886,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":750,"y":840,"w":290,"h":92,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":770,"y":855,"w":250,"text":"观察回忆·解释\n与实际应用","fontSize":28,"fontWeight":700,"lineHeight":1.25,"color":"#A46546","align":"center","maxLines":2},
+
+        {"type":"line","x1":540,"y1":932,"x2":540,"y2":975,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":280,"y1":975,"x2":800,"y2":975,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":280,"y1":975,"x2":280,"y2":1015,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":800,"y1":975,"x2":800,"y2":1015,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":100,"y":1015,"w":360,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":125,"y":1034,"w":310,"text":"有效 → 继续使用","fontSize":30,"fontWeight":760,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"rect","x":620,"y":1015,"w":360,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":645,"y":1034,"w":310,"text":"不明显 → 分析原因","fontSize":30,"fontWeight":760,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"line","x1":130,"y1":1140,"x2":950,"y2":1140,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1174,"w":900,"text":"不要因为听起来有效就认定它适合自己，\n也不要因为一次尝试不顺利就轻易否定。","fontSize":34,"fontWeight":780,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "灵活调整：\n不要机械复制别人的做法",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":166,"y":66,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2,"maxLines":1},
+        {"type":"text","x":70,"y":270,"w":940,"text":"接受和拒绝之间，还可以保留有效部分并调整做法。","fontSize":31,"fontWeight":680,"color":"#4E534D","align":"center","maxLines":1},
+
+        {"type":"rect","x":330,"y":335,"w":420,"h":70,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":355,"y":350,"w":370,"text":"经过判断的一条建议","fontSize":29,"fontWeight":760,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"line","x1":540,"y1":405,"x2":540,"y2":445,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":205,"y1":445,"x2":875,"y2":445,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":205,"y1":445,"x2":205,"y2":475,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":445,"x2":540,"y2":475,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":875,"y1":445,"x2":875,"y2":475,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":45,"y":475,"w":320,"h":116,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":70,"y":491,"w":270,"text":"适合","fontSize":31,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"text","x":70,"y":537,"w":270,"text":"结合实际情况\n直接采纳","fontSize":28,"fontWeight":540,"lineHeight":1.3,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"rect","x":380,"y":475,"w":320,"h":116,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":405,"y":491,"w":270,"text":"部分适合","fontSize":31,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"text","x":405,"y":537,"w":270,"text":"保留有效部分\n调整具体做法","fontSize":28,"fontWeight":540,"lineHeight":1.3,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"rect","x":715,"y":475,"w":320,"h":116,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":740,"y":491,"w":270,"text":"暂时不适合","fontSize":31,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":740,"y":537,"w":270,"text":"明确缺少的条件\n暂缓执行","fontSize":28,"fontWeight":540,"lineHeight":1.3,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"text","x":70,"y":635,"w":940,"text":"把别人的行动，调整成自己能够执行的方式","fontSize":30,"fontWeight":760,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"text","x":60,"y":700,"w":360,"text":"每天学习两小时","fontSize":29,"fontWeight":690,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"arrow","x1":445,"y1":718,"x2":520,"y2":718,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":555,"y":700,"w":465,"text":"调整为能够持续执行的时长","fontSize":29,"fontWeight":620,"color":"#252724","maxLines":1},
+        {"type":"line","x1":110,"y1":755,"x2":970,"y2":755,"stroke":"#879B82","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":60,"y":785,"w":360,"text":"通过大量刷题提高","fontSize":29,"fontWeight":690,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"arrow","x1":445,"y1":803,"x2":520,"y2":803,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":555,"y":785,"w":465,"text":"先补基础，再逐步增加练习","fontSize":29,"fontWeight":620,"color":"#252724","maxLines":1},
+
+        {"type":"line","x1":70,"y1":855,"x2":1010,"y2":855,"stroke":"#252724","strokeWidth":1,"opacity":0.3},
+        {"type":"rect","x":60,"y":900,"w":420,"h":180,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":90,"y":922,"w":360,"text":"照搬别人的做法","fontSize":31,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":130,"y1":975,"x2":410,"y2":975,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":90,"y":1000,"w":360,"text":"复制别人\n采取的行动","fontSize":29,"fontWeight":560,"lineHeight":1.35,"color":"#4E534D","align":"center","maxLines":2},
+        {"type":"rect","x":600,"y":900,"w":420,"h":180,"fill":"none","stroke":"#B97855","strokeWidth":2,"radius":0},
+        {"type":"text","x":630,"y":922,"w":360,"text":"理解方法背后的原理","fontSize":31,"fontWeight":780,"color":"#A46546","align":"center","maxLines":1},
+        {"type":"line","x1":670,"y1":975,"x2":950,"y2":975,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":630,"y":1000,"w":360,"text":"根据自己的情况\n重新组织行动","fontSize":29,"fontWeight":560,"lineHeight":1.35,"color":"#4E534D","align":"center","maxLines":2},
+
+        {"type":"text","x":90,"y":1140,"w":900,"text":"真正有价值的借鉴，不是把经验原封不动地搬过来，\n而是让它成为解决自己问题的工具。","fontSize":34,"fontWeight":790,"lineHeight":1.42,"color":"#252724","align":"center","maxLines":2}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "听取别人的经验，\n但不要把别人的答案\n当成自己的答案",
+      "titleSize": 42,
+      "elements": [
+        {"type":"text","x":90,"y":325,"w":900,"text":"每个人的目标｜能力｜资源｜环境都不一样","fontSize":31,"fontWeight":700,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"line","x1":130,"y1":378,"x2":950,"y2":378,"stroke":"#718395","strokeWidth":2},
+
+        {"type":"rect","x":60,"y":430,"w":400,"h":86,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":0},
+        {"type":"text","x":90,"y":450,"w":340,"text":"别人的经验","fontSize":34,"fontWeight":780,"color":"#647B62","align":"center","maxLines":1},
+        {"type":"rect","x":620,"y":430,"w":400,"h":86,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":0},
+        {"type":"text","x":650,"y":450,"w":340,"text":"自己的处境","fontSize":34,"fontWeight":780,"color":"#5F7182","align":"center","maxLines":1},
+        {"type":"text","x":465,"y":451,"w":150,"text":"不能替代","fontSize":28,"fontWeight":720,"color":"#8D5F47","align":"center","maxLines":1},
+        {"type":"arrow","x1":260,"y1":516,"x2":260,"y2":565,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":820,"y1":516,"x2":820,"y2":565,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":60,"y":565,"w":400,"h":105,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":0},
+        {"type":"text","x":90,"y":583,"w":340,"text":"提供参考\n减少探索成本","fontSize":30,"fontWeight":700,"lineHeight":1.3,"color":"#252724","align":"center","maxLines":2},
+        {"type":"rect","x":620,"y":565,"w":400,"h":105,"fill":"none","stroke":"#718395","strokeWidth":2,"radius":0},
+        {"type":"text","x":650,"y":583,"w":340,"text":"对照现实\n判断是否适合","fontSize":30,"fontWeight":700,"lineHeight":1.3,"color":"#252724","align":"center","maxLines":2},
+
+        {"type":"line","x1":260,"y1":670,"x2":260,"y2":735,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":820,"y1":670,"x2":820,"y2":735,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":260,"y1":735,"x2":820,"y2":735,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":735,"x2":540,"y2":785,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":280,"y":785,"w":520,"h":86,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":0},
+        {"type":"text","x":310,"y":805,"w":460,"text":"做出适合自己的选择","fontSize":33,"fontWeight":790,"color":"#A46546","align":"center","maxLines":1},
+
+        {"type":"line","x1":100,"y1":930,"x2":980,"y2":930,"stroke":"#252724","strokeWidth":1,"opacity":0.28},
+        {"type":"text","x":90,"y":970,"w":340,"text":"听取建议","fontSize":31,"fontWeight":780,"color":"#647B62","align":"right","maxLines":1},
+        {"type":"arrow","x1":455,"y1":989,"x2":535,"y2":989,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":570,"y":970,"w":410,"text":"借鉴别人的经验","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+        {"type":"line","x1":140,"y1":1035,"x2":940,"y2":1035,"stroke":"#879B82","strokeWidth":1,"opacity":0.3},
+        {"type":"text","x":90,"y":1070,"w":340,"text":"判断建议","fontSize":31,"fontWeight":780,"color":"#5F7182","align":"right","maxLines":1},
+        {"type":"arrow","x1":455,"y1":1089,"x2":535,"y2":1089,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":570,"y":1070,"w":410,"text":"认识自己的处境","fontSize":31,"fontWeight":650,"color":"#252724","maxLines":1},
+
+        {"type":"line","x1":150,"y1":1160,"x2":930,"y2":1160,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":90,"y":1192,"w":900,"text":"我们可以借鉴别人的路，\n但最终还是要学会判断\n自己该往哪里走。","fontSize":33,"fontWeight":790,"lineHeight":1.38,"color":"#252724","align":"center","maxLines":3}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
