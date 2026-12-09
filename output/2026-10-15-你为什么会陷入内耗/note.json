@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "topic": "你为什么会陷入内耗",
+    "publishTitle": "你为什么会陷入内耗？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "解释事情停止后心理活动为何仍会继续，并帮助读者区分解决问题与重复消耗"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "你为什么会\n陷入内耗？",
+      "titleSize": 86,
+      "subtitle": "事情可能已经停止，心理活动却仍在继续。",
+      "subtitleSize": 31,
+      "elements": [
+        {"type":"text","x":76,"y":470,"w":928,"text":"事情已过去／尚未发生","fontSize":36,"fontWeight":740,"align":"center","color":"#718395"},
+        {"type":"arrow","x1":540,"y1":530,"x2":540,"y2":604,"stroke":"#718395","strokeWidth":4},
+        {"type":"textBox","x":214,"y":626,"w":652,"minHeight":92,"text":"反复回想  ·  假设  ·  推演","fontSize":38,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":734,"x2":540,"y2":808,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":246,"y":830,"w":588,"minHeight":92,"text":"情绪再次被唤起","fontSize":38,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3.2,"radius":30},
+        {"type":"path","d":"M 838 880 C 954 900, 966 1070, 872 1136 C 748 1224, 316 1216, 208 1104 C 146 1040, 152 936, 222 894","stroke":"#B97855","strokeWidth":3.5,"fill":"none"},
+        {"type":"arrow","x1":222,"y1":894,"x2":282,"y2":846,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":310,"y":1062,"w":460,"text":"继续想下去","fontSize":40,"fontWeight":800,"align":"center","color":"#B97855"},
+        {"type":"text","x":92,"y":1236,"w":896,"text":"消耗常常发生在：现实没有变化，思考却仍在循环。","fontSize":29,"fontWeight":650,"align":"center","color":"#4A4E49"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么什么都没做，\n却感觉很累？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":72,"y":284,"w":936,"text":"一句话反复琢磨，一件尚未发生的事不断预演，\n一件已经过去的事仍让自己反复责备。","fontSize":31,"fontWeight":540,"lineHeight":1.48,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":72,"y":414,"w":190,"text":"现实线","fontSize":30,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"line","x1":250,"y1":448,"x2":728,"y2":448,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"circle","cx":340,"cy":448,"r":10,"fill":"#718395"},
+        {"type":"text","x":285,"y":476,"w":160,"text":"事情发生","fontSize":28,"fontWeight":620,"align":"center","color":"#718395"},
+        {"type":"circle","cx":640,"cy":448,"r":10,"fill":"#718395"},
+        {"type":"text","x":585,"y":476,"w":160,"text":"事情停止","fontSize":28,"fontWeight":620,"align":"center","color":"#718395"},
+        {"type":"line","x1":728,"y1":424,"x2":728,"y2":472,"stroke":"#718395","strokeWidth":3.2},
+        {"type":"text","x":760,"y":424,"w":220,"text":"没有新事件","fontSize":28,"fontWeight":650,"color":"#718395"},
+        {"type":"text","x":72,"y":588,"w":190,"text":"心理线","fontSize":30,"fontWeight":760,"align":"center","color":"#B97855"},
+        {"type":"line","x1":250,"y1":622,"x2":930,"y2":622,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"circle","cx":340,"cy":622,"r":10,"fill":"#B97855"},
+        {"type":"text","x":278,"y":650,"w":124,"text":"回想","fontSize":29,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"circle","cx":540,"cy":622,"r":10,"fill":"#B97855"},
+        {"type":"text","x":478,"y":650,"w":124,"text":"预演","fontSize":29,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"circle","cx":740,"cy":622,"r":10,"fill":"#B97855"},
+        {"type":"text","x":678,"y":650,"w":124,"text":"责备","fontSize":29,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"circle","cx":930,"cy":622,"r":10,"fill":"#B97855"},
+        {"type":"text","x":838,"y":650,"w":184,"text":"情绪再现","fontSize":29,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"path","d":"M 930 606 C 1002 500, 996 740, 906 704","stroke":"#B97855","strokeWidth":2.8,"fill":"none"},
+        {"type":"text","x":110,"y":786,"w":860,"text":"现实中没有发生新的事情，\n情绪却在一次次思考中被重新唤起。","fontSize":34,"fontWeight":650,"lineHeight":1.48,"align":"center"},
+        {"type":"line","x1":150,"y1":930,"x2":930,"y2":930,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":92,"y":980,"w":896,"text":"内耗最令人疲惫的地方，\n是事情可能早已停止，\n而我们的心理活动却仍在继续。","fontSize":42,"fontWeight":800,"lineHeight":1.44,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "反复思考，不等于真正解决问题",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":76,"y":224,"w":928,"text":"“反刍思维”常指反复关注负面感受，\n以及与之相关的原因和后果。","fontSize":31,"fontWeight":540,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+        {"type":"textBox","x":350,"y":340,"w":380,"minHeight":78,"text":"一次沟通不顺利","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.8,"radius":26},
+        {"type":"path","d":"M 540 430 L 540 474 L 290 474 L 290 516 M 540 474 L 790 474 L 790 516","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"text","x":84,"y":526,"w":412,"text":"有效反思","fontSize":34,"fontWeight":780,"align":"center","color":"#879B82"},
+        {"type":"text","x":584,"y":526,"w":412,"text":"消极反刍","fontSize":34,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"textBox","x":78,"y":590,"w":424,"minHeight":80,"text":"哪里没有表达清楚？","fontSize":30,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.6,"radius":24},
+        {"type":"arrow","x1":290,"y1":684,"x2":290,"y2":734,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"textBox","x":78,"y":754,"w":424,"minHeight":80,"text":"下次可以怎样改进？","fontSize":30,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.6,"radius":24},
+        {"type":"arrow","x1":290,"y1":848,"x2":290,"y2":898,"stroke":"#879B82","strokeWidth":3.2},
+        {"type":"text","x":78,"y":922,"w":424,"text":"新的理解／行动","fontSize":33,"fontWeight":780,"align":"center","color":"#879B82"},
+        {"type":"textBox","x":578,"y":590,"w":424,"minHeight":80,"text":"反复回想当时的场景","fontSize":30,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":24},
+        {"type":"arrow","x1":790,"y1":684,"x2":790,"y2":734,"stroke":"#B97855","strokeWidth":3.2},
+        {"type":"textBox","x":578,"y":754,"w":424,"minHeight":80,"text":"不断猜测对方的想法","fontSize":30,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"radius":24},
+        {"type":"path","d":"M 1008 794 C 1040 794, 1040 626, 1008 626","stroke":"#B97855","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":1008,"y1":626,"x2":966,"y2":626,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":578,"y":922,"w":424,"text":"始终回到原点","fontSize":33,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"line","x1":128,"y1":1036,"x2":952,"y2":1036,"stroke":"#718395","strokeWidth":2.4},
+        {"type":"text","x":92,"y":1082,"w":896,"text":"思考的价值，不在于想了多久，\n而在于是否带来了新的理解。","fontSize":42,"fontWeight":800,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":120,"y":1248,"w":840,"text":"重复困扰，看起来像在寻找答案，却没有获得新的认识。","fontSize":28,"fontWeight":620,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们总想\n提前确定结果？",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":72,"y":284,"w":936,"text":"面对不确定，我们不断分析、假设和推演，\n试图排除所有不好的可能。","fontSize":31,"fontWeight":540,"lineHeight":1.48,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":72,"y":432,"w":248,"text":"做出选择","fontSize":31,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"text","x":416,"y":432,"w":248,"text":"等待结果","fontSize":31,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"text","x":760,"y":432,"w":248,"text":"他人的态度","fontSize":31,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"line","x1":196,"y1":490,"x2":196,"y2":548,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":540,"y1":490,"x2":540,"y2":548,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":884,"y1":490,"x2":884,"y2":548,"stroke":"#718395","strokeWidth":3},
+        {"type":"path","d":"M 196 548 L 196 574 L 540 574 M 884 548 L 884 574 L 540 574","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":540,"y1":574,"x2":540,"y2":628,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"textBox","x":260,"y":650,"w":560,"minHeight":88,"text":"分析  ·  假设  ·  推演","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"path","d":"M 540 752 L 540 810 L 280 810 L 280 862 M 540 810 L 800 810 L 800 862","stroke":"#879B82","strokeWidth":3.2,"fill":"none"},
+        {"type":"textBox","x":70,"y":884,"w":420,"minHeight":102,"text":"能做到：\n帮助自己做好准备","fontSize":32,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"textBox","x":590,"y":884,"w":420,"minHeight":102,"text":"无法保证：\n生活按预期发生","fontSize":32,"fontWeight":720,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7","radius":26},
+        {"type":"line","x1":130,"y1":1050,"x2":950,"y2":1050,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":88,"y":1090,"w":904,"text":"当我们把“必须确定结果”\n当作安心的前提，\n担忧就很难真正停下来。","fontSize":40,"fontWeight":790,"lineHeight":1.42,"align":"center"},
+        {"type":"text","x":110,"y":1268,"w":860,"text":"有时缺少的不是更多分析，而是接受不确定性的能力。","fontSize":29,"fontWeight":650,"align":"center","color":"#B97855"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "别把所有问题都变成\n对自己的否定",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":280,"w":936,"text":"原本需要面对的，可能只是一件具体的事情。\n反复评价，却会让问题逐渐扩大。","fontSize":31,"fontWeight":540,"lineHeight":1.48,"align":"center","color":"#4A4E49"},
+        {"type":"textBox","x":70,"y":426,"w":282,"minHeight":102,"text":"一次表现\n不理想","fontSize":33,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":368,"y1":480,"x2":430,"y2":480,"stroke":"#879B82","strokeWidth":3.5},
+        {"type":"textBox","x":446,"y":426,"w":282,"minHeight":102,"text":"开始怀疑\n自己的能力","fontSize":33,"fontWeight":720,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"arrow","x1":744,"y1":480,"x2":806,"y2":480,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":822,"y":410,"w":188,"minHeight":134,"text":"否定\n整个人","fontSize":35,"fontWeight":800,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3.4,"radius":26},
+        {"type":"text","x":84,"y":592,"w":912,"text":"事情发生了什么，是事实；\n把它解释成“我就是不行”，是评价的扩大。","fontSize":33,"fontWeight":650,"lineHeight":1.46,"align":"center"},
+        {"type":"line","x1":122,"y1":738,"x2":958,"y2":738,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"10 8"},
+        {"type":"text","x":120,"y":772,"w":840,"text":"在这里截断扩大","fontSize":28,"fontWeight":700,"align":"center","color":"#B97855"},
+        {"type":"text","x":90,"y":844,"w":900,"text":"具体事情  ≠  整体价值","fontSize":48,"fontWeight":820,"align":"center","color":"#252724"},
+        {"type":"text","x":88,"y":944,"w":904,"text":"事情没有做好，不等于自己没有能力；\n一次判断失误，也不代表过去的努力毫无意义。","fontSize":34,"fontWeight":700,"lineHeight":1.5,"align":"center"},
+        {"type":"line","x1":150,"y1":1086,"x2":930,"y2":1086,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":94,"y":1128,"w":892,"text":"反思是为了找到可以改进的地方，\n而不是给自己贴上一个否定性的标签。","fontSize":40,"fontWeight":790,"lineHeight":1.45,"align":"center"},
+        {"type":"text","x":138,"y":1278,"w":804,"text":"为行为负责，不等于每次不如意都要重新怀疑自己的价值。","fontSize":28,"fontWeight":620,"align":"center","color":"#718395"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "走出内耗，从改变\n思考方式开始",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":76,"y":282,"w":928,"text":"不是要求自己停止思考，\n而是让思考重新发挥作用。","fontSize":32,"fontWeight":560,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+        {"type":"numberedRow","x":76,"y":406,"w":928,"number":"1","text":"识别：我是在解决问题，还是重复担忧？","diameter":62,"gap":24,"numberFontSize":30,"fontSize":33,"fontWeight":760,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":162,"y":482,"w":816,"text":"有没有带来新的信息、判断或行动方向？","fontSize":29,"fontWeight":560,"color":"#4A4E49"},
+        {"type":"line","x1":162,"y1":542,"x2":978,"y2":542,"stroke":"#879B82","strokeWidth":2,"strokeDasharray":"8 7"},
+        {"type":"numberedRow","x":76,"y":592,"w":928,"number":"2","text":"区分：哪些事情是我能够改变的？","diameter":62,"gap":24,"numberFontSize":30,"fontSize":33,"fontWeight":760,"accent":"#718395","fill":"none"},
+        {"type":"text","x":162,"y":668,"w":816,"text":"能改变的，找一个下一步；暂时不能改变的，不强求答案。","fontSize":29,"fontWeight":560,"color":"#4A4E49"},
+        {"type":"line","x1":162,"y1":728,"x2":978,"y2":728,"stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 7"},
+        {"type":"numberedRow","x":76,"y":778,"w":928,"number":"3","text":"觉察：我是在反思事情，还是责备自己？","diameter":62,"gap":24,"numberFontSize":30,"fontSize":33,"fontWeight":760,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":162,"y":854,"w":816,"text":"把“我为什么这么差”换成“这件事可以怎样改进”。","fontSize":29,"fontWeight":560,"color":"#4A4E49"},
+        {"type":"path","d":"M 110 948 L 110 984 L 540 984 M 970 948 L 970 984 L 540 984","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"arrow","x1":540,"y1":984,"x2":540,"y2":1046,"stroke":"#718395","strokeWidth":3.5},
+        {"type":"textBox","x":182,"y":1068,"w":716,"minHeight":104,"text":"看清问题，\n决定接下来可以做什么","fontSize":38,"fontWeight":800,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3.2,"radius":28},
+        {"type":"text","x":106,"y":1234,"w":868,"text":"真正有帮助的思考，不是消除所有问题，\n而是帮助我们找到理解或行动的方向。","fontSize":31,"fontWeight":700,"lineHeight":1.44,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "允许生活有暂时\n没有答案的时刻",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":72,"y":282,"w":936,"text":"我们总希望选择能被证明正确，努力能得到回报，\n遇见的事情都能找到合理解释。","fontSize":31,"fontWeight":540,"lineHeight":1.46,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":110,"y":416,"w":860,"text":"生活不是一道\n所有条件都已知的题目","fontSize":46,"fontWeight":820,"lineHeight":1.4,"align":"center"},
+        {"type":"line","x1":540,"y1":552,"x2":540,"y2":620,"stroke":"#718395","strokeWidth":3},
+        {"type":"path","d":"M 540 620 L 188 620 L 188 700 M 540 620 L 540 700 M 540 620 L 892 620 L 892 700","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"text","x":62,"y":724,"w":252,"text":"选择","fontSize":34,"fontWeight":780,"align":"center","color":"#879B82"},
+        {"type":"text","x":414,"y":724,"w":252,"text":"遗憾","fontSize":34,"fontWeight":780,"align":"center","color":"#B97855"},
+        {"type":"text","x":766,"y":724,"w":252,"text":"问题","fontSize":34,"fontWeight":780,"align":"center","color":"#718395"},
+        {"type":"line","x1":188,"y1":780,"x2":188,"y2":832,"stroke":"#879B82","strokeWidth":2.8,"strokeDasharray":"8 7"},
+        {"type":"line","x1":540,"y1":780,"x2":540,"y2":832,"stroke":"#B97855","strokeWidth":2.8,"strokeDasharray":"8 7"},
+        {"type":"line","x1":892,"y1":780,"x2":892,"y2":832,"stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"8 7"},
+        {"type":"text","x":56,"y":852,"w":264,"text":"经历之后\n才能理解","fontSize":30,"fontWeight":650,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":408,"y":852,"w":264,"text":"反复回想\n也无法改变","fontSize":30,"fontWeight":650,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":760,"y":852,"w":264,"text":"需要时间\n慢慢看清","fontSize":30,"fontWeight":650,"lineHeight":1.4,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":100,"y":1000,"w":880,"text":"我们无法通过思考，提前经历所有人生。","fontSize":35,"fontWeight":730,"align":"center","color":"#718395"},
+        {"type":"text","x":100,"y":1078,"w":880,"text":"认真对待生活，不意味着必须掌控一切。","fontSize":33,"fontWeight":650,"align":"center"},
+        {"type":"line","x1":160,"y1":1152,"x2":920,"y2":1152,"stroke":"#B97855","strokeWidth":2.6},
+        {"type":"text","x":94,"y":1192,"w":892,"text":"即使有些问题暂时没有答案，\n我们依然可以好好生活。","fontSize":42,"fontWeight":820,"lineHeight":1.45,"align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
