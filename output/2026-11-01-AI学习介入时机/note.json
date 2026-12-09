@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "topic": "AI学习介入时机",
+    "publishTitle": "用AI学习，最重要的是选择它何时介入",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "说明AI在初次学习、练习巩固与实际应用中的介入位置，并强调自己思考、AI辅助、独立应用的先后关系"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "用AI学习，最重要的是选择它\n何时介入",
+      "titleSize": 72,
+      "elements": [
+        {"type":"text","x":48,"y":372,"w":984,"text":"AI介入学习的三个阶段","fontSize":31,"fontWeight":740,"color":"#718395","letterSpacing":1},
+
+        {"type":"text","x":180,"y":446,"w":800,"text":"初次学习","fontSize":28,"fontWeight":700,"color":"#718395"},
+        {"type":"numberedRow","x":82,"y":490,"w":900,"number":"01","text":"先自己理解","diameter":62,"gap":36,"numberFontSize":28,"fontSize":43,"fontWeight":790,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":180,"y":566,"w":800,"text":"主动阅读、尝试解释，形成初步认识","fontSize":28,"fontWeight":500,"color":"#555A54"},
+        {"type":"arrow","x1":113,"y1":568,"x2":113,"y2":700,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":180,"y":676,"w":800,"text":"练习巩固","fontSize":28,"fontWeight":700,"color":"#718395"},
+        {"type":"numberedRow","x":82,"y":720,"w":900,"number":"02","text":"让AI辅助练习","diameter":62,"gap":36,"numberFontSize":28,"fontSize":43,"fontWeight":790,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":180,"y":796,"w":800,"text":"出题、提示、检验理解、纠正错误","fontSize":28,"fontWeight":500,"color":"#555A54"},
+        {"type":"arrow","x1":113,"y1":798,"x2":113,"y2":930,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":180,"y":906,"w":800,"text":"实际应用","fontSize":28,"fontWeight":700,"color":"#718395"},
+        {"type":"numberedRow","x":82,"y":950,"w":900,"number":"03","text":"先独立解决","diameter":62,"gap":36,"numberFontSize":28,"fontSize":43,"fontWeight":790,"accent":"#718395","fill":"none"},
+        {"type":"text","x":180,"y":1026,"w":800,"text":"完成后再让AI检查思路与遗漏","fontSize":28,"fontWeight":500,"color":"#555A54"},
+
+        {"type":"line","x1":70,"y1":1136,"x2":1010,"y2":1136,"stroke":"#252724","strokeWidth":1.5,"opacity":0.24},
+        {"type":"text","x":70,"y":1172,"w":940,"text":"核心逻辑","fontSize":28,"fontWeight":720,"color":"#B97855","align":"center","letterSpacing":2},
+        {"type":"text","x":58,"y":1228,"w":964,"text":"自己思考  →  AI辅助  →  独立应用","fontSize":39,"fontWeight":790,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "初次学习：先给自己一点思考时间",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":150,"y":66,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":220,"w":940,"text":"遇到一个新知识，不要第一时间让AI替你总结。","fontSize":31,"fontWeight":620,"align":"center"},
+        {"type":"textBox","x":390,"y":302,"w":300,"minHeight":82,"paddingX":18,"paddingY":12,"text":"一个新知识","fontSize":31,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":540,"y1":384,"x2":540,"y2":438,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":194,"y1":438,"x2":886,"y2":438,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":194,"y1":438,"x2":194,"y2":480,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":540,"y1":438,"x2":540,"y2":480,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":886,"y1":438,"x2":886,"y2":480,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"textBox","x":48,"y":480,"w":292,"minHeight":132,"paddingX":16,"paddingY":16,"text":"这个知识\n讲的是什么？","fontSize":29,"fontWeight":680,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.2,"radius":24},
+        {"type":"textBox","x":394,"y":480,"w":292,"minHeight":132,"paddingX":16,"paddingY":16,"text":"它试图解决\n什么问题？","fontSize":29,"fontWeight":680,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":24},
+        {"type":"textBox","x":740,"y":480,"w":292,"minHeight":132,"paddingX":16,"paddingY":16,"text":"我有哪些地方\n还不理解？","fontSize":29,"fontWeight":680,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.2,"radius":24},
+        {"type":"line","x1":194,"y1":612,"x2":460,"y2":700,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":540,"y1":612,"x2":540,"y2":700,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":886,"y1":612,"x2":620,"y2":700,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"textBox","x":360,"y":700,"w":360,"minHeight":90,"paddingX":18,"paddingY":12,"text":"先形成自己的理解","fontSize":32,"fontWeight":750,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.6,"radius":24},
+        {"type":"arrow","x1":540,"y1":790,"x2":540,"y2":858,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":390,"y":866,"w":300,"minHeight":86,"paddingX":18,"paddingY":12,"text":"再让AI帮助补充","fontSize":31,"fontWeight":740,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":90,"y":1010,"w":900,"text":"哪怕只能说出一点初步认识，也比直接接收一份完整答案更有价值。","fontSize":29,"fontWeight":520,"lineHeight":1.48,"color":"#4F544F","align":"center"},
+        {"type":"line","x1":120,"y1":1125,"x2":960,"y2":1125,"stroke":"#252724","strokeWidth":1,"opacity":0.2},
+        {"type":"text","x":86,"y":1172,"w":908,"text":"先形成自己的理解，再让AI帮助补充。","fontSize":36,"fontWeight":770,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "遇到困难：让AI提供提示，而不是直接给答案",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":150,"y":66,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":76,"y":276,"w":928,"text":"学习中遇到难题，不必强迫自己独立解决所有问题。\n但也不要一遇到困难，就让AI给出完整答案。","fontSize":29,"fontWeight":560,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":400,"y":390,"w":280,"minHeight":82,"paddingX":18,"paddingY":12,"text":"遇到困难","fontSize":32,"fontWeight":750,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":540,"y1":472,"x2":540,"y2":510,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":270,"y1":510,"x2":810,"y2":510,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":270,"y1":510,"x2":270,"y2":540,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":810,"y1":510,"x2":810,"y2":540,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"textBox","x":70,"y":540,"w":400,"minHeight":84,"paddingX":18,"paddingY":12,"text":"拆解复杂概念","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.2,"radius":22},
+        {"type":"textBox","x":610,"y":540,"w":400,"minHeight":84,"paddingX":18,"paddingY":12,"text":"提供解题提示","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":22},
+        {"type":"textBox","x":70,"y":668,"w":400,"minHeight":84,"paddingX":18,"paddingY":12,"text":"补充必要的基础知识","fontSize":29,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":22},
+        {"type":"textBox","x":610,"y":668,"w":400,"minHeight":84,"paddingX":18,"paddingY":12,"text":"用反例帮助理解","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.2,"radius":22},
+        {"type":"text","x":70,"y":800,"w":940,"text":"例如，做一道数学题","fontSize":29,"fontWeight":720,"color":"#718395","align":"center"},
+        {"type":"textBox","x":50,"y":862,"w":276,"minHeight":94,"paddingX":16,"paddingY":12,"text":"AI只给\n一个提示","fontSize":28,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.2,"radius":22},
+        {"type":"arrow","x1":336,"y1":909,"x2":394,"y2":909,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"textBox","x":402,"y":862,"w":276,"minHeight":94,"paddingX":16,"paddingY":12,"text":"自己继续\n尝试思考","fontSize":28,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":22},
+        {"type":"arrow","x1":688,"y1":909,"x2":746,"y2":909,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"textBox","x":754,"y":862,"w":276,"minHeight":94,"paddingX":16,"paddingY":12,"text":"仍然卡住\n再要一个提示","fontSize":28,"fontWeight":700,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.2,"radius":22},
+        {"type":"text","x":80,"y":1004,"w":920,"text":"而不是直接展示完整解法","fontSize":29,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":70,"y":1100,"w":940,"minHeight":132,"paddingX":28,"paddingY":18,"text":"好的帮助，是让你找到思路，\n而不是替你走完整个过程。","fontSize":34,"fontWeight":760,"lineHeight":1.46,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "练习巩固：让AI成为自己的学习陪练",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":150,"y":66,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":72,"y":226,"w":936,"text":"理解一个知识，不代表真正掌握。\n真正的掌握，需要通过练习不断检验。","fontSize":30,"fontWeight":590,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":54,"y":346,"w":276,"minHeight":88,"paddingX":16,"paddingY":12,"text":"AI出题或设情境","fontSize":28,"fontWeight":710,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.3,"radius":22},
+        {"type":"arrow","x1":340,"y1":390,"x2":396,"y2":390,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"textBox","x":404,"y":346,"w":272,"minHeight":88,"paddingX":16,"paddingY":12,"text":"自己先回答","fontSize":29,"fontWeight":740,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.5,"radius":22},
+        {"type":"arrow","x1":686,"y1":390,"x2":742,"y2":390,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"textBox","x":750,"y":346,"w":276,"minHeight":88,"paddingX":16,"paddingY":12,"text":"再查看AI反馈","fontSize":28,"fontWeight":710,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.3,"radius":22},
+        {"type":"path","d":"M 890 434 C 932 492, 875 522, 782 508 C 620 484, 360 484, 192 508 C 110 520, 95 476, 166 434","stroke":"#B97855","strokeWidth":2.3,"fill":"none","strokeDasharray":"8 7","opacity":0.72},
+        {"type":"text","x":70,"y":516,"w":940,"text":"四种练习方式","fontSize":29,"fontWeight":730,"color":"#718395","align":"center"},
+        {"type":"textBox","x":60,"y":578,"w":440,"minHeight":136,"paddingX":20,"paddingY":16,"text":"主动回忆\n根据刚学的知识出题，检验能否独立回答","fontSize":28,"fontWeight":670,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.2,"radius":24},
+        {"type":"textBox","x":580,"y":578,"w":440,"minHeight":136,"paddingX":20,"paddingY":16,"text":"变换情境\n用不同案例练习同一个知识点","fontSize":28,"fontWeight":670,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":24},
+        {"type":"textBox","x":60,"y":766,"w":440,"minHeight":136,"paddingX":20,"paddingY":16,"text":"举一反三\n设计稍有变化的问题，检验能否灵活运用","fontSize":28,"fontWeight":670,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":24},
+        {"type":"textBox","x":580,"y":766,"w":440,"minHeight":136,"paddingX":20,"paddingY":16,"text":"模拟场景\n让AI扮演提问者，训练自己的分析能力","fontSize":28,"fontWeight":670,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.2,"radius":24},
+        {"type":"line","x1":120,"y1":980,"x2":960,"y2":980,"stroke":"#252724","strokeWidth":1,"opacity":0.2},
+        {"type":"text","x":90,"y":1022,"w":900,"text":"注意：先自己回答，再查看AI的反馈。","fontSize":31,"fontWeight":720,"align":"center","color":"#718395"},
+        {"type":"textBox","x":70,"y":1128,"w":940,"minHeight":122,"paddingX":28,"paddingY":18,"text":"不要只看自己听懂了多少，\n要看自己能独立完成多少。","fontSize":34,"fontWeight":760,"lineHeight":1.46,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "反馈纠错：让AI帮你找到理解的漏洞",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":150,"y":66,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":72,"y":222,"w":936,"text":"学习不能只关注答案对不对，\n还要关注自己的思考过程是否正确。","fontSize":30,"fontWeight":590,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":350,"y":344,"w":380,"minHeight":86,"paddingX":18,"paddingY":12,"text":"先用自己的话解释一遍","fontSize":30,"fontWeight":740,"align":"center","fill":"none","stroke":"#252724","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":540,"y1":430,"x2":540,"y2":470,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":270,"y1":470,"x2":810,"y2":470,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"line","x1":270,"y1":470,"x2":270,"y2":512,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":810,"y1":470,"x2":810,"y2":512,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"textBox","x":70,"y":512,"w":400,"minHeight":88,"paddingX":18,"paddingY":12,"text":"有没有理解错误的概念？","fontSize":28,"fontWeight":680,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.2,"radius":22},
+        {"type":"textBox","x":610,"y":512,"w":400,"minHeight":88,"paddingX":18,"paddingY":12,"text":"哪些推理缺少依据？","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":22},
+        {"type":"textBox","x":70,"y":650,"w":400,"minHeight":88,"paddingX":18,"paddingY":12,"text":"有没有遗漏重要条件？","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.2,"radius":22},
+        {"type":"textBox","x":610,"y":650,"w":400,"minHeight":88,"paddingX":18,"paddingY":12,"text":"是否存在其他合理解释？","fontSize":29,"fontWeight":680,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.2,"radius":22},
+        {"type":"line","x1":270,"y1":738,"x2":450,"y2":822,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":810,"y1":738,"x2":630,"y2":822,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"textBox","x":390,"y":822,"w":300,"minHeight":84,"paddingX":18,"paddingY":12,"text":"找到理解的漏洞","fontSize":30,"fontWeight":750,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":540,"y1":906,"x2":540,"y2":978,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":330,"y":986,"w":420,"minHeight":90,"paddingX":18,"paddingY":12,"text":"弄清楚自己为什么会错","fontSize":31,"fontWeight":750,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":82,"y":1110,"w":916,"text":"发现问题后，不要只记住正确答案，还要弄清楚自己为什么会错。","fontSize":28,"fontWeight":520,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"line","x1":120,"y1":1192,"x2":960,"y2":1192,"stroke":"#252724","strokeWidth":1,"opacity":0.2},
+        {"type":"text","x":70,"y":1230,"w":940,"text":"错误本身不是最大的障碍，看不见错误才是。","fontSize":34,"fontWeight":770,"align":"center","color":"#252724"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "实际应用：先独立解决，再让AI检查",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":150,"y":66,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":70,"y":222,"w":940,"text":"学习知识的最终目的，不是记住多少内容，\n而是能不能解决真实问题。","fontSize":30,"fontWeight":590,"lineHeight":1.48,"align":"center","color":"#4F544F"},
+        {"type":"text","x":80,"y":328,"w":390,"text":"自己先完成","fontSize":28,"fontWeight":730,"color":"#879B82","letterSpacing":1},
+        {"type":"numberedRow","x":80,"y":382,"w":880,"number":"1","text":"自己分析问题，尝试提出解决方案","diameter":58,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":720,"accent":"#879B82","fill":"none"},
+        {"type":"arrow","x1":109,"y1":452,"x2":109,"y2":510,"stroke":"#879B82","strokeWidth":2.8},
+        {"type":"numberedRow","x":80,"y":528,"w":880,"number":"2","text":"独立完成任务，不急着让AI代劳","diameter":58,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":720,"accent":"#879B82","fill":"none"},
+        {"type":"path","d":"M 109 598 C 145 666, 520 650, 570 704","stroke":"#718395","strokeWidth":3,"fill":"none"},
+        {"type":"text","x":570,"y":672,"w":380,"text":"AI在这里介入","fontSize":28,"fontWeight":730,"color":"#718395","align":"right","letterSpacing":1},
+        {"type":"numberedRow","x":520,"y":724,"w":480,"number":"3","text":"让AI检查思路，寻找遗漏和漏洞","diameter":58,"gap":24,"numberFontSize":28,"fontSize":31,"fontWeight":720,"accent":"#718395","fill":"none"},
+        {"type":"path","d":"M 549 806 C 515 874, 165 860, 109 914","stroke":"#B97855","strokeWidth":3,"fill":"none"},
+        {"type":"text","x":80,"y":872,"w":390,"text":"最终回到自己判断","fontSize":28,"fontWeight":730,"color":"#B97855","letterSpacing":1},
+        {"type":"numberedRow","x":80,"y":930,"w":880,"number":"4","text":"对比不同方案，判断哪种更合理","diameter":58,"gap":24,"numberFontSize":28,"fontSize":32,"fontWeight":720,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":72,"y":1040,"w":936,"text":"AI给出的方案不一定正确，最终判断仍然需要自己完成。","fontSize":29,"fontWeight":620,"lineHeight":1.45,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":70,"y":1142,"w":940,"minHeight":132,"paddingX":28,"paddingY":18,"text":"只有离开AI，依然能够解决问题，\n才说明知识真正转化成了自己的能力。","fontSize":33,"fontWeight":760,"lineHeight":1.46,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"radius":28}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "不要让AI替你完成学习",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":70,"y":224,"w":940,"text":"AI让获取知识、寻找答案变得越来越容易。\n但学习从来不只是获取答案。","fontSize":31,"fontWeight":620,"lineHeight":1.5,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":72,"y":370,"w":330,"minHeight":86,"paddingX":18,"paddingY":12,"text":"理解知识","fontSize":31,"fontWeight":730,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":420,"y1":413,"x2":644,"y2":413,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":662,"y":370,"w":346,"minHeight":86,"paddingX":18,"paddingY":12,"text":"需要自己加工","fontSize":31,"fontWeight":730,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"textBox","x":72,"y":524,"w":330,"minHeight":86,"paddingX":18,"paddingY":12,"text":"掌握技能","fontSize":31,"fontWeight":730,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":420,"y1":567,"x2":644,"y2":567,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":662,"y":524,"w":346,"minHeight":86,"paddingX":18,"paddingY":12,"text":"需要反复练习","fontSize":31,"fontWeight":730,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.4,"radius":24},
+        {"type":"textBox","x":72,"y":678,"w":330,"minHeight":86,"paddingX":18,"paddingY":12,"text":"解决问题","fontSize":31,"fontWeight":730,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.4,"radius":24},
+        {"type":"arrow","x1":420,"y1":721,"x2":644,"y2":721,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":662,"y":678,"w":346,"minHeight":86,"paddingX":18,"paddingY":12,"text":"需要独立判断","fontSize":31,"fontWeight":730,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.4,"radius":24},
+        {"type":"line","x1":100,"y1":842,"x2":980,"y2":842,"stroke":"#252724","strokeWidth":1.5,"opacity":0.24},
+        {"type":"text","x":80,"y":886,"w":920,"text":"AI可以帮助我们减少低效劳动，\n却不能替代所有需要亲自完成的认知活动。","fontSize":30,"fontWeight":620,"lineHeight":1.5,"align":"center","color":"#4F544F"},
+        {"type":"text","x":76,"y":1020,"w":928,"text":"我们真正需要学会的，不是让AI参与每一个学习环节，\n而是判断什么时候需要它，什么时候应该留给自己。","fontSize":29,"fontWeight":580,"lineHeight":1.5,"align":"center","color":"#4F544F"},
+        {"type":"textBox","x":70,"y":1160,"w":940,"minHeight":124,"paddingX":28,"paddingY":18,"text":"让AI成为思考的助力，\n而不是思考的替代品。","fontSize":35,"fontWeight":780,"lineHeight":1.44,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"radius":28}
+      ]
+    }
+  ]
+}
