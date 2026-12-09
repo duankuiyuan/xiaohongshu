@@ -1,0 +1,53 @@
+{
+  "valid": true,
+  "errors": [],
+  "textFidelity": [
+    {
+      "page": 2,
+      "titleMatches": true,
+      "bodyMatches": true,
+      "characters": 99
+    },
+    {
+      "page": 3,
+      "titleMatches": true,
+      "bodyMatches": true,
+      "characters": 111
+    },
+    {
+      "page": 4,
+      "titleMatches": true,
+      "bodyMatches": true,
+      "characters": 134
+    },
+    {
+      "page": 5,
+      "titleMatches": true,
+      "bodyMatches": true,
+      "characters": 124
+    },
+    {
+      "page": 6,
+      "titleMatches": true,
+      "bodyMatches": true,
+      "characters": 104
+    },
+    {
+      "page": 7,
+      "titleMatches": true,
+      "bodyMatches": true,
+      "characters": 141
+    }
+  ],
+  "bodyText": "All body text preserved verbatim, ignoring layout whitespace.",
+  "innerPageIllustrations": 0,
+  "filledContentContainers": 0,
+  "coverAssetUnchanged": true,
+  "coverAlphaCornerValues": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "manualVisualReview": "All seven full-size images and contact sheet reviewed. No overlaps, clipping, or missing Chinese characters observed. Cover A selected: subtitle grouped with title; original drawing intact and enlarged."
+}

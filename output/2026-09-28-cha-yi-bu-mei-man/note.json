@@ -1,0 +1,851 @@
+{
+  "meta": {
+    "topic": "差一步美满",
+    "publishTitle": "差一步美满｜人生为什么总像还差一点？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "人生为什么总像还差一点？以用户原稿理解这种感受，并承接生活值得认真去过的判断。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "差一步美满",
+      "subtitle": "人生为什么总像还差一点？",
+      "titleAlign": "center",
+      "titleSize": 108,
+      "subtitleY": 304,
+      "subtitleSize": 40,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-original.png",
+          "x": 25,
+          "y": 378,
+          "w": 1030,
+          "h": 1030,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "01",
+      "title": "我们总把美满\n放在下一步",
+      "titleSize": 58,
+      "elements": [
+        {
+          "type": "text",
+          "x": 132,
+          "y": 300,
+          "w": 896,
+          "text": "小时候觉得：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 358,
+          "w": 896,
+          "text": "长大以后就好了。",
+          "fontSize": 43,
+          "fontWeight": 600,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "arrow",
+          "x1": 103,
+          "y1": 424,
+          "x2": 103,
+          "y2": 468,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 500,
+          "w": 896,
+          "text": "长大以后又觉得：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 559,
+          "w": 896,
+          "text": "等工作稳定一点，\n等收入再高一点，\n等生活没这么忙……",
+          "fontSize": 42,
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 789,
+          "x2": 988,
+          "y2": 789,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "opacity": 0.5
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 834,
+          "w": 896,
+          "text": "我们越来越习惯一种生活方式：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 904,
+          "w": 896,
+          "text": "现在负责赶路，\n未来负责幸福。",
+          "fontSize": 54,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#5E765B",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1127,
+          "w": 896,
+          "text": "于是当下总像过渡，\n真正的生活，好像永远还没开始。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "color": "#252724",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "02",
+      "title": "得到以后，\n它又会变成日常",
+      "titleSize": 58,
+      "elements": [
+        {
+          "type": "text",
+          "x": 92,
+          "y": 300,
+          "w": 896,
+          "text": "很多东西，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 359,
+          "w": 896,
+          "text": "没有的时候觉得：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 415,
+          "w": 896,
+          "text": "有了它，我应该就满足了。",
+          "fontSize": 44,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "arrow",
+          "x1": 126,
+          "y1": 483,
+          "x2": 126,
+          "y2": 522,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 550,
+          "w": 896,
+          "text": "可真正得到以后，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 607,
+          "w": 896,
+          "text": "最初的新鲜、兴奋、满足，\n都会慢慢变成日常。",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "arrow",
+          "x1": 126,
+          "y1": 738,
+          "x2": 126,
+          "y2": 777,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 808,
+          "w": 896,
+          "text": "曾经梦寐以求的生活，\n后来变成了“本来就应该这样”。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 953,
+          "w": 896,
+          "text": "于是，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1012,
+          "w": 896,
+          "text": "昨天的愿望，\n又成了今天的起点。",
+          "fontSize": 52,
+          "fontWeight": 700,
+          "lineHeight": 1.35,
+          "color": "#5E765B",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1206,
+          "w": 896,
+          "text": "那个“还差一点”，再次出现。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "03",
+      "title": "我们很容易\n放大眼前的缺口",
+      "titleSize": 58,
+      "elements": [
+        {
+          "type": "text",
+          "x": 92,
+          "y": 300,
+          "w": 896,
+          "text": "当生活里正好缺少什么时，\n那件事很容易变得特别重要。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 449,
+          "w": 850,
+          "text": "没有钱的时候，觉得钱最重要；",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 532,
+          "w": 850,
+          "text": "工作不顺的时候，\n觉得换份工作就好了；",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 132,
+          "y": 660,
+          "w": 850,
+          "text": "某个问题没解决时，\n觉得解决它，一切都会顺起来。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 468,
+          "x2": 92,
+          "y2": 770,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 468,
+          "x2": 115,
+          "y2": 468,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 550,
+          "x2": 115,
+          "y2": 550,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "line",
+          "x1": 92,
+          "y1": 678,
+          "x2": 115,
+          "y2": 678,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 92,
+          "y1": 770,
+          "x2": 92,
+          "y2": 797,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 816,
+          "w": 896,
+          "text": "可我们真正放大的，\n往往不是一个问题本身，\n而是：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1012,
+          "w": 896,
+          "text": "“如果它解决了，\n我的人生就完整了。”",
+          "fontSize": 49,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#A56745",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1220,
+          "w": 896,
+          "text": "可人生很少由一个问题决定。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "04",
+      "title": "所以，“还差一点”\n没有真正的终点",
+      "titleSize": 58,
+      "elements": [
+        {
+          "type": "text",
+          "x": 92,
+          "y": 300,
+          "w": 896,
+          "text": "我们以为自己一直在接近某个终点。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 365,
+          "w": 896,
+          "text": "但很多时候，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 425,
+          "w": 896,
+          "text": "改变的并不只是我们的生活，\n还有我们的标准。",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 592,
+          "w": 342,
+          "text": "收入提高了，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "arrow",
+          "x1": 450,
+          "y1": 612,
+          "x2": 530,
+          "y2": 612,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 567,
+          "y": 592,
+          "w": 438,
+          "text": "会有新的期待；",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 693,
+          "w": 342,
+          "text": "完成一个目标，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "arrow",
+          "x1": 450,
+          "y1": 713,
+          "x2": 530,
+          "y2": 713,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 567,
+          "y": 693,
+          "w": 438,
+          "text": "会看见下一个目标；",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 794,
+          "w": 342,
+          "text": "解决一个烦恼，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "arrow",
+          "x1": 450,
+          "y1": 814,
+          "x2": 530,
+          "y2": 814,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 567,
+          "y": 794,
+          "w": 438,
+          "text": "又会遇见新的烦恼。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 910,
+          "w": 896,
+          "text": "所以你会发现：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 978,
+          "w": 896,
+          "text": "“还差一点”不是一个固定的距离，\n而是一条不断往前移动的线。",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "color": "#5E765B",
+          "align": "left"
+        },
+        {
+          "type": "line",
+          "x1": 382,
+          "y1": 1176,
+          "x2": 382,
+          "y2": 1252,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "strokeDasharray": "7 8",
+          "opacity": 0.5
+        },
+        {
+          "type": "line",
+          "x1": 593,
+          "y1": 1176,
+          "x2": 593,
+          "y2": 1252,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "strokeDasharray": "7 8",
+          "opacity": 0.75
+        },
+        {
+          "type": "line",
+          "x1": 822,
+          "y1": 1176,
+          "x2": 822,
+          "y2": 1252,
+          "stroke": "#5E765B",
+          "strokeWidth": 4
+        },
+        {
+          "type": "arrow",
+          "x1": 190,
+          "y1": 1214,
+          "x2": 900,
+          "y2": 1214,
+          "stroke": "#5E765B",
+          "strokeWidth": 3
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionNumber": "05",
+      "title": "问题不是追求，\n而是把生活延期",
+      "titleSize": 58,
+      "elements": [
+        {
+          "type": "text",
+          "x": 92,
+          "y": 300,
+          "w": 896,
+          "text": "这并不是说：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 361,
+          "w": 896,
+          "text": "人不该有欲望，\n不该追求更好的生活。",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 518,
+          "w": 896,
+          "text": "恰恰相反，\n你当然可以继续向前。",
+          "fontSize": 40,
+          "fontWeight": 600,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 676,
+          "w": 896,
+          "text": "只是别把幸福变成：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 740,
+          "w": 896,
+          "text": "完成所有事情之后，\n才能领取的奖励。",
+          "fontSize": 52,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#A56745",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 921,
+          "w": 896,
+          "text": "因为人生不会等所有问题都解决，\n才正式开始。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1086,
+          "w": 896,
+          "text": "目标可以属于未来，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1168,
+          "w": 896,
+          "text": "生活只能发生在现在。",
+          "fontSize": 50,
+          "fontWeight": 700,
+          "lineHeight": 1.45,
+          "color": "#5E765B",
+          "align": "left"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "也许人生\n不是差一步美满",
+      "titleSize": 58,
+      "elements": [
+        {
+          "type": "text",
+          "x": 92,
+          "y": 300,
+          "w": 896,
+          "text": "我们总以为，",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 354,
+          "w": 896,
+          "text": "再解决一个问题，\n再实现一个愿望，",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.35,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 475,
+          "w": 896,
+          "text": "人生就会终于变得完整。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 539,
+          "w": 896,
+          "text": "可后来才发现：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 594,
+          "w": 896,
+          "text": "人生可能根本没有\n“全部完成”的那一天。",
+          "fontSize": 40,
+          "fontWeight": 550,
+          "lineHeight": 1.35,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 741,
+          "w": 896,
+          "text": "得到和失去，\n满足和遗憾，\n确定和未知，",
+          "fontSize": 40,
+          "fontWeight": 400,
+          "lineHeight": 1.35,
+          "color": "#596F80",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 924,
+          "w": 896,
+          "text": "本来就会同时存在。",
+          "fontSize": 38,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 997,
+          "w": 896,
+          "text": "所以真正的美满，\n也许不是终于填满了所有缺口。",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.4,
+          "color": "#252724",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1115,
+          "w": 896,
+          "text": "而是某一天，你终于知道：",
+          "fontSize": 36,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#51584F",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1185,
+          "w": 896,
+          "text": "生活还有没完成的地方，\n却已经值得认真去过。",
+          "fontSize": 44,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#5E765B",
+          "align": "left"
+        }
+      ]
+    }
+  ]
+}
