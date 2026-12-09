@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "topic": "背诵、理解与练习的方法匹配",
+    "publishTitle": "背诵、理解、练习，应该采用不同的学习方法吗？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让读者看见背诵、理解、练习的目标与方法不同，并能根据具体表现初步判断应当加强哪一类学习任务"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "背诵、理解、练习，\n应该采用不同的学习方法吗？",
+      "titleSize": 62,
+      "elements": [
+        {"type":"line","x1":75,"y1":326,"x2":1005,"y2":326,"stroke":"#718395","strokeWidth":2,"opacity":0.68},
+        {"type":"text","x":80,"y":348,"w":920,"text":"学习任务不同，方法也应该有所区别。","fontSize":31,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"line","x1":75,"y1":404,"x2":1005,"y2":404,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"line","x1":370,"y1":432,"x2":370,"y2":698,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"line","x1":710,"y1":432,"x2":710,"y2":698,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"text","x":55,"y":438,"w":290,"text":"背诵","fontSize":43,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":395,"y":438,"w":290,"text":"理解","fontSize":43,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":735,"y":438,"w":290,"text":"练习","fontSize":43,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":55,"y":496,"w":290,"text":"让知识能够\n被准确提取","fontSize":28,"fontWeight":650,"lineHeight":1.34,"color":"#252724","align":"center"},
+        {"type":"text","x":395,"y":496,"w":290,"text":"弄清含义、原理\n和适用边界","fontSize":28,"fontWeight":650,"lineHeight":1.34,"color":"#252724","align":"center"},
+        {"type":"text","x":735,"y":496,"w":290,"text":"转化为独立解决\n问题的能力","fontSize":28,"fontWeight":650,"lineHeight":1.34,"color":"#252724","align":"center"},
+        {"type":"line","x1":105,"y1":574,"x2":295,"y2":574,"stroke":"#B97855","strokeWidth":2},
+        {"type":"line","x1":445,"y1":574,"x2":635,"y2":574,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":785,"y1":574,"x2":975,"y2":574,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":55,"y":596,"w":290,"text":"分块记忆\n主动回忆\n间隔复习","fontSize":28,"fontWeight":520,"lineHeight":1.48,"color":"#565A55","align":"center"},
+        {"type":"text","x":395,"y":596,"w":290,"text":"自己的话解释\n联系具体例子\n对比正例和反例","fontSize":28,"fontWeight":520,"lineHeight":1.48,"color":"#565A55","align":"center"},
+        {"type":"text","x":735,"y":596,"w":290,"text":"分析示范过程\n独立解决问题\n反馈与变式练习","fontSize":28,"fontWeight":520,"lineHeight":1.48,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":75,"y1":716,"x2":1005,"y2":716,"stroke":"#718395","strokeWidth":2,"opacity":0.66},
+        {"type":"text","x":80,"y":740,"w":920,"text":"出现什么表现，就检查哪一类任务","fontSize":29,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":92,"y":792,"w":340,"text":"看着熟悉，合上就想不起来","fontSize":28,"fontWeight":650,"color":"#252724"},
+        {"type":"arrow","x1":450,"y1":812,"x2":520,"y2":812,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":555,"y":792,"w":430,"text":"主动回忆＋间隔复习","fontSize":28,"fontWeight":720,"color":"#B97855"},
+        {"type":"line","x1":90,"y1":840,"x2":990,"y2":840,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"text","x":92,"y":858,"w":340,"text":"能背出定义，却说不清意思","fontSize":28,"fontWeight":650,"color":"#252724"},
+        {"type":"arrow","x1":450,"y1":878,"x2":520,"y2":878,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":555,"y":858,"w":430,"text":"自己解释＋正反例辨析","fontSize":28,"fontWeight":720,"color":"#879B82"},
+        {"type":"line","x1":90,"y1":906,"x2":990,"y2":906,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"text","x":92,"y":924,"w":340,"text":"熟悉题会做，换条件就不会","fontSize":28,"fontWeight":650,"color":"#252724"},
+        {"type":"arrow","x1":450,"y1":944,"x2":520,"y2":944,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":555,"y":924,"w":430,"text":"分析例题＋变式练习","fontSize":28,"fontWeight":720,"color":"#718395"},
+
+        {"type":"line","x1":75,"y1":982,"x2":1005,"y2":982,"stroke":"#718395","strokeWidth":2,"opacity":0.66},
+        {"type":"text","x":80,"y":1004,"w":920,"text":"三者相互配合，共同服务学习目标","fontSize":29,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"textBox","x":70,"y":1054,"w":250,"minHeight":78,"text":"理解","fontSize":34,"fontWeight":800,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":330,"y":1062,"w":70,"text":"＋","fontSize":42,"fontWeight":600,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":415,"y":1054,"w":250,"minHeight":78,"text":"记忆","fontSize":34,"fontWeight":800,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":675,"y":1062,"w":70,"text":"＋","fontSize":42,"fontWeight":600,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":760,"y":1054,"w":250,"minHeight":78,"text":"练习","fontSize":34,"fontWeight":800,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":540,"y1":1146,"x2":540,"y2":1192,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":100,"y":1210,"w":880,"text":"先判断学习任务和实际问题\n再选择合适的方法","fontSize":34,"fontWeight":820,"lineHeight":1.38,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么要区分？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"textBox","x":270,"y":228,"w":540,"minHeight":84,"text":"同样是学习效果不好","fontSize":34,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":540,"y1":312,"x2":540,"y2":352,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":205,"y1":352,"x2":875,"y2":352,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":205,"y1":352,"x2":205,"y2":388,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":540,"y1":352,"x2":540,"y2":388,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":875,"y1":352,"x2":875,"y2":388,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":370,"y1":390,"x2":370,"y2":780,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"line","x1":710,"y1":390,"x2":710,"y2":780,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":55,"y":402,"w":290,"text":"背英语单词","fontSize":29,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":55,"y":458,"w":290,"text":"反复看了很多遍\n合上书还是想不起来","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":200,"y1":552,"x2":200,"y2":600,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":55,"y":620,"w":290,"text":"背诵","fontSize":39,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":55,"y":682,"w":290,"text":"把知识记住\n并能准确提取","fontSize":28,"fontWeight":620,"lineHeight":1.42,"color":"#565A55","align":"center"},
+
+        {"type":"text","x":395,"y":402,"w":290,"text":"学习新概念","fontSize":29,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":395,"y":458,"w":290,"text":"定义明明记住了\n却不知道它是什么意思","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":552,"x2":540,"y2":600,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":395,"y":620,"w":290,"text":"理解","fontSize":39,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":395,"y":682,"w":290,"text":"弄清知识的含义\n原理与适用情境","fontSize":28,"fontWeight":620,"lineHeight":1.42,"color":"#565A55","align":"center"},
+
+        {"type":"text","x":735,"y":402,"w":290,"text":"做很多练习题","fontSize":29,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":735,"y":458,"w":290,"text":"遇到稍微变化的题目\n还是不知道怎么做","fontSize":28,"fontWeight":560,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":880,"y1":552,"x2":880,"y2":600,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":735,"y":620,"w":290,"text":"练习","fontSize":39,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":735,"y":682,"w":290,"text":"把知识转化为\n解决问题的能力","fontSize":28,"fontWeight":620,"lineHeight":1.42,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":80,"y1":800,"x2":1000,"y2":800,"stroke":"#718395","strokeWidth":2,"opacity":0.62},
+        {"type":"textBox","x":90,"y":844,"w":900,"minHeight":190,"paddingX":34,"paddingY":18,"text":"背诵，需要把知识记住；\n理解，需要弄清知识的含义；\n练习，需要把知识转化为解决问题的能力。","fontSize":31,"fontWeight":720,"lineHeight":1.48,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28},
+        {"type":"text","x":110,"y":1082,"w":860,"text":"如果始终采用同一种学习方式，\n就可能努力了很久，却没有解决真正的问题。","fontSize":31,"fontWeight":650,"lineHeight":1.48,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "背诵：重点是让知识能够被准确提取",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":100,"y":248,"w":880,"text":"背诵的目标","fontSize":28,"fontWeight":720,"color":"#718395","align":"center","letterSpacing":3},
+        {"type":"text","x":80,"y":292,"w":920,"text":"不看材料，也能准确回忆出来","fontSize":39,"fontWeight":820,"color":"#252724","align":"center"},
+        {"type":"line","x1":100,"y1":360,"x2":980,"y2":360,"stroke":"#D9C9A5","strokeWidth":2.5},
+        {"type":"line","x1":370,"y1":398,"x2":370,"y2":995,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"line","x1":710,"y1":398,"x2":710,"y2":995,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":62,"y":398,"w":280,"text":"01","fontSize":34,"fontWeight":800,"color":"#B97855"},
+        {"type":"text","x":62,"y":454,"w":280,"text":"分块记忆","fontSize":36,"fontWeight":820,"color":"#B97855"},
+        {"type":"line","x1":62,"y1":514,"x2":330,"y2":514,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":62,"y":548,"w":280,"text":"面对较长内容，\n先按照内容之间\n的联系进行拆分。\n\n把复杂信息分成\n容易记忆的小单元。","fontSize":28,"fontWeight":530,"lineHeight":1.48,"color":"#252724"},
+
+        {"type":"text","x":402,"y":398,"w":280,"text":"02","fontSize":34,"fontWeight":800,"color":"#879B82"},
+        {"type":"text","x":402,"y":454,"w":280,"text":"主动回忆","fontSize":36,"fontWeight":820,"color":"#879B82"},
+        {"type":"line","x1":402,"y1":514,"x2":670,"y2":514,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":402,"y":548,"w":280,"text":"看完一段内容后，\n合上书本尝试复述。\n\n想不起来的地方，\n再回到原文检查。\n\n不用熟悉感判断\n自己是否记住。","fontSize":28,"fontWeight":530,"lineHeight":1.43,"color":"#252724"},
+
+        {"type":"text","x":742,"y":398,"w":280,"text":"03","fontSize":34,"fontWeight":800,"color":"#718395"},
+        {"type":"text","x":742,"y":454,"w":280,"text":"间隔复习","fontSize":36,"fontWeight":820,"color":"#718395"},
+        {"type":"line","x1":742,"y1":514,"x2":1010,"y2":514,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":742,"y":548,"w":280,"text":"不要只在当天\n反复背诵。\n\n隔一段时间后，\n再次尝试回忆。\n\n重点复习那些\n容易遗忘的部分。","fontSize":28,"fontWeight":530,"lineHeight":1.43,"color":"#252724"},
+
+        {"type":"textBox","x":90,"y":1050,"w":900,"minHeight":150,"paddingX":36,"paddingY":18,"text":"背诵的关键，不是看了多少遍，\n而是能否在需要的时候把知识提取出来。","fontSize":32,"fontWeight":780,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "理解：重点是建立知识之间的联系",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":80,"y":238,"w":420,"text":"记住一个概念的定义","fontSize":32,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"text","x":495,"y":222,"w":90,"text":"≠","fontSize":58,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":580,"y":238,"w":420,"text":"真正理解这个概念","fontSize":32,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"text","x":100,"y":316,"w":880,"text":"真正的理解，是知道它是什么意思、为什么成立，以及在什么情况下适用。","fontSize":29,"fontWeight":560,"color":"#565A55","align":"center"},
+        {"type":"line","x1":80,"y1":378,"x2":1000,"y2":378,"stroke":"#718395","strokeWidth":2.5,"opacity":0.68},
+        {"type":"text","x":80,"y":404,"w":920,"text":"理解的三个证据","fontSize":30,"fontWeight":760,"color":"#718395","align":"center","letterSpacing":3},
+
+        {"type":"text","x":72,"y":482,"w":90,"text":"01","fontSize":34,"fontWeight":800,"color":"#B97855"},
+        {"type":"text","x":175,"y":478,"w":300,"text":"用自己的话解释","fontSize":35,"fontWeight":800,"color":"#B97855"},
+        {"type":"text","x":520,"y":474,"w":480,"text":"离开教材，也能重新说明概念；\n不知道怎么表达，说明理解可能还不充分。","fontSize":28,"fontWeight":540,"lineHeight":1.42,"color":"#252724"},
+        {"type":"line","x1":72,"y1":612,"x2":1008,"y2":612,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":72,"y":656,"w":90,"text":"02","fontSize":34,"fontWeight":800,"color":"#879B82"},
+        {"type":"text","x":175,"y":652,"w":300,"text":"联系具体例子","fontSize":35,"fontWeight":800,"color":"#879B82"},
+        {"type":"text","x":520,"y":640,"w":480,"text":"让抽象知识落到现实情境。\n例如：蒸发 → 湿衣服晾干，\n理解液体变成气体的过程。","fontSize":28,"fontWeight":540,"lineHeight":1.42,"color":"#252724"},
+        {"type":"line","x1":72,"y1":798,"x2":1008,"y2":798,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":72,"y":842,"w":90,"text":"03","fontSize":34,"fontWeight":800,"color":"#718395"},
+        {"type":"text","x":175,"y":838,"w":300,"text":"对比正例和反例","fontSize":35,"fontWeight":800,"color":"#718395"},
+        {"type":"text","x":520,"y":826,"w":480,"text":"既看什么情况符合，也看什么情况不符合，\n通过比较弄清关键特征和适用边界。","fontSize":28,"fontWeight":540,"lineHeight":1.42,"color":"#252724"},
+
+        {"type":"textBox","x":90,"y":1020,"w":900,"minHeight":150,"paddingX":36,"paddingY":18,"text":"理解不是记住一句定义，\n而是能够解释、举例和辨析。","fontSize":33,"fontWeight":780,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "练习：重点是把知识转化为解决问题的能力",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":80,"y":248,"w":420,"text":"听懂老师的讲解","fontSize":32,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"text","x":495,"y":232,"w":90,"text":"≠","fontSize":58,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":580,"y":248,"w":420,"text":"能独立解决问题","fontSize":32,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"line","x1":116,"y1":364,"x2":116,"y2":1006,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":55,"y":344,"w":90,"text":"01","fontSize":35,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":175,"y":342,"w":820,"text":"先分析示范过程","fontSize":37,"fontWeight":820,"color":"#B97855"},
+        {"type":"text","x":175,"y":402,"w":820,"text":"刚接触新题型时，不必急着大量刷题。\n先研究一道完整例题，弄清每一步为什么这样做，\n思考解题思路是如何形成的。","fontSize":29,"fontWeight":540,"lineHeight":1.44,"color":"#252724"},
+        {"type":"line","x1":175,"y1":552,"x2":1000,"y2":552,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"arrow","x1":116,"y1":538,"x2":116,"y2":588,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":55,"y":596,"w":90,"text":"02","fontSize":35,"fontWeight":820,"color":"#879B82"},
+        {"type":"text","x":175,"y":594,"w":820,"text":"尝试独立解决","fontSize":37,"fontWeight":820,"color":"#879B82"},
+        {"type":"text","x":175,"y":654,"w":820,"text":"看懂例题后，合上答案，自己完成一道类似问题。\n重点不是照搬步骤，而是独立判断、选择方法并完成解答。","fontSize":29,"fontWeight":540,"lineHeight":1.44,"color":"#252724"},
+        {"type":"line","x1":175,"y1":790,"x2":1000,"y2":790,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"arrow","x1":116,"y1":776,"x2":116,"y2":826,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":55,"y":834,"w":90,"text":"03","fontSize":35,"fontWeight":820,"color":"#718395"},
+        {"type":"text","x":175,"y":832,"w":820,"text":"通过反馈和变式改进","fontSize":37,"fontWeight":820,"color":"#718395"},
+        {"type":"text","x":175,"y":892,"w":820,"text":"不只关注答案对不对，还要分析错误发生在哪里。\n再改变题目中的条件或情境，检验能否灵活运用。","fontSize":29,"fontWeight":540,"lineHeight":1.44,"color":"#252724"},
+
+        {"type":"textBox","x":90,"y":1080,"w":900,"minHeight":150,"paddingX":36,"paddingY":18,"text":"练习的关键，不是重复完成相同的任务，\n而是逐渐提高独立解决问题的能力。","fontSize":32,"fontWeight":780,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":28}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "如何判断自己应该采用哪种学习方法？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":60,"y":252,"w":370,"text":"学习中的表现","fontSize":30,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":510,"y":252,"w":180,"text":"可能问题","fontSize":30,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":760,"y":252,"w":260,"text":"对应做法","fontSize":30,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"line","x1":60,"y1":304,"x2":1020,"y2":304,"stroke":"#718395","strokeWidth":2.5},
+
+        {"type":"text","x":60,"y":342,"w":370,"text":"看着书觉得熟悉，\n合上书就想不起来","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#252724"},
+        {"type":"arrow","x1":445,"y1":392,"x2":495,"y2":392,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":520,"y":350,"w":170,"text":"知识提取\n不足","fontSize":29,"fontWeight":720,"lineHeight":1.42,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":700,"y1":392,"x2":745,"y2":392,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":770,"y":342,"w":250,"text":"主动回忆\n＋间隔复习","fontSize":29,"fontWeight":720,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":60,"y1":480,"x2":1020,"y2":480,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":60,"y":518,"w":370,"text":"能够背出定义，\n却说不清是什么意思","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#252724"},
+        {"type":"arrow","x1":445,"y1":568,"x2":495,"y2":568,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":520,"y":526,"w":170,"text":"理解不够\n充分","fontSize":29,"fontWeight":720,"lineHeight":1.42,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":700,"y1":568,"x2":745,"y2":568,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":770,"y":518,"w":250,"text":"自己解释\n＋寻找正反例","fontSize":29,"fontWeight":720,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":60,"y1":656,"x2":1020,"y2":656,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":60,"y":694,"w":370,"text":"能够解释知识，\n却不知道怎么解决问题","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#252724"},
+        {"type":"arrow","x1":445,"y1":744,"x2":495,"y2":744,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":520,"y":702,"w":170,"text":"应用能力\n不足","fontSize":29,"fontWeight":720,"lineHeight":1.42,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":700,"y1":744,"x2":745,"y2":744,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":770,"y":694,"w":250,"text":"分析例题\n＋独立练习","fontSize":29,"fontWeight":720,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":60,"y1":832,"x2":1020,"y2":832,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":60,"y":870,"w":370,"text":"熟悉的题目会做，\n稍微改变条件就不会","fontSize":29,"fontWeight":680,"lineHeight":1.42,"color":"#252724"},
+        {"type":"arrow","x1":445,"y1":920,"x2":495,"y2":920,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":520,"y":878,"w":170,"text":"知识迁移\n不足","fontSize":29,"fontWeight":720,"lineHeight":1.42,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":700,"y1":920,"x2":745,"y2":920,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":770,"y":870,"w":250,"text":"增加变式练习\n在不同情境中运用","fontSize":28,"fontWeight":720,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":60,"y1":1008,"x2":1020,"y2":1008,"stroke":"#718395","strokeWidth":2.5},
+
+        {"type":"text","x":90,"y":1050,"w":900,"text":"不要一遇到学习困难，就简单归结为自己不够努力。","fontSize":30,"fontWeight":620,"color":"#565A55","align":"center"},
+        {"type":"textBox","x":120,"y":1110,"w":840,"minHeight":116,"text":"先找到具体问题，再选择对应的方法。","fontSize":34,"fontWeight":800,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "三种学习方式，其实是相互联系的",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":80,"text":"06","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+        {"type":"text","x":100,"y":238,"w":880,"text":"以学习一个新的数学公式为例","fontSize":31,"fontWeight":700,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":60,"y":312,"w":430,"h":290,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":95,"y":340,"w":360,"text":"理解","fontSize":40,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":105,"y1":400,"x2":445,"y2":400,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":95,"y":430,"w":360,"text":"公式是什么意思？\n为什么成立？\n每个符号代表什么？","fontSize":29,"fontWeight":560,"lineHeight":1.48,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":590,"y":312,"w":430,"h":290,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":625,"y":340,"w":360,"text":"记忆","fontSize":40,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":635,"y1":400,"x2":975,"y2":400,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":625,"y":448,"w":360,"text":"能够准确写出公式\n记住其中的关键条件","fontSize":29,"fontWeight":560,"lineHeight":1.52,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":275,"y1":602,"x2":275,"y2":650,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":805,"y1":602,"x2":805,"y2":650,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":275,"y1":650,"x2":805,"y2":650,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":650,"x2":540,"y2":704,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":190,"y":720,"w":700,"h":220,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":28},
+        {"type":"text","x":235,"y":748,"w":610,"text":"练习","fontSize":40,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":250,"y1":808,"x2":830,"y2":808,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":235,"y":838,"w":610,"text":"遇到不同题目，能判断什么时候使用公式，\n并独立完成解题。","fontSize":30,"fontWeight":600,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"text","x":100,"y":986,"w":880,"text":"理解知识时，需要一定的记忆基础；\n运用知识时，既需要理解，也需要准确提取相关知识。","fontSize":30,"fontWeight":600,"lineHeight":1.46,"color":"#565A55","align":"center"},
+        {"type":"textBox","x":90,"y":1100,"w":900,"minHeight":150,"paddingX":36,"paddingY":18,"text":"三者不是互相替代的关系，\n而是共同服务于学习目标。","fontSize":33,"fontWeight":800,"lineHeight":1.45,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":28}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "学习，不是找到一种方法，\n然后用它解决所有问题。",
+      "titleSize": 47,
+      "elements": [
+        {"type":"textBox","x":280,"y":282,"w":520,"minHeight":84,"text":"当学习效果不理想时","fontSize":34,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":540,"y1":366,"x2":540,"y2":414,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":190,"y1":414,"x2":890,"y2":414,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":190,"y1":414,"x2":190,"y2":456,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":540,"y1":414,"x2":540,"y2":456,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":890,"y1":414,"x2":890,"y2":456,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":365,"y1":468,"x2":365,"y2":686,"stroke":"#D0C3A9","strokeWidth":2},
+        {"type":"line","x1":715,"y1":468,"x2":715,"y2":686,"stroke":"#D0C3A9","strokeWidth":2},
+
+        {"type":"text","x":55,"y":476,"w":270,"text":"是真的记不住？","fontSize":33,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"text","x":55,"y":548,"w":270,"text":"看着熟悉\n合上书就想不起来","fontSize":28,"fontWeight":560,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":405,"y":476,"w":270,"text":"还是没有理解？","fontSize":33,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"text","x":405,"y":548,"w":270,"text":"能够背出定义\n却说不清它的意思","fontSize":28,"fontWeight":560,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":755,"y":476,"w":270,"text":"还是不能运用？","fontSize":33,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":755,"y":548,"w":270,"text":"能够解释知识\n却无法独立解决问题","fontSize":28,"fontWeight":560,"lineHeight":1.45,"color":"#252724","align":"center"},
+
+        {"type":"line","x1":90,"y1":710,"x2":990,"y2":710,"stroke":"#718395","strokeWidth":2.5,"opacity":0.66},
+        {"type":"text","x":90,"y":748,"w":900,"text":"有些知识需要记忆，有些需要深入理解，\n有些则需要通过反复实践才能真正掌握。","fontSize":30,"fontWeight":620,"lineHeight":1.46,"color":"#565A55","align":"center"},
+        {"type":"text","x":90,"y":858,"w":900,"text":"先弄清楚自己要学会什么，再选择合适的方法。","fontSize":34,"fontWeight":800,"color":"#252724","align":"center"},
+
+        {"type":"textBox","x":60,"y":950,"w":280,"minHeight":88,"text":"看清学习任务","fontSize":31,"fontWeight":780,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":350,"y1":994,"x2":390,"y2":994,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":400,"y":950,"w":280,"minHeight":88,"text":"找到真正问题","fontSize":31,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":690,"y1":994,"x2":730,"y2":994,"stroke":"#B97855","strokeWidth":3.5},
+        {"type":"textBox","x":740,"y":950,"w":280,"minHeight":88,"text":"选择合适方法","fontSize":31,"fontWeight":780,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":100,"y":1090,"w":880,"text":"这也是提高学习效率的重要一步。","fontSize":32,"fontWeight":720,"color":"#718395","align":"center"}
+      ]
+    }
+  ]
+}
