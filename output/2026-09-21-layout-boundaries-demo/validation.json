@@ -1,0 +1,10 @@
+{
+  "valid": true,
+  "scope": "all",
+  "errors": [],
+  "warnings": [
+    "page 1 element text: estimated text may enter the footer or crop area",
+    "page 2 element text: estimated text may enter the footer or crop area",
+    "page 3 element text: estimated text may enter the footer or crop area"
+  ]
+}

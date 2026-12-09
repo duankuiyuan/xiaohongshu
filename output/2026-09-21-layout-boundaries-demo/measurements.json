@@ -1,0 +1,49 @@
+{
+  "canvas": [
+    1080,
+    1440
+  ],
+  "safeArea": [
+    48,
+    68,
+    1032,
+    1350
+  ],
+  "titleTop": {
+    "cover": 156,
+    "learning": 124,
+    "thinking": 124
+  },
+  "margins": {
+    "left": 48,
+    "right": 48,
+    "top": 68,
+    "bottom": 90
+  },
+  "coverTitleToContent": [
+    36,
+    52
+  ],
+  "learningTitleToContent": 32,
+  "thinkingTitleToContent": 56,
+  "withinGroup": [
+    16,
+    24
+  ],
+  "betweenGroups": [
+    24,
+    46
+  ],
+  "textBoxPadding": {
+    "horizontal": 18,
+    "vertical": 10
+  },
+  "twoLineBox": {
+    "height": 102.28,
+    "actualVerticalPadding": 10
+  },
+  "singleLineBox": {
+    "height": 68,
+    "actualVerticalPadding": 17.0
+  }
+}
