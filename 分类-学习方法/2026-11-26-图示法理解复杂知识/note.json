@@ -1,0 +1,499 @@
+{
+  "meta": {
+    "topic": "用图示法理解复杂知识",
+    "publishTitle": "怎样用图示法帮助自己理解复杂知识？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "把零散知识点之间的分类、过程、因果与概念联系呈现出来，形成清晰的知识结构"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "怎样用图示法\n帮助自己理解复杂知识？",
+      "titleSize": 68,
+      "subtitle": "把零散的知识点，变成清晰的知识结构。",
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"rect","x":310,"y":432,"w":460,"h":112,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":340,"y":450,"w":400,"text":"零散知识点","fontSize":39,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"line","x1":360,"y1":498,"x2":720,"y2":498,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":340,"y":510,"w":400,"text":"概念 · 过程 · 原因 · 结果","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":540,"y1":544,"x2":540,"y2":596,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"text","x":80,"y":606,"w":300,"text":"判断知识关系","fontSize":30,"fontWeight":760,"color":"#879B82","align":"center","letterSpacing":2},
+        {"type":"text","x":700,"y":606,"w":300,"text":"选择对应图示","fontSize":30,"fontWeight":760,"color":"#B97855","align":"center","letterSpacing":2},
+        {"type":"line","x1":400,"y1":626,"x2":680,"y2":626,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"rect","x":90,"y":674,"w":260,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":110,"y":692,"w":220,"text":"分类关系","fontSize":32,"fontWeight":740,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":370,"y1":713,"x2":710,"y2":713,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":430,"y":668,"w":220,"text":"整体 → 部分","fontSize":28,"fontWeight":500,"color":"#718395","align":"center"},
+        {"type":"rect","x":730,"y":674,"w":260,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":750,"y":692,"w":220,"text":"层级图","fontSize":32,"fontWeight":740,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":90,"y":796,"w":260,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":110,"y":814,"w":220,"text":"过程关系","fontSize":32,"fontWeight":740,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":370,"y1":835,"x2":710,"y2":835,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":430,"y":790,"w":220,"text":"开始 → 结果","fontSize":28,"fontWeight":500,"color":"#718395","align":"center"},
+        {"type":"rect","x":730,"y":796,"w":260,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":750,"y":814,"w":220,"text":"流程图","fontSize":32,"fontWeight":740,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":90,"y":918,"w":260,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":110,"y":936,"w":220,"text":"因果关系","fontSize":32,"fontWeight":740,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":370,"y1":957,"x2":710,"y2":957,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":430,"y":912,"w":220,"text":"因素 → 结果","fontSize":28,"fontWeight":500,"color":"#718395","align":"center"},
+        {"type":"rect","x":730,"y":918,"w":260,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":750,"y":936,"w":220,"text":"因果关系图","fontSize":30,"fontWeight":740,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":90,"y":1040,"w":260,"h":78,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":110,"y":1058,"w":220,"text":"概念联系","fontSize":32,"fontWeight":740,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":370,"y1":1079,"x2":710,"y2":1079,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":430,"y":1034,"w":220,"text":"概念 ↔ 概念","fontSize":28,"fontWeight":500,"color":"#718395","align":"center"},
+        {"type":"rect","x":730,"y":1040,"w":260,"h":78,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":18},
+        {"type":"text","x":750,"y":1058,"w":220,"text":"概念关系图","fontSize":30,"fontWeight":740,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":540,"y1":1132,"x2":540,"y2":1176,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":260,"y":1192,"w":560,"h":106,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":24},
+        {"type":"text","x":300,"y":1210,"w":480,"text":"形成清晰的知识结构","fontSize":40,"fontWeight":790,"color":"#252724","align":"center"},
+        {"type":"text","x":300,"y":1258,"w":480,"text":"看见知识点之间的联系","fontSize":28,"fontWeight":500,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么学了很多知识，还是容易混乱？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"text","x":70,"y":225,"w":72,"text":"01","fontSize":30,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":155,"y1":230,"x2":155,"y2":302,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":185,"y":224,"w":810,"text":"一个个知识点单独看，都能理解","fontSize":35,"fontWeight":700,"color":"#252724"},
+        {"type":"text","x":185,"y":272,"w":810,"text":"但几个知识点放在一起，就不知道有什么联系","fontSize":29,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"text","x":70,"y":350,"w":72,"text":"02","fontSize":30,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":155,"y1":355,"x2":155,"y2":427,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":185,"y":349,"w":810,"text":"学完一章，记住了不少内容","fontSize":35,"fontWeight":700,"color":"#252724"},
+        {"type":"text","x":185,"y":397,"w":810,"text":"却说不清整个知识体系是怎样组成的","fontSize":29,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"text","x":70,"y":475,"w":72,"text":"03","fontSize":30,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":155,"y1":480,"x2":155,"y2":552,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":185,"y":474,"w":810,"text":"知识点像散落的信息","fontSize":35,"fontWeight":700,"color":"#252724"},
+        {"type":"text","x":185,"y":522,"w":810,"text":"彼此之间还没有形成能够解释的结构","fontSize":29,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"line","x1":105,"y1":600,"x2":290,"y2":600,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":105,"y1":600,"x2":105,"y2":560,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":600,"x2":540,"y2":560,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":975,"y1":600,"x2":790,"y2":600,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":975,"y1":600,"x2":975,"y2":560,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":290,"y1":600,"x2":790,"y2":600,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":600,"x2":540,"y2":656,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":100,"y":676,"w":880,"h":200,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":26},
+        {"type":"text","x":140,"y":704,"w":800,"text":"一种可能是","fontSize":29,"fontWeight":720,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":170,"y1":752,"x2":910,"y2":752,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":130,"y":774,"w":820,"text":"我们记住了知识点\n却没有真正理清它们之间的关系","fontSize":36,"fontWeight":760,"lineHeight":1.38,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":540,"y1":894,"x2":540,"y2":930,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":120,"y":950,"w":840,"text":"图示法","fontSize":46,"fontWeight":800,"color":"#879B82","align":"center","letterSpacing":3},
+        {"type":"text","x":110,"y":1018,"w":860,"text":"把看不见的知识关系\n通过图形和线条呈现出来","fontSize":37,"fontWeight":740,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":200,"y1":1146,"x2":880,"y2":1146,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":120,"y":1180,"w":840,"text":"它不是为了让笔记更漂亮\n而是帮助我们建立知识结构","fontSize":32,"fontWeight":650,"lineHeight":1.42,"color":"#565A55","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "不同的知识关系，应该使用不同的图示",
+      "titleSize": 48,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"line","x1":540,"y1":218,"x2":540,"y2":1152,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"line","x1":60,"y1":675,"x2":1020,"y2":675,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":218,"w":420,"text":"1. 层级图","fontSize":34,"fontWeight":780,"color":"#879B82"},
+        {"type":"text","x":70,"y":262,"w":420,"text":"整体分成部分，再展开具体内容","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"rect","x":190,"y":310,"w":180,"h":58,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":15},
+        {"type":"text","x":205,"y":323,"w":150,"text":"知识体系","fontSize":28,"fontWeight":740,"color":"#252724","align":"center"},
+        {"type":"line","x1":280,"y1":368,"x2":280,"y2":394,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":165,"y1":394,"x2":405,"y2":394,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":165,"y1":394,"x2":165,"y2":410,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":405,"y1":394,"x2":405,"y2":410,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":90,"y":410,"w":150,"h":54,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":14},
+        {"type":"text","x":105,"y":421,"w":120,"text":"主题A","fontSize":28,"fontWeight":680,"color":"#252724","align":"center"},
+        {"type":"rect","x":330,"y":410,"w":150,"h":54,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":14},
+        {"type":"text","x":345,"y":421,"w":120,"text":"主题B","fontSize":28,"fontWeight":680,"color":"#252724","align":"center"},
+        {"type":"line","x1":165,"y1":464,"x2":165,"y2":490,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":110,"y1":490,"x2":235,"y2":490,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":110,"y1":490,"x2":110,"y2":515,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":235,"y1":490,"x2":235,"y2":515,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":405,"y1":464,"x2":405,"y2":490,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":355,"y1":490,"x2":475,"y2":490,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":355,"y1":490,"x2":355,"y2":515,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":475,"y1":490,"x2":475,"y2":515,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"rect","x":55,"y":515,"w":110,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":13},
+        {"type":"text","x":65,"y":525,"w":90,"text":"要点1","fontSize":28,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"rect","x":180,"y":515,"w":110,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":13},
+        {"type":"text","x":190,"y":525,"w":90,"text":"要点2","fontSize":28,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"rect","x":300,"y":515,"w":110,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":13},
+        {"type":"text","x":310,"y":525,"w":90,"text":"要点3","fontSize":28,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"rect","x":420,"y":515,"w":110,"h":52,"fill":"none","stroke":"#879B82","strokeWidth":2,"radius":13},
+        {"type":"text","x":430,"y":525,"w":90,"text":"要点4","fontSize":28,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"text","x":80,"y":604,"w":430,"text":"一对多，按层级向下展开","fontSize":28,"fontWeight":700,"color":"#879B82","align":"center"},
+
+        {"type":"text","x":580,"y":218,"w":420,"text":"2. 流程图","fontSize":34,"fontWeight":780,"color":"#718395"},
+        {"type":"text","x":580,"y":262,"w":420,"text":"按步骤推进，也能根据条件分支","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"rect","x":605,"y":300,"w":210,"h":50,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":620,"y":309,"w":180,"text":"提出问题","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":710,"y1":350,"x2":710,"y2":366,"stroke":"#718395","strokeWidth":3},
+        {"type":"rect","x":605,"y":370,"w":210,"h":50,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":620,"y":379,"w":180,"text":"查找资料","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":710,"y1":420,"x2":710,"y2":428,"stroke":"#718395","strokeWidth":3},
+        {"type":"path","d":"M 710 430 L 830 475 L 710 520 L 590 475 Z","fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":605,"y":456,"w":210,"text":"资料是否足够？","fontSize":28,"fontWeight":740,"color":"#252724","align":"center"},
+        {"type":"text","x":720,"y":516,"w":50,"text":"是","fontSize":28,"fontWeight":740,"color":"#879B82","align":"center"},
+        {"type":"text","x":830,"y":435,"w":50,"text":"否","fontSize":28,"fontWeight":740,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":710,"y1":520,"x2":710,"y2":536,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":830,"y1":475,"x2":866,"y2":475,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":625,"y":540,"w":170,"h":50,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":640,"y":549,"w":140,"text":"整理关系","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"rect","x":870,"y":450,"w":150,"h":50,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":880,"y":459,"w":130,"text":"继续查找","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":710,"y1":590,"x2":710,"y2":604,"stroke":"#879B82","strokeWidth":3},
+        {"type":"rect","x":625,"y":608,"w":170,"h":44,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":640,"y":614,"w":140,"text":"形成解释","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"line","x1":1020,"y1":475,"x2":1020,"y2":395,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"arrow","x1":1020,"y1":395,"x2":815,"y2":395,"stroke":"#B97855","strokeWidth":2.5},
+
+        {"type":"text","x":70,"y":704,"w":420,"text":"3. 因果关系图","fontSize":34,"fontWeight":780,"color":"#B97855"},
+        {"type":"text","x":70,"y":748,"w":420,"text":"多个原因汇聚，经机制产生结果","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"rect","x":55,"y":815,"w":165,"h":56,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":70,"y":827,"w":135,"text":"原因A","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"rect","x":300,"y":815,"w":165,"h":56,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":315,"y":827,"w":135,"text":"原因B","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":138,"y1":871,"x2":215,"y2":920,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":383,"y1":871,"x2":315,"y2":920,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":155,"y":920,"w":220,"h":62,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":16},
+        {"type":"text","x":175,"y":935,"w":180,"text":"作用机制","fontSize":29,"fontWeight":740,"color":"#252724","align":"center"},
+        {"type":"line","x1":265,"y1":982,"x2":265,"y2":1018,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":135,"y1":1018,"x2":395,"y2":1018,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":135,"y1":1018,"x2":135,"y2":1064,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":395,"y1":1018,"x2":395,"y2":1064,"stroke":"#B97855","strokeWidth":3},
+        {"type":"rect","x":55,"y":1068,"w":160,"h":56,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":70,"y":1080,"w":130,"text":"结果1","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"rect","x":315,"y":1068,"w":160,"h":56,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":330,"y":1080,"w":130,"text":"结果2","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"text","x":55,"y":1138,"w":450,"text":"看清原因、机制与结果","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":580,"y":704,"w":420,"text":"4. 概念关系图","fontSize":34,"fontWeight":780,"color":"#879B82"},
+        {"type":"text","x":580,"y":748,"w":420,"text":"多个概念形成带关系词的网络","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"rect","x":585,"y":820,"w":150,"h":58,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":600,"y":833,"w":120,"text":"概念A","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"rect","x":865,"y":820,"w":150,"h":58,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":880,"y":833,"w":120,"text":"概念B","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"rect","x":585,"y":1030,"w":150,"h":58,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":600,"y":1043,"w":120,"text":"概念C","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"rect","x":865,"y":1030,"w":150,"h":58,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":14},
+        {"type":"text","x":880,"y":1043,"w":120,"text":"概念D","fontSize":28,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":735,"y1":849,"x2":865,"y2":849,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":745,"y":785,"w":110,"text":"影响","fontSize":28,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":660,"y1":878,"x2":660,"y2":1030,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":555,"y":930,"w":90,"text":"包含","fontSize":28,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":940,"y1":878,"x2":940,"y2":1030,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":945,"y":930,"w":80,"text":"依赖","fontSize":28,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":735,"y1":1059,"x2":865,"y2":1059,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":745,"y":1096,"w":110,"text":"转化","fontSize":28,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":865,"y1":878,"x2":735,"y2":1030,"stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"8 6"},
+        {"type":"text","x":750,"y":910,"w":100,"text":"关联","fontSize":28,"fontWeight":650,"color":"#B97855","align":"center"},
+        {"type":"text","x":570,"y":1138,"w":460,"text":"重点是说清每条关系","fontSize":28,"fontWeight":700,"color":"#879B82","align":"center"},
+
+        {"type":"line","x1":150,"y1":1180,"x2":930,"y2":1180,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":100,"y":1204,"w":880,"text":"先判断知识之间是什么关系","fontSize":37,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":1252,"x2":540,"y2":1288,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":100,"y":1288,"w":880,"text":"再决定使用什么图示","fontSize":37,"fontWeight":780,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "怎样画出一张真正有用的知识图示？",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"rect","x":66,"y":222,"w":82,"h":64,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":66,"y":236,"w":82,"text":"01","fontSize":29,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":180,"y":220,"w":820,"text":"明确自己想理解什么","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":180,"y":267,"w":820,"text":"分类、过程，还是概念之间的联系？","fontSize":29,"fontWeight":450,"color":"#565A55"},
+        {"type":"arrow","x1":107,"y1":292,"x2":107,"y2":340,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":66,"y":352,"w":82,"h":64,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":66,"y":366,"w":82,"text":"02","fontSize":29,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"text","x":180,"y":350,"w":820,"text":"提取核心知识点","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":180,"y":397,"w":820,"text":"抓住最重要的概念和信息，不把整段文字搬上去","fontSize":29,"fontWeight":450,"color":"#565A55"},
+        {"type":"arrow","x1":107,"y1":422,"x2":107,"y2":470,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"rect","x":66,"y":482,"w":82,"h":64,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":66,"y":496,"w":82,"text":"03","fontSize":29,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"text","x":180,"y":480,"w":820,"text":"找出知识点之间的关系","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":180,"y":530,"w":390,"text":"谁包含谁？","fontSize":29,"fontWeight":650,"color":"#252724"},
+        {"type":"text","x":600,"y":530,"w":390,"text":"谁先发生，谁后发生？","fontSize":29,"fontWeight":650,"color":"#252724"},
+        {"type":"text","x":180,"y":580,"w":390,"text":"什么因素影响什么结果？","fontSize":29,"fontWeight":650,"color":"#252724"},
+        {"type":"text","x":600,"y":580,"w":390,"text":"两个概念有什么联系？","fontSize":29,"fontWeight":650,"color":"#252724"},
+        {"type":"line","x1":180,"y1":630,"x2":980,"y2":630,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":180,"y":654,"w":800,"text":"包含 · 导致 · 依赖 · 转化 · 影响","fontSize":31,"fontWeight":740,"color":"#B97855","align":"center","letterSpacing":2},
+        {"type":"arrow","x1":107,"y1":692,"x2":107,"y2":742,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"rect","x":66,"y":754,"w":82,"h":64,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":66,"y":768,"w":82,"text":"04","fontSize":29,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":180,"y":752,"w":820,"text":"选择合适的图示结构","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":180,"y":799,"w":820,"text":"根据关系选图，先搭主体结构，再补必要细节","fontSize":29,"fontWeight":450,"color":"#565A55"},
+        {"type":"arrow","x1":107,"y1":824,"x2":107,"y2":874,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"rect","x":66,"y":886,"w":82,"h":64,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":16},
+        {"type":"text","x":66,"y":900,"w":82,"text":"05","fontSize":29,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"text","x":180,"y":884,"w":820,"text":"通过图示检查自己的理解","fontSize":35,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":180,"y":936,"w":800,"text":"不看教材，只看图示，试着解释知识的组成、过程和原理","fontSize":29,"fontWeight":450,"color":"#565A55"},
+
+        {"type":"line","x1":180,"y1":1025,"x2":900,"y2":1025,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":900,"y1":1025,"x2":980,"y2":1025,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":140,"y":1062,"w":800,"text":"某个环节解释不清楚","fontSize":35,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":540,"y1":1118,"x2":540,"y2":1162,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":120,"y":1180,"w":840,"text":"说明这里还需要进一步理解","fontSize":39,"fontWeight":790,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用一个具体例子，看看怎样把文字变成图示",
+      "titleSize": 46,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"text","x":70,"y":218,"w":410,"text":"教材里的零散信息","fontSize":32,"fontWeight":760,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":100,"y1":264,"x2":450,"y2":264,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":80,"y":300,"w":120,"text":"水","fontSize":36,"fontWeight":780,"color":"#879B82"},
+        {"type":"text","x":190,"y":304,"w":300,"text":"根吸收，运输到叶片","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"line","x1":80,"y1":356,"x2":480,"y2":356,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":382,"w":160,"text":"二氧化碳","fontSize":34,"fontWeight":780,"color":"#718395"},
+        {"type":"text","x":235,"y":386,"w":255,"text":"通过气孔进入","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"line","x1":80,"y1":438,"x2":480,"y2":438,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":464,"w":120,"text":"光照","fontSize":36,"fontWeight":780,"color":"#B97855"},
+        {"type":"text","x":190,"y":468,"w":300,"text":"提供能量","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"line","x1":80,"y1":520,"x2":480,"y2":520,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":546,"w":160,"text":"叶绿体","fontSize":36,"fontWeight":780,"color":"#879B82"},
+        {"type":"text","x":235,"y":550,"w":255,"text":"反应发生的场所","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"line","x1":80,"y1":602,"x2":480,"y2":602,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":80,"y":628,"w":120,"text":"产物","fontSize":36,"fontWeight":780,"color":"#718395"},
+        {"type":"text","x":190,"y":632,"w":300,"text":"有机物和氧气","fontSize":28,"fontWeight":500,"color":"#565A55"},
+
+        {"type":"arrow","x1":505,"y1":500,"x2":575,"y2":500,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":490,"y":448,"w":100,"text":"找关系","fontSize":28,"fontWeight":720,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":600,"y":218,"w":410,"text":"分析它们之间的关系","fontSize":32,"fontWeight":760,"color":"#879B82","align":"center","letterSpacing":2},
+        {"type":"line","x1":630,"y1":264,"x2":980,"y2":264,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":620,"y":302,"w":340,"text":"水 ＋ 二氧化碳","fontSize":35,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":620,"y":352,"w":340,"text":"都是光合作用的原料","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"line","x1":660,"y1":403,"x2":920,"y2":403,"stroke":"#879B82","strokeWidth":2},
+
+        {"type":"text","x":620,"y":438,"w":340,"text":"光照 ＋ 叶绿体","fontSize":35,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":620,"y":480,"w":340,"text":"一个提供能量\n一个提供场所","fontSize":28,"fontWeight":500,"lineHeight":1.35,"color":"#565A55","align":"center"},
+        {"type":"line","x1":660,"y1":570,"x2":920,"y2":570,"stroke":"#718395","strokeWidth":2},
+
+        {"type":"text","x":620,"y":600,"w":340,"text":"有机物 ＋ 氧气","fontSize":35,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"text","x":620,"y":650,"w":340,"text":"是光合作用的产物","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":90,"y1":736,"x2":990,"y2":736,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":130,"y":780,"w":820,"text":"如果只是把这些内容抄在笔记里","fontSize":34,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"text","x":130,"y":832,"w":820,"text":"得到的仍然是一组零散信息","fontSize":30,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":540,"y1":888,"x2":540,"y2":936,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":100,"y":956,"w":880,"text":"不是继续抄写","fontSize":34,"fontWeight":680,"color":"#718395","align":"center"},
+        {"type":"text","x":100,"y":1016,"w":880,"text":"而是判断每项信息在反应中扮演什么角色","fontSize":39,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"line","x1":170,"y1":1084,"x2":910,"y2":1084,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":120,"y":1122,"w":840,"text":"原料 · 条件 · 场所 · 结果","fontSize":41,"fontWeight":790,"color":"#879B82","align":"center","letterSpacing":3},
+        {"type":"text","x":120,"y":1198,"w":840,"text":"关系被找出来，知识结构才逐渐清晰","fontSize":31,"fontWeight":650,"color":"#565A55","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "把知识关系转化成图示",
+      "titleSize": 54,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"text","x":70,"y":224,"w":250,"text":"原料输入","fontSize":29,"fontWeight":740,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"text","x":415,"y":224,"w":250,"text":"反应中心","fontSize":29,"fontWeight":740,"color":"#879B82","align":"center","letterSpacing":2},
+        {"type":"text","x":760,"y":224,"w":250,"text":"产物输出","fontSize":29,"fontWeight":740,"color":"#B97855","align":"center","letterSpacing":2},
+
+        {"type":"rect","x":70,"y":340,"w":250,"h":120,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":90,"y":360,"w":210,"text":"水","fontSize":36,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"line","x1":105,"y1":408,"x2":285,"y2":408,"stroke":"#879B82","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":90,"y":418,"w":210,"text":"根吸收","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":320,"y1":400,"x2":400,"y2":520,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"rect","x":70,"y":610,"w":250,"h":120,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":90,"y":630,"w":210,"text":"二氧化碳","fontSize":34,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"line","x1":105,"y1":678,"x2":285,"y2":678,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":90,"y":688,"w":210,"text":"气孔进入","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":320,"y1":670,"x2":400,"y2":550,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":400,"y":455,"w":280,"h":180,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":430,"y":490,"w":220,"text":"光合作用","fontSize":42,"fontWeight":800,"color":"#252724","align":"center"},
+        {"type":"line","x1":440,"y1":552,"x2":640,"y2":552,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":415,"y":570,"w":250,"text":"把原料转化为产物","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+
+        {"type":"rect","x":420,"y":292,"w":240,"h":92,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"strokeDasharray":"8 6","radius":20},
+        {"type":"text","x":440,"y":304,"w":200,"text":"条件：光照","fontSize":32,"fontWeight":740,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":540,"y1":384,"x2":540,"y2":447,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 6"},
+
+        {"type":"rect","x":420,"y":710,"w":240,"h":92,"fill":"none","stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"8 6","radius":20},
+        {"type":"text","x":440,"y":722,"w":200,"text":"场所：叶绿体","fontSize":31,"fontWeight":740,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":540,"y1":710,"x2":540,"y2":644,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+
+        {"type":"arrow","x1":680,"y1":520,"x2":760,"y2":400,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":760,"y":340,"w":250,"h":120,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":780,"y":360,"w":210,"text":"有机物","fontSize":36,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"line","x1":795,"y1":408,"x2":975,"y2":408,"stroke":"#B97855","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":780,"y":418,"w":210,"text":"储存能量","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+
+        {"type":"arrow","x1":680,"y1":550,"x2":760,"y2":670,"stroke":"#B97855","strokeWidth":4},
+        {"type":"rect","x":760,"y":610,"w":250,"h":120,"fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":22},
+        {"type":"text","x":780,"y":630,"w":210,"text":"氧气","fontSize":36,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"line","x1":795,"y1":678,"x2":975,"y2":678,"stroke":"#B97855","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":780,"y":688,"w":210,"text":"释放","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":90,"y1":855,"x2":990,"y2":855,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":80,"y":892,"w":210,"text":"原料","fontSize":29,"fontWeight":740,"color":"#879B82","align":"center"},
+        {"type":"text","x":300,"y":892,"w":210,"text":"条件","fontSize":29,"fontWeight":740,"color":"#B97855","align":"center"},
+        {"type":"text","x":520,"y":892,"w":210,"text":"场所","fontSize":29,"fontWeight":740,"color":"#718395","align":"center"},
+        {"type":"text","x":740,"y":892,"w":270,"text":"结果","fontSize":29,"fontWeight":740,"color":"#B97855","align":"center"},
+        {"type":"text","x":70,"y":938,"w":230,"text":"水、二氧化碳","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"text","x":290,"y":938,"w":230,"text":"光照","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"text","x":510,"y":938,"w":230,"text":"叶绿体","fontSize":30,"fontWeight":700,"color":"#252724","align":"center"},
+        {"type":"text","x":730,"y":928,"w":290,"text":"形成有机物\n并释放氧气","fontSize":29,"fontWeight":700,"lineHeight":1.35,"color":"#252724","align":"center"},
+
+        {"type":"rect","x":90,"y":1055,"w":900,"h":190,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"text","x":130,"y":1080,"w":820,"text":"画图时最容易错在哪里？","fontSize":30,"fontWeight":740,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":165,"y1":1128,"x2":915,"y2":1128,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":130,"y":1150,"w":820,"text":"水和二氧化碳应共同指向光合作用\n再由光合作用指向两种产物","fontSize":32,"fontWeight":720,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "图画完了，怎样判断自己是否真正理解？",
+      "titleSize": 47,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"06","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"text","x":80,"y":228,"w":90,"text":"1","fontSize":58,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"line","x1":185,"y1":270,"x2":940,"y2":270,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":190,"y":220,"w":780,"text":"能不能解释每一条连线？","fontSize":38,"fontWeight":780,"color":"#252724"},
+        {"type":"text","x":190,"y":302,"w":780,"text":"不只是知道两个知识点有关联，还要说清它们是什么关系。","fontSize":30,"fontWeight":500,"color":"#565A55"},
+
+        {"type":"arrow","x1":880,"y1":362,"x2":790,"y2":458,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":190,"y":470,"w":90,"text":"2","fontSize":58,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"line","x1":295,"y1":512,"x2":940,"y2":512,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":300,"y":462,"w":680,"text":"能不能不看教材，讲清整个知识？","fontSize":37,"fontWeight":780,"color":"#252724"},
+        {"type":"text","x":300,"y":544,"w":680,"text":"如果只能读图上的文字，却解释不了联系，理解还不够深入。","fontSize":30,"fontWeight":500,"lineHeight":1.4,"color":"#565A55"},
+
+        {"type":"arrow","x1":880,"y1":626,"x2":790,"y2":722,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":300,"y":736,"w":90,"text":"3","fontSize":58,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"line","x1":405,"y1":778,"x2":940,"y2":778,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":410,"y":728,"w":570,"text":"能不能迁移到其他问题？","fontSize":37,"fontWeight":780,"color":"#252724"},
+        {"type":"text","x":410,"y":810,"w":570,"text":"例如：为什么植物需要光照？\n叶片上的气孔为什么与光合作用有关？","fontSize":30,"fontWeight":500,"lineHeight":1.45,"color":"#565A55"},
+
+        {"type":"line","x1":90,"y1":960,"x2":990,"y2":960,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":70,"y":1000,"w":280,"text":"解释连线","fontSize":34,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":350,"y1":1044,"x2":440,"y2":1044,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":400,"y":1000,"w":280,"text":"讲清整体","fontSize":34,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":680,"y1":1044,"x2":750,"y2":1044,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":750,"y":1000,"w":260,"text":"迁移解释","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+
+        {"type":"rect","x":100,"y":1110,"w":880,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"text","x":140,"y":1136,"w":800,"text":"理解的检验","fontSize":29,"fontWeight":720,"color":"#879B82","align":"center","letterSpacing":2},
+        {"type":"line","x1":170,"y1":1182,"x2":910,"y2":1182,"stroke":"#879B82","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":130,"y":1200,"w":820,"text":"能从已有知识出发，解释新的问题","fontSize":34,"fontWeight":760,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "用图示法时，注意避开这几个误区",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":143,"y":68,"w":70,"text":"07","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":3},
+
+        {"type":"text","x":70,"y":218,"w":390,"text":"误区 1｜所有知识都塞进图里","fontSize":30,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":70,"y":266,"w":360,"text":"图示不是教材的缩小版","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"arrow","x1":455,"y1":260,"x2":565,"y2":260,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":590,"y":218,"w":420,"text":"只保留理解核心结构\n所必需的信息","fontSize":32,"fontWeight":740,"lineHeight":1.35,"color":"#879B82","align":"center"},
+        {"type":"line","x1":70,"y1":340,"x2":1010,"y2":340,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":374,"w":390,"text":"误区 2｜只画线，不标关系","fontSize":30,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":70,"y":422,"w":360,"text":"有连线，不等于理解了联系","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"arrow","x1":455,"y1":416,"x2":565,"y2":416,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":590,"y":374,"w":420,"text":"明确标注包含、影响\n导致、依赖等关系","fontSize":32,"fontWeight":740,"lineHeight":1.35,"color":"#718395","align":"center"},
+        {"type":"line","x1":70,"y1":496,"x2":1010,"y2":496,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":530,"w":390,"text":"误区 3｜只追求图形漂亮","fontSize":30,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":70,"y":578,"w":360,"text":"颜色和排版不是学习目标","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"arrow","x1":455,"y1":572,"x2":565,"y2":572,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":590,"y":530,"w":420,"text":"先检查它能不能帮助自己\n解释知识和关系","fontSize":32,"fontWeight":740,"lineHeight":1.35,"color":"#B97855","align":"center"},
+        {"type":"line","x1":70,"y1":652,"x2":1010,"y2":652,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":70,"y":686,"w":390,"text":"误区 4｜照抄现成图示","fontSize":30,"fontWeight":760,"color":"#252724"},
+        {"type":"text","x":70,"y":734,"w":360,"text":"看懂别人的图，不等于自己会组织","fontSize":28,"fontWeight":500,"color":"#565A55"},
+        {"type":"arrow","x1":455,"y1":728,"x2":565,"y2":728,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":590,"y":686,"w":420,"text":"自己提取知识、判断关系\n再组织成结构","fontSize":32,"fontWeight":740,"lineHeight":1.35,"color":"#879B82","align":"center"},
+
+        {"type":"line","x1":120,"y1":836,"x2":960,"y2":836,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":100,"y":876,"w":880,"text":"真正有价值的是构建过程","fontSize":42,"fontWeight":790,"color":"#252724","align":"center"},
+        {"type":"text","x":110,"y":938,"w":860,"text":"提取知识 → 判断关系 → 组织结构","fontSize":34,"fontWeight":740,"color":"#718395","align":"center","letterSpacing":2},
+
+        {"type":"rect","x":90,"y":1025,"w":900,"h":270,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":26},
+        {"type":"text","x":130,"y":1052,"w":820,"text":"研究提示","fontSize":29,"fontWeight":720,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"line","x1":160,"y1":1098,"x2":920,"y2":1098,"stroke":"#718395","strokeWidth":2,"opacity":0.52},
+        {"type":"text","x":125,"y":1120,"w":830,"text":"一项元分析显示：在各自对照条件下\n自己构建概念图的平均学习收益\n高于只学习现成概念图","fontSize":30,"fontWeight":700,"lineHeight":1.38,"color":"#252724","align":"center"},
+        {"type":"text","x":130,"y":1236,"w":820,"text":"这是平均结果，不表示所有情境下都必然如此","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "理解知识，不只是记住知识点\n更重要的是看见它们之间的关系",
+      "titleSize": 45,
+      "elements": [
+        {"type":"text","x":90,"y":268,"w":240,"text":"组成部分","fontSize":34,"fontWeight":760,"color":"#879B82","align":"center"},
+        {"type":"text","x":420,"y":268,"w":240,"text":"前后关系","fontSize":34,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"text","x":750,"y":268,"w":240,"text":"影响与联系","fontSize":34,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"line","x1":210,"y1":316,"x2":210,"y2":376,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":540,"y1":316,"x2":540,"y2":376,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":870,"y1":316,"x2":870,"y2":376,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":210,"y1":376,"x2":870,"y2":376,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":540,"y1":376,"x2":540,"y2":430,"stroke":"#718395","strokeWidth":4},
+
+        {"type":"rect","x":280,"y":446,"w":520,"h":116,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":24},
+        {"type":"text","x":320,"y":466,"w":440,"text":"重新组织零散信息","fontSize":39,"fontWeight":790,"color":"#252724","align":"center"},
+        {"type":"text","x":320,"y":516,"w":440,"text":"把看不见的关系呈现出来","fontSize":28,"fontWeight":500,"color":"#565A55","align":"center"},
+        {"type":"arrow","x1":540,"y1":562,"x2":540,"y2":620,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"text","x":90,"y":642,"w":230,"text":"找出","fontSize":29,"fontWeight":720,"color":"#879B82","align":"center","letterSpacing":2},
+        {"type":"text","x":80,"y":688,"w":250,"text":"组成部分","fontSize":37,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":335,"y1":710,"x2":415,"y2":710,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":425,"y":642,"w":230,"text":"理清","fontSize":29,"fontWeight":720,"color":"#718395","align":"center","letterSpacing":2},
+        {"type":"text","x":415,"y":688,"w":250,"text":"前后关系","fontSize":37,"fontWeight":780,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":670,"y1":710,"x2":750,"y2":710,"stroke":"#718395","strokeWidth":4},
+        {"type":"text","x":760,"y":642,"w":230,"text":"呈现","fontSize":29,"fontWeight":720,"color":"#B97855","align":"center","letterSpacing":2},
+        {"type":"text","x":750,"y":688,"w":250,"text":"隐藏逻辑","fontSize":37,"fontWeight":780,"color":"#252724","align":"center"},
+
+        {"type":"arrow","x1":540,"y1":778,"x2":540,"y2":834,"stroke":"#718395","strokeWidth":4},
+        {"type":"rect","x":180,"y":852,"w":720,"h":150,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"text","x":220,"y":878,"w":640,"text":"知识之间的联系逐渐清晰","fontSize":38,"fontWeight":790,"color":"#252724","align":"center"},
+        {"type":"line","x1":250,"y1":934,"x2":830,"y2":934,"stroke":"#879B82","strokeWidth":2,"opacity":0.55},
+        {"type":"text","x":220,"y":950,"w":640,"text":"原本零散的内容也就有了整体","fontSize":30,"fontWeight":600,"color":"#565A55","align":"center"},
+
+        {"type":"line","x1":130,"y1":1070,"x2":950,"y2":1070,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"text","x":105,"y":1112,"w":870,"text":"学习不只是积累更多知识","fontSize":38,"fontWeight":760,"color":"#252724","align":"center"},
+        {"type":"text","x":105,"y":1174,"w":870,"text":"也是不断建立知识之间的联系","fontSize":41,"fontWeight":800,"color":"#718395","align":"center"},
+        {"type":"text","x":120,"y":1250,"w":840,"text":"当关系可见，理解才有机会形成结构","fontSize":29,"fontWeight":550,"color":"#565A55","align":"center"}
+      ]
+    }
+  ]
+}
