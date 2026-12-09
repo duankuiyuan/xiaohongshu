@@ -1,0 +1,272 @@
+{
+  "meta": {
+    "topic": "认识自己的感受",
+    "publishTitle": "认识自己，从了解自己的感受开始",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者从感受出发，看清需要、价值观与行为之间的观察关系。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "认识自己，\n从了解自己的感受开始",
+      "titleSize": 68,
+      "elements": [
+        {"type":"text","x":90,"y":360,"w":900,"text":"认识自己的观察路径","fontSize":31,"fontWeight":760,"color":"#718395","align":"center"},
+
+        {"type":"rect","x":52,"y":520,"w":190,"h":126,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"text","x":52,"y":534,"w":190,"text":"感受","fontSize":33,"fontWeight":830,"color":"#252724","align":"center"},
+        {"type":"text","x":52,"y":588,"w":190,"text":"正在经历什么","fontSize":28,"fontWeight":540,"color":"#6C706A","align":"center"},
+
+        {"type":"rect","x":314,"y":520,"w":190,"h":126,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":34},
+        {"type":"text","x":314,"y":534,"w":190,"text":"需要","fontSize":33,"fontWeight":830,"color":"#252724","align":"center"},
+        {"type":"text","x":314,"y":588,"w":190,"text":"为什么在意","fontSize":28,"fontWeight":540,"color":"#6C706A","align":"center"},
+
+        {"type":"rect","x":576,"y":520,"w":190,"h":126,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"text","x":576,"y":534,"w":190,"text":"价值观","fontSize":33,"fontWeight":830,"color":"#252724","align":"center"},
+        {"type":"text","x":576,"y":588,"w":190,"text":"希望如何生活","fontSize":28,"fontWeight":540,"color":"#6C706A","align":"center"},
+
+        {"type":"rect","x":838,"y":520,"w":190,"h":126,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"text","x":838,"y":534,"w":190,"text":"行为","fontSize":33,"fontWeight":830,"color":"#252724","align":"center"},
+        {"type":"text","x":838,"y":588,"w":190,"text":"实际如何回应","fontSize":28,"fontWeight":540,"color":"#6C706A","align":"center"},
+
+        {"type":"arrow","x1":250,"y1":583,"x2":306,"y2":583,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":512,"y1":583,"x2":568,"y2":583,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":774,"y1":583,"x2":830,"y2":583,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":238,"y":468,"w":80,"text":"追问","fontSize":28,"fontWeight":700,"color":"#879B82","align":"center"},
+        {"type":"text","x":500,"y":468,"w":80,"text":"辨认","fontSize":28,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":762,"y":468,"w":80,"text":"回看","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+
+        {"type":"path","d":"M 933 660 C 930 870, 150 870, 147 660","stroke":"#718395","strokeWidth":3,"fill":"none","strokeDasharray":"8 7"},
+        {"type":"text","x":250,"y":804,"w":580,"text":"在新的经历中继续观察","fontSize":31,"fontWeight":700,"color":"#718395","align":"center"},
+
+        {"type":"line","x1":170,"y1":920,"x2":910,"y2":920,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":110,"y":970,"w":860,"text":"感受、需要、价值观与行为，\n藏着一个人的内在逻辑。","fontSize":40,"fontWeight":810,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":150,"y":1160,"w":780,"text":"感受，是认识自己的一个入口。","fontSize":37,"fontWeight":820,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么认识自己，要从感受开始？",
+      "titleSize": 50,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":90,"y":225,"w":900,"text":"我们经常说要认识自己，却很少认真观察自己的内心。","fontSize":30,"fontWeight":560,"color":"#555A54","align":"center"},
+
+        {"type":"text","x":72,"y":338,"w":60,"text":"？","fontSize":40,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"text","x":135,"y":342,"w":730,"text":"为什么有些事情会让自己特别在意？","fontSize":33,"fontWeight":700,"color":"#252724"},
+        {"type":"line","x1":875,"y1":367,"x2":950,"y2":367,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"text","x":72,"y":468,"w":60,"text":"？","fontSize":40,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":135,"y":472,"w":730,"text":"为什么相似的情境，总会带来相似的情绪？","fontSize":33,"fontWeight":700,"color":"#252724"},
+        {"type":"line","x1":875,"y1":497,"x2":950,"y2":497,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":72,"y":598,"w":60,"text":"？","fontSize":40,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":135,"y":602,"w":730,"text":"为什么知道行为不合适，却还是会重复？","fontSize":33,"fontWeight":700,"color":"#252724"},
+        {"type":"line","x1":875,"y1":627,"x2":950,"y2":627,"stroke":"#879B82","strokeWidth":3},
+
+        {"type":"line","x1":950,"y1":367,"x2":950,"y2":650,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"arrow","x1":950,"y1":650,"x2":950,"y2":705,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":190,"y":710,"w":700,"text":"这些问题的背后，\n可能藏着我们尚未理解的自己。","fontSize":34,"fontWeight":700,"lineHeight":1.45,"color":"#555A54","align":"center"},
+        {"type":"arrow","x1":540,"y1":815,"x2":540,"y2":872,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":195,"y":890,"w":690,"minHeight":104,"text":"感受，是认识自己的一个入口。","fontSize":39,"fontWeight":830,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":40},
+
+        {"type":"line","x1":540,"y1":994,"x2":540,"y2":1045,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":270,"y1":1045,"x2":810,"y2":1045,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":270,"y1":1045,"x2":270,"y2":1080,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":810,"y1":1045,"x2":810,"y2":1080,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":80,"y":1100,"w":380,"text":"看见自己\n正在经历什么","fontSize":33,"fontWeight":760,"lineHeight":1.4,"color":"#879B82","align":"center"},
+        {"type":"text","x":620,"y":1100,"w":380,"text":"留意那些被忽视的\n内在需要","fontSize":33,"fontWeight":760,"lineHeight":1.4,"color":"#718395","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：认识自己的感受",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":80,"y":225,"w":920,"text":"面对情绪，我们习惯先评价自己：","fontSize":30,"fontWeight":600,"color":"#555A54","align":"center"},
+        {"type":"text","x":80,"y":285,"w":920,"text":"不应该生气　不应该难过　不应该这么敏感","fontSize":31,"fontWeight":760,"color":"#B97855","align":"center"},
+        {"type":"text","x":75,"y":360,"w":320,"text":"急着评价或压制","fontSize":31,"fontWeight":760,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":425,"y1":382,"x2":620,"y2":382,"stroke":"#879B82","strokeWidth":4},
+        {"type":"text","x":650,"y":360,"w":355,"text":"先弄清：我正在经历什么？","fontSize":31,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"line","x1":100,"y1":438,"x2":980,"y2":438,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"text","x":85,"y":482,"w":170,"text":"愤怒","fontSize":32,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":275,"y1":506,"x2":350,"y2":506,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":380,"y":482,"w":620,"text":"可能是边界受到侵犯","fontSize":31,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":582,"w":170,"text":"委屈","fontSize":32,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":275,"y1":606,"x2":350,"y2":606,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":380,"y":582,"w":620,"text":"可能是自己的付出没有被理解","fontSize":31,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":682,"w":170,"text":"焦虑","fontSize":32,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"arrow","x1":275,"y1":706,"x2":350,"y2":706,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":380,"y":682,"w":620,"text":"可能是面对不确定性时缺乏安全感","fontSize":31,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":782,"w":170,"text":"失望","fontSize":32,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"arrow","x1":275,"y1":806,"x2":350,"y2":806,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":380,"y":782,"w":620,"text":"可能是期待与现实之间出现落差","fontSize":31,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":882,"w":170,"text":"羞愧","fontSize":32,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"arrow","x1":275,"y1":906,"x2":350,"y2":906,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":380,"y":882,"w":620,"text":"可能是担心自己不符合某种标准","fontSize":31,"fontWeight":650,"color":"#252724"},
+
+        {"type":"textBox","x":110,"y":1005,"w":860,"minHeight":100,"text":"感受没有标准答案，也不需要被急着否定。","fontSize":35,"fontWeight":820,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":38},
+        {"type":"text","x":110,"y":1165,"w":860,"text":"试着准确说出自己的感受，\n是理解自己的第一步。","fontSize":35,"fontWeight":800,"lineHeight":1.42,"color":"#B97855","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：理解感受背后的需要",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+
+        {"type":"textBox","x":60,"y":235,"w":260,"minHeight":104,"text":"感受\n发生了什么","fontSize":30,"fontWeight":780,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"textBox","x":410,"y":235,"w":260,"minHeight":104,"text":"追问\n为什么在意","fontSize":30,"fontWeight":780,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":34},
+        {"type":"textBox","x":760,"y":235,"w":260,"minHeight":104,"text":"需要\n自己想获得什么","fontSize":29,"fontWeight":780,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"arrow","x1":330,"y1":287,"x2":400,"y2":287,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":680,"y1":287,"x2":750,"y2":287,"stroke":"#718395","strokeWidth":3},
+
+        {"type":"text","x":80,"y":402,"w":500,"text":"当我希望……","fontSize":29,"fontWeight":760,"color":"#555A54"},
+        {"type":"text","x":720,"y":402,"w":280,"text":"可能对应的需要","fontSize":29,"fontWeight":760,"color":"#555A54","align":"center"},
+
+        {"type":"text","x":80,"y":465,"w":500,"text":"拥有选择的权利","fontSize":30,"fontWeight":680,"color":"#252724"},
+        {"type":"arrow","x1":590,"y1":489,"x2":690,"y2":489,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":720,"y":465,"w":280,"text":"自主","fontSize":31,"fontWeight":820,"color":"#879B82","align":"center"},
+
+        {"type":"text","x":80,"y":545,"w":500,"text":"做好一件事情","fontSize":30,"fontWeight":680,"color":"#252724"},
+        {"type":"arrow","x1":590,"y1":569,"x2":690,"y2":569,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":720,"y":545,"w":280,"text":"胜任感","fontSize":31,"fontWeight":820,"color":"#718395","align":"center"},
+
+        {"type":"text","x":80,"y":625,"w":500,"text":"被理解和接纳","fontSize":30,"fontWeight":680,"color":"#252724"},
+        {"type":"arrow","x1":590,"y1":649,"x2":690,"y2":649,"stroke":"#879B82","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":720,"y":625,"w":280,"text":"关系连接","fontSize":31,"fontWeight":820,"color":"#879B82","align":"center"},
+
+        {"type":"text","x":80,"y":705,"w":500,"text":"自己的付出得到尊重","fontSize":30,"fontWeight":680,"color":"#252724"},
+        {"type":"arrow","x1":590,"y1":729,"x2":690,"y2":729,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":720,"y":705,"w":280,"text":"尊重与公平","fontSize":31,"fontWeight":820,"color":"#B97855","align":"center"},
+
+        {"type":"text","x":80,"y":785,"w":500,"text":"生活更加稳定","fontSize":30,"fontWeight":680,"color":"#252724"},
+        {"type":"arrow","x1":590,"y1":809,"x2":690,"y2":809,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 6"},
+        {"type":"text","x":720,"y":785,"w":280,"text":"安全感","fontSize":31,"fontWeight":820,"color":"#718395","align":"center"},
+
+        {"type":"line","x1":540,"y1":885,"x2":540,"y2":1070,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":70,"y":905,"w":420,"text":"感到失望时","fontSize":30,"fontWeight":800,"color":"#B97855","align":"center"},
+        {"type":"text","x":70,"y":970,"w":420,"text":"我期待的是什么？","fontSize":33,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"text","x":590,"y":905,"w":420,"text":"感到愤怒时","fontSize":30,"fontWeight":800,"color":"#879B82","align":"center"},
+        {"type":"text","x":590,"y":970,"w":420,"text":"是不是有重要的边界\n被忽视了？","fontSize":32,"fontWeight":720,"lineHeight":1.4,"color":"#252724","align":"center"},
+
+        {"type":"textBox","x":110,"y":1125,"w":860,"minHeight":106,"text":"理解需要，才能从情绪的表面，\n走向内心深处。","fontSize":35,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":40}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：认识自己真正看重的价值",
+      "titleSize": 50,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+
+        {"type":"textBox","x":60,"y":235,"w":420,"minHeight":108,"text":"需要\n当下想获得什么","fontSize":31,"fontWeight":780,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":36},
+        {"type":"text","x":480,"y":270,"w":120,"text":"关注不同","fontSize":28,"fontWeight":700,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":600,"y":235,"w":420,"minHeight":108,"text":"价值观\n希望如何生活","fontSize":31,"fontWeight":780,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":36},
+
+        {"type":"line","x1":90,"y1":405,"x2":990,"y2":405,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":85,"y":435,"w":180,"text":"公平","fontSize":32,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":285,"y1":459,"x2":360,"y2":459,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":390,"y":435,"w":610,"text":"希望付出与回报得到合理对待","fontSize":30,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":515,"w":180,"text":"成长","fontSize":32,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":285,"y1":539,"x2":360,"y2":539,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":390,"y":515,"w":610,"text":"愿意接受反馈，不断完善自己","fontSize":30,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":595,"w":180,"text":"自由","fontSize":32,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"line","x1":285,"y1":619,"x2":360,"y2":619,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":390,"y":595,"w":610,"text":"希望能够自主选择人生方向","fontSize":30,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":675,"w":180,"text":"真诚","fontSize":32,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"line","x1":285,"y1":699,"x2":360,"y2":699,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":390,"y":675,"w":610,"text":"希望人与人之间坦诚相待","fontSize":30,"fontWeight":650,"color":"#252724"},
+
+        {"type":"text","x":85,"y":755,"w":180,"text":"责任","fontSize":32,"fontWeight":820,"color":"#B97855","align":"center"},
+        {"type":"line","x1":285,"y1":779,"x2":360,"y2":779,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":390,"y":755,"w":610,"text":"愿意为自己的选择承担后果","fontSize":30,"fontWeight":650,"color":"#252724"},
+
+        {"type":"line","x1":105,"y1":855,"x2":975,"y2":855,"stroke":"#D9C9A5","strokeWidth":2},
+        {"type":"text","x":70,"y":900,"w":70,"text":"？","fontSize":40,"fontWeight":820,"color":"#879B82","align":"center"},
+        {"type":"text","x":140,"y":904,"w":840,"text":"什么事情即使没有人要求，我依然愿意坚持？","fontSize":31,"fontWeight":700,"color":"#252724"},
+        {"type":"text","x":70,"y":995,"w":70,"text":"？","fontSize":40,"fontWeight":820,"color":"#718395","align":"center"},
+        {"type":"text","x":140,"y":999,"w":840,"text":"什么原则即使需要付出代价，我也不愿轻易放弃？","fontSize":31,"fontWeight":700,"color":"#252724"},
+
+        {"type":"textBox","x":110,"y":1125,"w":860,"minHeight":110,"text":"一个人真正看重什么，\n往往会在他的选择中慢慢显现。","fontSize":35,"fontWeight":820,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":40}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第四步：从行为中重新认识自己",
+      "titleSize": 50,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":170,"y":67,"w":90,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":2},
+        {"type":"text","x":90,"y":218,"w":900,"text":"行为不一定完全代表一个人的真实想法。","fontSize":30,"fontWeight":600,"color":"#555A54","align":"center"},
+
+        {"type":"textBox","x":340,"y":280,"w":400,"minHeight":76,"text":"朋友临时取消约定","fontSize":32,"fontWeight":800,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":30},
+        {"type":"arrow","x1":540,"y1":356,"x2":540,"y2":395,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":390,"y":405,"w":300,"minHeight":74,"text":"感受：失望","fontSize":31,"fontWeight":800,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":30},
+
+        {"type":"line","x1":540,"y1":479,"x2":540,"y2":515,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":270,"y1":515,"x2":810,"y2":515,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":270,"y1":515,"x2":270,"y2":548,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":810,"y1":515,"x2":810,"y2":548,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":70,"y":555,"w":400,"minHeight":84,"text":"需要：自己的时间得到尊重","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"textBox","x":610,"y":555,"w":400,"minHeight":84,"text":"价值：重视彼此之间的承诺","fontSize":29,"fontWeight":760,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":30},
+
+        {"type":"line","x1":270,"y1":639,"x2":270,"y2":670,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":810,"y1":639,"x2":810,"y2":670,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":270,"y1":670,"x2":810,"y2":670,"stroke":"#D9C9A5","strokeWidth":3},
+        {"type":"line","x1":540,"y1":670,"x2":540,"y2":700,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"textBox","x":48,"y":710,"w":300,"minHeight":96,"text":"不表达\n默默生气","fontSize":29,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":30},
+        {"type":"textBox","x":390,"y":710,"w":300,"minHeight":96,"text":"直接争吵\n指责对方","fontSize":29,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":30},
+        {"type":"textBox","x":732,"y":710,"w":300,"minHeight":96,"text":"坦诚表达\n自己的感受和期待","fontSize":28,"fontWeight":760,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.5,"radius":30},
+        {"type":"text","x":100,"y":835,"w":880,"text":"不同的行为，可能来自相似的内在感受和需要。","fontSize":30,"fontWeight":680,"color":"#555A54","align":"center"},
+        {"type":"line","x1":120,"y1":895,"x2":960,"y2":895,"stroke":"#D9C9A5","strokeWidth":2},
+
+        {"type":"numberedRow","x":120,"y":920,"w":840,"number":"1","text":"我为什么会这样做？","diameter":52,"gap":24,"numberFontSize":28,"fontSize":30,"fontWeight":700,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":120,"y":1000,"w":840,"number":"2","text":"这个行为满足了什么需要？","diameter":52,"gap":24,"numberFontSize":28,"fontSize":30,"fontWeight":700,"accent":"#718395","fill":"none"},
+        {"type":"numberedRow","x":120,"y":1080,"w":840,"number":"3","text":"它符合我真正看重的价值吗？","diameter":52,"gap":24,"numberFontSize":28,"fontWeight":700,"fontSize":30,"accent":"#B97855","fill":"none"},
+
+        {"type":"textBox","x":100,"y":1180,"w":880,"minHeight":112,"text":"认识自己的行为，不是给自己贴标签，\n而是看见习惯背后的原因，并尝试拥有更多选择。","fontSize":32,"fontWeight":810,"lineHeight":1.42,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":40}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "认识自己，是一个持续的过程",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {"type":"text","x":100,"y":225,"w":880,"text":"认识自己，不是找到一个固定的标签，\n然后告诉自己：我就是这样的人。","fontSize":31,"fontWeight":620,"lineHeight":1.45,"color":"#555A54","align":"center"},
+
+        {"type":"circle","cx":540,"cy":660,"r":300,"fill":"none","stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 8","opacity":0.7},
+        {"type":"circle","cx":540,"cy":660,"r":105,"fill":"none","stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":435,"y":610,"w":210,"text":"持续\n认识自己","fontSize":35,"fontWeight":830,"lineHeight":1.35,"color":"#B97855","align":"center"},
+
+        {"type":"textBox","x":360,"y":340,"w":360,"minHeight":100,"text":"在每一次感受中\n理解自己的需要","fontSize":30,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":34},
+        {"type":"textBox","x":55,"y":650,"w":350,"minHeight":104,"text":"在每一次选择中\n看见自己的价值观","fontSize":30,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":3,"radius":34},
+        {"type":"textBox","x":675,"y":650,"w":350,"minHeight":104,"text":"在每一次行动之后\n重新审视自己的行为","fontSize":29,"fontWeight":760,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":34},
+        {"type":"line","x1":540,"y1":440,"x2":540,"y2":545,"stroke":"#879B82","strokeWidth":3},
+        {"type":"line","x1":405,"y1":702,"x2":435,"y2":690,"stroke":"#718395","strokeWidth":3},
+        {"type":"line","x1":645,"y1":690,"x2":675,"y2":702,"stroke":"#B97855","strokeWidth":3},
+
+        {"type":"text","x":150,"y":965,"w":780,"text":"随着经历不断变化，\n对自己的认识也需要不断更新。","fontSize":32,"fontWeight":740,"lineHeight":1.42,"color":"#718395","align":"center"},
+        {"type":"textBox","x":100,"y":1060,"w":880,"minHeight":150,"text":"当你开始理解自己的内心，\n就不再只是被情绪和习惯推着走，\n而是逐渐拥有选择自己生活的能力。","fontSize":32,"fontWeight":790,"lineHeight":1.4,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":42},
+        {"type":"text","x":110,"y":1245,"w":860,"text":"认识自己，不是为了定义自己，\n而是为了更清醒地成为自己。","fontSize":37,"fontWeight":830,"lineHeight":1.4,"color":"#B97855","align":"center"}
+      ]
+    }
+  ]
+}
