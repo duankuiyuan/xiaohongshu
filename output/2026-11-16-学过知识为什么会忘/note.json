@@ -1,0 +1,1642 @@
+{
+  "meta": {
+    "topic": "为什么学过的知识隔几天就忘",
+    "publishTitle": "为什么学过的知识，隔几天就忘？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "让读者看见当下看懂与隔一段时间后仍能调用并不相同，编码、巩固和提取都会影响结果"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "为什么学过的知识，\n隔几天就忘？",
+      "titleSize": 70,
+      "elements": [
+        {
+          "type": "text",
+          "x": 90,
+          "y": 372,
+          "w": 900,
+          "text": "知识长期保持，涉及三个关键环节",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 250 620 C 330 640, 360 700, 445 735 S 610 835, 735 930",
+          "stroke": "#252724",
+          "strokeWidth": 2,
+          "fill": "none",
+          "opacity": 0.18
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 470,
+          "w": 300,
+          "text": "编码",
+          "fontSize": 64,
+          "fontWeight": 850,
+          "color": "#657A61",
+          "align": "left"
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 560,
+          "x2": 300,
+          "y2": 560,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 592,
+          "w": 300,
+          "text": "理解含义\n建立联系",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "color": "#555A54",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 680,
+          "w": 300,
+          "text": "巩固",
+          "fontSize": 64,
+          "fontWeight": 850,
+          "color": "#9A5E42",
+          "align": "left"
+        },
+        {
+          "type": "line",
+          "x1": 390,
+          "y1": 770,
+          "x2": 620,
+          "y2": 770,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 390,
+          "y": 802,
+          "w": 300,
+          "text": "逐渐稳定\n减少干扰",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "color": "#555A54",
+          "align": "left"
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 890,
+          "w": 300,
+          "text": "提取",
+          "fontSize": 64,
+          "fontWeight": 850,
+          "color": "#5C7185",
+          "align": "left"
+        },
+        {
+          "type": "line",
+          "x1": 710,
+          "y1": 980,
+          "x2": 940,
+          "y2": 980,
+          "stroke": "#718395",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 1012,
+          "w": 300,
+          "text": "没有提示时\n主动回忆",
+          "fontSize": 30,
+          "fontWeight": 600,
+          "lineHeight": 1.42,
+          "color": "#555A54",
+          "align": "left"
+        },
+        {
+          "type": "line",
+          "x1": 140,
+          "y1": 1135,
+          "x2": 940,
+          "y2": 1135,
+          "stroke": "#252724",
+          "strokeWidth": 1,
+          "opacity": 0.22
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1170,
+          "w": 840,
+          "text": "长期保持",
+          "fontSize": 56,
+          "fontWeight": 850,
+          "color": "#252724",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 120,
+          "y": 1252,
+          "w": 840,
+          "text": "任一环节不充分，都可能影响记忆的稳定与调用",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "color": "#9A5E42",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "知识为什么没有变成长期记忆？",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 156,
+          "y": 68,
+          "w": 72,
+          "text": "01",
+          "fontSize": 25,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 218,
+          "w": 940,
+          "text": "大脑并不是简单的知识储存器。",
+          "fontSize": 34,
+          "fontWeight": 720
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 270,
+          "w": 940,
+          "text": "为了理解学习中的记忆过程，可以先区分三个概念：",
+          "fontSize": 28,
+          "color": "#555A54"
+        },
+        {
+          "type": "line",
+          "x1": 88,
+          "y1": 348,
+          "x2": 88,
+          "y2": 824,
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "strokeDasharray": "6 8",
+          "opacity": 0.7
+        },
+        {
+          "type": "numberedRow",
+          "x": 60,
+          "y": 326,
+          "w": 940,
+          "number": "1",
+          "text": "短时记忆",
+          "diameter": 56,
+          "gap": 26,
+          "fontSize": 36,
+          "fontWeight": 760,
+          "accent": "#879B82",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 398,
+          "w": 830,
+          "text": "暂时保持刚刚接收到的信息，保持时间较短。",
+          "fontSize": 31,
+          "lineHeight": 1.45,
+          "color": "#4F544E"
+        },
+        {
+          "type": "numberedRow",
+          "x": 60,
+          "y": 500,
+          "w": 940,
+          "number": "2",
+          "text": "工作记忆",
+          "diameter": 56,
+          "gap": 26,
+          "fontSize": 36,
+          "fontWeight": 760,
+          "accent": "#718395",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 572,
+          "w": 830,
+          "text": "暂时保持信息，同时对信息进行加工、组织和操作。",
+          "fontSize": 31,
+          "lineHeight": 1.45,
+          "color": "#4F544E"
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 630,
+          "w": 830,
+          "text": "例如：一边听课，一边理解老师讲解的内容。",
+          "fontSize": 28,
+          "color": "#6A6E68"
+        },
+        {
+          "type": "numberedRow",
+          "x": 60,
+          "y": 724,
+          "w": 940,
+          "number": "3",
+          "text": "长期记忆",
+          "diameter": 56,
+          "gap": 26,
+          "fontSize": 36,
+          "fontWeight": 760,
+          "accent": "#B97855",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 142,
+          "y": 796,
+          "w": 830,
+          "text": "相对持久地保存知识、经验和技能，需要时可以重新提取。",
+          "fontSize": 31,
+          "lineHeight": 1.45,
+          "color": "#4F544E"
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 930,
+          "w": 380,
+          "h": 120,
+          "text": "当下理解\n暂时保持",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.32,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 460,
+          "y": 950,
+          "w": 160,
+          "text": "≠",
+          "fontSize": 66,
+          "fontWeight": 600,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "textBox",
+          "x": 640,
+          "y": 930,
+          "w": 380,
+          "h": 120,
+          "text": "稳定的\n长期记忆",
+          "fontSize": 34,
+          "fontWeight": 720,
+          "lineHeight": 1.32,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 1090,
+          "w": 940,
+          "text": "从信息加工到长期保持，还涉及：",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 260,
+          "y1": 1204,
+          "x2": 820,
+          "y2": 1204,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "opacity": 0.62
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 1204,
+          "r": 11,
+          "fill": "#879B82",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 1204,
+          "r": 11,
+          "fill": "#B97855",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "circle",
+          "cx": 820,
+          "cy": 1204,
+          "r": 11,
+          "fill": "#718395",
+          "stroke": "none",
+          "strokeWidth": 0
+        },
+        {
+          "type": "text",
+          "x": 180,
+          "y": 1244,
+          "w": 160,
+          "text": "编码",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#657A61",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 460,
+          "y": 1244,
+          "w": 160,
+          "text": "巩固",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#9A5E42",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 740,
+          "y": 1244,
+          "w": 160,
+          "text": "提取",
+          "fontSize": 31,
+          "fontWeight": 720,
+          "color": "#5C7185",
+          "align": "center"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "记忆编码不充分",
+      "titleSize": 54,
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 156,
+          "y": 68,
+          "w": 72,
+          "text": "02",
+          "fontSize": 25,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 220,
+          "w": 940,
+          "text": "Craik 和 Lockhart 的「加工水平」框架：",
+          "fontSize": 28,
+          "color": "#5B605A"
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 270,
+          "w": 940,
+          "text": "加工方式不同，记忆效果也会不同",
+          "fontSize": 38,
+          "fontWeight": 760
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 360,
+          "x2": 540,
+          "y2": 728,
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "strokeDasharray": "5 8",
+          "opacity": 0.65
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 360,
+          "w": 400,
+          "text": "浅层加工",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#9A5E42",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 610,
+          "y": 360,
+          "w": 400,
+          "text": "深层加工",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#657A61",
+          "align": "center"
+        },
+        {
+          "type": "list",
+          "x": 92,
+          "y": 434,
+          "w": 390,
+          "items": [
+            "反复阅读文字",
+            "机械抄写笔记",
+            "关注知识的表面形式"
+          ],
+          "fontSize": 32,
+          "lineHeight": 1.38,
+          "rowGap": 30,
+          "bulletColor": "#B97855"
+        },
+        {
+          "type": "list",
+          "x": 632,
+          "y": 434,
+          "w": 380,
+          "items": [
+            "理解知识的含义",
+            "分析背后的原理",
+            "联系已有知识",
+            "用自己的话解释"
+          ],
+          "fontSize": 32,
+          "lineHeight": 1.38,
+          "rowGap": 24,
+          "bulletColor": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 90,
+          "y": 688,
+          "w": 380,
+          "text": "停留在表面形式",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#9A5E42",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 610,
+          "y": 688,
+          "w": 400,
+          "text": "理解含义并建立联系",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#657A61",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 60,
+          "y1": 760,
+          "x2": 1020,
+          "y2": 760,
+          "stroke": "#252724",
+          "strokeWidth": 1,
+          "opacity": 0.2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 800,
+          "w": 940,
+          "text": "学习一个新概念时：",
+          "fontSize": 30,
+          "fontWeight": 650
+        },
+        {
+          "type": "arrow",
+          "x1": 275,
+          "y1": 914,
+          "x2": 299,
+          "y2": 914,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 525,
+          "y1": 914,
+          "x2": 549,
+          "y2": 914,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 775,
+          "y1": 914,
+          "x2": 799,
+          "y2": 914,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 55,
+          "y": 870,
+          "w": 220,
+          "h": 88,
+          "text": "记住定义",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 305,
+          "y": 870,
+          "w": 220,
+          "h": 88,
+          "text": "解释原理",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 555,
+          "y": 870,
+          "w": 220,
+          "h": 88,
+          "text": "找到例子",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "textBox",
+          "x": 805,
+          "y": 870,
+          "w": 220,
+          "h": 88,
+          "text": "联系旧知",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 24
+        },
+        {
+          "type": "text",
+          "x": 72,
+          "y": 1000,
+          "w": 936,
+          "text": "只记住定义，是对信息的初步接触；能解释原理、找到例子并联系其他知识，才是更充分的加工。",
+          "fontSize": 29,
+          "lineHeight": 1.42,
+          "color": "#555A54"
+        },
+        {
+          "type": "line",
+          "x1": 82,
+          "y1": 1138,
+          "x2": 82,
+          "y2": 1285,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 1136,
+          "w": 860,
+          "text": "知识不是看过就能记住。\n理解和建立联系，才能为长期记忆\n提供更丰富的基础。",
+          "fontSize": 38,
+          "fontWeight": 720,
+          "lineHeight": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "记忆还需要巩固",
+      "titleSize": 54,
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 156,
+          "y": 68,
+          "w": 72,
+          "text": "03",
+          "fontSize": 25,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "letterSpacing": 2
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 224,
+          "x2": 64,
+          "y2": 328,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 222,
+          "w": 900,
+          "text": "记忆巩固：新形成的记忆逐渐稳定、\n变得更加持久的过程。",
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 94,
+          "y": 324,
+          "w": 900,
+          "text": "在这个过程中，新记忆仍可能受到后续信息的干扰。",
+          "fontSize": 28,
+          "color": "#5D625C"
+        },
+        {
+          "type": "line",
+          "x1": 160,
+          "y1": 422,
+          "x2": 160,
+          "y2": 934,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "opacity": 0.55
+        },
+        {
+          "type": "circle",
+          "cx": 160,
+          "cy": 426,
+          "r": 13,
+          "fill": "#879B82",
+          "stroke": "#F4F0E6",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 54,
+          "y": 400,
+          "w": 82,
+          "text": "今天",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#657A61",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 210,
+          "y": 394,
+          "w": 790,
+          "text": "学习一个新概念",
+          "fontSize": 36,
+          "fontWeight": 740
+        },
+        {
+          "type": "text",
+          "x": 210,
+          "y": 450,
+          "w": 790,
+          "text": "新记忆刚刚形成，还不完全稳定。",
+          "fontSize": 29,
+          "color": "#5D625C"
+        },
+        {
+          "type": "circle",
+          "cx": 160,
+          "cy": 590,
+          "r": 13,
+          "fill": "#718395",
+          "stroke": "#F4F0E6",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 42,
+          "y": 564,
+          "w": 94,
+          "text": "第二天",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "color": "#5C7185",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 210,
+          "y": 558,
+          "w": 790,
+          "text": "又接触几个相似概念",
+          "fontSize": 36,
+          "fontWeight": 740
+        },
+        {
+          "type": "text",
+          "x": 210,
+          "y": 614,
+          "w": 790,
+          "text": "后续信息可能带来干扰。",
+          "fontSize": 29,
+          "color": "#5D625C"
+        },
+        {
+          "type": "path",
+          "d": "M 160 664 C 205 664, 214 724, 260 724",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none",
+          "strokeDasharray": "8 6"
+        },
+        {
+          "type": "textBox",
+          "x": 280,
+          "y": 680,
+          "w": 720,
+          "h": 110,
+          "text": "概念之间的区别没有充分理解\n→ 回忆时发生混淆",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "strokeDasharray": "8 6",
+          "radius": 28
+        },
+        {
+          "type": "path",
+          "d": "M 160 790 C 205 790, 214 864, 260 864",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "textBox",
+          "x": 280,
+          "y": 820,
+          "w": 720,
+          "h": 110,
+          "text": "在不同时间再次加工和提取\n→ 提高长期保持效果",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 64,
+          "y": 1004,
+          "w": 950,
+          "text": "学习不能只集中在某一个时间段。",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "color": "#555A54"
+        },
+        {
+          "type": "line",
+          "x1": 82,
+          "y1": 1100,
+          "x2": 82,
+          "y2": 1248,
+          "stroke": "#718395",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 1098,
+          "w": 850,
+          "text": "记忆不是学完的那一刻就固定下来，\n还需要后续的巩固。",
+          "fontSize": 42,
+          "fontWeight": 730,
+          "lineHeight": 1.5
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "记忆提取不充分",
+      "titleSize": 54,
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 156,
+          "y": 68,
+          "w": 72,
+          "text": "04",
+          "fontSize": 25,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 222,
+          "w": 960,
+          "text": "记忆的保存和记忆的提取，并不是同一回事。",
+          "fontSize": 37,
+          "fontWeight": 720,
+          "align": "center"
+        },
+        {
+          "type": "path",
+          "d": "M 420 470 C 360 512, 290 528, 270 560",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 660 470 C 720 512, 790 528, 810 560",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 275,
+          "y1": 694,
+          "x2": 275,
+          "y2": 748,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 805,
+          "y1": 694,
+          "x2": 805,
+          "y2": 748,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "textBox",
+          "x": 330,
+          "y": 322,
+          "w": 420,
+          "h": 150,
+          "text": "长期记忆中的知识\n可能仍然存在",
+          "fontSize": 35,
+          "fontWeight": 740,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "radius": 70
+        },
+        {
+          "type": "textBox",
+          "x": 60,
+          "y": 560,
+          "w": 430,
+          "h": 134,
+          "text": "看着笔记或听人讲解\n觉得熟悉、似乎理解",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 30
+        },
+        {
+          "type": "textBox",
+          "x": 590,
+          "y": 560,
+          "w": 430,
+          "h": 134,
+          "text": "合上书本，独立讲一遍\n却发现想不起来",
+          "fontSize": 31,
+          "fontWeight": 650,
+          "lineHeight": 1.4,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 30
+        },
+        {
+          "type": "textBox",
+          "x": 100,
+          "y": 758,
+          "w": 350,
+          "h": 164,
+          "text": "再认\n看到熟悉的信息时，\n能够识别出来",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "lineHeight": 1.35,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "radius": 36
+        },
+        {
+          "type": "textBox",
+          "x": 630,
+          "y": 758,
+          "w": 350,
+          "h": 164,
+          "text": "回忆\n没有直接提示时，\n主动提取信息",
+          "fontSize": 30,
+          "fontWeight": 680,
+          "lineHeight": 1.35,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "radius": 36
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 974,
+          "w": 960,
+          "text": "回忆还会受到这些因素影响：",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 280,
+          "cy": 1085,
+          "r": 60,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 1085,
+          "r": 60,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2
+        },
+        {
+          "type": "circle",
+          "cx": 800,
+          "cy": 1085,
+          "r": 60,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 220,
+          "y": 1053,
+          "w": 120,
+          "text": "提取\n线索",
+          "fontSize": 28,
+          "fontWeight": 680,
+          "lineHeight": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 480,
+          "y": 1053,
+          "w": 120,
+          "text": "学习\n情境",
+          "fontSize": 28,
+          "fontWeight": 680,
+          "lineHeight": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 740,
+          "y": 1053,
+          "w": 120,
+          "text": "信息\n干扰",
+          "fontSize": 28,
+          "fontWeight": 680,
+          "lineHeight": 1.2,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 80,
+          "y1": 1204,
+          "x2": 80,
+          "y2": 1302,
+          "stroke": "#B97855",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 114,
+          "y": 1200,
+          "w": 870,
+          "text": "记不起来，不一定意味着知识已经彻底消失；\n也可能是当前无法有效提取。",
+          "fontSize": 35,
+          "fontWeight": 720,
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "怎样让学过的知识\n真正留下来？",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 156,
+          "y": 68,
+          "w": 72,
+          "text": "05",
+          "fontSize": 25,
+          "fontWeight": 700,
+          "color": "#879B82",
+          "letterSpacing": 2
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 288,
+          "w": 960,
+          "text": "针对编码、巩固和提取，调整学习方式：",
+          "fontSize": 29,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 260,
+          "y1": 386,
+          "x2": 820,
+          "y2": 386,
+          "stroke": "#718395",
+          "strokeWidth": 3,
+          "opacity": 0.62
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 386,
+          "r": 42,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 386,
+          "r": 42,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 820,
+          "cy": 386,
+          "r": 42,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 218,
+          "y": 368,
+          "w": 84,
+          "text": "编码",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#657A61",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 498,
+          "y": 368,
+          "w": 84,
+          "text": "巩固",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#9A5E42",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 778,
+          "y": 368,
+          "w": 84,
+          "text": "提取",
+          "fontSize": 28,
+          "fontWeight": 720,
+          "color": "#5C7185",
+          "align": "center"
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 474,
+          "x2": 540,
+          "y2": 1090,
+          "stroke": "#252724",
+          "strokeWidth": 1,
+          "opacity": 0.18
+        },
+        {
+          "type": "line",
+          "x1": 60,
+          "y1": 786,
+          "x2": 1020,
+          "y2": 786,
+          "stroke": "#252724",
+          "strokeWidth": 1,
+          "opacity": 0.18
+        },
+        {
+          "type": "numberedRow",
+          "x": 70,
+          "y": 474,
+          "w": 420,
+          "number": "1",
+          "text": "有效编码",
+          "diameter": 54,
+          "gap": 22,
+          "fontSize": 34,
+          "accent": "#879B82",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 334,
+          "y": 490,
+          "w": 150,
+          "text": "对应：编码",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#657A61",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 146,
+          "y": 550,
+          "w": 350,
+          "text": "用自己的话解释，\n联系已有经验，\n寻找知识之间的关系。",
+          "fontSize": 29,
+          "lineHeight": 1.4,
+          "color": "#4F544E"
+        },
+        {
+          "type": "text",
+          "x": 146,
+          "y": 710,
+          "w": 350,
+          "text": "让知识被真正理解",
+          "fontSize": 28,
+          "fontWeight": 680,
+          "color": "#657A61"
+        },
+        {
+          "type": "numberedRow",
+          "x": 590,
+          "y": 474,
+          "w": 420,
+          "number": "2",
+          "text": "主动提取",
+          "diameter": 54,
+          "gap": 22,
+          "fontSize": 34,
+          "accent": "#718395",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 850,
+          "y": 490,
+          "w": 150,
+          "text": "对应：提取",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#5C7185",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 666,
+          "y": 550,
+          "w": 342,
+          "text": "合上书本，问自己：\n刚才学了什么？\n核心原理是什么？\n能否用自己的话讲清楚？\n想不起来时，查看资料、\n纠正错误后再回忆。",
+          "fontSize": 28,
+          "lineHeight": 1.18,
+          "color": "#4F544E"
+        },
+        {
+          "type": "numberedRow",
+          "x": 70,
+          "y": 824,
+          "w": 420,
+          "number": "3",
+          "text": "间隔复习",
+          "diameter": 54,
+          "gap": 22,
+          "fontSize": 34,
+          "accent": "#B97855",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 294,
+          "y": 840,
+          "w": 190,
+          "text": "巩固 × 提取",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#9A5E42",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 146,
+          "y": 900,
+          "w": 350,
+          "text": "隔一段时间再次\n回忆和测试；\n掌握程度提高后，\n逐步拉长复习间隔。",
+          "fontSize": 29,
+          "lineHeight": 1.32,
+          "color": "#4F544E"
+        },
+        {
+          "type": "numberedRow",
+          "x": 590,
+          "y": 824,
+          "w": 420,
+          "number": "4",
+          "text": "联系应用",
+          "diameter": 54,
+          "gap": 22,
+          "fontSize": 34,
+          "accent": "#879B82",
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 810,
+          "y": 840,
+          "w": 190,
+          "text": "编码 × 提取",
+          "fontSize": 28,
+          "fontWeight": 650,
+          "color": "#657A61",
+          "align": "right"
+        },
+        {
+          "type": "text",
+          "x": 666,
+          "y": 900,
+          "w": 342,
+          "text": "用新知识解释现象、\n解决问题，\n并与其他知识建立联系。",
+          "fontSize": 29,
+          "lineHeight": 1.4,
+          "color": "#4F544E"
+        },
+        {
+          "type": "line",
+          "x1": 82,
+          "y1": 1134,
+          "x2": 82,
+          "y2": 1284,
+          "stroke": "#718395",
+          "strokeWidth": 5
+        },
+        {
+          "type": "text",
+          "x": 116,
+          "y": 1132,
+          "w": 860,
+          "text": "真正掌握的知识，不应该只停留在记忆中，\n还应该能够被调用。",
+          "fontSize": 36,
+          "fontWeight": 720,
+          "lineHeight": 1.45
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "学习不是记住，\n而是能够重新调用",
+      "titleSize": 52,
+      "footer": "勤学慢思",
+      "elements": [
+        {
+          "type": "text",
+          "x": 60,
+          "y": 292,
+          "w": 960,
+          "text": "知识的获取，只是学习的开始。",
+          "fontSize": 40,
+          "fontWeight": 730,
+          "align": "center"
+        },
+        {
+          "type": "arrow",
+          "x1": 290,
+          "y1": 475,
+          "x2": 420,
+          "y2": 475,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 650,
+          "y1": 475,
+          "x2": 780,
+          "y2": 475,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 790,
+          "y1": 695,
+          "x2": 660,
+          "y2": 695,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "arrow",
+          "x1": 430,
+          "y1": 695,
+          "x2": 300,
+          "y2": 695,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "path",
+          "d": "M 900 520 C 1010 555, 1010 615, 900 650",
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "textBox",
+          "x": 70,
+          "y": 430,
+          "w": 220,
+          "h": 90,
+          "text": "获取知识",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 430,
+          "y": 430,
+          "w": 220,
+          "h": 90,
+          "text": "信息加工",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 790,
+          "y": 430,
+          "w": 220,
+          "h": 90,
+          "text": "记忆形成",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 790,
+          "y": 650,
+          "w": 220,
+          "h": 90,
+          "text": "长期保持",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 430,
+          "y": 650,
+          "w": 220,
+          "h": 90,
+          "text": "主动提取",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "textBox",
+          "x": 70,
+          "y": 650,
+          "w": 220,
+          "h": 90,
+          "text": "实际应用",
+          "fontSize": 30,
+          "fontWeight": 700,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 2,
+          "radius": 28
+        },
+        {
+          "type": "text",
+          "x": 60,
+          "y": 812,
+          "w": 960,
+          "text": "隔一段时间后，依然能够",
+          "fontSize": 30,
+          "fontWeight": 650,
+          "align": "center"
+        },
+        {
+          "type": "circle",
+          "cx": 260,
+          "cy": 940,
+          "r": 78,
+          "fill": "none",
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 540,
+          "cy": 940,
+          "r": 78,
+          "fill": "none",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 820,
+          "cy": 940,
+          "r": 78,
+          "fill": "none",
+          "stroke": "#B97855",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 182,
+          "y": 916,
+          "w": 156,
+          "text": "想起来",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 462,
+          "y": 916,
+          "w": 156,
+          "text": "讲清楚",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 742,
+          "y": 916,
+          "w": 156,
+          "text": "用出来",
+          "fontSize": 34,
+          "fontWeight": 740,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1062,
+          "w": 896,
+          "text": "真正的学习，不是学完的那一刻觉得自己会了，\n而是知识能够在需要的时候被重新调用。",
+          "fontSize": 33,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 92,
+          "y": 1174,
+          "w": 896,
+          "text": "知识只有融入认知体系，才能成为理解世界和解决问题的基础。",
+          "fontSize": 29,
+          "lineHeight": 1.4,
+          "color": "#555A54",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 80,
+          "y": 1274,
+          "w": 420,
+          "text": "学过 ≠ 掌握",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#5C7185",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "x": 580,
+          "y": 1274,
+          "w": 420,
+          "text": "记住 ≠ 会用",
+          "fontSize": 38,
+          "fontWeight": 760,
+          "color": "#9A5E42",
+          "align": "center"
+        }
+      ]
+    }
+  ]
+}
