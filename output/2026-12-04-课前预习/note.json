@@ -1,0 +1,3196 @@
+{
+  "meta": {
+    "topic": "课前预习",
+    "publishTitle": "如何做好课前预习？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "看清课前如何认识新知、联系旧知并留下疑问，怎样带着疑问进入课堂，以及学生、家长、老师各自怎样配合。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "如何做好课前预习？",
+      "titleSize": 96,
+      "subtitle": "不是提前学会，而是带着问题进入课堂。",
+      "subtitleSize": 44,
+      "subtitleY": 280,
+      "subtitleEmphasis": "带着问题进入课堂。",
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 374,
+          "w": 350,
+          "text": "有效预习的核心流程",
+          "fontSize": 31,
+          "color": "#486477",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 374,
+          "y1": 395,
+          "x2": 1032,
+          "y2": 395,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 512,
+          "w": 87,
+          "text": "课前",
+          "fontSize": 31,
+          "color": "#486477",
+          "fontWeight": 720,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "path",
+          "d": "M 156 436 H 141 V 662 H 156",
+          "stroke": "#486477",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "path",
+          "d": "M 183 443 V 731 M 183 443 H 208 M 183 532 H 208 M 183 621 H 208 M 183 731 H 208",
+          "stroke": "#486477",
+          "strokeWidth": 3,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 183,
+          "y1": 661,
+          "x2": 183,
+          "y2": 722,
+          "stroke": "#9B4F31",
+          "strokeWidth": 3.5
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 708,
+          "w": 90,
+          "text": "课堂",
+          "fontSize": 31,
+          "color": "#9B4F31",
+          "fontWeight": 740,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 230,
+          "y": 416,
+          "w": 300,
+          "text": "了解新内容",
+          "fontSize": 45,
+          "color": "#486477",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 537,
+          "y": 424,
+          "w": 490,
+          "text": "浏览教材，知道接下来学什么。",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 530,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 230,
+          "y": 505,
+          "w": 300,
+          "text": "联系旧知识",
+          "fontSize": 45,
+          "color": "#486477",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 537,
+          "y": 513,
+          "w": 490,
+          "text": "想想学过什么，必要时回顾。",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 530,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 230,
+          "y": 594,
+          "w": 300,
+          "text": "发现不理解",
+          "fontSize": 45,
+          "color": "#486477",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 537,
+          "y": 602,
+          "w": 490,
+          "text": "找出卡点，记下具体疑问。",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 530,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 230,
+          "y": 704,
+          "w": 300,
+          "text": "课堂重点听",
+          "fontSize": 45,
+          "color": "#9B4F31",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 537,
+          "y": 712,
+          "w": 490,
+          "text": "带着问题听课，关注疑问的解答。",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 530,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 803,
+          "w": 984,
+          "text": "三方协同，让预习更有效",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "path",
+          "d": "M 208 889 V 865 H 872 V 889 M 540 846 V 889",
+          "stroke": "#486477",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 907,
+          "w": 320,
+          "text": "学生",
+          "fontSize": 45,
+          "color": "#252724",
+          "fontWeight": 820,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 962,
+          "w": 320,
+          "text": "主动实践",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1015,
+          "w": 320,
+          "text": "按步骤预习\n用自己的话理解新知\n记录并整理疑问",
+          "fontSize": 33,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.38
+        },
+        {
+          "type": "text",
+          "x": 380,
+          "y": 907,
+          "w": 320,
+          "text": "家长",
+          "fontSize": 45,
+          "color": "#252724",
+          "fontWeight": 820,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 380,
+          "y": 962,
+          "w": 320,
+          "text": "支持引导",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 380,
+          "y": 1015,
+          "w": 320,
+          "text": "帮助明确任务\n通过提问引导思考\n遇到新知先记疑问\n逐步减少陪伴",
+          "fontSize": 33,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.38
+        },
+        {
+          "type": "text",
+          "x": 712,
+          "y": 907,
+          "w": 320,
+          "text": "老师",
+          "fontSize": 45,
+          "color": "#252724",
+          "fontWeight": 820,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 712,
+          "y": 962,
+          "w": 320,
+          "text": "设计与回应",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 712,
+          "y": 1015,
+          "w": 320,
+          "text": "明确目标和要求\n围绕核心知识提问\n按学生差异分层\n根据反馈调整教学",
+          "fontSize": 33,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.38
+        },
+        {
+          "type": "path",
+          "d": "M 208 1200 V 1218 H 872 V 1200 M 540 1200 V 1218",
+          "stroke": "#486477",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 1218,
+          "x2": 540,
+          "y2": 1268,
+          "stroke": "#9B4F31",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1290,
+          "w": 984,
+          "text": "从被动听课，到主动学习。",
+          "fontSize": 45,
+          "color": "#252724",
+          "fontWeight": 780,
+          "align": "center",
+          "lineHeight": 1.15
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "学习篇 01",
+      "title": "为什么预习了，还是听不懂课？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 231,
+          "w": 984,
+          "fontSize": 36,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "看了课本",
+              "color": "#252724"
+            },
+            {
+              "text": "做了例题",
+              "color": "#252724"
+            },
+            {
+              "text": "关键处仍没听懂",
+              "color": "#9B4F31"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 66,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            },
+            {
+              "w": 66,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 332,
+          "w": 984,
+          "text": "可能是预习时漏掉了为课堂做准备的任务。",
+          "fontSize": 39,
+          "color": "#252724",
+          "fontWeight": 670,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 442,
+          "x2": 1032,
+          "y2": 442,
+          "stroke": "#ACB3A9",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 482,
+          "x2": 540,
+          "y2": 825,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 490,
+          "w": 458,
+          "text": "当成提前学习",
+          "fontSize": 46,
+          "color": "#486477",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 602,
+          "w": 458,
+          "text": "想在上课前就弄懂新知、\n掌握方法，甚至做完练习。",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 767,
+          "w": 458,
+          "text": "把课前目标定得过高。",
+          "fontSize": 33,
+          "color": "#9B4F31",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 567,
+          "y": 490,
+          "w": 458,
+          "text": "当成简单阅读",
+          "fontSize": 46,
+          "color": "#486477",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 567,
+          "y": 602,
+          "w": 458,
+          "text": "把课本从头读一遍，\n却没有思考自己哪里不懂。",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.48
+        },
+        {
+          "type": "text",
+          "x": 567,
+          "y": 767,
+          "w": 458,
+          "text": "读过了，疑问还说不清。",
+          "fontSize": 33,
+          "color": "#9B4F31",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "path",
+          "d": "M 278 868 V 905 H 802 V 868",
+          "stroke": "#486477",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 905,
+          "x2": 540,
+          "y2": 969,
+          "stroke": "#486477",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 995,
+          "w": 984,
+          "text": "预习是为接下来的学习做准备",
+          "fontSize": 44,
+          "color": "#4F6850",
+          "fontWeight": 780,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1084,
+          "w": 984,
+          "text": "初步认识新知识　·　联系已有知识　·　发现疑问",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 620,
+          "align": "center",
+          "lineHeight": 1.34
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "学习篇 02",
+      "title": "有效预习，应该完成哪三件事？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 238,
+          "x2": 89,
+          "y2": 238,
+          "stroke": "#486477",
+          "strokeWidth": 3.2
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 220,
+          "w": 880,
+          "text": "初步认识",
+          "fontSize": 48,
+          "color": "#486477",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 300,
+          "w": 880,
+          "text": "接下来要学什么？",
+          "fontSize": 41,
+          "color": "#252724",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 372,
+          "w": 880,
+          "text": "浏览主要内容、结构和概念。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 429,
+          "w": 880,
+          "text": "留下对新知识的大致印象。",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 720,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 563,
+          "x2": 89,
+          "y2": 563,
+          "stroke": "#486477",
+          "strokeWidth": 3.2
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 545,
+          "w": 880,
+          "text": "联系旧知",
+          "fontSize": 48,
+          "color": "#486477",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 625,
+          "w": 880,
+          "text": "哪些学过的内容用得上？",
+          "fontSize": 41,
+          "color": "#252724",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 697,
+          "w": 880,
+          "text": "想想新旧知识怎样联系。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 754,
+          "w": 880,
+          "text": "发现忘了哪些基础，需要回顾。",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 720,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 887,
+          "x2": 89,
+          "y2": 887,
+          "stroke": "#486477",
+          "strokeWidth": 3.2
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 869,
+          "w": 880,
+          "text": "发现问题",
+          "fontSize": 48,
+          "color": "#486477",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 949,
+          "w": 880,
+          "text": "哪些地方我现在还说不清？",
+          "fontSize": 41,
+          "color": "#252724",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 1021,
+          "w": 880,
+          "text": "找出不理解的概念、原理或方法。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 111,
+          "y": 1078,
+          "w": 880,
+          "text": "记下具体疑问，留到课堂重点听。",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 720,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "arrow",
+          "x1": 69,
+          "y1": 266,
+          "x2": 69,
+          "y2": 538,
+          "stroke": "#486477",
+          "strokeWidth": 2.7
+        },
+        {
+          "type": "arrow",
+          "x1": 69,
+          "y1": 592,
+          "x2": 69,
+          "y2": 862,
+          "stroke": "#486477",
+          "strokeWidth": 2.7
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "学习篇 03",
+      "title": "学生如何做好课前预习？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "arrow",
+          "x1": 67,
+          "y1": 286,
+          "x2": 67,
+          "y2": 441,
+          "stroke": "#486477",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "arrow",
+          "x1": 67,
+          "y1": 525,
+          "x2": 67,
+          "y2": 682,
+          "stroke": "#486477",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "arrow",
+          "x1": 67,
+          "y1": 768,
+          "x2": 67,
+          "y2": 921,
+          "stroke": "#486477",
+          "strokeWidth": 2.4
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 231,
+          "w": 102,
+          "text": "01",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 228,
+          "w": 870,
+          "text": "先看整体，了解学习内容",
+          "fontSize": 43,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 293,
+          "w": 890,
+          "text": "快速浏览，先弄清这一课的大致框架。",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 346,
+          "w": 910,
+          "text": "标题、目录与章节结构　／　关键概念、公式和图表\n教材例题　／　这一课要解决的主要问题",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.52
+        },
+        {
+          "type": "line",
+          "x1": 122,
+          "y1": 436,
+          "x2": 1032,
+          "y2": 436,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 470,
+          "w": 102,
+          "text": "02",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 467,
+          "w": 870,
+          "text": "回顾旧知识，找到学习起点",
+          "fontSize": 43,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 532,
+          "w": 890,
+          "text": "找出要用的旧知，忘了就适当复习。",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 585,
+          "w": 910,
+          "text": "预习一次函数时，可以先想变量是什么、怎样表示变量关系。\n想想平面直角坐标系怎么用。",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.52
+        },
+        {
+          "type": "line",
+          "x1": 122,
+          "y1": 677,
+          "x2": 1032,
+          "y2": 677,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 711,
+          "w": 102,
+          "text": "03",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 708,
+          "w": 870,
+          "text": "初步理解新知识，不强求全部掌握",
+          "fontSize": 43,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 773,
+          "w": 890,
+          "text": "试着用自己的话解释概念，或说出例题思路。",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 826,
+          "w": 910,
+          "text": "概念描述什么、解决什么问题？教材为什么这样讲？\n例题用到哪些旧知？暂时想不通，先标记。",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.52
+        },
+        {
+          "type": "line",
+          "x1": 122,
+          "y1": 916,
+          "x2": 1032,
+          "y2": 916,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 950,
+          "w": 102,
+          "text": "04",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 947,
+          "w": 870,
+          "text": "整理疑问，带着问题进入课堂",
+          "fontSize": 43,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 1012,
+          "w": 890,
+          "text": "把疑问写具体，上课有重点。",
+          "fontSize": 35,
+          "color": "#4F6850",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 122,
+          "y": 1065,
+          "w": 910,
+          "text": "哪个概念没懂？哪个公式不会推导？\n例题卡在哪一步？哪些知识之间的关系还没理清？",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.52
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1182,
+          "x2": 112,
+          "y2": 1182,
+          "stroke": "#9B4F31",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1204,
+          "w": 984,
+          "text": "预习留下的，是一份指导听课的问题清单。",
+          "fontSize": 40,
+          "color": "#4F6850",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "学习篇 04 · 1/2",
+      "title": "不同学科，预习重点也不一样",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 227,
+          "w": 302,
+          "text": "数学",
+          "fontSize": 53,
+          "color": "#252724",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 310,
+          "w": 302,
+          "text": "概念、条件\n和推理",
+          "fontSize": 39,
+          "color": "#486477",
+          "fontWeight": 740,
+          "align": "left",
+          "lineHeight": 1.28
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 478,
+          "w": 298,
+          "text": "回顾前置知识",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 621,
+          "w": 298,
+          "text": "圈出定义里的\n关键条件",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 764,
+          "w": 298,
+          "text": "分析例题的\n解题思路",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 907,
+          "w": 298,
+          "text": "联系新知与旧知",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1100,
+          "w": 302,
+          "text": "追问为什么\n这样解",
+          "fontSize": 35,
+          "color": "#9B4F31",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.3
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 227,
+          "w": 302,
+          "text": "语文",
+          "fontSize": 53,
+          "color": "#252724",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 310,
+          "w": 302,
+          "text": "文章内容\n和表达",
+          "fontSize": 39,
+          "color": "#486477",
+          "fontWeight": 740,
+          "align": "left",
+          "lineHeight": 1.28
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 478,
+          "w": 298,
+          "text": "浏览课文大意",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 621,
+          "w": 298,
+          "text": "标记不懂的\n词语和句子",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 764,
+          "w": 298,
+          "text": "梳理结构与\n段落关系",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 907,
+          "w": 298,
+          "text": "思考作者意图和\n值得深读之处",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 1100,
+          "w": 302,
+          "text": "别只查生字、\n抄词语",
+          "fontSize": 35,
+          "color": "#9B4F31",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.3
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 227,
+          "w": 302,
+          "text": "英语",
+          "fontSize": 53,
+          "color": "#252724",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 310,
+          "w": 302,
+          "text": "语言材料\n和表达规律",
+          "fontSize": 39,
+          "color": "#486477",
+          "fontWeight": 740,
+          "align": "left",
+          "lineHeight": 1.28
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 478,
+          "w": 298,
+          "text": "结合课文熟悉\n生词和用法",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 621,
+          "w": 298,
+          "text": "浏览课文大意",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 764,
+          "w": 298,
+          "text": "留意新句型和\n语法现象",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 907,
+          "w": 298,
+          "text": "试着理解句子\n结构和意思",
+          "fontSize": 35,
+          "color": "#252724",
+          "fontWeight": 560,
+          "align": "left",
+          "lineHeight": 1.29
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 1100,
+          "w": 302,
+          "text": "理解词句时\n别忽略语境",
+          "fontSize": 35,
+          "color": "#9B4F31",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.3
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 428,
+          "x2": 1032,
+          "y2": 428,
+          "stroke": "#486477",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 593,
+          "x2": 1032,
+          "y2": 593,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 736,
+          "x2": 1032,
+          "y2": 736,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 879,
+          "x2": 1032,
+          "y2": 879,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1022,
+          "x2": 1032,
+          "y2": 1022,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 352,
+          "y1": 224,
+          "x2": 352,
+          "y2": 1238,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 683,
+          "y1": 224,
+          "x2": 683,
+          "y2": 1238,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "学习篇 04 · 2/2",
+      "title": "不同学科，预习重点也不一样",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 224,
+          "w": 984,
+          "text": "物理、化学",
+          "fontSize": 51,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 296,
+          "w": 984,
+          "text": "关注现象、条件和原理",
+          "fontSize": 38,
+          "color": "#4F6850",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 363,
+          "w": 984,
+          "text": "先读实验目的，再看实验怎样得到结论。",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 439,
+          "w": 984,
+          "fontSize": 41,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "装置",
+              "color": "#486477"
+            },
+            {
+              "text": "操作",
+              "color": "#486477"
+            },
+            {
+              "text": "现象",
+              "color": "#486477"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 68,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            },
+            {
+              "w": 68,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 510,
+          "w": 283,
+          "text": "用哪些器材？",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 399,
+          "y": 510,
+          "w": 283,
+          "text": "步骤怎样安排？",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 750,
+          "y": 510,
+          "w": 283,
+          "text": "观察到什么？",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 597,
+          "w": 984,
+          "text": "改变实验条件会怎样？哪些现象还解释不了？",
+          "fontSize": 34,
+          "color": "#9B4F31",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 687,
+          "x2": 1032,
+          "y2": 687,
+          "stroke": "#ACB3A9",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 741,
+          "w": 984,
+          "text": "历史、地理",
+          "fontSize": 51,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 811,
+          "w": 984,
+          "text": "关注背景和知识联系",
+          "fontSize": 38,
+          "color": "#4F6850",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 878,
+          "w": 984,
+          "text": "先了解基本背景，再梳理事件或地理事物。",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 953,
+          "w": 984,
+          "fontSize": 41,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "背景",
+              "color": "#486477"
+            },
+            {
+              "text": "过程",
+              "color": "#486477"
+            },
+            {
+              "text": "联系",
+              "color": "#486477"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 68,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            },
+            {
+              "w": 68,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1024,
+          "w": 283,
+          "text": "先了解基本背景",
+          "fontSize": 30,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 399,
+          "y": 1024,
+          "w": 283,
+          "text": "时间、地点、经过",
+          "fontSize": 30,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 750,
+          "y": 1024,
+          "w": 283,
+          "text": "事件、区域、现象",
+          "fontSize": 30,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1124,
+          "w": 984,
+          "text": "思考现象的成因和影响，先理清联系再记忆。",
+          "fontSize": 34,
+          "color": "#9B4F31",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "学习篇 05",
+      "title": "预习时，应该记录什么？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 227,
+          "w": 984,
+          "text": "四栏记录法｜以一次函数为例",
+          "fontSize": 39,
+          "color": "#486477",
+          "fontWeight": 770,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 310,
+          "x2": 1032,
+          "y2": 310,
+          "stroke": "#486477",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "x": 61,
+          "y": 353,
+          "w": 226,
+          "text": "我已经\n知道什么？",
+          "fontSize": 36,
+          "color": "#252724",
+          "fontWeight": 780,
+          "align": "left",
+          "lineHeight": 1.28
+        },
+        {
+          "type": "text",
+          "x": 61,
+          "y": 522,
+          "w": 226,
+          "text": "记下相关旧知",
+          "fontSize": 29,
+          "color": "#4F6850",
+          "fontWeight": 710,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 61,
+          "y": 635,
+          "w": 226,
+          "text": "平面直角坐标系\n变量之间的关系",
+          "fontSize": 31,
+          "color": "#252724",
+          "fontWeight": 550,
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 307,
+          "y": 353,
+          "w": 226,
+          "text": "我初步\n理解了什么？",
+          "fontSize": 36,
+          "color": "#252724",
+          "fontWeight": 780,
+          "align": "left",
+          "lineHeight": 1.28
+        },
+        {
+          "type": "text",
+          "x": 307,
+          "y": 522,
+          "w": 226,
+          "text": "用自己的话概括",
+          "fontSize": 29,
+          "color": "#4F6850",
+          "fontWeight": 710,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 307,
+          "y": 635,
+          "w": 226,
+          "text": "一次函数可以用\n表达式和图像\n表示。",
+          "fontSize": 31,
+          "color": "#252724",
+          "fontWeight": 550,
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 553,
+          "y": 353,
+          "w": 226,
+          "text": "我还有什么\n不明白？",
+          "fontSize": 36,
+          "color": "#9B4F31",
+          "fontWeight": 780,
+          "align": "left",
+          "lineHeight": 1.28
+        },
+        {
+          "type": "text",
+          "x": 553,
+          "y": 522,
+          "w": 226,
+          "text": "写下具体疑问",
+          "fontSize": 29,
+          "color": "#4F6850",
+          "fontWeight": 710,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 553,
+          "y": 635,
+          "w": 226,
+          "text": "表达式中的系数\n如何影响图像？",
+          "fontSize": 31,
+          "color": "#252724",
+          "fontWeight": 550,
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "text",
+          "x": 799,
+          "y": 353,
+          "w": 226,
+          "text": "上课时我需要\n关注什么？",
+          "fontSize": 36,
+          "color": "#9B4F31",
+          "fontWeight": 780,
+          "align": "left",
+          "lineHeight": 1.28
+        },
+        {
+          "type": "text",
+          "x": 799,
+          "y": 522,
+          "w": 226,
+          "text": "选出听课重点",
+          "fontSize": 29,
+          "color": "#4F6850",
+          "fontWeight": 710,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 799,
+          "y": 635,
+          "w": 226,
+          "text": "怎样根据函数\n表达式判断\n图像的变化？",
+          "fontSize": 31,
+          "color": "#252724",
+          "fontWeight": 550,
+          "align": "left",
+          "lineHeight": 1.45
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 484,
+          "x2": 1032,
+          "y2": 484,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 589,
+          "x2": 1032,
+          "y2": 589,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 821,
+          "x2": 1032,
+          "y2": 821,
+          "stroke": "#486477",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "line",
+          "x1": 294,
+          "y1": 310,
+          "x2": 294,
+          "y2": 821,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 540,
+          "y1": 310,
+          "x2": 540,
+          "y2": 821,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 786,
+          "y1": 310,
+          "x2": 786,
+          "y2": 821,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M 661 851 V 914 H 886",
+          "stroke": "#9B4F31",
+          "strokeWidth": 2.8,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 886,
+          "y1": 914,
+          "x2": 908,
+          "y2": 914,
+          "stroke": "#9B4F31",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 563,
+          "y": 948,
+          "w": 463,
+          "text": "把具体疑问变成听课重点",
+          "fontSize": 32,
+          "color": "#9B4F31",
+          "fontWeight": 730,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1124,
+          "x2": 112,
+          "y2": 1124,
+          "stroke": "#9B4F31",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1146,
+          "w": 984,
+          "text": "看清自己的学习起点，也知道上课该重点听什么。",
+          "fontSize": 40,
+          "color": "#4F6850",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "家长篇 06 · 1/2",
+      "title": "家长如何帮助孩子做好课前预习？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 230,
+          "w": 984,
+          "text": "预习由孩子完成，家长提供支持。",
+          "fontSize": 43,
+          "color": "#4F6850",
+          "fontWeight": 780,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 313,
+          "w": 984,
+          "text": "让孩子知道该做什么，也有机会说出自己的理解。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 418,
+          "x2": 1032,
+          "y2": 418,
+          "stroke": "#ACB3A9",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 459,
+          "w": 984,
+          "text": "先帮孩子明确预习任务",
+          "fontSize": 46,
+          "color": "#252724",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 560,
+          "w": 984,
+          "fontSize": 35,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "找到对应教材",
+              "color": "#486477"
+            },
+            {
+              "text": "弄清老师要求",
+              "color": "#486477"
+            },
+            {
+              "text": "看什么、想什么",
+              "color": "#486477"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 64,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            },
+            {
+              "w": 64,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 638,
+          "x2": 1032,
+          "y2": 638,
+          "stroke": "#ACB3A9",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 692,
+          "w": 984,
+          "text": "再用提问引导孩子思考",
+          "fontSize": 46,
+          "color": "#252724",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 798,
+          "w": 474,
+          "text": "明天要学什么内容？",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 798,
+          "w": 474,
+          "text": "和以前学过的什么有关？",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 911,
+          "w": 474,
+          "text": "哪些地方你已经理解了？",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 911,
+          "w": 474,
+          "text": "哪里让你感到困惑？",
+          "fontSize": 34,
+          "color": "#486477",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 527,
+          "y1": 777,
+          "x2": 527,
+          "y2": 972,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 875,
+          "x2": 1032,
+          "y2": 875,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1087,
+          "x2": 112,
+          "y2": 1087,
+          "stroke": "#9B4F31",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1109,
+          "w": 984,
+          "text": "问完以后，留时间让孩子用自己的话回答。",
+          "fontSize": 40,
+          "color": "#4F6850",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "家长篇 06 · 2/2",
+      "title": "家长如何帮助孩子做好课前预习？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 229,
+          "w": 984,
+          "text": "遇到不懂的内容，先判断卡在哪里",
+          "fontSize": 43,
+          "color": "#252724",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 329,
+          "w": 984,
+          "text": "孩子在预习时卡住了",
+          "fontSize": 39,
+          "color": "#486477",
+          "fontWeight": 770,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "path",
+          "d": "M 540 385 V 418 M 272 453 V 418 H 808 V 453",
+          "stroke": "#486477",
+          "strokeWidth": 2.8,
+          "fill": "none"
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 473,
+          "w": 448,
+          "text": "旧知没掌握或忘了",
+          "fontSize": 39,
+          "color": "#4F6850",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 584,
+          "y": 473,
+          "w": 448,
+          "text": "新知暂时没懂",
+          "fontSize": 39,
+          "color": "#4F6850",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "arrow",
+          "x1": 272,
+          "y1": 531,
+          "x2": 272,
+          "y2": 576,
+          "stroke": "#486477",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "arrow",
+          "x1": 808,
+          "y1": 531,
+          "x2": 808,
+          "y2": 576,
+          "stroke": "#9B4F31",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 598,
+          "w": 448,
+          "text": "帮孩子回顾旧知",
+          "fontSize": 37,
+          "color": "#252724",
+          "fontWeight": 720,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 584,
+          "y": 598,
+          "w": 448,
+          "text": "记下疑问，留到课堂",
+          "fontSize": 37,
+          "color": "#9B4F31",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 697,
+          "x2": 1032,
+          "y2": 697,
+          "stroke": "#ACB3A9",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 751,
+          "w": 984,
+          "text": "逐渐减少陪伴，培养独立预习能力",
+          "fontSize": 43,
+          "color": "#252724",
+          "fontWeight": 790,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 872,
+          "x2": 329,
+          "y2": 872,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 900,
+          "w": 305,
+          "text": "低年级",
+          "fontSize": 33,
+          "color": "#486477",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 970,
+          "w": 305,
+          "text": "陪读教材",
+          "fontSize": 39,
+          "color": "#252724",
+          "fontWeight": 740,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1039,
+          "w": 305,
+          "text": "帮助弄清预习任务",
+          "fontSize": 31,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 379,
+          "y1": 872,
+          "x2": 660,
+          "y2": 872,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 900,
+          "w": 305,
+          "text": "中年级",
+          "fontSize": 33,
+          "color": "#486477",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 970,
+          "w": 305,
+          "text": "让孩子自己读",
+          "fontSize": 39,
+          "color": "#252724",
+          "fontWeight": 740,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 1039,
+          "w": 305,
+          "text": "通过提问了解情况",
+          "fontSize": 31,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 710,
+          "y1": 872,
+          "x2": 991,
+          "y2": 872,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 900,
+          "w": 305,
+          "text": "高年级",
+          "fontSize": 33,
+          "color": "#486477",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 970,
+          "w": 305,
+          "text": "让孩子独立安排",
+          "fontSize": 39,
+          "color": "#252724",
+          "fontWeight": 740,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 1039,
+          "w": 305,
+          "text": "记疑问，检查效果",
+          "fontSize": 31,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1175,
+          "x2": 112,
+          "y2": 1175,
+          "stroke": "#9B4F31",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1197,
+          "w": 984,
+          "text": "让孩子逐渐知道，怎样为下一堂课做准备。",
+          "fontSize": 40,
+          "color": "#4F6850",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "家长篇 07",
+      "title": "家长预习辅导中，容易出现哪些问题？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 223,
+          "w": 466,
+          "text": "常见做法",
+          "fontSize": 31,
+          "color": "#9B4F31",
+          "fontWeight": 750,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 566,
+          "y": 223,
+          "w": 466,
+          "text": "可以怎么改",
+          "fontSize": 31,
+          "color": "#4F6850",
+          "fontWeight": 760,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 273,
+          "x2": 1032,
+          "y2": 273,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 294,
+          "w": 984,
+          "fontSize": 37,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "把预习变成提前补课",
+              "color": "#252724"
+            },
+            {
+              "text": "把真正的新知留到课堂",
+              "color": "#4F6850"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 82,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 378,
+          "w": 451,
+          "text": "遇到不会就详细讲解，\n甚至要求孩子提前掌握。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "x": 581,
+          "y": 378,
+          "w": 451,
+          "text": "允许孩子带着问题上课。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 518,
+          "x2": 1032,
+          "y2": 518,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 539,
+          "w": 984,
+          "fontSize": 37,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "过度关注预习笔记",
+              "color": "#252724"
+            },
+            {
+              "text": "看初步理解和具体疑问",
+              "color": "#4F6850"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 82,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 623,
+          "w": 451,
+          "text": "要求大量抄教材，\n还要把笔记写得整整齐齐。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "x": 581,
+          "y": 623,
+          "w": 451,
+          "text": "看看孩子能说清什么、\n还能问出什么。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 763,
+          "x2": 1032,
+          "y2": 763,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 784,
+          "w": 984,
+          "fontSize": 37,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "只查是否完成",
+              "color": "#252724"
+            },
+            {
+              "text": "问孩子发现了什么",
+              "color": "#4F6850"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 82,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 868,
+          "w": 451,
+          "text": "「预习完了吗？」\n「课本看完了吗？」",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "x": 581,
+          "y": 868,
+          "w": 451,
+          "text": "「你发现了什么？」\n「哪里还不明白？」",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1008,
+          "x2": 1032,
+          "y2": 1008,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 1029,
+          "w": 984,
+          "fontSize": 37,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "替孩子思考",
+              "color": "#252724"
+            },
+            {
+              "text": "先听，再给必要提示",
+              "color": "#4F6850"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 82,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1113,
+          "w": 451,
+          "text": "孩子刚提问，\n就马上告诉他正确答案。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "text",
+          "x": 581,
+          "y": 1113,
+          "w": 451,
+          "text": "先让孩子说出自己的理解。",
+          "fontSize": 34,
+          "color": "#525C54",
+          "fontWeight": 510,
+          "align": "center",
+          "lineHeight": 1.4
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1256,
+          "x2": 1032,
+          "y2": 1256,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "sectionLabel": "老师篇 08",
+      "title": "老师应该怎样设计有效的预习任务？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 229,
+          "w": 984,
+          "text": "明确预习目标",
+          "fontSize": 42,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 288,
+          "w": 984,
+          "text": "说清本节学什么、要复习什么、要重点看什么。",
+          "fontSize": 34,
+          "color": "#4F6850",
+          "fontWeight": 700,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 354,
+          "x2": 1032,
+          "y2": 354,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 385,
+          "w": 984,
+          "text": "围绕核心知识设计问题",
+          "fontSize": 42,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 447,
+          "w": 984,
+          "text": "以一次函数图像为例。先思考，疑问可以带到课堂。",
+          "fontSize": 32,
+          "color": "#4F6850",
+          "fontWeight": 680,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "list",
+          "x": 48,
+          "y": 502,
+          "w": 984,
+          "items": [
+            "函数表达式与图像有什么联系？",
+            "表达式中的系数变化，图像会怎样变化？",
+            "怎样判断两个函数图像之间的区别？"
+          ],
+          "fontSize": 31,
+          "lineHeight": 1.32,
+          "rowGap": 12,
+          "bulletColor": "#4F6850",
+          "bulletSize": 4
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 684,
+          "x2": 1032,
+          "y2": 684,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 716,
+          "w": 984,
+          "text": "根据学生差异安排分层任务",
+          "fontSize": 42,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 789,
+          "x2": 343,
+          "y2": 789,
+          "stroke": "#486477",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 808,
+          "w": 305,
+          "text": "基础任务",
+          "fontSize": 35,
+          "color": "#486477",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 857,
+          "w": 312,
+          "text": "了解基本概念，\n回顾必要的旧知。",
+          "fontSize": 30,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.32
+        },
+        {
+          "type": "line",
+          "x1": 379,
+          "y1": 807,
+          "x2": 674,
+          "y2": 807,
+          "stroke": "#486477",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 826,
+          "w": 305,
+          "text": "思考任务",
+          "fontSize": 35,
+          "color": "#486477",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 379,
+          "y": 875,
+          "w": 312,
+          "text": "尝试解释现象，\n分析知识之间的联系。",
+          "fontSize": 30,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.32
+        },
+        {
+          "type": "line",
+          "x1": 710,
+          "y1": 825,
+          "x2": 1005,
+          "y2": 825,
+          "stroke": "#486477",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 844,
+          "w": 305,
+          "text": "拓展任务",
+          "fontSize": 35,
+          "color": "#486477",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 710,
+          "y": 893,
+          "w": 312,
+          "text": "给有能力的学生\n进一步思考的问题。",
+          "fontSize": 30,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.32
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 976,
+          "x2": 1032,
+          "y2": 976,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1006,
+          "w": 984,
+          "text": "根据预习反馈调整课堂教学",
+          "fontSize": 42,
+          "color": "#252724",
+          "fontWeight": 800,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 1083,
+          "w": 984,
+          "fontSize": 35,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "收集预习反馈",
+              "color": "#486477"
+            },
+            {
+              "text": "调整讲解重点",
+              "color": "#9B4F31"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 86,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1154,
+          "w": 984,
+          "text": "看学生已懂什么、普遍困惑在哪、哪些地方理解错了。",
+          "fontSize": 32,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 1237,
+          "x2": 112,
+          "y2": 1237,
+          "stroke": "#9B4F31",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1259,
+          "w": 984,
+          "text": "把学生的预习反馈用作课堂教学的起点。",
+          "fontSize": 40,
+          "color": "#4F6850",
+          "fontWeight": 760,
+          "align": "left",
+          "lineHeight": 1.34
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "sectionLabel": "思考篇 09–10",
+      "title": "课前预习，最终要培养的是什么能力？",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 48,
+          "y": 224,
+          "w": 984,
+          "text": "预习也是练习自主学习的机会",
+          "fontSize": 37,
+          "color": "#4F6850",
+          "fontWeight": 720,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "relationRow",
+          "x": 48,
+          "y": 309,
+          "w": 984,
+          "fontSize": 43,
+          "fontWeight": 740,
+          "lineHeight": 1.2,
+          "items": [
+            {
+              "text": "计划",
+              "color": "#486477"
+            },
+            {
+              "text": "监控",
+              "color": "#486477"
+            },
+            {
+              "text": "评价",
+              "color": "#486477"
+            }
+          ],
+          "arrows": [
+            {
+              "w": 54,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            },
+            {
+              "w": 54,
+              "paddingX": 10,
+              "stroke": "#486477",
+              "strokeWidth": 2.5
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 387,
+          "w": 292,
+          "text": "预习前",
+          "fontSize": 31,
+          "color": "#4F6850",
+          "fontWeight": 740,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 438,
+          "w": 292,
+          "text": "要学什么？\n要准备哪些旧知？",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 550,
+          "align": "center",
+          "lineHeight": 1.42
+        },
+        {
+          "type": "text",
+          "x": 394,
+          "y": 387,
+          "w": 292,
+          "text": "接触新知时",
+          "fontSize": 31,
+          "color": "#4F6850",
+          "fontWeight": 740,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 394,
+          "y": 438,
+          "w": 292,
+          "text": "已经理解什么？\n哪里还没明白？",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 550,
+          "align": "center",
+          "lineHeight": 1.42
+        },
+        {
+          "type": "text",
+          "x": 740,
+          "y": 387,
+          "w": 292,
+          "text": "预习结束后",
+          "fontSize": 31,
+          "color": "#4F6850",
+          "fontWeight": 740,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 740,
+          "y": 438,
+          "w": 292,
+          "text": "有初步认识了吗？\n下一步要解决什么？",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 550,
+          "align": "center",
+          "lineHeight": 1.42
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 555,
+          "w": 984,
+          "text": "EEF 2025 年第二版指南建议在具体学科任务中教这些策略。",
+          "fontSize": 29,
+          "color": "#525C54",
+          "fontWeight": 500,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "line",
+          "x1": 48,
+          "y1": 637,
+          "x2": 1032,
+          "y2": 637,
+          "stroke": "#486477",
+          "strokeWidth": 2.5
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 677,
+          "w": 984,
+          "text": "好的预习，不是消灭所有问题",
+          "fontSize": 54,
+          "color": "#252724",
+          "fontWeight": 750,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 771,
+          "w": 470,
+          "text": "已有相关基础",
+          "fontSize": 39,
+          "color": "#486477",
+          "fontWeight": 770,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 551,
+          "y": 771,
+          "w": 481,
+          "text": "接触真正的新知",
+          "fontSize": 39,
+          "color": "#9B4F31",
+          "fontWeight": 770,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 839,
+          "w": 470,
+          "text": "预习时能理解大部分内容，\n这是正常的。",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 520,
+          "align": "left",
+          "lineHeight": 1.36
+        },
+        {
+          "type": "text",
+          "x": 551,
+          "y": 839,
+          "w": 481,
+          "text": "可以留下具体疑问。\n强求全懂容易增加负担。",
+          "fontSize": 32,
+          "color": "#252724",
+          "fontWeight": 520,
+          "align": "left",
+          "lineHeight": 1.36
+        },
+        {
+          "type": "line",
+          "x1": 525,
+          "y1": 771,
+          "x2": 525,
+          "y2": 929,
+          "stroke": "#CFD0C5",
+          "strokeWidth": 2
+        },
+        {
+          "type": "path",
+          "d": "M 272 953 V 979 H 788 V 953",
+          "stroke": "#486477",
+          "strokeWidth": 2.5,
+          "fill": "none"
+        },
+        {
+          "type": "arrow",
+          "x1": 540,
+          "y1": 979,
+          "x2": 540,
+          "y2": 1019,
+          "stroke": "#486477",
+          "strokeWidth": 2.8
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1040,
+          "w": 984,
+          "text": "主动发现自己的学习问题",
+          "fontSize": 42,
+          "color": "#4F6850",
+          "fontWeight": 780,
+          "align": "center",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1134,
+          "w": 468,
+          "text": "已经掌握了什么？",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 620,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 1134,
+          "w": 468,
+          "text": "接下来要学什么？",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 620,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 48,
+          "y": 1207,
+          "w": 468,
+          "text": "哪些地方还没理解？",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 620,
+          "align": "left",
+          "lineHeight": 1.34
+        },
+        {
+          "type": "text",
+          "x": 552,
+          "y": 1207,
+          "w": 468,
+          "text": "上课应该重点听什么？",
+          "fontSize": 34,
+          "color": "#252724",
+          "fontWeight": 620,
+          "align": "left",
+          "lineHeight": 1.34
+        }
+      ]
+    }
+  ]
+}
