@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "topic": "第一性原理与重新思考问题",
+    "publishTitle": "第一性原理：如何重新思考问题？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者看见，重新思考不是继续优化已有方法，而是先检查问题建立在哪些前提上"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "第一性原理：\n如何重新思考问题？",
+      "titleSize": 72,
+      "elements": [
+        {"type":"text","x":58,"y":398,"w":190,"text":"经验思维","fontSize":30,"fontWeight":720,"color":"#718395"},
+        {"type":"textBox","x":255,"y":374,"w":218,"minHeight":92,"text":"已有方法","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":483,"y1":420,"x2":568,"y2":420,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":578,"y":374,"w":218,"minHeight":92,"text":"优化方法","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":806,"y1":420,"x2":866,"y2":420,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":876,"y":374,"w":156,"minHeight":92,"text":"得到答案","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+
+        {"type":"line","x1":80,"y1":573,"x2":1000,"y2":573,"stroke":"#252724","strokeWidth":1,"opacity":0.18},
+
+        {"type":"text","x":58,"y":650,"w":190,"text":"第一性原理","fontSize":30,"fontWeight":760,"color":"#B97855"},
+        {"type":"textBox","x":255,"y":626,"w":218,"minHeight":92,"text":"识别假设","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":483,"y1":672,"x2":568,"y2":672,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":578,"y":626,"w":218,"minHeight":92,"text":"回到事实","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":806,"y1":672,"x2":866,"y2":672,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":876,"y":626,"w":156,"minHeight":92,"text":"重新推导","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+
+        {"type":"line","x1":80,"y1":876,"x2":1000,"y2":876,"stroke":"#B97855","strokeWidth":3},
+        {"type":"text","x":92,"y":940,"w":896,"text":"真正的重新思考，\n不是寻找更好的答案，\n而是重新检查问题的前提。","fontSize":43,"fontWeight":760,"lineHeight":1.48,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "为什么我们总在原来的思路里打转？",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"01","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+
+        {"type":"textBox","x":70,"y":306,"w":390,"minHeight":106,"text":"想提高学习效率","fontSize":34,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":470,"y1":359,"x2":588,"y2":359,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":598,"y":306,"w":414,"minHeight":106,"text":"寻找更好的学习方法","fontSize":34,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+
+        {"type":"textBox","x":70,"y":474,"w":390,"minHeight":106,"text":"想提升工作能力","fontSize":34,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":470,"y1":527,"x2":588,"y2":527,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":598,"y":474,"w":414,"minHeight":106,"text":"研究优秀的人怎么做","fontSize":34,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+
+        {"type":"text","x":82,"y":675,"w":916,"text":"但我们很少追问：","fontSize":31,"fontWeight":500,"color":"#555A54"},
+        {"type":"text","x":82,"y":730,"w":916,"text":"现在采用的方式，真的是必须的吗？","fontSize":42,"fontWeight":780,"color":"#B97855","align":"center"},
+        {"type":"line","x1":210,"y1":800,"x2":870,"y2":800,"stroke":"#B97855","strokeWidth":2,"opacity":0.75},
+
+        {"type":"text","x":92,"y":858,"w":896,"text":"我们习惯在已有的方法里寻找更优解，\n却很少检查方法背后的前提。","fontSize":34,"fontWeight":520,"lineHeight":1.5,"align":"center"},
+        {"type":"text","x":92,"y":1065,"w":896,"text":"有时候，限制我们思考的，\n不是缺少答案，而是太早接受了某个答案。","fontSize":40,"fontWeight":760,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "什么是第一性原理？",
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"02","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+
+        {"type":"text","x":72,"y":238,"w":936,"text":"第一性原理的核心，是从基本事实出发，\n而不是直接沿用已有结论。","fontSize":36,"fontWeight":700,"lineHeight":1.45,"align":"center"},
+
+        {"type":"text","x":72,"y":402,"w":936,"text":"普通的经验思维","fontSize":30,"fontWeight":700,"color":"#718395"},
+        {"type":"textBox","x":108,"y":458,"w":350,"minHeight":98,"text":"过去怎么做","fontSize":34,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":468,"y1":507,"x2":602,"y2":507,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":612,"y":458,"w":360,"minHeight":98,"text":"现在怎么改进","fontSize":34,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+
+        {"type":"text","x":72,"y":628,"w":936,"text":"第一性原理思维","fontSize":30,"fontWeight":760,"color":"#B97855"},
+        {"type":"textBox","x":58,"y":684,"w":274,"minHeight":98,"text":"哪些事实成立","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":342,"y1":733,"x2":392,"y2":733,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":402,"y":684,"w":274,"minHeight":98,"text":"哪些条件必要","fontSize":31,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":686,"y1":733,"x2":736,"y2":733,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":746,"y":684,"w":276,"minHeight":98,"text":"可以怎样重新构建","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+
+        {"type":"text","x":92,"y":856,"w":896,"text":"它不是否定经验，也不是简单地多问几个为什么。\n而是把习惯性的做法暂时放到一边，\n重新检查支撑判断的依据。","fontSize":32,"fontWeight":500,"lineHeight":1.48,"align":"center"},
+        {"type":"line","x1":190,"y1":1084,"x2":890,"y2":1084,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":92,"y":1130,"w":896,"text":"从“别人怎么做”，\n转向“为什么必须这样做”。","fontSize":40,"fontWeight":760,"lineHeight":1.5,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第一步：识别那些被默认的假设",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"03","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+
+        {"type":"text","x":72,"y":238,"w":936,"text":"很多问题，在提出时就已经包含了某种假设。","fontSize":33,"fontWeight":520,"align":"center"},
+        {"type":"textBox","x":110,"y":315,"w":860,"minHeight":104,"text":"“怎样才能更快学完一套课程？”","fontSize":38,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":540,"y1":429,"x2":540,"y2":488,"stroke":"#B97855","strokeWidth":4},
+        {"type":"text","x":72,"y":474,"w":936,"text":"这个问题默认了一个前提","fontSize":29,"fontWeight":650,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":110,"y":530,"w":860,"minHeight":104,"text":"想掌握一项技能，就必须先学完整套课程。","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"text","x":90,"y":675,"w":900,"text":"但这是真实的必要条件，还是我们熟悉的学习路径？","fontSize":32,"fontWeight":520,"align":"center"},
+
+        {"type":"numberedRow","x":104,"y":770,"w":872,"number":"1","text":"我默认了什么一定成立？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":34,"fontWeight":700,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":104,"y":866,"w":872,"number":"2","text":"有什么事实能支持它？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":34,"fontWeight":700,"accent":"#879B82","fill":"none"},
+        {"type":"numberedRow","x":104,"y":962,"w":872,"number":"3","text":"如果这个前提不成立，还有什么可能？","diameter":58,"gap":26,"numberFontSize":28,"fontSize":34,"fontWeight":700,"accent":"#879B82","fill":"none"},
+
+        {"type":"line","x1":170,"y1":1084,"x2":910,"y2":1084,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":92,"y":1135,"w":896,"text":"重新思考的起点，\n是把假设重新变成问题。","fontSize":40,"fontWeight":760,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第二步：回到问题的基本事实",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"04","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+
+        {"type":"text","x":72,"y":238,"w":936,"text":"暂时放下原来的方法，重新确认：\n真正的目标是什么？实现目标需要哪些条件？","fontSize":34,"fontWeight":650,"lineHeight":1.45,"align":"center"},
+
+        {"type":"text","x":72,"y":374,"w":150,"text":"目标","fontSize":28,"fontWeight":760,"color":"#B97855"},
+        {"type":"textBox","x":230,"y":350,"w":620,"minHeight":94,"text":"真正理解并应用这项技能","fontSize":39,"fontWeight":760,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":540,"y1":454,"x2":540,"y2":504,"stroke":"#879B82","strokeWidth":4},
+
+        {"type":"text","x":72,"y":504,"w":180,"text":"必要条件","fontSize":28,"fontWeight":760,"color":"#879B82"},
+        {"type":"textBox","x":58,"y":568,"w":286,"minHeight":116,"text":"理解必要的知识","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":397,"y":568,"w":286,"minHeight":116,"text":"在实际任务中练习","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"textBox","x":736,"y":568,"w":286,"minHeight":116,"text":"根据反馈发现并修正问题","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2,"radius":24},
+        {"type":"line","x1":201,"y1":518,"x2":879,"y2":518,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":201,"y1":518,"x2":201,"y2":558,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":540,"y1":518,"x2":540,"y2":558,"stroke":"#879B82","strokeWidth":2},
+        {"type":"line","x1":879,"y1":518,"x2":879,"y2":558,"stroke":"#879B82","strokeWidth":2},
+
+        {"type":"line","x1":74,"y1":750,"x2":1006,"y2":750,"stroke":"#252724","strokeWidth":1,"opacity":0.22},
+        {"type":"text","x":72,"y":804,"w":180,"text":"实现方式","fontSize":28,"fontWeight":760,"color":"#718395"},
+        {"type":"textBox","x":250,"y":780,"w":300,"minHeight":94,"text":"完整课程","fontSize":36,"fontWeight":720,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"strokeDasharray":"8 6","radius":24},
+        {"type":"text","x":592,"y":792,"w":398,"text":"可以帮助学习，\n却不一定是唯一的路径。","fontSize":31,"fontWeight":520,"lineHeight":1.45},
+
+        {"type":"line","x1":170,"y1":978,"x2":910,"y2":978,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":92,"y":1032,"w":896,"text":"区分目标、必要条件与实现方式，\n才能看清哪些东西真正不可省略。","fontSize":40,"fontWeight":760,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "第三步：从基本事实重新构建",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":164,"y":68,"w":70,"text":"05","fontSize":28,"fontWeight":700,"color":"#879B82","letterSpacing":1},
+
+        {"type":"text","x":72,"y":238,"w":936,"text":"不再把“学完整套课程”当成必经之路，\n学习路径就有了重新设计的可能。","fontSize":33,"fontWeight":560,"lineHeight":1.45,"align":"center"},
+
+        {"type":"text","x":60,"y":365,"w":240,"text":"原来的路径","fontSize":29,"fontWeight":760,"color":"#718395"},
+        {"type":"textBox","x":62,"y":420,"w":270,"minHeight":96,"text":"找完整课程","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":342,"y1":468,"x2":392,"y2":468,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":402,"y":420,"w":276,"minHeight":96,"text":"按顺序学习","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+        {"type":"arrow","x1":688,"y1":468,"x2":738,"y2":468,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":748,"y":420,"w":270,"minHeight":96,"text":"学完再实践","fontSize":32,"fontWeight":700,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2,"radius":24},
+
+        {"type":"text","x":60,"y":565,"w":280,"text":"重新构建的路径","fontSize":29,"fontWeight":760,"color":"#B97855"},
+        {"type":"textBox","x":48,"y":620,"w":222,"minHeight":104,"text":"明确具体任务","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":278,"y1":672,"x2":312,"y2":672,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":320,"y":620,"w":222,"minHeight":104,"text":"学习必要知识","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":550,"y1":672,"x2":584,"y2":672,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":592,"y":620,"w":194,"minHeight":104,"text":"动手实践","fontSize":30,"fontWeight":700,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":794,"y1":672,"x2":828,"y2":672,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":836,"y":620,"w":196,"minHeight":104,"text":"根据反馈\n补充学习","fontSize":29,"fontWeight":700,"lineHeight":1.35,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+
+        {"type":"text","x":80,"y":796,"w":920,"text":"这不是说系统学习没有价值，\n而是不同的目标，可能需要不同的路径。","fontSize":32,"fontWeight":520,"lineHeight":1.48,"align":"center"},
+        {"type":"text","x":80,"y":952,"w":920,"text":"第一性原理并不保证产生全新的答案。\n它的价值在于：","fontSize":31,"fontWeight":520,"lineHeight":1.48,"align":"center"},
+        {"type":"line","x1":170,"y1":1088,"x2":910,"y2":1088,"stroke":"#B97855","strokeWidth":2},
+        {"type":"text","x":92,"y":1135,"w":896,"text":"让我们的选择建立在真实的条件上，\n而不只是过去的习惯上。","fontSize":40,"fontWeight":760,"lineHeight":1.5,"align":"center"}
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "真正的独立思考，是敢于检查前提",
+      "titleSize": 52,
+      "elements": [
+        {"type":"text","x":72,"y":238,"w":936,"text":"我们很多时候以为自己在独立思考，\n其实只是在既定的框架里寻找答案。","fontSize":35,"fontWeight":600,"lineHeight":1.48,"align":"center"},
+
+        {"type":"text","x":68,"y":420,"w":280,"text":"过去的经验","fontSize":33,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":400,"y":420,"w":280,"text":"他人的方法","fontSize":33,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"text","x":732,"y":420,"w":280,"text":"习以为常的规则","fontSize":33,"fontWeight":700,"color":"#718395","align":"center"},
+        {"type":"line","x1":208,"y1":478,"x2":208,"y2":530,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":540,"y1":478,"x2":540,"y2":530,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":872,"y1":478,"x2":872,"y2":530,"stroke":"#718395","strokeWidth":2},
+        {"type":"line","x1":208,"y1":530,"x2":872,"y2":530,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":110,"y":554,"w":860,"text":"都可能成为思考的起点，但不一定是不可改变的事实","fontSize":29,"fontWeight":500,"color":"#555A54","align":"center"},
+        {"type":"arrow","x1":540,"y1":616,"x2":540,"y2":674,"stroke":"#B97855","strokeWidth":4},
+        {"type":"textBox","x":360,"y":684,"w":360,"minHeight":100,"text":"检查前提","fontSize":40,"fontWeight":780,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"radius":28},
+
+        {"type":"line","x1":540,"y1":794,"x2":540,"y2":840,"stroke":"#B97855","strokeWidth":3},
+        {"type":"line","x1":270,"y1":840,"x2":810,"y2":840,"stroke":"#B97855","strokeWidth":3},
+        {"type":"arrow","x1":270,"y1":840,"x2":270,"y2":896,"stroke":"#879B82","strokeWidth":4},
+        {"type":"arrow","x1":810,"y1":840,"x2":810,"y2":896,"stroke":"#879B82","strokeWidth":4},
+        {"type":"textBox","x":80,"y":906,"w":380,"minHeight":118,"text":"必须遵守的事实","fontSize":36,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+        {"type":"textBox","x":620,"y":906,"w":380,"minHeight":118,"text":"可以重新选择的路径","fontSize":34,"fontWeight":760,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":26},
+
+        {"type":"text","x":90,"y":1070,"w":900,"text":"真正的独立思考，不是什么都要推翻，\n而是能够分辨这两者。","fontSize":32,"fontWeight":560,"lineHeight":1.48,"align":"center"},
+        {"type":"line","x1":180,"y1":1180,"x2":900,"y2":1180,"stroke":"#718395","strokeWidth":2},
+        {"type":"text","x":92,"y":1220,"w":896,"text":"有时候，新的可能，\n就藏在那些从未被质疑的前提里。","fontSize":37,"fontWeight":740,"lineHeight":1.45,"align":"center"}
+      ]
+    }
+  ]
+}
