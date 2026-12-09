@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "topic": "试着让自己慢下来",
+    "publishTitle": "试着让自己慢下来",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "邀请读者暂时离开不断赶路的状态，重新感受自己的生活节奏"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "试着让自己慢下来",
+      "subtitle": "别让生活，只剩下赶路。",
+      "titleSize": 76,
+      "subtitleSize": 32,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/01.png",
+          "x": 250,
+          "y": 360,
+          "w": 760,
+          "h": 812,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们总是在赶路",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 170,
+          "y": 66,
+          "w": 80,
+          "text": "01",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 232,
+          "w": 560,
+          "text": "不知道从什么时候开始，\n我们习惯了让自己一直忙碌。",
+          "fontSize": 35,
+          "fontWeight": 560,
+          "lineHeight": 1.5,
+          "color": "#3F433E"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 365,
+          "w": 520,
+          "text": "赶着完成工作，赶着学习新东西，\n赶着看到努力的结果，\n也赶着追上别人的脚步。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.5,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 555,
+          "w": 550,
+          "text": "即使停下来休息，\n心里也总觉得还有什么事情没做。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.5,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 700,
+          "w": 500,
+          "text": "我们好像一直在向前走，\n却很少问问自己：",
+          "fontSize": 34,
+          "fontWeight": 560,
+          "lineHeight": 1.5,
+          "color": "#3F433E"
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 920,
+          "x2": 505,
+          "y2": 920,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "opacity": 0.55
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 956,
+          "w": 510,
+          "text": "真的有必要这么着急吗？",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.35,
+          "color": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/02.png",
+          "x": 600,
+          "y": 560,
+          "w": 420,
+          "h": 566,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要急着追赶别人的脚步",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 170,
+          "y": 66,
+          "w": 80,
+          "text": "02",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 232,
+          "w": 650,
+          "text": "每个人都有不同的起点、经历和目标。",
+          "fontSize": 35,
+          "fontWeight": 600,
+          "lineHeight": 1.5,
+          "color": "#3F433E"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 335,
+          "w": 510,
+          "text": "有人很早就找到方向，\n有人需要更多时间探索。\n\n有人已经取得成绩，\n有人还在默默积累。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.46,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 620,
+          "w": 570,
+          "text": "别人的进度，不是你的时间表。",
+          "fontSize": 39,
+          "fontWeight": 760,
+          "lineHeight": 1.38,
+          "color": "#B97855"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 755,
+          "w": 500,
+          "text": "与其总想着自己落后了多少，\n不如想清楚：",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.5,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 925,
+          "w": 455,
+          "text": "我想去哪里？\n现在走的路，\n是否适合自己？",
+          "fontSize": 39,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "image",
+          "src": "./assets/03.png",
+          "x": 535,
+          "y": 815,
+          "w": 500,
+          "h": 444,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要急着看到结果",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 170,
+          "y": 66,
+          "w": 80,
+          "text": "03",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 232,
+          "w": 600,
+          "text": "有些事情，本来就需要时间。",
+          "fontSize": 36,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#3F433E"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 330,
+          "w": 940,
+          "text": "学到的知识，需要反复思考才能真正理解；\n积累的能力，需要不断实践才能逐渐形成；\n生活中的改变，也很少在一夜之间发生。",
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.52,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 525,
+          "w": 440,
+          "text": "不是每一份努力，\n都能马上得到回应。",
+          "fontSize": 37,
+          "fontWeight": 650,
+          "lineHeight": 1.46,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 685,
+          "w": 510,
+          "text": "不要因为暂时看不到结果，\n就轻易否定正在发生的积累。",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.5,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 920,
+          "w": 430,
+          "text": "有些成长，\n需要时间才能被看见。",
+          "fontSize": 42,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "color": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/04.png",
+          "x": 475,
+          "y": 785,
+          "w": 555,
+          "h": 390,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不要让每一刻都变得有用",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "text",
+          "x": 170,
+          "y": 66,
+          "w": 80,
+          "text": "04",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 232,
+          "w": 560,
+          "text": "休息，不必为了更好地工作。\n\n散步，不必为了完成运动目标。\n\n阅读，不必每次都为了获得什么。",
+          "fontSize": 34,
+          "fontWeight": 540,
+          "lineHeight": 1.44,
+          "color": "#3F433E"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 520,
+          "w": 500,
+          "text": "偶尔发发呆，看看风景，\n做一些没有明确目的的小事。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.5,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 665,
+          "w": 700,
+          "text": "生活不应该只有目标、任务和结果。",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 750,
+          "w": 510,
+          "text": "允许自己有一些不被安排的时间。",
+          "fontSize": 34,
+          "fontWeight": 520,
+          "lineHeight": 1.45,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 965,
+          "x2": 500,
+          "y2": 965,
+          "stroke": "#879B82",
+          "strokeWidth": 3,
+          "opacity": 0.5
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 1002,
+          "w": 485,
+          "text": "不是每一段时间，\n都需要用成果来证明价值。",
+          "fontSize": 40,
+          "fontWeight": 780,
+          "lineHeight": 1.42,
+          "color": "#252724"
+        },
+        {
+          "type": "image",
+          "src": "./assets/05.png",
+          "x": 575,
+          "y": 665,
+          "w": 445,
+          "h": 482,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "学会分清什么真正重要",
+      "titleSize": 52,
+      "elements": [
+        {
+          "type": "text",
+          "x": 170,
+          "y": 66,
+          "w": 80,
+          "text": "05",
+          "fontSize": 28,
+          "fontWeight": 700,
+          "letterSpacing": 2,
+          "color": "#879B82"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 232,
+          "w": 800,
+          "text": "不是所有事情，都需要立刻回应。\n\n不是所有机会，都值得抓住。\n\n不是所有人的期待，都需要满足。",
+          "fontSize": 34,
+          "fontWeight": 540,
+          "lineHeight": 1.44,
+          "color": "#3F433E"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 520,
+          "w": 520,
+          "text": "试着把时间和精力，\n留给真正重要的事情。",
+          "fontSize": 37,
+          "fontWeight": 680,
+          "lineHeight": 1.46,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 690,
+          "w": 820,
+          "text": "不重要的事情，可以晚一点处理；\n不必要的事情，可以适当放下；\n超出能力范围的事情，不必全部承担。",
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.5,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 960,
+          "w": 440,
+          "text": "慢下来，有时是因为\n终于学会了选择。",
+          "fontSize": 42,
+          "fontWeight": 780,
+          "lineHeight": 1.4,
+          "color": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/06.png",
+          "x": 505,
+          "y": 850,
+          "w": 520,
+          "h": 414,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "​",
+      "titleSize": 54,
+      "elements": [
+        {
+          "type": "text",
+          "x": 70,
+          "y": 210,
+          "w": 720,
+          "text": "人生不是一场必须争分夺秒的比赛。",
+          "fontSize": 35,
+          "fontWeight": 650,
+          "lineHeight": 1.45,
+          "color": "#3F433E"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 320,
+          "w": 620,
+          "text": "不必每件事都急着有结果，\n不必每一步都走在别人前面，\n也不必把所有时间都安排得满满当当。",
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.5,
+          "color": "#4B4E49"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 525,
+          "w": 610,
+          "text": "有目标地努力，也有耐心地等待；\n认真地生活，也允许自己偶尔停下来。",
+          "fontSize": 34,
+          "fontWeight": 550,
+          "lineHeight": 1.5,
+          "color": "#718395"
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 695,
+          "w": 535,
+          "text": "慢下来，不是放弃向前，\n而是不再被速度裹挟着生活。",
+          "fontSize": 39,
+          "fontWeight": 760,
+          "lineHeight": 1.43,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 70,
+          "y1": 885,
+          "x2": 510,
+          "y2": 885,
+          "stroke": "#B97855",
+          "strokeWidth": 3,
+          "opacity": 0.5
+        },
+        {
+          "type": "text",
+          "x": 70,
+          "y": 925,
+          "w": 560,
+          "text": "愿我们既有向前走的勇气，\n也有慢下来感受生活的从容。",
+          "fontSize": 38,
+          "fontWeight": 780,
+          "lineHeight": 1.43,
+          "color": "#B97855"
+        },
+        {
+          "type": "image",
+          "src": "./assets/07.png",
+          "x": 585,
+          "y": 760,
+          "w": 440,
+          "h": 420,
+          "fit": "contain"
+        }
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
