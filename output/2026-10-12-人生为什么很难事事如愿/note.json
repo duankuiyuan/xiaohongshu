@@ -1,0 +1,180 @@
+{
+  "meta": {
+    "topic": "人生为什么很难事事如愿？",
+    "publishTitle": "人生为什么很难事事如愿？",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者理解，认真生活仍可能留下遗憾，并不必然意味着努力不够或选择错误。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "人生为什么很难\n事事如愿？",
+      "titleSize": 70,
+      "titleAlign": "center",
+      "subtitle": "为什么我们认真生活，\n却依然会留下遗憾？",
+      "subtitleY": 350,
+      "subtitleSize": 30,
+      "elements": [
+        {"type":"textBox","x":64,"y":540,"w":270,"minHeight":116,"text":"我们想要的\n都没有错","fontSize":34,"fontWeight":760,"lineHeight":1.35,"fill":"none","stroke":"#879B82","strokeWidth":3,"radius":28},
+        {"type":"textBox","x":405,"y":476,"w":270,"minHeight":124,"text":"时间·精力·机会\n终究有限","fontSize":30,"fontWeight":700,"lineHeight":1.38,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":26},
+        {"type":"textBox","x":405,"y":698,"w":270,"minHeight":142,"text":"他人的选择\n现实条件\n意外变化","fontSize":29,"fontWeight":700,"lineHeight":1.32,"fill":"none","stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"8 7","radius":26},
+        {"type":"textBox","x":746,"y":582,"w":270,"minHeight":132,"text":"人生未必\n事事如愿","fontSize":35,"fontWeight":780,"lineHeight":1.34,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"10 7","radius":28},
+        {"type":"arrow","x1":346,"y1":590,"x2":391,"y2":548,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":346,"y1":610,"x2":391,"y2":754,"stroke":"#718395","strokeWidth":3},
+        {"type":"arrow","x1":689,"y1":548,"x2":732,"y2":630,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":689,"y1":766,"x2":732,"y2":672,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"text","x":378,"y":620,"w":324,"text":"两种现实同时存在","fontSize":28,"fontWeight":600,"color":"#71766F","align":"center"},
+        {"type":"line","x1":120,"y1":936,"x2":960,"y2":936,"stroke":"#BFC5BE","strokeWidth":1.5},
+        {"type":"text","x":84,"y":986,"w":912,"text":"有些遗憾，\n不是努力不够，也不是选择错误。","fontSize":39,"fontWeight":760,"lineHeight":1.43,"color":"#252724","align":"center"}
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "我们想要的，常常都没有错",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":236,"w":936,"text":"我们希望拥有的，往往都很美好：","fontSize":33,"fontWeight":550,"color":"#252724","align":"center"},
+        {"type":"textBox","x":72,"y":332,"w":360,"minHeight":94,"text":"工作有所成就","fontSize":33,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":444,"y1":379,"x2":636,"y2":379,"stroke":"#BFC5BE","strokeWidth":2.5},
+        {"type":"circle","cx":540,"cy":379,"r":27,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":515,"y":358,"w":50,"text":"也","fontSize":28,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":648,"y":332,"w":360,"minHeight":94,"text":"有时间陪伴家人","fontSize":32,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":72,"y":500,"w":360,"minHeight":94,"text":"生活安稳","fontSize":33,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":444,"y1":547,"x2":636,"y2":547,"stroke":"#BFC5BE","strokeWidth":2.5},
+        {"type":"circle","cx":540,"cy":547,"r":27,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":515,"y":526,"w":50,"text":"也","fontSize":28,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":648,"y":500,"w":360,"minHeight":94,"text":"探索世界","fontSize":33,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"textBox","x":72,"y":668,"w":360,"minHeight":94,"text":"抓住新的可能","fontSize":33,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":444,"y1":715,"x2":636,"y2":715,"stroke":"#BFC5BE","strokeWidth":2.5},
+        {"type":"circle","cx":540,"cy":715,"r":27,"fill":"#F4F0E6","stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":515,"y":694,"w":50,"text":"也","fontSize":28,"fontWeight":750,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":648,"y":668,"w":360,"minHeight":94,"text":"珍惜已经拥有的","fontSize":32,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"line","x1":120,"y1":838,"x2":960,"y2":838,"stroke":"#BFC5BE","strokeWidth":1.5},
+        {"type":"text","x":84,"y":884,"w":912,"text":"人生最难的地方，有时并不是\n不知道自己想要什么。","fontSize":34,"fontWeight":550,"lineHeight":1.45,"color":"#252724","align":"center"},
+        {"type":"text","x":84,"y":1032,"w":912,"text":"而是想要的东西都没有错，\n却未必能够全部拥有。","fontSize":42,"fontWeight":780,"lineHeight":1.42,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "有些美好，无法同时拥有",
+      "titleSize": 50,
+      "elements": [
+        {"type":"circle","cx":270,"cy":286,"r":58,"fill":"none","stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":212,"y":262,"w":116,"text":"时间","fontSize":31,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":286,"r":58,"fill":"none","stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":482,"y":262,"w":116,"text":"精力","fontSize":31,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"circle","cx":810,"cy":286,"r":58,"fill":"none","stroke":"#D1B58C","strokeWidth":2.5},
+        {"type":"text","x":752,"y":262,"w":116,"text":"机会","fontSize":31,"fontWeight":720,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":270,"y1":356,"x2":430,"y2":438,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"arrow","x1":540,"y1":356,"x2":540,"y2":424,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"arrow","x1":810,"y1":356,"x2":650,"y2":438,"stroke":"#D1B58C","strokeWidth":2.5},
+        {"type":"textBox","x":350,"y":442,"w":380,"minHeight":92,"text":"人生的条件终究有限","fontSize":34,"fontWeight":760,"fill":"none","stroke":"#718395","strokeWidth":3,"radius":25},
+        {"type":"arrow","x1":540,"y1":546,"x2":540,"y2":614,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":390,"y":632,"w":300,"minHeight":82,"text":"每一种选择","fontSize":34,"fontWeight":760,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":24},
+        {"type":"arrow","x1":430,"y1":726,"x2":274,"y2":796,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"arrow","x1":650,"y1":726,"x2":806,"y2":796,"stroke":"#B97855","strokeWidth":2.5},
+        {"type":"text","x":72,"y":802,"w":420,"text":"选择一份安稳\n可能放弃另一种精彩","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":588,"y":802,"w":420,"text":"奔赴一个远方\n可能错过一些陪伴","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"line","x1":96,"y1":942,"x2":984,"y2":942,"stroke":"#BFC5BE","strokeWidth":1.5},
+        {"type":"text","x":76,"y":984,"w":928,"text":"有些遗憾，不是努力不够，\n也不是选择错误。","fontSize":35,"fontWeight":550,"lineHeight":1.43,"color":"#252724","align":"center"},
+        {"type":"text","x":76,"y":1120,"w":928,"text":"而是每一种选择，\n都有它无法兼顾的另一面。","fontSize":40,"fontWeight":780,"lineHeight":1.42,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "生活，从来不只由我们决定",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":232,"w":936,"text":"关系、机会与未来的结果，\n都不只取决于我们的意愿。","fontSize":34,"fontWeight":550,"lineHeight":1.44,"color":"#252724","align":"center"},
+        {"type":"circle","cx":540,"cy":682,"r":118,"fill":"none","stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":420,"y":650,"w":240,"text":"事情的\n结果","fontSize":38,"fontWeight":780,"lineHeight":1.25,"color":"#B97855","align":"center"},
+        {"type":"textBox","x":390,"y":392,"w":300,"minHeight":90,"text":"自己的努力","fontSize":33,"fontWeight":720,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":540,"y1":494,"x2":540,"y2":550,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":72,"y":636,"w":280,"minHeight":92,"text":"他人的选择","fontSize":32,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":364,"y1":682,"x2":408,"y2":682,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":728,"y":636,"w":280,"minHeight":92,"text":"现实的条件","fontSize":32,"fontWeight":720,"fill":"none","stroke":"#D1B58C","strokeWidth":2.5,"radius":24},
+        {"type":"arrow","x1":716,"y1":682,"x2":672,"y2":682,"stroke":"#D1B58C","strokeWidth":3},
+        {"type":"textBox","x":374,"y":874,"w":332,"minHeight":96,"text":"无法预料的变化","fontSize":32,"fontWeight":720,"fill":"none","stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"8 7","radius":24},
+        {"type":"arrow","x1":540,"y1":860,"x2":540,"y2":814,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"line","x1":96,"y1":1026,"x2":984,"y2":1026,"stroke":"#BFC5BE","strokeWidth":1.5},
+        {"type":"text","x":84,"y":1064,"w":912,"text":"认真经营、努力争取、用心规划，\n都能让我们更接近想要的生活。","fontSize":34,"fontWeight":550,"lineHeight":1.44,"color":"#252724","align":"center"},
+        {"type":"text","x":84,"y":1204,"w":912,"text":"却无法保证人生事事如愿。","fontSize":42,"fontWeight":780,"color":"#B97855","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "不如愿，不等于没有意义",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":232,"w":936,"text":"我们很容易用最后的结果，\n重新评价过去的一切。","fontSize":34,"fontWeight":550,"lineHeight":1.44,"color":"#252724","align":"center"},
+        {"type":"text","x":72,"y":366,"w":936,"text":"一段完整的经历","fontSize":33,"fontWeight":740,"color":"#718395","align":"center"},
+        {"type":"line","x1":140,"y1":520,"x2":940,"y2":520,"stroke":"#AAB4AA","strokeWidth":3},
+        {"type":"circle","cx":150,"cy":520,"r":18,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":390,"cy":520,"r":18,"fill":"none","stroke":"#879B82","strokeWidth":3},
+        {"type":"circle","cx":660,"cy":520,"r":18,"fill":"none","stroke":"#718395","strokeWidth":3},
+        {"type":"circle","cx":930,"cy":520,"r":24,"fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"7 6"},
+        {"type":"text","x":72,"y":560,"w":156,"text":"真诚的付出","fontSize":28,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"text","x":292,"y":560,"w":196,"text":"曾经的陪伴","fontSize":28,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"text","x":548,"y":560,"w":224,"text":"能力与理解","fontSize":28,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"text","x":840,"y":560,"w":180,"text":"最终结果","fontSize":28,"fontWeight":720,"color":"#B97855","align":"center"},
+        {"type":"line","x1":96,"y1":682,"x2":984,"y2":682,"stroke":"#BFC5BE","strokeWidth":1.5},
+        {"type":"text","x":92,"y":730,"w":896,"text":"关系没有走到最后","fontSize":33,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"text","x":492,"y":786,"w":96,"text":"≠","fontSize":48,"fontWeight":600,"color":"#B97855","align":"center"},
+        {"type":"text","x":92,"y":856,"w":896,"text":"曾经的陪伴不值得","fontSize":33,"fontWeight":650,"color":"#252724","align":"center"},
+        {"type":"text","x":92,"y":936,"w":896,"text":"目标没有实现，也不等于\n努力获得的能力与理解消失。","fontSize":33,"fontWeight":550,"lineHeight":1.43,"color":"#252724","align":"center"},
+        {"type":"line","x1":160,"y1":1084,"x2":920,"y2":1084,"stroke":"#879B82","strokeWidth":2},
+        {"type":"text","x":84,"y":1126,"w":912,"text":"结果，只是经历的一部分。","fontSize":35,"fontWeight":650,"color":"#718395","align":"center"},
+        {"type":"text","x":84,"y":1202,"w":912,"text":"不如愿，不等于经历过的一切\n都失去了价值。","fontSize":40,"fontWeight":780,"lineHeight":1.4,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "允许遗憾，也继续认真生活",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":232,"w":936,"text":"接受人生无法事事如愿，\n并不是让自己不再期待。","fontSize":34,"fontWeight":550,"lineHeight":1.44,"color":"#252724","align":"center"},
+        {"type":"line","x1":540,"y1":380,"x2":540,"y2":894,"stroke":"#BFC5BE","strokeWidth":1.5,"strokeDasharray":"8 8"},
+        {"type":"text","x":72,"y":380,"w":420,"text":"依然认真","fontSize":38,"fontWeight":780,"color":"#879B82","align":"center"},
+        {"type":"text","x":588,"y":380,"w":420,"text":"接受边界","fontSize":38,"fontWeight":780,"color":"#718395","align":"center"},
+        {"type":"line","x1":150,"y1":450,"x2":414,"y2":450,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"line","x1":666,"y1":450,"x2":930,"y2":450,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":78,"y":492,"w":408,"text":"对于珍惜的事\n依然认真争取","fontSize":33,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":594,"y":492,"w":408,"text":"对于无法左右的结果\n不再反复责怪自己","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"circle","cx":282,"cy":650,"r":10,"fill":"none","stroke":"#879B82","strokeWidth":2.5},
+        {"type":"circle","cx":798,"cy":650,"r":10,"fill":"none","stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":78,"y":688,"w":408,"text":"对于能够改变的事\n依然尽力而为","fontSize":33,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"text","x":594,"y":688,"w":408,"text":"对于无法弥补的遗憾\n也允许自己难过","fontSize":31,"fontWeight":650,"lineHeight":1.42,"color":"#252724","align":"center"},
+        {"type":"arrow","x1":282,"y1":824,"x2":468,"y2":922,"stroke":"#879B82","strokeWidth":3},
+        {"type":"arrow","x1":798,"y1":824,"x2":612,"y2":922,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":392,"y":936,"w":296,"minHeight":86,"text":"继续向前","fontSize":36,"fontWeight":780,"fill":"none","stroke":"#B97855","strokeWidth":3,"radius":25},
+        {"type":"text","x":84,"y":1060,"w":912,"text":"不必因为害怕失去，就放弃追求；\n也不必因为一次失去，就否定整个生活。","fontSize":33,"fontWeight":550,"lineHeight":1.44,"color":"#252724","align":"center"},
+        {"type":"text","x":84,"y":1198,"w":912,"text":"允许事情不如愿，\n也允许自己继续向前。","fontSize":41,"fontWeight":780,"lineHeight":1.4,"color":"#879B82","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "人生的美好，\n不只存在于如愿以偿之中",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":72,"y":292,"w":936,"text":"人生里既有如愿以偿，\n也有遗憾、失去和不得不放下。","fontSize":34,"fontWeight":550,"lineHeight":1.44,"color":"#252724","align":"center"},
+        {"type":"textBox","x":84,"y":476,"w":330,"minHeight":92,"text":"如愿以偿","fontSize":35,"fontWeight":740,"fill":"none","stroke":"#879B82","strokeWidth":2.5,"radius":25},
+        {"type":"arrow","x1":426,"y1":522,"x2":650,"y2":628,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":72,"y":688,"w":420,"minHeight":174,"text":"无法实现的期待\n不得不放下的选择\n再也无法重来的时刻","fontSize":31,"fontWeight":650,"lineHeight":1.45,"fill":"none","stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"8 7","radius":25},
+        {"type":"arrow","x1":504,"y1":775,"x2":650,"y2":690,"stroke":"#718395","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"circle","cx":808,"cy":654,"r":150,"fill":"none","stroke":"#B97855","strokeWidth":3.5},
+        {"type":"text","x":668,"y":612,"w":280,"text":"正在经历的\n人生","fontSize":39,"fontWeight":780,"lineHeight":1.28,"color":"#B97855","align":"center"},
+        {"type":"line","x1":96,"y1":930,"x2":984,"y2":930,"stroke":"#BFC5BE","strokeWidth":1.5},
+        {"type":"text","x":84,"y":978,"w":912,"text":"有些遗憾不会消失，\n有些失去也无法弥补。","fontSize":34,"fontWeight":550,"lineHeight":1.44,"color":"#252724","align":"center"},
+        {"type":"text","x":84,"y":1108,"w":912,"text":"但人生并不会因此，\n失去它原本的美好。","fontSize":38,"fontWeight":720,"lineHeight":1.42,"color":"#718395","align":"center"},
+        {"type":"text","x":72,"y":1226,"w":936,"text":"我们不必等到事事如愿，\n才允许自己喜欢正在经历的人生。","fontSize":40,"fontWeight":780,"lineHeight":1.38,"color":"#252724","align":"center"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
