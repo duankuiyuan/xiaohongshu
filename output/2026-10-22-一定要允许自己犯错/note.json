@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "topic": "一定要允许自己犯错",
+    "publishTitle": "一定要允许自己犯错",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "帮助读者看清：认真面对错误，与否定整个自己，并不是同一件事"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "一定要允许自己犯错",
+      "titleSize": 76,
+      "elements": [
+        {"type":"image","src":"./assets/cover-flower-stationery.png","x":48,"y":280,"w":984,"h":656,"fit":"cover","radius":22,"opacity":1},
+        {"type":"text","x":88,"y":986,"w":904,"text":"你可以为错误负责，\n也可以不因此否定自己。","fontSize":40,"fontWeight":760,"lineHeight":1.42,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "把一次失误，和对自己的评价分开",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":74,"y":226,"w":932,"text":"有时，一次工作疏漏已经补救，心里却还在反复回放：","fontSize":29,"fontWeight":680,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":90,"y":290,"w":900,"text":"当时怎么没有再检查一遍？\n别人会怎样看待这次失误？以后还会放心把事情交给自己吗？","fontSize":30,"fontWeight":850,"lineHeight":1.45,"align":"center","color":"#252724"},
+        {"type":"text","x":94,"y":402,"w":892,"text":"担心从那件具体的事，继续延伸到了——","fontSize":29,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"textBox","x":54,"y":468,"w":206,"minHeight":96,"paddingX":16,"paddingY":12,"text":"一次疏漏","fontSize":30,"fontWeight":880,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":25},
+        {"type":"arrow","x1":268,"y1":516,"x2":312,"y2":516,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":322,"y":468,"w":190,"minHeight":96,"paddingX":14,"paddingY":12,"text":"能力","fontSize":31,"fontWeight":880,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.8,"radius":25},
+        {"type":"arrow","x1":520,"y1":516,"x2":564,"y2":516,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":574,"y":468,"w":190,"minHeight":96,"paddingX":14,"paddingY":12,"text":"可靠性","fontSize":31,"fontWeight":880,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"strokeDasharray":"8 7","radius":25},
+        {"type":"arrow","x1":772,"y1":516,"x2":816,"y2":516,"stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7"},
+        {"type":"textBox","x":826,"y":468,"w":200,"minHeight":96,"paddingX":12,"paddingY":12,"text":"过去所有表现","fontSize":28,"fontWeight":880,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.8,"strokeDasharray":"8 7","radius":25},
+        {"type":"path","d":"M 926 576 C 860 642, 720 642, 650 678","stroke":"#718395","strokeWidth":2.8,"strokeDasharray":"8 8","fill":"none"},
+        {"type":"arrow","x1":650,"y1":678,"x2":618,"y2":714,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":144,"y":640,"w":520,"text":"把错误说得具体一点","fontSize":31,"fontWeight":880,"align":"center","color":"#718395"},
+        {"type":"textBox","x":126,"y":736,"w":828,"minHeight":122,"paddingX":28,"paddingY":18,"text":"“这次修改后，漏做了一次核对。”","fontSize":36,"fontWeight":900,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":3,"radius":30},
+        {"type":"text","x":96,"y":906,"w":888,"text":"比反复怀疑自己的能力，\n更容易找到改正的方向。","fontSize":31,"fontWeight":740,"lineHeight":1.44,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":148,"y1":1022,"x2":932,"y2":1022,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":88,"y":1064,"w":904,"text":"一次失误需要被认真对待，\n但它无法概括你做过的所有事情。","fontSize":36,"fontWeight":920,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":112,"y":1204,"w":856,"text":"把问题留在它实际发生的地方，你才有余力处理它。","fontSize":29,"fontWeight":720,"align":"center","color":"#4A4E49"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "给自己留下从不会到会的过程",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":78,"y":226,"w":924,"text":"面对一件不熟悉的事，我们很难在开始之前，\n就预见所有细节。","fontSize":29,"fontWeight":700,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"textBox","x":54,"y":334,"w":300,"minHeight":130,"paddingX":18,"paddingY":16,"text":"有些遗漏\n实际做过才会发现","fontSize":29,"fontWeight":850,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":27},
+        {"type":"textBox","x":390,"y":334,"w":300,"minHeight":130,"paddingX":18,"paddingY":16,"text":"有些判断\n得到反馈才能调整","fontSize":29,"fontWeight":850,"lineHeight":1.38,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":27},
+        {"type":"textBox","x":726,"y":334,"w":300,"minHeight":130,"paddingX":18,"paddingY":16,"text":"有些方法\n经过尝试才知是否适合","fontSize":28,"fontWeight":850,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.7,"strokeDasharray":"8 7","radius":27},
+        {"type":"line","x1":204,"y1":472,"x2":204,"y2":520,"stroke":"#879B82","strokeWidth":2.7},
+        {"type":"line","x1":540,"y1":472,"x2":540,"y2":520,"stroke":"#718395","strokeWidth":2.7},
+        {"type":"line","x1":876,"y1":472,"x2":876,"y2":520,"stroke":"#B97855","strokeWidth":2.7,"strokeDasharray":"8 7"},
+        {"type":"line","x1":204,"y1":520,"x2":876,"y2":520,"stroke":"#718395","strokeWidth":2.7},
+        {"type":"arrow","x1":540,"y1":520,"x2":540,"y2":574,"stroke":"#718395","strokeWidth":3},
+        {"type":"text","x":110,"y":592,"w":860,"text":"认真准备，也给不熟练留出位置","fontSize":35,"fontWeight":920,"align":"center","color":"#252724"},
+        {"type":"text","x":124,"y":658,"w":832,"text":"在代价可控的范围内","fontSize":28,"fontWeight":760,"align":"center","color":"#718395"},
+        {"type":"textBox","x":54,"y":724,"w":202,"minHeight":92,"paddingX":14,"paddingY":12,"text":"尝试","fontSize":30,"fontWeight":880,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":25},
+        {"type":"arrow","x1":264,"y1":770,"x2":304,"y2":770,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":314,"y":724,"w":202,"minHeight":92,"paddingX":14,"paddingY":12,"text":"发现偏差","fontSize":30,"fontWeight":880,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":25},
+        {"type":"arrow","x1":524,"y1":770,"x2":564,"y2":770,"stroke":"#718395","strokeWidth":3},
+        {"type":"textBox","x":574,"y":724,"w":202,"minHeight":92,"paddingX":14,"paddingY":12,"text":"弄清原因","fontSize":30,"fontWeight":880,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":25},
+        {"type":"arrow","x1":784,"y1":770,"x2":824,"y2":770,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":834,"y":724,"w":192,"minHeight":92,"paddingX":12,"paddingY":12,"text":"调整做法","fontSize":29,"fontWeight":880,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":25},
+        {"type":"text","x":86,"y":874,"w":908,"text":"经验里很重要的一部分，正是知道自己曾在哪一步判断失准，\n后来又怎样修正。","fontSize":31,"fontWeight":820,"lineHeight":1.45,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":148,"y1":1004,"x2":932,"y2":1004,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":88,"y":1052,"w":904,"text":"允许犯错，也是在允许自己经历\n从生疏到熟练的过程。","fontSize":37,"fontWeight":920,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":110,"y":1182,"w":860,"text":"如果要求自己第一次就把所有事情做对，\n就容易把正常的学习过程也当成不该出现的失误。","fontSize":29,"fontWeight":720,"lineHeight":1.4,"align":"center","color":"#4A4E49"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "认真改正，不需要反复惩罚自己",
+      "titleSize": 50,
+      "elements": [
+        {"type":"text","x":78,"y":226,"w":924,"text":"“如果不严厉责备自己，会不会就不长记性？”","fontSize":33,"fontWeight":900,"align":"center","color":"#B97855"},
+        {"type":"text","x":92,"y":298,"w":896,"text":"于是，仿佛只有足够难受，才能证明自己重视这件事。","fontSize":29,"fontWeight":700,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":540,"y1":390,"x2":540,"y2":938,"stroke":"#718395","strokeWidth":2.3,"strokeDasharray":"8 9"},
+        {"type":"text","x":58,"y":392,"w":420,"text":"反复惩罚自己","fontSize":34,"fontWeight":900,"align":"center","color":"#B97855"},
+        {"type":"text","x":602,"y":392,"w":420,"text":"认真处理问题","fontSize":34,"fontWeight":900,"align":"center","color":"#879B82"},
+        {"type":"textBox","x":76,"y":470,"w":384,"minHeight":92,"paddingX":20,"paddingY":12,"text":"“当时怎么会这样？”","fontSize":30,"fontWeight":850,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":2.6,"strokeDasharray":"8 7","radius":26},
+        {"type":"arrow","x1":268,"y1":572,"x2":268,"y2":628,"stroke":"#B97855","strokeWidth":2.8,"strokeDasharray":"8 7"},
+        {"type":"text","x":82,"y":648,"w":372,"text":"反复回想，责备持续很久","fontSize":29,"fontWeight":780,"align":"center","color":"#4A4E49"},
+        {"type":"path","d":"M 268 706 C 84 754, 96 534, 166 520","stroke":"#B97855","strokeWidth":2.8,"strokeDasharray":"8 8","fill":"none"},
+        {"type":"text","x":76,"y":786,"w":384,"text":"下一次具体该怎么做，\n却仍然没有答案。","fontSize":30,"fontWeight":850,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":602,"y":470,"w":420,"text":"这件事确实出现了问题","fontSize":30,"fontWeight":850,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":812,"y1":522,"x2":812,"y2":572,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":602,"y":590,"w":420,"text":"弄清影响 · 处理后果","fontSize":30,"fontWeight":850,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":812,"y1":642,"x2":812,"y2":692,"stroke":"#879B82","strokeWidth":3},
+        {"type":"text","x":602,"y":710,"w":420,"text":"说明 · 道歉 · 重做","fontSize":30,"fontWeight":850,"align":"center","color":"#252724"},
+        {"type":"arrow","x1":812,"y1":762,"x2":812,"y2":812,"stroke":"#879B82","strokeWidth":3},
+        {"type":"textBox","x":620,"y":830,"w":384,"minHeight":92,"paddingX":20,"paddingY":12,"text":"调整做法","fontSize":32,"fontWeight":900,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.8,"radius":26},
+        {"type":"line","x1":148,"y1":984,"x2":932,"y2":984,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":88,"y":1028,"w":904,"text":"你对错误的重视，\n可以体现在补救和改变里。","fontSize":38,"fontWeight":920,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":106,"y":1172,"w":868,"text":"温和地对待自己，也可以把事情认真处理好。","fontSize":31,"fontWeight":740,"align":"center","color":"#4A4E49"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "learning",
+      "title": "犯错之后，找到能够处理的下一步",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":80,"y":226,"w":920,"text":"如果脑子里一直绕着同一件事打转，可以先写下三个问题。","fontSize":29,"fontWeight":700,"align":"center","color":"#4A4E49"},
+        {"type":"line","x1":126,"y1":328,"x2":126,"y2":868,"stroke":"#718395","strokeWidth":2.5,"strokeDasharray":"7 8"},
+        {"type":"numberedRow","x":88,"y":294,"w":904,"number":"1","text":"具体是哪一步出了偏差？","diameter":76,"gap":30,"numberFontSize":30,"fontSize":34,"fontWeight":900,"accent":"#879B82","fill":"none"},
+        {"type":"text","x":194,"y":382,"w":798,"text":"信息没有确认、判断依据不足，\n还是执行时漏掉了一个环节？先找到问题发生的位置。","fontSize":28,"fontWeight":700,"lineHeight":1.42,"color":"#4A4E49"},
+        {"type":"numberedRow","x":88,"y":520,"w":904,"number":"2","text":"现在有哪些影响需要处理？","diameter":76,"gap":30,"numberFontSize":30,"fontSize":34,"fontWeight":900,"accent":"#718395","fill":"none"},
+        {"type":"text","x":194,"y":608,"w":798,"text":"确认哪些还能补救，哪些需要沟通，\n以及自己应该承担什么责任。","fontSize":28,"fontWeight":700,"lineHeight":1.42,"color":"#4A4E49"},
+        {"type":"numberedRow","x":88,"y":746,"w":904,"number":"3","text":"下次准备调整哪一个动作？","diameter":76,"gap":30,"numberFontSize":30,"fontSize":34,"fontWeight":900,"accent":"#B97855","fill":"none"},
+        {"type":"text","x":194,"y":834,"w":798,"text":"增加一次核对、提前确认要求，\n或者在不确定时及时求助。","fontSize":28,"fontWeight":700,"lineHeight":1.42,"color":"#4A4E49"},
+        {"type":"text","x":102,"y":964,"w":876,"text":"把调整落到一个能执行的动作上，\n比笼统地要求自己“以后一定注意”更有用。","fontSize":30,"fontWeight":800,"lineHeight":1.43,"align":"center","color":"#252724"},
+        {"type":"line","x1":150,"y1":1082,"x2":930,"y2":1082,"stroke":"#879B82","strokeWidth":2.5},
+        {"type":"text","x":104,"y":1124,"w":872,"text":"情绪很重时，可以先缓一缓，\n等自己能够思考时再复盘。","fontSize":29,"fontWeight":720,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":82,"y":1198,"w":916,"text":"当复盘已经带来具体调整，\n就允许自己暂时停下来。\n你可以记住教训，也可以把注意力重新放回今天的生活。","fontSize":31,"fontWeight":900,"lineHeight":1.38,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    },
+    {
+      "kind": "thinking",
+      "title": "相信自己，也包括相信自己能够纠错",
+      "titleSize": 49,
+      "elements": [
+        {"type":"text","x":82,"y":226,"w":916,"text":"我们很容易把对自己的信任，\n建立在“每一次都能做好”上。","fontSize":30,"fontWeight":740,"lineHeight":1.42,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":84,"y":334,"w":912,"text":"如果一次失误，就足以收回全部信任，\n每一次新的尝试都会变得格外沉重。","fontSize":30,"fontWeight":820,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":112,"y":454,"w":856,"text":"也许，我们可以慢慢建立另一种信任：","fontSize":31,"fontWeight":900,"align":"center","color":"#718395"},
+        {"type":"textBox","x":54,"y":534,"w":302,"minHeight":118,"paddingX":18,"paddingY":14,"text":"发现遗漏\n我愿意补上","fontSize":29,"fontWeight":850,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":27},
+        {"type":"textBox","x":724,"y":534,"w":302,"minHeight":118,"paddingX":18,"paddingY":14,"text":"判断偏差\n我愿意调整","fontSize":29,"fontWeight":850,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":27},
+        {"type":"textBox","x":354,"y":674,"w":372,"minHeight":108,"paddingX":22,"paddingY":14,"text":"我也能够纠错","fontSize":35,"fontWeight":920,"align":"center","fill":"none","stroke":"#B97855","strokeWidth":3,"strokeDasharray":"8 7","radius":30},
+        {"type":"path","d":"M 205 660 C 276 696, 304 718, 354 728","stroke":"#879B82","strokeWidth":2.8,"fill":"none"},
+        {"type":"path","d":"M 875 660 C 804 696, 776 718, 726 728","stroke":"#718395","strokeWidth":2.8,"fill":"none"},
+        {"type":"textBox","x":54,"y":806,"w":302,"minHeight":118,"paddingX":18,"paddingY":14,"text":"造成影响\n我愿意承担","fontSize":29,"fontWeight":850,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#879B82","strokeWidth":2.7,"radius":27},
+        {"type":"textBox","x":724,"y":806,"w":302,"minHeight":118,"paddingX":18,"paddingY":14,"text":"认识变化\n我允许重新选择","fontSize":28,"fontWeight":850,"lineHeight":1.36,"align":"center","fill":"none","stroke":"#718395","strokeWidth":2.7,"radius":27},
+        {"type":"path","d":"M 205 798 C 276 770, 304 754, 354 742","stroke":"#879B82","strokeWidth":2.8,"fill":"none"},
+        {"type":"path","d":"M 875 798 C 804 770, 776 754, 726 742","stroke":"#718395","strokeWidth":2.8,"fill":"none"},
+        {"type":"line","x1":150,"y1":982,"x2":930,"y2":982,"stroke":"#718395","strokeWidth":2.5},
+        {"type":"text","x":86,"y":1024,"w":908,"text":"对自己的信任，也可以来自一次次\n面对问题、修正做法的经历。","fontSize":35,"fontWeight":920,"lineHeight":1.42,"align":"center","color":"#252724"},
+        {"type":"text","x":100,"y":1162,"w":880,"text":"你可以带着曾经犯过的错，继续作出新的选择。","fontSize":30,"fontWeight":760,"align":"center","color":"#4A4E49"},
+        {"type":"text","x":92,"y":1234,"w":896,"text":"过去的错误，不必替你决定今后的人生。","fontSize":36,"fontWeight":920,"align":"center","color":"#252724"}
+      ],
+      "footer": "勤学慢思"
+    }
+  ]
+}
