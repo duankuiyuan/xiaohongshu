@@ -1,0 +1,890 @@
+{
+  "meta": {
+    "topic": "担心与不确定",
+    "publishTitle": "不要去担心害怕",
+    "nickname": "勤学慢思",
+    "designPlanVersion": "v1",
+    "coverPromise": "看清担心如何让尚未发生的结果提前占据生活，并学会把自己拉回事实与当下。"
+  },
+  "pages": [
+    {
+      "kind": "cover",
+      "title": "不要去担心害怕",
+      "titleSize": 76,
+      "subtitle": "别让还没发生的事，\n提前占满你的生活。",
+      "subtitleSize": 34,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/cover-illustration.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "很多痛苦，其实还没有发生",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-01.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "我们很容易把一个“可能”，\n在脑子里活成一个“结果”。",
+          "x": 64,
+          "y": 228,
+          "w": 570,
+          "fontSize": 35,
+          "fontWeight": 500,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 352,
+          "x2": 578,
+          "y2": 352,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "一次工作失误，\n想到的可能是被否定、被淘汰。",
+          "x": 64,
+          "y": 390,
+          "w": 550,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "一段关系出现变化，\n想到的可能是失去、结束、孤独。",
+          "x": 64,
+          "y": 535,
+          "w": 550,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "事情只发生了一点，\n我们却已经提前走到了\n最坏的结局。",
+          "x": 64,
+          "y": 710,
+          "w": 500,
+          "fontSize": 35,
+          "fontWeight": 500,
+          "lineHeight": 1.52,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 906,
+          "x2": 300,
+          "y2": 906,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "text": "有时候真正折磨我们的，\n不是现实，\n而是对现实的想象。",
+          "x": 64,
+          "y": 948,
+          "w": 550,
+          "fontSize": 39,
+          "fontWeight": 700,
+          "lineHeight": 1.48,
+          "color": "#526B55"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "担心，会给人一种\n“正在解决问题”的错觉",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-02.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "为什么我们明明知道想太多很累，\n却还是停不下来？",
+          "x": 64,
+          "y": 292,
+          "w": 565,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "因为担心会制造一种错觉：",
+          "x": 64,
+          "y": 414,
+          "w": 560,
+          "fontSize": 32,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "好像只要再想清楚一点，\n就能少一点意外。",
+          "x": 64,
+          "y": 482,
+          "w": 550,
+          "fontSize": 39,
+          "fontWeight": 700,
+          "lineHeight": 1.46,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "于是我们不断预测、分析、假设。",
+          "x": 64,
+          "y": 630,
+          "w": 550,
+          "fontSize": 32,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 704,
+          "x2": 570,
+          "y2": 704,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "真正的思考",
+          "x": 64,
+          "y": 750,
+          "w": 220,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#596F83"
+        },
+        {
+          "type": "arrow",
+          "x1": 296,
+          "y1": 778,
+          "x2": 430,
+          "y2": 778,
+          "stroke": "#879B82",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "text": "行动",
+          "x": 458,
+          "y": 750,
+          "w": 120,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "而担心常常只是：\n想完一个问题，\n又产生下一个问题。",
+          "x": 64,
+          "y": 860,
+          "w": 510,
+          "fontSize": 36,
+          "fontWeight": 600,
+          "lineHeight": 1.52,
+          "color": "#252724"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "别把“可能”提前当成“已经”",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-03.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "可能失败",
+          "x": 64,
+          "y": 252,
+          "w": 205,
+          "fontSize": 40,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "≠",
+          "x": 282,
+          "y": 248,
+          "w": 62,
+          "fontSize": 44,
+          "fontWeight": 600,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "已经失败",
+          "x": 360,
+          "y": 252,
+          "w": 205,
+          "fontSize": 40,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 336,
+          "x2": 570,
+          "y2": 336,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "可能失去",
+          "x": 64,
+          "y": 374,
+          "w": 205,
+          "fontSize": 40,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "≠",
+          "x": 282,
+          "y": 370,
+          "w": 62,
+          "fontSize": 44,
+          "fontWeight": 600,
+          "lineHeight": 1.4,
+          "color": "#B97855",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "一定会失去",
+          "x": 350,
+          "y": 374,
+          "w": 245,
+          "fontSize": 40,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 458,
+          "x2": 570,
+          "y2": 458,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 2
+        },
+        {
+          "type": "text",
+          "text": "暂时没有答案",
+          "x": 64,
+          "y": 500,
+          "w": 500,
+          "fontSize": 38,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "也不等于事情一定会变坏。",
+          "x": 64,
+          "y": 566,
+          "w": 510,
+          "fontSize": 35,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "很多时候，\n我们真正需要做的不是预测结局，\n而是提醒自己：",
+          "x": 64,
+          "y": 704,
+          "w": 535,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.53,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 930,
+          "x2": 270,
+          "y2": 930,
+          "stroke": "#B97855",
+          "strokeWidth": 4
+        },
+        {
+          "type": "text",
+          "text": "事情还没有\n走到那里。",
+          "x": 64,
+          "y": 970,
+          "w": 480,
+          "fontSize": 46,
+          "fontWeight": 750,
+          "lineHeight": 1.42,
+          "color": "#526B55"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "真正的安全感，不是未来不会出错",
+      "titleSize": 48,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-04.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "我们总希望得到一些确定：",
+          "x": 64,
+          "y": 228,
+          "w": 560,
+          "fontSize": 33,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "这次会不会成功？\n这个选择是不是对的？\n以后会不会越来越好？",
+          "x": 64,
+          "y": 300,
+          "w": 520,
+          "fontSize": 36,
+          "fontWeight": 650,
+          "lineHeight": 1.52,
+          "color": "#596F83"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 506,
+          "x2": 555,
+          "y2": 506,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "可人生很少提前给答案。",
+          "x": 64,
+          "y": 550,
+          "w": 530,
+          "fontSize": 35,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "真正能让人慢慢平静下来的，\n不是终于确信：\n“坏事不会发生。”",
+          "x": 64,
+          "y": 650,
+          "w": 520,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.52,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "而是开始相信：",
+          "x": 64,
+          "y": 860,
+          "w": 500,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "即使事情没有按照预想发展，\n我也可以再面对、再调整、\n再往下走。",
+          "x": 64,
+          "y": 930,
+          "w": 560,
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.5,
+          "color": "#526B55"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "害怕的时候，把自己拉回现实",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-05.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "当你又开始反复担心时，\n可以问自己三个问题：",
+          "x": 64,
+          "y": 228,
+          "w": 535,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.48,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 88,
+          "y1": 392,
+          "x2": 88,
+          "y2": 967,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 88,
+          "cy": 426,
+          "r": 18,
+          "fill": "#F4F0E6",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "1",
+          "x": 70,
+          "y": 409,
+          "w": 36,
+          "fontSize": 28,
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "align": "center",
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "现在真正发生了什么？",
+          "x": 132,
+          "y": 386,
+          "w": 470,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "只说事实，不说猜测。",
+          "x": 132,
+          "y": 450,
+          "w": 440,
+          "fontSize": 31,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 88,
+          "cy": 626,
+          "r": 18,
+          "fill": "#F4F0E6",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "2",
+          "x": 70,
+          "y": 609,
+          "w": 36,
+          "fontSize": 28,
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "align": "center",
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "哪些只是我想象出来的结果？",
+          "x": 132,
+          "y": 578,
+          "w": 470,
+          "fontSize": 34,
+          "fontWeight": 700,
+          "lineHeight": 1.42,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "把“可能”重新放回“可能”。",
+          "x": 132,
+          "y": 665,
+          "w": 460,
+          "fontSize": 31,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 88,
+          "cy": 832,
+          "r": 18,
+          "fill": "#F4F0E6",
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "3",
+          "x": 70,
+          "y": 815,
+          "w": 36,
+          "fontSize": 28,
+          "fontWeight": 700,
+          "lineHeight": 1.2,
+          "align": "center",
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "此刻我能做什么？",
+          "x": 132,
+          "y": 792,
+          "w": 450,
+          "fontSize": 35,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "能做，就去做。\n不能做，就先把今天过好。",
+          "x": 132,
+          "y": 856,
+          "w": 430,
+          "fontSize": 31,
+          "fontWeight": 400,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 1018,
+          "x2": 540,
+          "y2": 1018,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "很多时候，我们需要的\n不是更多预测，\n而是重新回到眼前。",
+          "x": 64,
+          "y": 1054,
+          "w": 520,
+          "fontSize": 36,
+          "fontWeight": 700,
+          "lineHeight": 1.5,
+          "color": "#596F83"
+        }
+      ]
+    },
+    {
+      "kind": "learning",
+      "title": "别让一件事，在心里发生很多遍",
+      "titleSize": 49,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/learning-06.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain",
+          "opacity": 0.96
+        },
+        {
+          "type": "text",
+          "text": "有些事情，",
+          "x": 64,
+          "y": 228,
+          "w": 500,
+          "fontSize": 35,
+          "fontWeight": 500,
+          "lineHeight": 1.45,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 88,
+          "y1": 326,
+          "x2": 88,
+          "y2": 704,
+          "stroke": "#879B82",
+          "strokeWidth": 3
+        },
+        {
+          "type": "circle",
+          "cx": 88,
+          "cy": 356,
+          "r": 13,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "text": "发生之前",
+          "x": 126,
+          "y": 321,
+          "w": 220,
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "我们担心一次",
+          "x": 126,
+          "y": 371,
+          "w": 360,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 88,
+          "cy": 504,
+          "r": 13,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "text": "等待结果时",
+          "x": 126,
+          "y": 469,
+          "w": 240,
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "我们反复担心",
+          "x": 126,
+          "y": 519,
+          "w": 360,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "circle",
+          "cx": 88,
+          "cy": 652,
+          "r": 13,
+          "fill": "#B97855"
+        },
+        {
+          "type": "text",
+          "text": "真的发生以后",
+          "x": 126,
+          "y": 617,
+          "w": 260,
+          "fontSize": 31,
+          "fontWeight": 700,
+          "lineHeight": 1.4,
+          "color": "#526B55"
+        },
+        {
+          "type": "text",
+          "text": "又承受一次",
+          "x": 126,
+          "y": 667,
+          "w": 330,
+          "fontSize": 34,
+          "fontWeight": 500,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 754,
+          "x2": 540,
+          "y2": 754,
+          "stroke": "#C8C7BA",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "甚至最后什么都没有发生，\n那些害怕和痛苦，\n却已经真实地消耗了我们很久。",
+          "x": 64,
+          "y": 798,
+          "w": 535,
+          "fontSize": 34,
+          "fontWeight": 400,
+          "lineHeight": 1.5,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "所以，",
+          "x": 64,
+          "y": 1014,
+          "w": 200,
+          "fontSize": 32,
+          "fontWeight": 500,
+          "lineHeight": 1.4,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "别让一件还没有发生的事，\n提前在你的生活里\n发生很多遍。",
+          "x": 64,
+          "y": 1070,
+          "w": 560,
+          "fontSize": 39,
+          "fontWeight": 750,
+          "lineHeight": 1.46,
+          "color": "#526B55"
+        }
+      ]
+    },
+    {
+      "kind": "thinking",
+      "title": "你不需要提前活完未来",
+      "titleSize": 50,
+      "elements": [
+        {
+          "type": "image",
+          "src": "./assets/thinking.png",
+          "x": 0,
+          "y": 0,
+          "w": 1080,
+          "h": 1440,
+          "fit": "contain",
+          "opacity": 0.97
+        },
+        {
+          "type": "text",
+          "text": "真正的平静，\n不是终于知道\n未来不会出错。",
+          "x": 64,
+          "y": 242,
+          "w": 510,
+          "fontSize": 38,
+          "fontWeight": 650,
+          "lineHeight": 1.52,
+          "color": "#252724"
+        },
+        {
+          "type": "text",
+          "text": "而是慢慢明白：\n未来怎样到来，\n我们都可以一步一步面对。",
+          "x": 64,
+          "y": 500,
+          "w": 520,
+          "fontSize": 36,
+          "fontWeight": 500,
+          "lineHeight": 1.55,
+          "color": "#252724"
+        },
+        {
+          "type": "line",
+          "x1": 64,
+          "y1": 752,
+          "x2": 540,
+          "y2": 752,
+          "stroke": "#718395",
+          "strokeWidth": 3
+        },
+        {
+          "type": "text",
+          "text": "我们无法靠担心获得确定，\n却可以在一次次面对未知之后，\n获得面对不确定的能力。",
+          "x": 64,
+          "y": 810,
+          "w": 560,
+          "fontSize": 40,
+          "fontWeight": 750,
+          "lineHeight": 1.52,
+          "color": "#596F83"
+        }
+      ]
+    }
+  ]
+}
